@@ -1,46 +1,19 @@
 {
  "alerts": [
   {
-   "level": "medium",
-   "items": [
-    "apple_kala_kulu",
-    "grapes_sundarkhani",
-    "pomegranate_irani",
-    "melon"
-   ],
-   "title_ur": "پاک افغان سرحد کی بندش سے پھلوں کی سپلائی متاثر",
-   "title_en": "Afghan border closure impacts fruit imports",
-   "summary_ur": "سرحد کی بندش کے باعث افغانستان سے پھلوں کی آمد میں 88 فیصد کمی آئی ہے۔",
-   "summary_en": "Fresh fruit exports from Afghanistan fell by 88% due to the border closure with Pakistan.",
-   "source_indexes": [
-    19
-   ],
-   "expected_effect_en": "Prices of imported fruits such as apples, grapes, and pomegranates may rise in local markets.",
-   "expected_effect_ur": "افغانی سیب، انگور اور انار کی منڈی میں کمی سے قیمتیں بڑھنے کا امکان ہے۔",
-   "sources": [
-    {
-     "title": "Afghanistan's fresh fruit exports fall 88% following Pakistan border closure - FreshPlaza",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdUMzQnZSbHRiOGVSc0VyWXdQQ3Z2UDBwNTd6V29DTjBpR0dicHNEMWxyNVo2Xy1nWVNlczN2VHNNcVF6WWFrb3dTYXlLZGdySng5U2RKT2dNQ2duSFAzdDJQQmxLYmttSU0wTFJQaUxpMlpKVjNNbzBHV3BuTDNkcnJCVmpSbTA1MDh2ckhFc2F5c0hYbWRsMlJHTXgxVHFnRHVUWGp3Z1Z1MUFJaEVDaU81RkpUcFEwYUw4OW1XOElsZw?oc=5",
-     "date": "2026-11-25T13:48:38.000Z",
-     "publisher": "FreshPlaza",
-     "lang": "en"
-    }
-   ]
-  },
-  {
    "level": "low",
    "items": [
     "all"
    ],
-   "title_ur": "سبزیوں کی قیمتوں میں نمایاں کمی",
-   "title_en": "Vegetable prices drop significantly",
-   "summary_ur": "مارکیٹ میں سبزیوں کی قیمتوں میں 50 فیصد تک کمی رپورٹ کی گئی ہے۔",
-   "summary_en": "Vegetable prices dropped by up to 50 percent ahead of Ramadan.",
+   "title_ur": "سبزیوں کی قیمتوں میں کمی",
+   "title_en": "Drop in Vegetable Prices",
+   "summary_ur": "رمضان سے پہلے سبزیوں کی قیمتوں میں پچاس فیصد تک کمی واقع ہوئی ہے۔",
+   "summary_en": "Vegetable prices have dropped by 50 percent ahead of Ramadan.",
    "source_indexes": [
-    6
+    7
    ],
-   "expected_effect_en": "Vegetable prices in Karachi markets are expected to remain stable and affordable.",
-   "expected_effect_ur": "کراچی کی منڈیوں میں سبزیوں کے ریٹ مناسب اور مستحکم رہنے کی توقع ہے۔",
+   "expected_effect_en": "Prices for vegetables will remain low for consumers.",
+   "expected_effect_ur": "خریداروں کے لیے سبزیوں کے دام کم رہیں گے۔",
    "sources": [
     {
      "title": "Vegetable prices drop by 50% ahead of Ramadan - Bol News",
@@ -54,17 +27,18 @@
   {
    "level": "low",
    "items": [
-    "all"
+    "potato",
+    "onion"
    ],
-   "title_ur": "ڈیزل اور پیٹرول سستا ہونے سے کرائے کم",
-   "title_en": "Fuel price cut lowers transportation costs",
-   "summary_ur": "حکومت نے پیٹرول 4 روپے اور ڈیزل 5 روپے فی لیٹر سستا کیا ہے۔",
-   "summary_en": "The government reduced petrol prices by Rs4 and diesel by Rs5 per litre.",
+   "title_ur": "پٹرول اور ڈیزل کی قیمتوں میں کمی",
+   "title_en": "Reduction in Petrol and Diesel Prices",
+   "summary_ur": "حکومت نے پٹرول اور ڈیزل کی قیمتوں میں کمی کر دی ہے جس سے مال برداری سستی ہوگی۔",
+   "summary_en": "The government has slashed petrol and diesel prices, which will lower transport costs.",
    "source_indexes": [
-    17
+    18
    ],
-   "expected_effect_en": "Lower diesel prices will reduce goods transport costs for bringing produce to markets.",
-   "expected_effect_ur": "گاڑیوں کے کرائے کم ہونے سے سبزیوں اور پھلوں کی قیمتوں پر مثبت اثر پڑے گا۔",
+   "expected_effect_en": "Transport costs for fruits and vegetables should decrease.",
+   "expected_effect_ur": "پھلوں اور سبزیوں کی نقل و حمل کی لاگت میں کمی آئے گی۔",
    "sources": [
     {
      "title": "Govt slashes petrol by Rs4, diesel by Rs5 for Nov 26 - The Express Tribune",
@@ -78,52 +52,10 @@
  ],
  "articles": [
   {
-   "title": "Pakistan’s weekly inflation falls 0.11%, annual rate 9.49% - Profit by Pakistan Today",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZG94c2w2Z0x5bl9oMnVVWTR5ckstM0gzdW8xdFZVQjExX2k0MnkwNkMwSEV5UmhObHBDN2NiSzJZdHRLWW92RjlLbVk3M09QczNvTTVES3NsOFRDdVRnTE1qX1BSNHNNSVlpUmVCZlJ4aGNhV1pwLUF6bWY3SUpJckl6N1dpWlB5bkVjWWFEY1NvM2YxdjVLb25TWFFpamR4NDJ2Y3hSN3VQU1o3d3BjWjJpRjdRbEZHRTBVcGM2VDM4Rllf?oc=5",
-   "date": "2026-11-28T03:03:29.000Z",
-   "publisher": "Profit by Pakistan Today",
-   "lang": "en"
-  },
-  {
-   "title": "SPI inflation moderates to single digits - The Express Tribune",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaTlOQm9CNldtd25vSFBjUzFWNklURlFWclM1Q1ZmWHpwQ2xtalRVNTBINTVCUW0xWE1KSDFSLUM2eHA1WTBsX0hibGstb19HNWh5ZmxwbVZXSEdIMmdQRzVJTGMtbWxQbHNrczZ1LWhJdDdJVlhaNGRHTEtxNXdqX0lYTdIBiwFBVV95cUxQa1RPRmR1Vjh5VXBaWFpIMXZlclJMbWp5RDdKWF9iMTQwQnc0R1A0SGRwNDc5OTJzYWc0cmlSZzF4aFhYVmoxTmZwRXVlZUhOZmxKbVozM3RNNGhqUmJvOGQ2V051TFU1Y0FOVWpPM1cwYXRXSWhaZ0FkZVBRb3U4UUdzQ3R4NktCSTRJ?oc=5",
-   "date": "2026-11-28T02:12:58.000Z",
-   "publisher": "The Express Tribune",
-   "lang": "en"
-  },
-  {
-   "title": "Weekly SPI-based inflation dips 0.11pc - Investify",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPV1VUX1BTUENzNUpyMnhlVkhGSXhTU0VrWGFjX0JfUnNSRnNMWEVmT1pQSnJNZG8yV3lRcHZCNmRxb19BT09WNUtUQ1UzbWVKYm5WeU43TkhrSEk2STBORU5xMUhGNU1hRVhhMkhOUDcwUnVHd2JSc0dSQWRLVTBoek1HSWJjVG44?oc=5",
-   "date": "2026-11-27T21:09:37.000Z",
-   "publisher": "Investify",
-   "lang": "en"
-  },
-  {
    "title": "Vegetable prices drop by 50% ahead of Ramadan - Bol News",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUzMxZER1aVpVREdSbjd2eG5DUFRmRWVlWnduSF9WZnNrU1NmSDRHWkxtRENrWEZMRUZoSEJMZ28wUi1sbVM4TENBcEl1elFvazZLcllYRlJPcVNER1lMM1Q0VkJhRFJlT3hBOWN6Xy1FTExiVFlEWEhUVTJDYVJuSExZNA?oc=5",
    "date": "2026-11-27T18:09:54.000Z",
    "publisher": "Bol News",
-   "lang": "en"
-  },
-  {
-   "title": "Short-term inflation clocks in at 9.49pc driven by wheat flour prices - Dawn",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5GWUYtOHNsTU04blhTanFxWlliQWlIeElfVVNvaHhQSEp0QldMMlh0SE02eWhuVXhMQWNZdWpYM1dKNkF3dWljQQ?oc=5",
-   "date": "2026-11-27T13:29:07.000Z",
-   "publisher": "Dawn",
-   "lang": "en"
-  },
-  {
-   "title": "Weekly inflation falls by 0.11%; PBS - samaa tv",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRkJYOFM4Qkl1OWdOcUotMGVfSDFINWhMUkt6OFlYVXNxUzNwVTl0TUNmcnB3S3ZwMm9oZXU5cUhkcndDOGotU0VWSWF4RXJrY25uclozeDhDTGNxWGRYOVVyeDdjN0hpU1NDempDUGRRQmVtNUlxbFpYNlhVQ0VRSlFGZENpdEk?oc=5",
-   "date": "2026-11-27T11:45:27.000Z",
-   "publisher": "samaa tv",
-   "lang": "en"
-  },
-  {
-   "title": "Keeping Russian Markets Open to Pakistani Agriculture - Centre for Strategic and Contemporary Research",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaUNINllNSjRDTE8yNDlZX1pHenFaREhPZFQ0TE8wLVI1dXVCY3N6YmtnMVNUcDd3dzJIYS1VdUtFem44ak1sTmREM0k1NEZyUjdYVk5WYWJEZEtfV3RXU0dtcjczYWtEakdlYllJd0VYOWUtM1haaEJzQ2NrWFVhWXdOOWxaSk1USVh2Y3VCcWRobE1KVVg1MTEwcm8xd1NITUg0?oc=5",
-   "date": "2026-11-25T20:52:39.000Z",
-   "publisher": "Centre for Strategic and Contemporary Research",
    "lang": "en"
   },
   {
@@ -132,28 +64,7 @@
    "date": "2026-11-25T19:02:24.000Z",
    "publisher": "The Express Tribune",
    "lang": "en"
-  },
-  {
-   "title": "Afghanistan's fresh fruit exports fall 88% following Pakistan border closure - FreshPlaza",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdUMzQnZSbHRiOGVSc0VyWXdQQ3Z2UDBwNTd6V29DTjBpR0dicHNEMWxyNVo2Xy1nWVNlczN2VHNNcVF6WWFrb3dTYXlLZGdySng5U2RKT2dNQ2duSFAzdDJQQmxLYmttSU0wTFJQaUxpMlpKVjNNbzBHV3BuTDNkcnJCVmpSbTA1MDh2ckhFc2F5c0hYbWRsMlJHTXgxVHFnRHVUWGp3Z1Z1MUFJaEVDaU81RkpUcFEwYUw4OW1XOElsZw?oc=5",
-   "date": "2026-11-25T13:48:38.000Z",
-   "publisher": "FreshPlaza",
-   "lang": "en"
-  },
-  {
-   "title": "Why is food becoming unaffordable for millions of households in Pakistan? - Daily Sun",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOF9VMTRsREVUc0duZVRjS2dsM0VtSjNFRmRPMFVMaUxYV243U01xMFIwSEQ5WWVuOWZ5bmxfZEhKZnJCdExHZzhmWWdZazNYRjVuRlBfZGJBaE93Sk1sOXFIR2tFRG5rWWlFbkFTaXEwRHpvYlJTM3RoU1g1OUs0MEhIWWtpMm9FaG1JYXRuckZsODRPN3R2UFJ1Rnc1V0RVWXRsd04wcVBvbDVjVWNv?oc=5",
-   "date": "2026-11-25T12:29:56.000Z",
-   "publisher": "Daily Sun",
-   "lang": "en"
-  },
-  {
-   "title": "November inflation projected to hit 9.8% as food prices surge - Minute Mirror",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPXzBpNWxLMno2QVJTemQ1WmoyR2Q4Ny1WNkxmZkxIR2twc1hoZnd3V3M5T1VMU3Zib2E3ZDQ4clpaRUJuOHU4TXhKbWtHRW9FbURNRDZhV3RFYlJNVUdCdlhMV0JyYkMxQVBKN2xJZ2lXdjRGRnZmTEF4djVGeE54cjI5M1NyM3U3RE1YblhFbVlYejRPeEl2VVR6d2g?oc=5",
-   "date": "2026-11-25T05:35:11.000Z",
-   "publisher": "Minute Mirror",
-   "lang": "en"
   }
  ],
- "updatedAt": "2026-11-29T04:59:44.794Z"
+ "updatedAt": "2026-11-29T08:17:36.257Z"
 }
