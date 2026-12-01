@@ -1,9 +1,9 @@
 {
  "date": "2026-11-30",
  "prevDate": "2026-11-27",
- "today": "2026-11-30",
- "stale": false,
- "generatedAt": "2026-11-30T08:50:56.125Z",
+ "today": "2026-12-01",
+ "stale": true,
+ "generatedAt": "2026-12-01T06:05:01.107Z",
  "source": {
   "id": "commissioner_karachi",
   "name_en": "Commissioner Karachi Division (Bureau of Supply & Prices / Market Committee)",
@@ -4003,19 +4003,44 @@
  ],
  "alerts": [
   {
+   "level": "high",
+   "items": [
+    "onion",
+    "onion_small"
+   ],
+   "title_ur": "پاکستان بھر میں پیاز کی قیمتوں میں اضافہ",
+   "title_en": "Onion prices surge across Pakistan",
+   "summary_ur": "ملک بھر کی منڈیوں میں پیاز کے نرخ تیزی سے بڑھ گئے ہیں۔",
+   "summary_en": "Onion prices have surged significantly across wholesale and retail markets in Pakistan.",
+   "source_indexes": [
+    9
+   ],
+   "expected_effect_en": "Expect elevated onion prices in Karachi mandi and retail shops over the next few weeks.",
+   "expected_effect_ur": "آنے والے دنوں میں کراچی میں پیاز مہنگی ملنے کا خدشہ ہے۔",
+   "sources": [
+    {
+     "title": "Onion prices soar across Pakistan - Bol News",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15UzF1NVVVOFJiWkhUY3RmRy1tY3BORjQ3ZjJqNG5RYkZJSEJCajdJOGFJTm43RzJ0YVVlOTczX3pKS0Q3cG5rdmRhTmwtak1HYnpadml3c09hX3E4a29hNklwbUY0M2ZyZkxuSUlUbDZnZ21a?oc=5",
+     "date": "2026-11-30T07:45:07.000Z",
+     "publisher": "Bol News",
+     "lang": "en"
+    }
+   ]
+  },
+  {
    "level": "medium",
    "items": [
     "all"
    ],
-   "title_ur": "پٹرول سستا ہونے کے باوجود کراچی میں سبزیوں کی قیمتیں بلند",
-   "title_en": "Vegetable Prices Remain High in Karachi Despite Petrol Price Drop",
-   "summary_ur": "پٹرول کی قیمتوں میں بڑی کمی کے باوجود کراچی میں سبزیوں اور راشن کے نرخ کم نہیں ہوئے۔",
-   "summary_en": "Despite a substantial drop in petrol prices, retail vegetable prices in Karachi remain high.",
+   "title_ur": "پیٹرول سستا ہونے کے باوجود کراچی میں سبزیاں مہنگی",
+   "title_en": "Karachi vegetable prices remain elevated despite petrol price cut",
+   "summary_ur": "پیٹرول کے نرخ کم ہونے کے باوجود کراچی میں سبزیوں کی قیمتیں نیچے نہیں آئیں۔",
+   "summary_en": "Despite a significant drop in fuel prices, vegetable prices in Karachi remain high.",
    "source_indexes": [
-    0
+    11
    ],
-   "expected_effect_en": "Transport savings have not yet translated to cheaper vegetables at local retail markets.",
-   "expected_effect_ur": "ٹرانسپورٹ سستی ہونے کا فائدہ فی الحال سبزیوں کی خوردہ قیمتوں میں نظر نہیں آ رہا۔",
+   "expected_effect_en": "Vegetable prices in Karachi are expected to remain firm without immediate relief.",
+   "expected_effect_ur": "کراچی کی منڈیوں میں سبزیوں کی قیمتیں فی الحال تیز رہنے کا امکان ہے۔",
    "sources": [
     {
      "title": "Petrol Prices Drop by Rs80, But Vegetables and Groceries Remain Expensive in Karachi - Aaj News - Aaj English TV",
@@ -4027,19 +4052,44 @@
    ]
   },
   {
+   "level": "medium",
+   "items": [
+    "onion",
+    "tomato"
+   ],
+   "title_ur": "پاک افغان سرحد کی بندش سے سبزی کی آمد متاثر",
+   "title_en": "Pakistan-Afghanistan border closure impacts fresh produce trade",
+   "summary_ur": "افغان سرحد کی بندش سے پاک افغان تجارتی آمدورفت متاثر ہوئی ہے۔",
+   "summary_en": "The border closure between Pakistan and Afghanistan is disrupting bilateral agricultural trade.",
+   "source_indexes": [
+    5
+   ],
+   "expected_effect_en": "Supply of imported vegetables coming from Afghanistan may face constraints.",
+   "expected_effect_ur": "افغان سبزیوں کی آمد بند ہونے سے منڈی پر سپلائی کا دباؤ آ سکتا ہے۔",
+   "sources": [
+    {
+     "title": "After Pakistan border closure, Afghanistan shifts foreign trade to Central Asia - Zamin.uz",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaUUyRktwMXVPUVEzNFFuNW50YVoxUXVJY3REZGZFZWpEaWlwZEtqeUlJa25PSFMwVFVlYUNmNEtDZlIyNjdQMnl3dkNqWWFKZUlqeHViXzRzektzTTR4NU4wT1NESVA5NWhzaUVwZEFKeGJYbnFweGVqaGNJd1FUN2xaN0cyak1XQm8wOW1LMF9ndF9OWjYzLVpmN19DSkRzOEZOWnBOSWdUclE3bklUbVNTT0RUUQ?oc=5",
+     "date": "2026-11-30T15:12:00.000Z",
+     "publisher": "Zamin.uz",
+     "lang": "en"
+    }
+   ]
+  },
+  {
    "level": "low",
    "items": [
     "all"
    ],
-   "title_ur": "سبزیوں کی قیمتوں میں نمایاں کمی",
-   "title_en": "Vegetable Prices Drop Ahead of Season",
-   "summary_ur": "رپورٹ کے مطابق رمضان سے قبل سبزیوں کے ریٹ میں ۵۰ فیصد تک کمی دیکھی جا رہی ہے۔",
-   "summary_en": "Reports indicate vegetable prices have dropped up to 50 percent ahead of Ramadan.",
+   "title_ur": "رمضان سے قبل سبزیوں کی قیمتوں میں کمی",
+   "title_en": "Vegetable prices drop ahead of Ramadan",
+   "summary_ur": "رمضان سے قبل منڈیوں میں سبزیوں کی قیمتوں میں نمایاں کمی کی خبر ہے اور سپلائی بہتر ہوئی ہے۔",
+   "summary_en": "Reports indicate vegetable prices have dropped significantly in markets ahead of Ramadan.",
    "source_indexes": [
-    12
+    20
    ],
-   "expected_effect_en": "Wholesale price reductions may offer temporary relief to retail buyers.",
-   "expected_effect_ur": "منڈی میں نرخ کم ہونے سے دکانداروں اور خریداروں کو عارضی ریلیف مل سکتا ہے۔",
+   "expected_effect_en": "May bring temporary price relief for fresh produce in Karachi.",
+   "expected_effect_ur": "کراچی کے خریداروں کو سبزیوں کی قیمت میں بہتری مل سکتی ہے۔",
    "sources": [
     {
      "title": "Vegetable prices drop by 50% ahead of Ramadan - Bol News",
@@ -4053,17 +4103,45 @@
  ],
  "news": [
   {
+   "title": "After Pakistan border closure, Afghanistan shifts foreign trade to Central Asia - Zamin.uz",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaUUyRktwMXVPUVEzNFFuNW50YVoxUXVJY3REZGZFZWpEaWlwZEtqeUlJa25PSFMwVFVlYUNmNEtDZlIyNjdQMnl3dkNqWWFKZUlqeHViXzRzektzTTR4NU4wT1NESVA5NWhzaUVwZEFKeGJYbnFweGVqaGNJd1FUN2xaN0cyak1XQm8wOW1LMF9ndF9OWjYzLVpmN19DSkRzOEZOWnBOSWdUclE3bklUbVNTT0RUUQ?oc=5",
+   "date": "2026-11-30T15:12:00.000Z",
+   "publisher": "Zamin.uz",
+   "lang": "en"
+  },
+  {
+   "title": "Why Tomato and Onion Prices Swing So Sharply in Pakistan, and What It Does to Your Kitchen Budget - UrduPoint",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMzZfNmpwbkZwZ2tIa1YxNXNFZHl2OG5na0FZSmJvWHJsaE9rLTdMelVSeEdheDJRT25MOFBXd1dnMC1LNDRWZk1JMUE4R3ZrSUpudkxrUUNJMWFzQjNOd1VaX2l0NXB2Tk5jSTFYNWxtRnBiV0tuR0RjaDNhN3lURGFLUW1GNTRQeXViT0tsalk1WWxtOWZjYk5HUEtPaDlsbm40MFNpVF91dw?oc=5",
+   "date": "2026-11-30T11:47:18.000Z",
+   "publisher": "UrduPoint",
+   "lang": "en"
+  },
+  {
+   "title": "Explained: Will Pakistan-Bangladesh Trade MoU Affect Indian Onion Exports? - Free Press Journal",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcGpMWG5ZMFktS0ROSDN4OGpKLWJLSU1NeS1kdmcxYlAxS1VVUXc4TDdHVzBFM1JZZWktVVV1ZHNBSzdnM1JTTjh2YUYyeTMzeWhlU2dfNEtETnpZZFpueWJiLXFVZEhYRDdrb3hOMGFqTjBKZFdtSjN0R1oyNERBejF0d2EwTkRfbjdLUDNkX2MyMXpWTk9feG1SYnZ5S1pQOEEtZzJVQjJqcVZMY3fSAbMBQVVfeXFMUGhfeEJlWm9POVNzQkJXNGd1UjBmdXJUYlF5N0p1YXZiOVFoc0xqUkQ5RGJuVW9pVWk4WU1jMnc4ZGQyakMxRjFKUXNOckZHVWhTenRQN1dqcDc4NDh4djhnS191MGw1UUtXSUxSaGpnU3ZWNnBTUWlQUld4QnFBX3hBeHA4ODJONWpGVWRKOE55YjBLYlE3Y2NLdXRqQnp6eXpsYWhKZVNKN2JwMnlIVFFYbWc?oc=5",
+   "date": "2026-11-30T09:56:39.000Z",
+   "publisher": "Free Press Journal",
+   "lang": "en"
+  },
+  {
+   "title": "Onion prices soar across Pakistan - Bol News",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15UzF1NVVVOFJiWkhUY3RmRy1tY3BORjQ3ZjJqNG5RYkZJSEJCajdJOGFJTm43RzJ0YVVlOTczX3pKS0Q3cG5rdmRhTmwtak1HYnpadml3c09hX3E4a29hNklwbUY0M2ZyZkxuSUlUbDZnZ21a?oc=5",
+   "date": "2026-11-30T07:45:07.000Z",
+   "publisher": "Bol News",
+   "lang": "en"
+  },
+  {
+   "title": "Punjab develops off-season onion varieties to curb price spikes - | Associated Press Of Pakistan",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU29PQ1FWS1RFYUZZM0EwcWMtaE1VYVRMYmN0SWFLOTUzajRjTlpGOE1URVROR2o3amVKSER4cDVVM1pkdFVrZ3FWdWs5MmFRa29CUUJLWWV2WjBNTkNtSHh0RVBDV0lTY0xJYzY0VWlUTWxSRVhTZ2I5aEtFbVF3N2xYUktFclFnS3R3M2RmV1ZTU05NOG5ST2wzdXU?oc=5",
+   "date": "2026-11-30T06:48:07.000Z",
+   "publisher": "| Associated Press Of Pakistan",
+   "lang": "en"
+  },
+  {
    "title": "Petrol Prices Drop by Rs80, But Vegetables and Groceries Remain Expensive in Karachi - Aaj News - Aaj English TV",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOd3hjeVpmUFFSX0xHU0pUTHVFLVVwZXJaN09mOGR1RGpUNTlyT3pfM1ROX2hSUUtRbXBXX2JTTjZoYkNDMFJmeDQyc3Z0QlFiMWxnQ3NaYVFhSUYtc3JPczdpcURFZEktLVUzel9oZTkzU3c1TkVwVFNMdC1tcDFka0N0QkhvcVVxVEd1TjBIbUJTSjFOdjlaeV8zTkdjZ01RdzNwNTQxQkZRRkFoMEVkcVdIX0s2VmRQZ08xSlhyeXlWLWlmWFJLeDV30gFTQVVfeXFMTWVNOTRJajJXVklLWDdZVWFyZnhUMUdVOVU5bU5oOXZwcWJzVmlOODZTU2xHQ1NzMW10b2RKWTlJTlJaUko4S3FKRVZ4X2VSWWhSY28?oc=5",
    "date": "2026-11-30T06:07:06.000Z",
    "publisher": "Aaj English TV",
-   "lang": "en"
-  },
-  {
-   "title": "Punjab researchers select six onion genotypes for off-season cultivation - UrduPoint",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMkozbEhreVBCc2NZQ2xydTNsbE1kNnEtZWlDOTBQc0JZZVU3WmpsbnRNWkFGQkN5TjJ2TjFVUUVoMWdUeWpVQkV3bk5lYXRtLVlrdnVKTjhGekdpd2hreF9vRlBTbV9lUzF2bkNOQUxmYXo3bFRvZWdMN01waERjcjZNemhsODJhU2p1YjQyZ1VSYjc0ZHNEX2hWRlp3TFlp?oc=5",
-   "date": "2026-11-30T06:05:04.000Z",
-   "publisher": "UrduPoint",
    "lang": "en"
   },
   {
@@ -4072,27 +4150,39 @@
    "date": "2026-11-27T18:09:54.000Z",
    "publisher": "Bol News",
    "lang": "en"
+  },
+  {
+   "title": "Fresh Onion Pakistan Suppliers, Trade & Prices | Market Overview 2026 - Tridge",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBWZW5kYTAzZXBSV0h6OVhSZXYxWDFWWm5xUldjNVJfdlhTQ1B2V1BRcFBXMGU3bzZsb0wyNk1xc3VldDRIcldpOU9EWVZSX1ZxNHMzcVNaaHhxaVAyQ09RSXJtSQ?oc=5",
+   "date": "2026-11-27T08:00:00.000Z",
+   "publisher": "Tridge",
+   "lang": "en"
+  },
+  {
+   "title": "Fresh Sweet Potato Pakistan Suppliers, Trade & Prices | Market Overview 2026 - Tridge",
+   "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOZ2tqYkRQUHFWR1NuRVJYdWhHQTNKTDd2RjRfZlpvaWVlMnFxVTlFRTRudFcxb2stMHFRS09TXzNBdzJQOFdCTmlCVjdKU0J2N0Zlc0FBT3dKUTlUUDFYTzlQWE5UVlF5akdxWHFsUkFMdG5rSXpGenYtWFZGSVMwRnF3NU9hY1BVQ0JuS3FBNjZxM1ppVFctYk9abzNkRVgwMmQyWFpCRDA1V19NS2pUNXB3QUtuVHhWbUJQcWFDTVU3R0taSnpMdWg4SVNrMm1Lb0pnUVY3dTFBbk5oTHRha3BIY1pOMk5USnJxOVBzR3c1NzkzbTRXZlphdk1XYW10SndoSHpNdWdfTkFQQ3Bxek9CQXdQYUtoa0lLdURmQUxsX2NZSUNDNWNPVXBHbXNOV0xNam1Qak1ncmhIcG5rZw?oc=5",
+   "date": "2026-11-27T08:00:00.000Z",
+   "publisher": "Tridge",
+   "lang": "en"
   }
  ],
  "report": {
-  "summary_ur": "آج کراچی سبزی منڈی میں پیاز اور مٹر کی قیمتوں میں نمایاں کمی دیکھی گئی ہے جبکہ ہری مرچ کے ریٹ شدید بڑھ گئے ہیں۔ نچلی سطح پر موسمی آمد کی وجہ سے ہول سیل مارکیٹ میں بہتری آ رہی ہے۔ تاہم شہر میں رٹیل کی قیمتیں تاحال بر برقرار ہیں۔",
-  "summary_en": "Karachi wholesale market saw big price drops in onions and classic peas today, while green chilli prices spiked sharply. Seasonal arrivals are pulling down wholesale rates for several items. However, retail prices across the city remain relatively high.",
+  "summary_ur": "آج کراچی سبزی منڈی میں ہری مرچ کی قیمتوں میں زبردست اضافہ ہوا ہے جبکہ پیاز اور مٹر کے ریٹ کافی کم ہوئے ہیں۔ پاک افغان سرحد کی بندش اور خبروں کے باعث آنے والے دنوں میں سپلائی متاثر ہو سکتی ہے۔ مارکیٹ میں کچھ اہم سبزیوں کے ریٹ میں اتار چڑھاؤ جاری ہے۔",
+  "summary_en": "Today in Karachi Sabzi Mandi, green chilli prices surged sharply while onions and classic peas saw significant price drops. Border trade issues and news alerts suggest potential supply constraints ahead. Essential vegetables continue to show high price volatility.",
   "points_ur": [
-   "کلاسک مٹر 100 روپے فی کلو سستے ہو کر 150 روپے پر آ گئے۔",
-   "درجہ اول پیاز 30 روپے فی کلو کمی کے ساتھ 80 روپے ہو گئی (ہفتہ وار 38.5٪ کمی)۔",
-   "ہری مرچ (درجہ اول) کی قیمت 50 روپے سے چھلانگ لگا کر 120 روپے فی کلو ہو گئی (+140٪)۔",
-   "املوک کی قیمت 32 روپے بڑھ کر 318 روپے فی کلو ہو گئی (ہفتہ وار 58.2٪ اضافہ)۔",
-   "پیٹرول سستا ہونے کے باوجود رٹیل میں قیمتیں فوری کم نہیں ہوئیں، اس لیے محتاط خرید و فروخت کریں۔"
+   "ہری مرچ کی قیمت 140 فیصد اضافے کے ساتھ 120 روپے فی کلو ہو گئی ہے۔",
+   "پیاز درجہ اول 27 فیصد سستی ہو کر 80 روپے فی کلو پر آ گئی ہے۔",
+   "کلاسک مٹر کی قیمت 40 فیصد کمی کے ساتھ 150 روپے فی کلو ہو گئی ہے۔",
+   "املوک کی قیمت بڑھ کر 318 روپے فی کلو ہو گئی ہے جو اس ہفتے 58 فیصد کا اضافہ ہے۔"
   ],
   "points_en": [
-   "Classic peas dropped sharply by 100 PKR/kg to 150 PKR/kg (-40%).",
-   "Grade 1 onion dropped 30 PKR/kg to 80 PKR/kg, down 38.5% over the week.",
-   "Green chilli (Grade 1) spiked from 50 PKR/kg to 120 PKR/kg (+140%).",
-   "Amlok rose 32 PKR/kg to 318 PKR/kg, continuing a 58.2% weekly increase.",
-   "Retail prices remain slow to react to lower wholesale rates, so trade cautiously."
+   "Green chilli spiked by 140% to PKR 120 per kg today.",
+   "Onion Grade 1 dropped by 27% to PKR 80 per kg, though border issues may impact future supply.",
+   "Classic peas saw a sharp drop of 40%, down to PKR 150 per kg.",
+   "Amlok prices continued upward to PKR 318 per kg, showing a 58% increase over the week."
   ],
-  "advice_ur": "پیاز اور مٹر مناسب قیمت پر خریدیں، جبکہ ہری مرچ کے اچانک اضافہ کی وجہ سے صرف ضرورت کے مطابق خریداری کریں۔",
-  "advice_en": "Consider stocking up on peas and onions while prices are down, but keep green chilli purchases light due to the sudden price spike."
+  "advice_ur": "سرحدی تجارت کے خدشات کی وجہ سے پیاز اور ٹماٹر کی خریداری محتاط انداز میں کریں اور زیادہ قیمت پر ہری مرچ کا اسٹاک نہ بنائیں۔",
+  "advice_en": "Keep onion and tomato stocks cautious due to border trade alerts, and avoid buying excess green chillies at peak rates."
  },
  "snapshots": [
   "2026-11-19",
