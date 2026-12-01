@@ -6,15 +6,14 @@
     "onion",
     "onion_small"
    ],
-   "title_ur": "پاکستان بھر میں پیاز کی قیمتوں میں اضافہ",
-   "title_en": "Onion prices surge across Pakistan",
-   "summary_ur": "ملک بھر کی منڈیوں میں پیاز کے نرخ تیزی سے بڑھ گئے ہیں۔",
-   "summary_en": "Onion prices have surged significantly across wholesale and retail markets in Pakistan.",
+   "title_ur": "پیاز کی قیمتوں میں اضافہ",
+   "title_en": "Surge in Onion Prices",
+   "summary_ur": "پورے پاکستان میں پیاز کی قیمتیں بہت بڑھ گئی ہیں۔",
+   "summary_en": "Onion prices have soared across Pakistan.",
    "source_indexes": [
-    9
+    11
    ],
-   "expected_effect_en": "Expect elevated onion prices in Karachi mandi and retail shops over the next few weeks.",
-   "expected_effect_ur": "آنے والے دنوں میں کراچی میں پیاز مہنگی ملنے کا خدشہ ہے۔",
+   "expected_effect_ur": "کراچی کی منڈیوں میں پیاز مہنگی ملے گی۔ دکان دار زیادہ قیمت پر خریدیں گے۔ຊبnIkarachi sabzi mandi, onions will be expensive for shopkeepers to buy.",
    "sources": [
     {
      "title": "Onion prices soar across Pakistan - Bol News",
@@ -24,89 +23,9 @@
      "lang": "en"
     }
    ]
-  },
-  {
-   "level": "medium",
-   "items": [
-    "all"
-   ],
-   "title_ur": "پیٹرول سستا ہونے کے باوجود کراچی میں سبزیاں مہنگی",
-   "title_en": "Karachi vegetable prices remain elevated despite petrol price cut",
-   "summary_ur": "پیٹرول کے نرخ کم ہونے کے باوجود کراچی میں سبزیوں کی قیمتیں نیچے نہیں آئیں۔",
-   "summary_en": "Despite a significant drop in fuel prices, vegetable prices in Karachi remain high.",
-   "source_indexes": [
-    11
-   ],
-   "expected_effect_en": "Vegetable prices in Karachi are expected to remain firm without immediate relief.",
-   "expected_effect_ur": "کراچی کی منڈیوں میں سبزیوں کی قیمتیں فی الحال تیز رہنے کا امکان ہے۔",
-   "sources": [
-    {
-     "title": "Petrol Prices Drop by Rs80, But Vegetables and Groceries Remain Expensive in Karachi - Aaj News - Aaj English TV",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOd3hjeVpmUFFSX0xHU0pUTHVFLVVwZXJaN09mOGR1RGpUNTlyT3pfM1ROX2hSUUtRbXBXX2JTTjZoYkNDMFJmeDQyc3Z0QlFiMWxnQ3NaYVFhSUYtc3JPczdpcURFZEktLVUzel9oZTkzU3c1TkVwVFNMdC1tcDFka0N0QkhvcVVxVEd1TjBIbUJTSjFOdjlaeV8zTkdjZ01RdzNwNTQxQkZRRkFoMEVkcVdIX0s2VmRQZ08xSlhyeXlWLWlmWFJLeDV30gFTQVVfeXFMTWVNOTRJajJXVklLWDdZVWFyZnhUMUdVOVU5bU5oOXZwcWJzVmlOODZTU2xHQ1NzMW10b2RKWTlJTlJaUko4S3FKRVZ4X2VSWWhSY28?oc=5",
-     "date": "2026-11-30T06:07:06.000Z",
-     "publisher": "Aaj English TV",
-     "lang": "en"
-    }
-   ]
-  },
-  {
-   "level": "medium",
-   "items": [
-    "onion",
-    "tomato"
-   ],
-   "title_ur": "پاک افغان سرحد کی بندش سے سبزی کی آمد متاثر",
-   "title_en": "Pakistan-Afghanistan border closure impacts fresh produce trade",
-   "summary_ur": "افغان سرحد کی بندش سے پاک افغان تجارتی آمدورفت متاثر ہوئی ہے۔",
-   "summary_en": "The border closure between Pakistan and Afghanistan is disrupting bilateral agricultural trade.",
-   "source_indexes": [
-    5
-   ],
-   "expected_effect_en": "Supply of imported vegetables coming from Afghanistan may face constraints.",
-   "expected_effect_ur": "افغان سبزیوں کی آمد بند ہونے سے منڈی پر سپلائی کا دباؤ آ سکتا ہے۔",
-   "sources": [
-    {
-     "title": "After Pakistan border closure, Afghanistan shifts foreign trade to Central Asia - Zamin.uz",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaUUyRktwMXVPUVEzNFFuNW50YVoxUXVJY3REZGZFZWpEaWlwZEtqeUlJa25PSFMwVFVlYUNmNEtDZlIyNjdQMnl3dkNqWWFKZUlqeHViXzRzektzTTR4NU4wT1NESVA5NWhzaUVwZEFKeGJYbnFweGVqaGNJd1FUN2xaN0cyak1XQm8wOW1LMF9ndF9OWjYzLVpmN19DSkRzOEZOWnBOSWdUclE3bklUbVNTT0RUUQ?oc=5",
-     "date": "2026-11-30T15:12:00.000Z",
-     "publisher": "Zamin.uz",
-     "lang": "en"
-    }
-   ]
-  },
-  {
-   "level": "low",
-   "items": [
-    "all"
-   ],
-   "title_ur": "رمضان سے قبل سبزیوں کی قیمتوں میں کمی",
-   "title_en": "Vegetable prices drop ahead of Ramadan",
-   "summary_ur": "رمضان سے قبل منڈیوں میں سبزیوں کی قیمتوں میں نمایاں کمی کی خبر ہے اور سپلائی بہتر ہوئی ہے۔",
-   "summary_en": "Reports indicate vegetable prices have dropped significantly in markets ahead of Ramadan.",
-   "source_indexes": [
-    20
-   ],
-   "expected_effect_en": "May bring temporary price relief for fresh produce in Karachi.",
-   "expected_effect_ur": "کراچی کے خریداروں کو سبزیوں کی قیمت میں بہتری مل سکتی ہے۔",
-   "sources": [
-    {
-     "title": "Vegetable prices drop by 50% ahead of Ramadan - Bol News",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUzMxZER1aVpVREdSbjd2eG5DUFRmRWVlWnduSF9WZnNrU1NmSDRHWkxtRENrWEZMRUZoSEJMZ28wUi1sbVM4TENBcEl1elFvazZLcllYRlJPcVNER1lMM1Q0VkJhRFJlT3hBOWN6Xy1FTExiVFlEWEhUVTJDYVJuSExZNA?oc=5",
-     "date": "2026-11-27T18:09:54.000Z",
-     "publisher": "Bol News",
-     "lang": "en"
-    }
-   ]
   }
  ],
  "articles": [
-  {
-   "title": "After Pakistan border closure, Afghanistan shifts foreign trade to Central Asia - Zamin.uz",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaUUyRktwMXVPUVEzNFFuNW50YVoxUXVJY3REZGZFZWpEaWlwZEtqeUlJa25PSFMwVFVlYUNmNEtDZlIyNjdQMnl3dkNqWWFKZUlqeHViXzRzektzTTR4NU4wT1NESVA5NWhzaUVwZEFKeGJYbnFweGVqaGNJd1FUN2xaN0cyak1XQm8wOW1LMF9ndF9OWjYzLVpmN19DSkRzOEZOWnBOSWdUclE3bklUbVNTT0RUUQ?oc=5",
-   "date": "2026-11-30T15:12:00.000Z",
-   "publisher": "Zamin.uz",
-   "lang": "en"
-  },
   {
    "title": "Why Tomato and Onion Prices Swing So Sharply in Pakistan, and What It Does to Your Kitchen Budget - UrduPoint",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMzZfNmpwbkZwZ2tIa1YxNXNFZHl2OG5na0FZSmJvWHJsaE9rLTdMelVSeEdheDJRT25MOFBXd1dnMC1LNDRWZk1JMUE4R3ZrSUpudkxrUUNJMWFzQjNOd1VaX2l0NXB2Tk5jSTFYNWxtRnBiV0tuR0RjaDNhN3lURGFLUW1GNTRQeXViT0tsalk1WWxtOWZjYk5HUEtPaDlsbm40MFNpVF91dw?oc=5",
@@ -141,28 +60,7 @@
    "date": "2026-11-30T06:07:06.000Z",
    "publisher": "Aaj English TV",
    "lang": "en"
-  },
-  {
-   "title": "Vegetable prices drop by 50% ahead of Ramadan - Bol News",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUzMxZER1aVpVREdSbjd2eG5DUFRmRWVlWnduSF9WZnNrU1NmSDRHWkxtRENrWEZMRUZoSEJMZ28wUi1sbVM4TENBcEl1elFvazZLcllYRlJPcVNER1lMM1Q0VkJhRFJlT3hBOWN6Xy1FTExiVFlEWEhUVTJDYVJuSExZNA?oc=5",
-   "date": "2026-11-27T18:09:54.000Z",
-   "publisher": "Bol News",
-   "lang": "en"
-  },
-  {
-   "title": "Fresh Onion Pakistan Suppliers, Trade & Prices | Market Overview 2026 - Tridge",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBWZW5kYTAzZXBSV0h6OVhSZXYxWDFWWm5xUldjNVJfdlhTQ1B2V1BRcFBXMGU3bzZsb0wyNk1xc3VldDRIcldpOU9EWVZSX1ZxNHMzcVNaaHhxaVAyQ09RSXJtSQ?oc=5",
-   "date": "2026-11-27T08:00:00.000Z",
-   "publisher": "Tridge",
-   "lang": "en"
-  },
-  {
-   "title": "Fresh Sweet Potato Pakistan Suppliers, Trade & Prices | Market Overview 2026 - Tridge",
-   "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOZ2tqYkRQUHFWR1NuRVJYdWhHQTNKTDd2RjRfZlpvaWVlMnFxVTlFRTRudFcxb2stMHFRS09TXzNBdzJQOFdCTmlCVjdKU0J2N0Zlc0FBT3dKUTlUUDFYTzlQWE5UVlF5akdxWHFsUkFMdG5rSXpGenYtWFZGSVMwRnF3NU9hY1BVQ0JuS3FBNjZxM1ppVFctYk9abzNkRVgwMmQyWFpCRDA1V19NS2pUNXB3QUtuVHhWbUJQcWFDTVU3R0taSnpMdWg4SVNrMm1Lb0pnUVY3dTFBbk5oTHRha3BIY1pOMk5USnJxOVBzR3c1NzkzbTRXZlphdk1XYW10SndoSHpNdWdfTkFQQ3Bxek9CQXdQYUtoa0lLdURmQUxsX2NZSUNDNWNPVXBHbXNOV0xNam1Qak1ncmhIcG5rZw?oc=5",
-   "date": "2026-11-27T08:00:00.000Z",
-   "publisher": "Tridge",
-   "lang": "en"
   }
  ],
- "updatedAt": "2026-12-01T06:05:01.103Z"
+ "updatedAt": "2026-12-01T09:40:35.697Z"
 }
