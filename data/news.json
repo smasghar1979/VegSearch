@@ -3,17 +3,17 @@
   {
    "level": "high",
    "items": [
-    "onion",
-    "onion_small"
+    "onion"
    ],
    "title_ur": "پیاز کی قیمتوں میں اضافہ",
-   "title_en": "Surge in Onion Prices",
-   "summary_ur": "پورے پاکستان میں پیاز کی قیمتیں بہت بڑھ گئی ہیں۔",
-   "summary_en": "Onion prices have soared across Pakistan.",
+   "title_en": "Onion prices soaring",
+   "summary_ur": "پاکستان بھر میں پیاز کی قیمتیں تیزی سے بڑھ رہی ہیں۔",
+   "summary_en": "Onion prices are rising sharply across Pakistan.",
    "source_indexes": [
-    11
+    27
    ],
-   "expected_effect_ur": "کراچی کی منڈیوں میں پیاز مہنگی ملے گی۔ دکان دار زیادہ قیمت پر خریدیں گے۔ຊبnIkarachi sabzi mandi, onions will be expensive for shopkeepers to buy.",
+   "expected_effect_en": "Expect higher retail prices for onions in Karachi markets.",
+   "expected_effect_ur": "کراچی کی منڈیوں میں پیاز کی قیمتوں میں مزید اضافے کا امکان ہے۔",
    "sources": [
     {
      "title": "Onion prices soar across Pakistan - Bol News",
@@ -23,21 +23,82 @@
      "lang": "en"
     }
    ]
+  },
+  {
+   "level": "medium",
+   "items": [
+    "all"
+   ],
+   "title_ur": "سرحد کی بندش اور مہنگائی کا اثر",
+   "title_en": "Border closure and inflation impact",
+   "summary_ur": "طورخم بارڈر کی بندش اور ملک میں بڑھتی ہوئی مہنگائی سبزیوں اور پھلوں کی سپلائی اور قیمتوں پر اثر انداز ہو رہی ہے۔",
+   "summary_en": "The closure of the Torkham border and high national inflation are impacting the supply and cost of vegetables and fruits.",
+   "source_indexes": [
+    2,
+    22,
+    28
+   ],
+   "expected_effect_en": "Potential supply chain disruptions and sustained high prices for essential produce.",
+   "expected_effect_ur": "سپلائی چین میں رکاوٹ اور سبزیوں کی قیمتوں میں تیزی برقرار رہنے کا خدشہ ہے۔",
+   "sources": [
+    {
+     "title": "Torkham border: Closure affects livelihood of thousands of families: Shinwari - Business Recorder",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOEk3WFRjOWJjN05kc1dzaW1adXhJNmRZb0JMY1FQUGFyNEZoaFpnRFNBQUFLVW5hNkN6LVRPVENhdE1NN3U0ajdhcDZ6SmV0X1VjMDBXV1ctMzVER3V0X3pvV3BoVzlmV3lJdnBUcTZtRnk3U1FNb0JnVTI4bng2Rm50SWlzMXFMSjZkMGVnSjEzdG5CeGZ1ZnJIQTdLWmZsaFhBaUR4VzU0Y3dfMEV5ZFI2UTQtd9IBVkFVX3lxTFBNaUJ0S2dxWEJFV3BrRFJ5SU5UWjZ1NldweGtwTTUzM09pNFhwNzdzMG40YlFZZENpRkc1OHRZNzIxX0Vsa1RZUWpwUHVOX0ZkWmZaZEp3?oc=5",
+     "date": "2026-12-01T23:43:28.000Z",
+     "publisher": "Business Recorder",
+     "lang": "en"
+    },
+    {
+     "title": "After Pakistan border closure, Afghanistan shifts foreign trade to Central Asia - Zamin.uz",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPazVxQXlKMXNLbnc4WG9ROW5rRWRaOU9IeWtRalJ2STNOSmE2VGliMlp4TkY2VWVySFFhREpxeWVNWFVST1NBeTdYMUxCUGlRemZtVzVEaG56VkFFdUhsMEFVVlp6YlBHVzlJMXJYVFZsaHBsczYyelpTT1pEMWNKbzFURVlZR19saWhHUmYwQks4aEREQ2J5VWFGRGdXR282OEIyMlN2Vm9ncjFBbGlKWXkzOGhsdmc?oc=5",
+     "date": "2026-11-30T15:12:00.000Z",
+     "publisher": "Zamin.uz",
+     "lang": "en"
+    },
+    {
+     "title": "Petrol Prices Drop by Rs80, But Vegetables and Groceries Remain Expensive in Karachi - Aaj News - Aaj English TV",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1lTTk0SWoyV1ZJS1g3WVVhcmZ4VDFHVTlVOW1OaDl2cHFic1ZpTjg2U1NsR0NTczFtdG9kSlk5SU5SWlJKOEtxSkVWeF9lUlloUmNv0gFTQVVfeXFMTWVNOTRJajJXVklLWDdZVWFyZnhUMUdVOVU5bU5oOXZwcWJzVmlOODZTU2xHQ1NzMW10b2RKWTlJTlJaUko4S3FKRVZ4X2VSWWhSY28?oc=5",
+     "date": "2026-11-30T06:07:06.000Z",
+     "publisher": "Aaj English TV",
+     "lang": "en"
+    }
+   ]
   }
  ],
  "articles": [
+  {
+   "title": "Torkham border: Closure affects livelihood of thousands of families: Shinwari - Business Recorder",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOEk3WFRjOWJjN05kc1dzaW1adXhJNmRZb0JMY1FQUGFyNEZoaFpnRFNBQUFLVW5hNkN6LVRPVENhdE1NN3U0ajdhcDZ6SmV0X1VjMDBXV1ctMzVER3V0X3pvV3BoVzlmV3lJdnBUcTZtRnk3U1FNb0JnVTI4bng2Rm50SWlzMXFMSjZkMGVnSjEzdG5CeGZ1ZnJIQTdLWmZsaFhBaUR4VzU0Y3dfMEV5ZFI2UTQtd9IBVkFVX3lxTFBNaUJ0S2dxWEJFV3BrRFJ5SU5UWjZ1NldweGtwTTUzM09pNFhwNzdzMG40YlFZZENpRkc1OHRZNzIxX0Vsa1RZUWpwUHVOX0ZkWmZaZEp3?oc=5",
+   "date": "2026-12-01T23:43:28.000Z",
+   "publisher": "Business Recorder",
+   "lang": "en"
+  },
+  {
+   "title": "Punjab seeks to control onion prices through off-season varieties - https://greenpost.com.pk/",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRGxyUWo0NW9LVGtnS2piSkdWYmhwYk5ObVFMU2lQQnYtbGRsd3laY2RVN0QxSFdEWUh5R212ZUtsUGhEdzB4RmlfaEtSdjVLLUVKZ0NyQVBMYXRsTnh0YXFwT0VZMWtJS1pLalRuMlhNUElSV2QySzBRbVNQWjlOMUZDUzNGNHpOT0NLQnRiUzR3TVhLMlE?oc=5",
+   "date": "2026-12-01T03:38:37.000Z",
+   "publisher": "https://greenpost.com.pk/",
+   "lang": "en"
+  },
+  {
+   "title": "Dates (Aseel) Price in Jhelum, 30 November 2026: Rs 320–330 - UrduPoint",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVkNvckI1enF0VndYZTBiU05KY0JURDRpa1A0ZGstTnJ0RlZjT0RhWW5tSkRTZmcyd2JvNlZ4aXd1YUJxbVQzXzMtNFJKNVNETk5fRGxVZDItUW1TWXcxUUlHVThDLWhVQ01fcVFROHl6VmN3OWNEcDQ5VUVaVHM4M2ZFb0xXemI4VGdZUWhn?oc=5",
+   "date": "2026-11-30T18:01:22.000Z",
+   "publisher": "UrduPoint",
+   "lang": "en"
+  },
+  {
+   "title": "After Pakistan border closure, Afghanistan shifts foreign trade to Central Asia - Zamin.uz",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPazVxQXlKMXNLbnc4WG9ROW5rRWRaOU9IeWtRalJ2STNOSmE2VGliMlp4TkY2VWVySFFhREpxeWVNWFVST1NBeTdYMUxCUGlRemZtVzVEaG56VkFFdUhsMEFVVlp6YlBHVzlJMXJYVFZsaHBsczYyelpTT1pEMWNKbzFURVlZR19saWhHUmYwQks4aEREQ2J5VWFGRGdXR282OEIyMlN2Vm9ncjFBbGlKWXkzOGhsdmc?oc=5",
+   "date": "2026-11-30T15:12:00.000Z",
+   "publisher": "Zamin.uz",
+   "lang": "en"
+  },
   {
    "title": "Why Tomato and Onion Prices Swing So Sharply in Pakistan, and What It Does to Your Kitchen Budget - UrduPoint",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMzZfNmpwbkZwZ2tIa1YxNXNFZHl2OG5na0FZSmJvWHJsaE9rLTdMelVSeEdheDJRT25MOFBXd1dnMC1LNDRWZk1JMUE4R3ZrSUpudkxrUUNJMWFzQjNOd1VaX2l0NXB2Tk5jSTFYNWxtRnBiV0tuR0RjaDNhN3lURGFLUW1GNTRQeXViT0tsalk1WWxtOWZjYk5HUEtPaDlsbm40MFNpVF91dw?oc=5",
    "date": "2026-11-30T11:47:18.000Z",
    "publisher": "UrduPoint",
-   "lang": "en"
-  },
-  {
-   "title": "Explained: Will Pakistan-Bangladesh Trade MoU Affect Indian Onion Exports? - Free Press Journal",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcGpMWG5ZMFktS0ROSDN4OGpKLWJLSU1NeS1kdmcxYlAxS1VVUXc4TDdHVzBFM1JZZWktVVV1ZHNBSzdnM1JTTjh2YUYyeTMzeWhlU2dfNEtETnpZZFpueWJiLXFVZEhYRDdrb3hOMGFqTjBKZFdtSjN0R1oyNERBejF0d2EwTkRfbjdLUDNkX2MyMXpWTk9feG1SYnZ5S1pQOEEtZzJVQjJqcVZMY3fSAbMBQVVfeXFMUGhfeEJlWm9POVNzQkJXNGd1UjBmdXJUYlF5N0p1YXZiOVFoc0xqUkQ5RGJuVW9pVWk4WU1jMnc4ZGQyakMxRjFKUXNOckZHVWhTenRQN1dqcDc4NDh4djhnS191MGw1UUtXSUxSaGpnU3ZWNnBTUWlQUld4QnFBX3hBeHA4ODJONWpGVWRKOE55YjBLYlE3Y2NLdXRqQnp6eXpsYWhKZVNKN2JwMnlIVFFYbWc?oc=5",
-   "date": "2026-11-30T09:56:39.000Z",
-   "publisher": "Free Press Journal",
    "lang": "en"
   },
   {
@@ -48,19 +109,26 @@
    "lang": "en"
   },
   {
-   "title": "Punjab develops off-season onion varieties to curb price spikes - | Associated Press Of Pakistan",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU29PQ1FWS1RFYUZZM0EwcWMtaE1VYVRMYmN0SWFLOTUzajRjTlpGOE1URVROR2o3amVKSER4cDVVM1pkdFVrZ3FWdWs5MmFRa29CUUJLWWV2WjBNTkNtSHh0RVBDV0lTY0xJYzY0VWlUTWxSRVhTZ2I5aEtFbVF3N2xYUktFclFnS3R3M2RmV1ZTU05NOG5ST2wzdXU?oc=5",
-   "date": "2026-11-30T06:48:07.000Z",
-   "publisher": "| Associated Press Of Pakistan",
-   "lang": "en"
-  },
-  {
    "title": "Petrol Prices Drop by Rs80, But Vegetables and Groceries Remain Expensive in Karachi - Aaj News - Aaj English TV",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOd3hjeVpmUFFSX0xHU0pUTHVFLVVwZXJaN09mOGR1RGpUNTlyT3pfM1ROX2hSUUtRbXBXX2JTTjZoYkNDMFJmeDQyc3Z0QlFiMWxnQ3NaYVFhSUYtc3JPczdpcURFZEktLVUzel9oZTkzU3c1TkVwVFNMdC1tcDFka0N0QkhvcVVxVEd1TjBIbUJTSjFOdjlaeV8zTkdjZ01RdzNwNTQxQkZRRkFoMEVkcVdIX0s2VmRQZ08xSlhyeXlWLWlmWFJLeDV30gFTQVVfeXFMTWVNOTRJajJXVklLWDdZVWFyZnhUMUdVOVU5bU5oOXZwcWJzVmlOODZTU2xHQ1NzMW10b2RKWTlJTlJaUko4S3FKRVZ4X2VSWWhSY28?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1lTTk0SWoyV1ZJS1g3WVVhcmZ4VDFHVTlVOW1OaDl2cHFic1ZpTjg2U1NsR0NTczFtdG9kSlk5SU5SWlJKOEtxSkVWeF9lUlloUmNv0gFTQVVfeXFMTWVNOTRJajJXVklLWDdZVWFyZnhUMUdVOVU5bU5oOXZwcWJzVmlOODZTU2xHQ1NzMW10b2RKWTlJTlJaUko4S3FKRVZ4X2VSWWhSY28?oc=5",
    "date": "2026-11-30T06:07:06.000Z",
    "publisher": "Aaj English TV",
    "lang": "en"
+  },
+  {
+   "title": "Fresh Onion Suppliers, Export Data & Price Trends | Global Market Overview 2026 - Tridge",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBoWWswYmgwaGFJSXB3ejBrZnliTGlVSFUycEhIeHZuYVB2aGx0cTB5WGFhRTNtdlpzT1AwRmVEVkdkSldBSThDUDB1R0NNNGVLRDZLZ2Z2cEdtMVFmTXJN?oc=5",
+   "date": "2026-11-29T08:00:00.000Z",
+   "publisher": "Tridge",
+   "lang": "en"
+  },
+  {
+   "title": "Fresh Garlic Pakistan Suppliers, Trade & Prices | Market Overview 2026 - Tridge",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE40by1ZVzJjWVZDaERwRWlQaGtCWkNEc2lsYkpVTmxCTXhLSDctcERfUFVUYVE4N3ZJYkpDNWd6b2Vna2MwcllBdHdBT0NoTW1FZ29rekVHSzlUMnQzM1o4MzJmNTI?oc=5",
+   "date": "2026-11-29T08:00:00.000Z",
+   "publisher": "Tridge",
+   "lang": "en"
   }
  ],
- "updatedAt": "2026-12-01T09:40:35.697Z"
+ "updatedAt": "2026-12-02T06:03:22.791Z"
 }
