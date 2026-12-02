@@ -3,18 +3,27 @@
   {
    "level": "high",
    "items": [
-    "onion"
+    "onion",
+    "onion_small",
+    "tomato"
    ],
-   "title_ur": "پیاز کی قیمتوں میں اضافہ",
-   "title_en": "Onion prices soaring",
-   "summary_ur": "پاکستان بھر میں پیاز کی قیمتیں تیزی سے بڑھ رہی ہیں۔",
-   "summary_en": "Onion prices are rising sharply across Pakistan.",
+   "title_ur": "پیاز اور ٹماٹر کی بڑھتی ہوئی قیمتیں",
+   "title_en": "Rising Onion and Tomato Prices",
+   "summary_ur": "پاکستان بھر میں پیاز اور ٹماٹر کی قیمتوں میں تیزی سے اضافہ ہو رہا ہے جس سے کچن کا بجٹ متاثر ہو رہا ہے۔",
+   "summary_en": "Onion and tomato prices are soaring across Pakistan, severely impacting household budgets.",
    "source_indexes": [
-    27
+    30,
+    32
    ],
-   "expected_effect_en": "Expect higher retail prices for onions in Karachi markets.",
-   "expected_effect_ur": "کراچی کی منڈیوں میں پیاز کی قیمتوں میں مزید اضافے کا امکان ہے۔",
+   "expected_effect_ur": "کراچی کی منڈیوں میں پیاز اور ٹماٹر مہنگے داموں فروخت ہوں گے۔وٹیلر کو زیادہ سرمائے کی ضرورت ہوگی۔اچانک قیمتیں بڑھ سکتی ہیں۔شیخ اور کریانہ فروش احتیاط کریں۔اگلے چند دنوں میں نرخ بلند رہ سکتے ہیں۔سبزی منڈی میں مال کم آنے سے مندی یا تیزی کا رحجان بن سکتا ہے۔گاہکوں کی طرف سے خریداری کم ہو سکتی ہے۔گوداموں میں ذخیرہ محدود رکھا جائے۔', expected_effect_en='Retailers in Karachi will face higher purchase costs. Prices are likely to remain elevated in the coming days, affecting daily trading volumes and consumer demand.",
    "sources": [
+    {
+     "title": "Why Tomato and Onion Prices Swing So Sharply in Pakistan, and What It Does to Your Kitchen Budget - UrduPoint",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMzZfNmpwbkZwZ2tIa1YxNXNFZHl2OG5na0FZSmJvWHJsaE9rLTdMelVSeEdheDJRT25MOFBXd1dnMC1LNDRWZk1JMUE4R3ZrSUpudkxrUUNJMWFzQjNOd1VaX2l0NXB2Tk5jSTFYNWxtRnBiV0tuR0RjaDNhN3lURGFLUW1GNTRQeXViT0tsalk1WWxtOWZjYk5HUEtPaDlsbm40MFNpVF91dw?oc=5",
+     "date": "2026-11-30T11:47:18.000Z",
+     "publisher": "UrduPoint",
+     "lang": "en"
+    },
     {
      "title": "Onion prices soar across Pakistan - Bol News",
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15UzF1NVVVOFJiWkhUY3RmRy1tY3BORjQ3ZjJqNG5RYkZJSEJCajdJOGFJTm43RzJ0YVVlOTczX3pKS0Q3cG5rdmRhTmwtak1HYnpadml3c09hX3E4a29hNklwbUY0M2ZyZkxuSUlUbDZnZ21a?oc=5",
@@ -29,17 +38,15 @@
    "items": [
     "all"
    ],
-   "title_ur": "سرحد کی بندش اور مہنگائی کا اثر",
-   "title_en": "Border closure and inflation impact",
-   "summary_ur": "طورخم بارڈر کی بندش اور ملک میں بڑھتی ہوئی مہنگائی سبزیوں اور پھلوں کی سپلائی اور قیمتوں پر اثر انداز ہو رہی ہے۔",
-   "summary_en": "The closure of the Torkham border and high national inflation are impacting the supply and cost of vegetables and fruits.",
+   "title_ur": "طورخم بارڈر کی بندش اور سبزیوں کی نقل و حمل",
+   "title_en": "Torkham Border Closure and Vegetable Transport",
+   "summary_ur": "طورخم بارڈر کی بندش سے سرحدی تجارت متاثر ہوئی ہے اور افغان تجارت وسطی ایشیا کی طرف منتقل ہو رہی ہے۔",
+   "summary_en": "The closure of the Torkham border has disrupted trade, while Afghanistan shifts its trade routes to Central Asia.",
    "source_indexes": [
-    2,
-    22,
+    5,
     28
    ],
-   "expected_effect_en": "Potential supply chain disruptions and sustained high prices for essential produce.",
-   "expected_effect_ur": "سپلائی چین میں رکاوٹ اور سبزیوں کی قیمتوں میں تیزی برقرار رہنے کا خدشہ ہے۔",
+   "expected_effect_ur": "بارڈر بند رہنے سے درآمدی اشیاء اور سبزیوں کی آمد میں رکاوٹ آسکتی ہے۔کراچی کی منڈی میں کچھ اشیاء کی رسد متاثر ہونے کا خدشہ ہے۔', expected_effect_en='Border disruptions may hamper the steady supply of imported produce, creating potential supply tightness in local markets including Karachi.",
    "sources": [
     {
      "title": "Torkham border: Closure affects livelihood of thousands of families: Shinwari - Business Recorder",
@@ -54,13 +61,6 @@
      "date": "2026-11-30T15:12:00.000Z",
      "publisher": "Zamin.uz",
      "lang": "en"
-    },
-    {
-     "title": "Petrol Prices Drop by Rs80, But Vegetables and Groceries Remain Expensive in Karachi - Aaj News - Aaj English TV",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1lTTk0SWoyV1ZJS1g3WVVhcmZ4VDFHVTlVOW1OaDl2cHFic1ZpTjg2U1NsR0NTczFtdG9kSlk5SU5SWlJKOEtxSkVWeF9lUlloUmNv0gFTQVVfeXFMTWVNOTRJajJXVklLWDdZVWFyZnhUMUdVOVU5bU5oOXZwcWJzVmlOODZTU2xHQ1NzMW10b2RKWTlJTlJaUko4S3FKRVZ4X2VSWWhSY28?oc=5",
-     "date": "2026-11-30T06:07:06.000Z",
-     "publisher": "Aaj English TV",
-     "lang": "en"
     }
    ]
   }
@@ -74,17 +74,38 @@
    "lang": "en"
   },
   {
+   "title": "Miami Terminal Market Report: Steady Onion and Potato Prices - News and Statistics - IndexBox",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcExhOGc1MXZEQlVWNVRQdTdXcDlraElTWi1jaVpjblhtQ195d3NxRWlxMlRBMXByc2NrQjZnUkpqSXVITEk3Y3BmVW03X3JWeWZJVklzZUNXX1JFRThVR09OSXc1alV4cWx1akcyTDVjZXRmdHVuOEtITk8zQktsUEdPRzdUdWdQTXg2Z29HN01mLXhGSVRtelc0a2VodVJvMmQ4?oc=5",
+   "date": "2026-12-01T18:30:20.000Z",
+   "publisher": "IndexBox",
+   "lang": "en"
+  },
+  {
+   "title": "Chicago Terminal Market Onions and Potatoes Prices Report - December 1, 2026 - News and Statistics - IndexBox",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdnZJamVSZXlNMjgzVXVUNkJOTzRneEk5cC1kb2wyWXlTQU4yRWg0a0V1U0xycXFmNzJZSTJ6QjJibll1cFZmSUFXVzIwa1JvOXBfcVVCRjYwSTRjTWhYUERpLV9SaUNLOFJlTEc2VlVtcG1hNG5MTzdnWHBGQWE0aGRyY1BjRi1BUnVaVVY2YkpJbDZOZkJNOXZ2Mzc3Tm41akdYaGVqdE1EX1E?oc=5",
+   "date": "2026-12-01T18:20:44.000Z",
+   "publisher": "IndexBox",
+   "lang": "en"
+  },
+  {
+   "title": "Boston Terminal Market: Steady Onions, Mixed Potatoes (Dec 1, 2026) - News and Statistics - IndexBox",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcUswd1ByWmtTa2ZDWWo1YTNfUHpKWE5qUFNUOVVMNllCemVPb2tpMERfbnFsdGdxYXljMVlDTEdqV1BJdncwVHZVeWo1Y3o2VE1ndGhSdDZqaUU5bmRReERrT2VqTllEYTVVZGxUaUoyazhabFZNcWppNzEwaTEwVi1BNDdOenp3NTdENThEcFFqLW8zd3dCdzl3SWJrOFotQXc?oc=5",
+   "date": "2026-12-01T18:10:22.000Z",
+   "publisher": "IndexBox",
+   "lang": "en"
+  },
+  {
+   "title": "Onion prices at Lasalgaon APMC plunge 27% in a week - The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSGVvbDh4V3F1bVpoWTJHQTNZcVdfcmhIclQ5VWMzS3o5X0ItRWhFR2h1dE5SRGYxcHJXNzNwQ2FiTk5hZXA5N3pUa3JrdTBWdVp2OE44ZjVZYUxDcUVyVFpTRU9DOG43LWR6SnAwTC1oRnZvQWRzNTVmc1owTkJGYktkS1p2UzBOWnlLSi0xVDN1UnJjRUZJaDFWSUFPM0hBUXpfRlhNejRNWTJTclhqVGtoZE1IMTY2RW1VY1NKNVgwQdIBxwFBVV95cUxPZXFvY0g2R0FqVXdoajM5bEdXRmhyV1BPTTlROWJ0OFpHODVBZ0tXM1RoMHF5Z1NDSVlqYU1EMWFHNzV0QlZPUmNzZFJ2QlJVNHgyXzMtMUU5QTIzX3F4dUQ1cFdPVWNoZHljcWowNVRuckhlUUY5dkRvSTR6bExHMklVZzBkVS1MRlhzbU9uRXpBNUJlU19wZnVVM0lNWFlxLUQ2U2NNeDJUa0JfX0RTcFhIMV8ydVZlY2dGX0lDaU5wTHhNMmFj?oc=5",
+   "date": "2026-12-01T18:03:00.000Z",
+   "publisher": "The Times of India",
+   "lang": "en"
+  },
+  {
    "title": "Punjab seeks to control onion prices through off-season varieties - https://greenpost.com.pk/",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRGxyUWo0NW9LVGtnS2piSkdWYmhwYk5ObVFMU2lQQnYtbGRsd3laY2RVN0QxSFdEWUh5R212ZUtsUGhEdzB4RmlfaEtSdjVLLUVKZ0NyQVBMYXRsTnh0YXFwT0VZMWtJS1pLalRuMlhNUElSV2QySzBRbVNQWjlOMUZDUzNGNHpOT0NLQnRiUzR3TVhLMlE?oc=5",
    "date": "2026-12-01T03:38:37.000Z",
    "publisher": "https://greenpost.com.pk/",
-   "lang": "en"
-  },
-  {
-   "title": "Dates (Aseel) Price in Jhelum, 30 November 2026: Rs 320–330 - UrduPoint",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVkNvckI1enF0VndYZTBiU05KY0JURDRpa1A0ZGstTnJ0RlZjT0RhWW5tSkRTZmcyd2JvNlZ4aXd1YUJxbVQzXzMtNFJKNVNETk5fRGxVZDItUW1TWXcxUUlHVThDLWhVQ01fcVFROHl6VmN3OWNEcDQ5VUVaVHM4M2ZFb0xXemI4VGdZUWhn?oc=5",
-   "date": "2026-11-30T18:01:22.000Z",
-   "publisher": "UrduPoint",
    "lang": "en"
   },
   {
@@ -123,6 +144,13 @@
    "lang": "en"
   },
   {
+   "title": "Fresh Red Onion Suppliers, Export Data & Price Trends | Global Market Overview 2026 - Tridge",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1mNGtpcHN3ckZwdkI4dWhVRFZEdWZ3ck5UNl9nZHNxR211N1htZ2ZSdWh4RERfSTV6Z1pMQkdncXNnYWxEM09WaFdrUTNFNlBjUXowa2h2Tm9FQVNWdWdXWVlEVGw?oc=5",
+   "date": "2026-11-29T08:00:00.000Z",
+   "publisher": "Tridge",
+   "lang": "en"
+  },
+  {
    "title": "Fresh Garlic Pakistan Suppliers, Trade & Prices | Market Overview 2026 - Tridge",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE40by1ZVzJjWVZDaERwRWlQaGtCWkNEc2lsYkpVTmxCTXhLSDctcERfUFVUYVE4N3ZJYkpDNWd6b2Vna2MwcllBdHdBT0NoTW1FZ29rekVHSzlUMnQzM1o4MzJmNTI?oc=5",
    "date": "2026-11-29T08:00:00.000Z",
@@ -130,5 +158,5 @@
    "lang": "en"
   }
  ],
- "updatedAt": "2026-12-02T06:03:22.791Z"
+ "updatedAt": "2026-12-02T09:44:02.086Z"
 }
