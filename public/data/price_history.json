@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T04:43:17.634Z",
+  "updated_at": "2026-12-02T07:43:47.446Z",
   "date_pkt": "2026-12-02",
   "stores": {
     "carrefour": {},
@@ -855,10 +855,10 @@
     },
     "freshbasket": {
       "tomato": {
-        "price": 152,
+        "price": 140,
         "last_checked_date": "2026-12-02",
         "site_reported_date": null,
-        "price_last_changed_date": "2026-12-01",
+        "price_last_changed_date": "2026-12-02",
         "log": [
           {
             "d": "2026-11-23",
@@ -898,7 +898,7 @@
           },
           {
             "d": "2026-12-02",
-            "p": 152
+            "p": 140
           }
         ]
       },
@@ -1527,10 +1527,10 @@
         ]
       },
       "cauliflower": {
-        "price": 296,
+        "price": 330,
         "last_checked_date": "2026-12-02",
         "site_reported_date": null,
-        "price_last_changed_date": "2026-11-30",
+        "price_last_changed_date": "2026-12-02",
         "log": [
           {
             "d": "2026-11-23",
@@ -1570,7 +1570,7 @@
           },
           {
             "d": "2026-12-02",
-            "p": 296
+            "p": 330
           }
         ]
       },
@@ -1715,10 +1715,10 @@
         ]
       },
       "peas": {
-        "price": 432,
+        "price": 452,
         "last_checked_date": "2026-12-02",
         "site_reported_date": null,
-        "price_last_changed_date": "2026-12-01",
+        "price_last_changed_date": "2026-12-02",
         "log": [
           {
             "d": "2026-11-23",
@@ -1758,7 +1758,7 @@
           },
           {
             "d": "2026-12-02",
-            "p": 432
+            "p": 452
           }
         ]
       },
@@ -1859,7 +1859,7 @@
         ]
       },
       "mushroom": {
-        "price": 2340,
+        "price": 2380,
         "last_checked_date": "2026-12-02",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-02",
@@ -1902,7 +1902,7 @@
           },
           {
             "d": "2026-12-02",
-            "p": 2340
+            "p": 2380
           }
         ]
       },
@@ -2195,10 +2195,10 @@
         ]
       },
       "bitter_gourd": {
-        "price": 180,
+        "price": 196,
         "last_checked_date": "2026-12-02",
         "site_reported_date": null,
-        "price_last_changed_date": "2026-11-30",
+        "price_last_changed_date": "2026-12-02",
         "log": [
           {
             "d": "2026-11-23",
@@ -2238,7 +2238,7 @@
           },
           {
             "d": "2026-12-02",
-            "p": 180
+            "p": 196
           }
         ]
       },
@@ -2715,10 +2715,10 @@
         ]
       },
       "melon": {
-        "price": 295,
+        "price": 480,
         "last_checked_date": "2026-12-02",
         "site_reported_date": null,
-        "price_last_changed_date": "2026-11-25",
+        "price_last_changed_date": "2026-12-02",
         "log": [
           {
             "d": "2026-11-23",
@@ -2758,7 +2758,7 @@
           },
           {
             "d": "2026-12-02",
-            "p": 295
+            "p": 480
           }
         ]
       },
@@ -3159,7 +3159,7 @@
         ]
       },
       "pineapple": {
-        "price": 1562.5,
+        "price": 1148.15,
         "last_checked_date": "2026-12-02",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-02",
@@ -3202,7 +3202,7 @@
           },
           {
             "d": "2026-12-02",
-            "p": 1562.5
+            "p": 1148.15
           }
         ]
       },
@@ -3528,7 +3528,7 @@
       },
       "watermelon": {
         "price": 350,
-        "last_checked_date": "2026-12-01",
+        "last_checked_date": "2026-12-02",
         "site_reported_date": null,
         "price_last_changed_date": "2026-11-25",
         "log": [
@@ -3558,6 +3558,10 @@
           },
           {
             "d": "2026-12-01",
+            "p": 350
+          },
+          {
+            "d": "2026-12-02",
             "p": 350
           }
         ]
@@ -4026,10 +4030,10 @@
         ]
       },
       "persimmon": {
-        "price": 800,
+        "price": 840,
         "last_checked_date": "2026-12-02",
         "site_reported_date": null,
-        "price_last_changed_date": "2026-11-27",
+        "price_last_changed_date": "2026-12-02",
         "log": [
           {
             "d": "2026-11-23",
@@ -4069,15 +4073,15 @@
           },
           {
             "d": "2026-12-02",
-            "p": 800
+            "p": 840
           }
         ]
       },
       "pear": {
-        "price": 800,
+        "price": 820,
         "last_checked_date": "2026-12-02",
         "site_reported_date": null,
-        "price_last_changed_date": "2026-12-01",
+        "price_last_changed_date": "2026-12-02",
         "log": [
           {
             "d": "2026-11-23",
@@ -4117,7 +4121,7 @@
           },
           {
             "d": "2026-12-02",
-            "p": 800
+            "p": 820
           }
         ]
       },
@@ -4794,10 +4798,10 @@
         ]
       },
       "brinjal": {
-        "price": 160,
+        "price": 200,
         "last_checked_date": "2026-12-02",
         "site_reported_date": null,
-        "price_last_changed_date": "2026-12-01",
+        "price_last_changed_date": "2026-12-02",
         "log": [
           {
             "d": "2026-11-23",
@@ -4837,7 +4841,7 @@
           },
           {
             "d": "2026-12-02",
-            "p": 160
+            "p": 200
           }
         ]
       },
