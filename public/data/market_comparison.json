@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-03T04:42:50.301Z",
+  "generated_at": "2026-12-03T07:47:30.999Z",
   "date_pkt": "2026-12-03",
-  "run_at_pkt": "3 Dec, 9:42 am PKT",
+  "run_at_pkt": "3 Dec, 12:47 pm PKT",
   "store_order": [
     "carrefour",
     "metro",
@@ -337,7 +337,7 @@
           "last_checked_date": "2026-12-03",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-03",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "lemon": {
           "id": "lemon",
@@ -363,7 +363,7 @@
           "last_checked_date": "2026-12-03",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-03",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "mint": {
           "id": "mint",
@@ -493,7 +493,7 @@
           "last_checked_date": "2026-12-03",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-03",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "bottle_gourd": {
           "id": "bottle_gourd",
@@ -506,7 +506,7 @@
           "last_checked_date": "2026-12-03",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-03",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "ridge_gourd": {
           "id": "ridge_gourd",
@@ -519,7 +519,7 @@
           "last_checked_date": "2026-12-03",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-03",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "garlic_china": {
           "id": "garlic_china",
@@ -558,7 +558,7 @@
           "last_checked_date": "2026-12-03",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-03",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "mushroom": {
           "id": "mushroom",
@@ -610,7 +610,7 @@
           "last_checked_date": "2026-12-03",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-03",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "garlic_local": {
           "id": "garlic_local",
@@ -675,7 +675,7 @@
           "last_checked_date": "2026-12-03",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-03",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "radish": {
           "id": "radish",
@@ -688,7 +688,7 @@
           "last_checked_date": "2026-12-03",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-03",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "orange": {
           "id": "orange",
@@ -701,19 +701,6 @@
           "last_checked_date": "2026-12-03",
           "site_reported_date": null,
           "price_last_changed_date": "2026-11-28",
-          "status": "unchanged"
-        },
-        "banana": {
-          "id": "banana",
-          "raw_name": "Banana/Kela (Semi Ripe)",
-          "price": 28,
-          "unit": "piece",
-          "raw_price": 168,
-          "pack_unit": "6 pc",
-          "original_pack_label": "Rs. 168 / 6 pc",
-          "last_checked_date": "2026-12-03",
-          "site_reported_date": null,
-          "price_last_changed_date": "2026-11-27",
           "status": "unchanged"
         },
         "papaya": {
@@ -740,7 +727,7 @@
           "last_checked_date": "2026-12-03",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-03",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "kiwi": {
           "id": "kiwi",
@@ -831,7 +818,7 @@
           "last_checked_date": "2026-12-03",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-03",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "pomegranate_kandhari": {
           "id": "pomegranate_kandhari",
@@ -844,7 +831,7 @@
           "last_checked_date": "2026-12-03",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-03",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "pineapple": {
           "id": "pineapple",
@@ -857,7 +844,7 @@
           "last_checked_date": "2026-12-03",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-03",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "pear": {
           "id": "pear",
@@ -870,7 +857,7 @@
           "last_checked_date": "2026-12-03",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-03",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "mango": {
           "id": "mango",
@@ -884,6 +871,19 @@
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-02",
           "status": "unchanged"
+        },
+        "banana": {
+          "id": "banana",
+          "raw_name": "TBB - Banana Bread (Single Slice)",
+          "price": 299,
+          "unit": "dozen",
+          "raw_price": 299,
+          "pack_unit": "dozen",
+          "original_pack_label": "Rs. 299 / dozen",
+          "last_checked_date": "2026-12-03",
+          "site_reported_date": null,
+          "price_last_changed_date": "2026-12-03",
+          "status": "updated_today"
         },
         "strawberry": {
           "id": "strawberry",
@@ -1018,7 +1018,7 @@
       "name_ur": "رائل باسکٹ",
       "url": "https://royalbasket.pk",
       "status": "ok",
-      "item_count": 34,
+      "item_count": 36,
       "last_checked_date": "2026-12-03",
       "site_reported_date": null,
       "price_last_changed_date": "2026-12-03",
@@ -1143,15 +1143,15 @@
         "pear": {
           "id": "pear",
           "raw_name": "China Pears",
-          "price": 820,
+          "price": 784,
           "unit": "kg",
-          "raw_price": 205,
+          "raw_price": 196,
           "pack_unit": "250g",
-          "original_pack_label": "Rs. 205 / 250g",
+          "original_pack_label": "Rs. 196 / 250g",
           "last_checked_date": "2026-12-03",
           "site_reported_date": null,
-          "price_last_changed_date": "2026-12-02",
-          "status": "unchanged"
+          "price_last_changed_date": "2026-12-03",
+          "status": "updated_today"
         },
         "grapefruit": {
           "id": "grapefruit",
@@ -1177,7 +1177,7 @@
           "last_checked_date": "2026-12-03",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-03",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "apple_gala": {
           "id": "apple_gala",
@@ -1221,15 +1221,15 @@
         "guava": {
           "id": "guava",
           "raw_name": "Guava (Amrood) Larkana",
-          "price": 452,
+          "price": 468,
           "unit": "kg",
-          "raw_price": 113,
+          "raw_price": 117,
           "pack_unit": "250g",
-          "original_pack_label": "Rs. 113 / 250g",
+          "original_pack_label": "Rs. 117 / 250g",
           "last_checked_date": "2026-12-03",
           "site_reported_date": null,
-          "price_last_changed_date": "2026-12-01",
-          "status": "unchanged"
+          "price_last_changed_date": "2026-12-03",
+          "status": "updated_today"
         },
         "apple_kala_kulu": {
           "id": "apple_kala_kulu",
@@ -1256,6 +1256,32 @@
           "site_reported_date": null,
           "price_last_changed_date": "2026-11-29",
           "status": "unchanged"
+        },
+        "turnip": {
+          "id": "turnip",
+          "raw_name": "Turnip (Shaljam)",
+          "price": 212,
+          "unit": "kg",
+          "raw_price": 53,
+          "pack_unit": "250g",
+          "original_pack_label": "Rs. 53 / 250g",
+          "last_checked_date": "2026-12-03",
+          "site_reported_date": null,
+          "price_last_changed_date": "2026-12-03",
+          "status": "updated_today"
+        },
+        "cabbage": {
+          "id": "cabbage",
+          "raw_name": "Cabbage (Band Gobhi)",
+          "price": 136,
+          "unit": "kg",
+          "raw_price": 34,
+          "pack_unit": "250g",
+          "original_pack_label": "Rs. 34 / 250g",
+          "last_checked_date": "2026-12-03",
+          "site_reported_date": null,
+          "price_last_changed_date": "2026-12-03",
+          "status": "updated_today"
         },
         "potato": {
           "id": "potato",
@@ -1372,20 +1398,20 @@
           "last_checked_date": "2026-12-03",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-03",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "carrot": {
           "id": "carrot",
           "raw_name": "Carrot",
-          "price": 216,
+          "price": 208,
           "unit": "kg",
-          "raw_price": 54,
+          "raw_price": 52,
           "pack_unit": "250g",
-          "original_pack_label": "Rs. 54 / 250g",
+          "original_pack_label": "Rs. 52 / 250g",
           "last_checked_date": "2026-12-03",
           "site_reported_date": null,
-          "price_last_changed_date": "2026-12-01",
-          "status": "unchanged"
+          "price_last_changed_date": "2026-12-03",
+          "status": "updated_today"
         },
         "brinjal": {
           "id": "brinjal",
