@@ -1,9 +1,9 @@
 {
  "date": "2026-12-02",
  "prevDate": "2026-12-01",
- "today": "2026-12-02",
- "stale": false,
- "generatedAt": "2026-12-02T09:44:02.088Z",
+ "today": "2026-12-03",
+ "stale": true,
+ "generatedAt": "2026-12-03T06:12:26.336Z",
  "source": {
   "id": "commissioner_karachi",
   "name_en": "Commissioner Karachi Division (Bureau of Supply & Prices / Market Committee)",
@@ -5000,19 +5000,19 @@
   {
    "level": "high",
    "items": [
-    "onion",
-    "onion_small",
-    "tomato"
+    "onion"
    ],
-   "title_ur": "پیاز اور ٹماٹر کی بڑھتی ہوئی قیمتیں",
-   "title_en": "Rising Onion and Tomato Prices",
-   "summary_ur": "پاکستان بھر میں پیاز اور ٹماٹر کی قیمتوں میں تیزی سے اضافہ ہو رہا ہے جس سے کچن کا بجٹ متاثر ہو رہا ہے۔",
-   "summary_en": "Onion and tomato prices are soaring across Pakistan, severely impacting household budgets.",
+   "title_ur": "پاکستان بھر میں پیاز کی قیمتوں میں تیزی سے اضافہ",
+   "title_en": "Onion Prices Soar Across Pakistan",
+   "summary_ur": "پاکستان کی منڈیوں میں پیاز کی قیمتیں تیزی سے بڑھ رہی ہیں جس سے کراچی میں خریداروں پر بوجھ بڑھ رہا ہے۔",
+   "summary_en": "Onion prices have surged across Pakistan, driving up kitchen costs in major cities like Karachi.",
    "source_indexes": [
-    30,
-    32
+    21,
+    23,
+    25
    ],
-   "expected_effect_ur": "کراچی کی منڈیوں میں پیاز اور ٹماٹر مہنگے داموں فروخت ہوں گے۔وٹیلر کو زیادہ سرمائے کی ضرورت ہوگی۔اچانک قیمتیں بڑھ سکتی ہیں۔شیخ اور کریانہ فروش احتیاط کریں۔اگلے چند دنوں میں نرخ بلند رہ سکتے ہیں۔سبزی منڈی میں مال کم آنے سے مندی یا تیزی کا رحجان بن سکتا ہے۔گاہکوں کی طرف سے خریداری کم ہو سکتی ہے۔گوداموں میں ذخیرہ محدود رکھا جائے۔', expected_effect_en='Retailers in Karachi will face higher purchase costs. Prices are likely to remain elevated in the coming days, affecting daily trading volumes and consumer demand.",
+   "expected_effect_en": "High onion prices are likely to persist in Karachi retail markets over the coming days.",
+   "expected_effect_ur": "کراچی کی منڈیوں میں اگلے کچھ دنوں تک پیاز کی قیمتیں تیز رہنے کا امکان ہے۔",
    "sources": [
     {
      "title": "Why Tomato and Onion Prices Swing So Sharply in Pakistan, and What It Does to Your Kitchen Budget - UrduPoint",
@@ -5027,6 +5027,13 @@
      "date": "2026-11-30T07:45:07.000Z",
      "publisher": "Bol News",
      "lang": "en"
+    },
+    {
+     "title": "Petrol Prices Drop by Rs80, But Vegetables and Groceries Remain Expensive in Karachi - Aaj News - Aaj English TV",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1lTTk0SWoyV1ZJS1g3WVVhcmZ4VDFHVTlVOW1OaDl2cHFic1ZpTjg2U1NsR0NTczFtdG9kSlk5SU5SWlJKOEtxSkVWeF9lUlloUmNv0gFTQVVfeXFMTWVNOTRJajJXVklLWDdZVWFyZnhUMUdVOVU5bU5oOXZwcWJzVmlOODZTU2xHQ1NzMW10b2RKWTlJTlJaUko4S3FKRVZ4X2VSWWhSY28?oc=5",
+     "date": "2026-11-30T06:07:06.000Z",
+     "publisher": "Aaj English TV",
+     "lang": "en"
     }
    ]
   },
@@ -5035,23 +5042,16 @@
    "items": [
     "all"
    ],
-   "title_ur": "طورخم بارڈر کی بندش اور سبزیوں کی نقل و حمل",
-   "title_en": "Torkham Border Closure and Vegetable Transport",
-   "summary_ur": "طورخم بارڈر کی بندش سے سرحدی تجارت متاثر ہوئی ہے اور افغان تجارت وسطی ایشیا کی طرف منتقل ہو رہی ہے۔",
-   "summary_en": "The closure of the Torkham border has disrupted trade, while Afghanistan shifts its trade routes to Central Asia.",
+   "title_ur": "پاک افغان سرحد کی بندش سے تجارت متاثر",
+   "title_en": "Pakistan-Afghanistan Border Closure Disrupts Produce Trade",
+   "summary_ur": "پاکستان اور افغانستان کی سرحد بند ہونے کی وجہ سے تازہ پھلوں اور سبزیوں کی آمدورفت رک گئی ہے۔",
+   "summary_en": "Closure of the Pakistan-Afghanistan border has disrupted cross-border movement of agricultural goods.",
    "source_indexes": [
-    5,
-    28
+    20
    ],
-   "expected_effect_ur": "بارڈر بند رہنے سے درآمدی اشیاء اور سبزیوں کی آمد میں رکاوٹ آسکتی ہے۔کراچی کی منڈی میں کچھ اشیاء کی رسد متاثر ہونے کا خدشہ ہے۔', expected_effect_en='Border disruptions may hamper the steady supply of imported produce, creating potential supply tightness in local markets including Karachi.",
+   "expected_effect_en": "Could cause minor supply gaps and price pressure on imported or exported produce in Karachi.",
+   "expected_effect_ur": "منڈی میں بعض پھلوں اور سبزیوں کی رسد کم ہو سکتی ہے۔",
    "sources": [
-    {
-     "title": "Torkham border: Closure affects livelihood of thousands of families: Shinwari - Business Recorder",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOEk3WFRjOWJjN05kc1dzaW1adXhJNmRZb0JMY1FQUGFyNEZoaFpnRFNBQUFLVW5hNkN6LVRPVENhdE1NN3U0ajdhcDZ6SmV0X1VjMDBXV1ctMzVER3V0X3pvV3BoVzlmV3lJdnBUcTZtRnk3U1FNb0JnVTI4bng2Rm50SWlzMXFMSjZkMGVnSjEzdG5CeGZ1ZnJIQTdLWmZsaFhBaUR4VzU0Y3dfMEV5ZFI2UTQtd9IBVkFVX3lxTFBNaUJ0S2dxWEJFV3BrRFJ5SU5UWjZ1NldweGtwTTUzM09pNFhwNzdzMG40YlFZZENpRkc1OHRZNzIxX0Vsa1RZUWpwUHVOX0ZkWmZaZEp3?oc=5",
-     "date": "2026-12-01T23:43:28.000Z",
-     "publisher": "Business Recorder",
-     "lang": "en"
-    },
     {
      "title": "After Pakistan border closure, Afghanistan shifts foreign trade to Central Asia - Zamin.uz",
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPazVxQXlKMXNLbnc4WG9ROW5rRWRaOU9IeWtRalJ2STNOSmE2VGliMlp4TkY2VWVySFFhREpxeWVNWFVST1NBeTdYMUxCUGlRemZtVzVEaG56VkFFdUhsMEFVVlp6YlBHVzlJMXJYVFZsaHBsczYyelpTT1pEMWNKbzFURVlZR19saWhHUmYwQks4aEREQ2J5VWFGRGdXR282OEIyMlN2Vm9ncjFBbGlKWXkzOGhsdmc?oc=5",
@@ -5060,49 +5060,52 @@
      "lang": "en"
     }
    ]
+  },
+  {
+   "level": "low",
+   "items": [
+    "potato"
+   ],
+   "title_ur": "پاکستان اور روس کے درمیان آلو کی تجارت کا معاہدہ",
+   "title_en": "Pakistan and Russia Sign Barter Trade Deal for Potatoes",
+   "summary_ur": "پاکستان نے روس کے ساتھ آلو اور کنو برآمد کرنے کے بدلے دالیں حاصل کرنے کا معاہدہ کیا ہے۔",
+   "summary_en": "Pakistan has signed a barter agreement to trade potatoes and kinnows to Russia in exchange for pulses.",
+   "source_indexes": [
+    4
+   ],
+   "expected_effect_en": "Supports local potato farmers with stable export demand while maintaining local supply.",
+   "expected_effect_ur": "مقامی منڈی میں آلو کی فراہمی پر مثبت اثر پڑے گا۔",
+   "sources": [
+    {
+     "title": "Pakistan, Russia Sign Barter Trade Deals to Exchange Rice, Kinnow, Potatoes for Chickpeas, Lentils - Bloom Pakistan",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOTRxM0tXdS05ZzBlaFVRbTVUczNCZ20yeUtmaWswV09xcmg3UUZsNURPcDJ3R2xnN2s4WHhoanJuREZXMnZxQ3ZOVWY4NFlXZGJabWJHc3BKLTc0UDJTaEROc3BwRGJGWFpCaWo0eGtlYmN5SS11VW4zXzdlZHFXNw?oc=5",
+     "date": "2026-12-02T13:33:55.000Z",
+     "publisher": "Bloom Pakistan",
+     "lang": "en"
+    }
+   ]
   }
  ],
  "news": [
   {
-   "title": "Torkham border: Closure affects livelihood of thousands of families: Shinwari - Business Recorder",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOEk3WFRjOWJjN05kc1dzaW1adXhJNmRZb0JMY1FQUGFyNEZoaFpnRFNBQUFLVW5hNkN6LVRPVENhdE1NN3U0ajdhcDZ6SmV0X1VjMDBXV1ctMzVER3V0X3pvV3BoVzlmV3lJdnBUcTZtRnk3U1FNb0JnVTI4bng2Rm50SWlzMXFMSjZkMGVnSjEzdG5CeGZ1ZnJIQTdLWmZsaFhBaUR4VzU0Y3dfMEV5ZFI2UTQtd9IBVkFVX3lxTFBNaUJ0S2dxWEJFV3BrRFJ5SU5UWjZ1NldweGtwTTUzM09pNFhwNzdzMG40YlFZZENpRkc1OHRZNzIxX0Vsa1RZUWpwUHVOX0ZkWmZaZEp3?oc=5",
-   "date": "2026-12-01T23:43:28.000Z",
-   "publisher": "Business Recorder",
+   "title": "Onion prices crash 30% in 10 days as kharif arrivals rise, export demand weakens - The Economic Times",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNajRhWUF1RmhmUmQweEV5WVN5ZS04ZXBDZm5WLXNQbzlxci1IX3N2QkN3ZFBfZ3pzbzJiVXJzY3RmLTV1c0FFRlI1WTA1SG5ubjNiM1FhSlBLZHRta1M3OFZKTzFGZ3hueEFtTkdYd01IRmoyQ253Y0QyR1VENXVIR2RwUWp2VWpRanJaUjd2V2w1cG9WZmlMM3BvUGo5YjRURnB4bldkbWVUUHV1WGtrSXRrZEROSVJzQ1lYTG1qYmhBd2kwZXdJVGNsTHplYjU4eUFZMC1XcXhEUlYtMGhJTVFkUGJqR1VubVVybi1NbVVabHN5ZFJyTnRn?oc=5",
+   "date": "2026-12-02T18:48:31.000Z",
+   "publisher": "The Economic Times",
    "lang": "en"
   },
   {
-   "title": "Miami Terminal Market Report: Steady Onion and Potato Prices - News and Statistics - IndexBox",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcExhOGc1MXZEQlVWNVRQdTdXcDlraElTWi1jaVpjblhtQ195d3NxRWlxMlRBMXByc2NrQjZnUkpqSXVITEk3Y3BmVW03X3JWeWZJVklzZUNXX1JFRThVR09OSXc1alV4cWx1akcyTDVjZXRmdHVuOEtITk8zQktsUEdPRzdUdWdQTXg2Z29HN01mLXhGSVRtelc0a2VodVJvMmQ4?oc=5",
-   "date": "2026-12-01T18:30:20.000Z",
-   "publisher": "IndexBox",
+   "title": "Pakistan likely to experience warmer winter, below-normal rainfall in parts: PMD - Geo News",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYnZDQ2h1dnpwTWlOSW5QNkUwYXo2UnRUSDRueGZxZG9wdmRYWVJrSGt3aEFqXzFRdHdFemhRbVpNbHhyTFdWT0h0VzJvZENMbUU5dkxjQ0dLSEdmNmNWRXFta2E4WXFhUTFVWW90NGQzLUEzVWFNTC1LdzA2eXJocHVKZDFZeFFxd1ZIQlF4UFk4bzJ3bEhkYVdLQ2RxQ1hDSU5JdkFlVTdKNnh5T3dfUmJTV0o0QXdPb3c?oc=5",
+   "date": "2026-12-02T16:50:00.000Z",
+   "publisher": "Geo News",
    "lang": "en"
   },
   {
-   "title": "Chicago Terminal Market Onions and Potatoes Prices Report - December 1, 2026 - News and Statistics - IndexBox",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdnZJamVSZXlNMjgzVXVUNkJOTzRneEk5cC1kb2wyWXlTQU4yRWg0a0V1U0xycXFmNzJZSTJ6QjJibll1cFZmSUFXVzIwa1JvOXBfcVVCRjYwSTRjTWhYUERpLV9SaUNLOFJlTEc2VlVtcG1hNG5MTzdnWHBGQWE0aGRyY1BjRi1BUnVaVVY2YkpJbDZOZkJNOXZ2Mzc3Tm41akdYaGVqdE1EX1E?oc=5",
-   "date": "2026-12-01T18:20:44.000Z",
-   "publisher": "IndexBox",
-   "lang": "en"
-  },
-  {
-   "title": "Boston Terminal Market: Steady Onions, Mixed Potatoes (Dec 1, 2026) - News and Statistics - IndexBox",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcUswd1ByWmtTa2ZDWWo1YTNfUHpKWE5qUFNUOVVMNllCemVPb2tpMERfbnFsdGdxYXljMVlDTEdqV1BJdncwVHZVeWo1Y3o2VE1ndGhSdDZqaUU5bmRReERrT2VqTllEYTVVZGxUaUoyazhabFZNcWppNzEwaTEwVi1BNDdOenp3NTdENThEcFFqLW8zd3dCdzl3SWJrOFotQXc?oc=5",
-   "date": "2026-12-01T18:10:22.000Z",
-   "publisher": "IndexBox",
-   "lang": "en"
-  },
-  {
-   "title": "Onion prices at Lasalgaon APMC plunge 27% in a week - The Times of India",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSGVvbDh4V3F1bVpoWTJHQTNZcVdfcmhIclQ5VWMzS3o5X0ItRWhFR2h1dE5SRGYxcHJXNzNwQ2FiTk5hZXA5N3pUa3JrdTBWdVp2OE44ZjVZYUxDcUVyVFpTRU9DOG43LWR6SnAwTC1oRnZvQWRzNTVmc1owTkJGYktkS1p2UzBOWnlLSi0xVDN1UnJjRUZJaDFWSUFPM0hBUXpfRlhNejRNWTJTclhqVGtoZE1IMTY2RW1VY1NKNVgwQdIBxwFBVV95cUxPZXFvY0g2R0FqVXdoajM5bEdXRmhyV1BPTTlROWJ0OFpHODVBZ0tXM1RoMHF5Z1NDSVlqYU1EMWFHNzV0QlZPUmNzZFJ2QlJVNHgyXzMtMUU5QTIzX3F4dUQ1cFdPVWNoZHljcWowNVRuckhlUUY5dkRvSTR6bExHMklVZzBkVS1MRlhzbU9uRXpBNUJlU19wZnVVM0lNWFlxLUQ2U2NNeDJUa0JfX0RTcFhIMV8ydVZlY2dGX0lDaU5wTHhNMmFj?oc=5",
-   "date": "2026-12-01T18:03:00.000Z",
-   "publisher": "The Times of India",
-   "lang": "en"
-  },
-  {
-   "title": "Punjab seeks to control onion prices through off-season varieties - https://greenpost.com.pk/",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRGxyUWo0NW9LVGtnS2piSkdWYmhwYk5ObVFMU2lQQnYtbGRsd3laY2RVN0QxSFdEWUh5R212ZUtsUGhEdzB4RmlfaEtSdjVLLUVKZ0NyQVBMYXRsTnh0YXFwT0VZMWtJS1pLalRuMlhNUElSV2QySzBRbVNQWjlOMUZDUzNGNHpOT0NLQnRiUzR3TVhLMlE?oc=5",
-   "date": "2026-12-01T03:38:37.000Z",
-   "publisher": "https://greenpost.com.pk/",
+   "title": "Pakistan, Russia Sign Barter Trade Deals to Exchange Rice, Kinnow, Potatoes for Chickpeas, Lentils - Bloom Pakistan",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOTRxM0tXdS05ZzBlaFVRbTVUczNCZ20yeUtmaWswV09xcmg3UUZsNURPcDJ3R2xnN2s4WHhoanJuREZXMnZxQ3ZOVWY4NFlXZGJabWJHc3BKLTc0UDJTaEROc3BwRGJGWFpCaWo0eGtlYmN5SS11VW4zXzdlZHFXNw?oc=5",
+   "date": "2026-12-02T13:33:55.000Z",
+   "publisher": "Bloom Pakistan",
    "lang": "en"
   },
   {
@@ -5120,6 +5123,13 @@
    "lang": "en"
   },
   {
+   "title": "Explained: Will Pakistan-Bangladesh Trade MoU Affect Indian Onion Exports? - Free Press Journal",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcGpMWG5ZMFktS0ROSDN4OGpKLWJLSU1NeS1kdmcxYlAxS1VVUXc4TDdHVzBFM1JZZWktVVV1ZHNBSzdnM1JTTjh2YUYyeTMzeWhlU2dfNEtETnpZZFpueWJiLXFVZEhYRDdrb3hOMGFqTjBKZFdtSjN0R1oyNERBejF0d2EwTkRfbjdLUDNkX2MyMXpWTk9feG1SYnZ5S1pQOEEtZzJVQjJqcVZMY3fSAbMBQVVfeXFMUGhfeEJlWm9POVNzQkJXNGd1UjBmdXJUYlF5N0p1YXZiOVFoc0xqUkQ5RGJuVW9pVWk4WU1jMnc4ZGQyakMxRjFKUXNOckZHVWhTenRQN1dqcDc4NDh4djhnS191MGw1UUtXSUxSaGpnU3ZWNnBTUWlQUld4QnFBX3hBeHA4ODJONWpGVWRKOE55YjBLYlE3Y2NLdXRqQnp6eXpsYWhKZVNKN2JwMnlIVFFYbWc?oc=5",
+   "date": "2026-11-30T09:56:39.000Z",
+   "publisher": "Free Press Journal",
+   "lang": "en"
+  },
+  {
    "title": "Onion prices soar across Pakistan - Bol News",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15UzF1NVVVOFJiWkhUY3RmRy1tY3BORjQ3ZjJqNG5RYkZJSEJCajdJOGFJTm43RzJ0YVVlOTczX3pKS0Q3cG5rdmRhTmwtak1HYnpadml3c09hX3E4a29hNklwbUY0M2ZyZkxuSUlUbDZnZ21a?oc=5",
    "date": "2026-11-30T07:45:07.000Z",
@@ -5134,15 +5144,22 @@
    "lang": "en"
   },
   {
-   "title": "Fresh Onion Suppliers, Export Data & Price Trends | Global Market Overview 2026 - Tridge",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBoWWswYmgwaGFJSXB3ejBrZnliTGlVSFUycEhIeHZuYVB2aGx0cTB5WGFhRTNtdlpzT1AwRmVEVkdkSldBSThDUDB1R0NNNGVLRDZLZ2Z2cEdtMVFmTXJN?oc=5",
+   "title": "Punjab researchers select six onion genotypes for off-season cultivation - UrduPoint",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMkozbEhreVBCc2NZQ2xydTNsbE1kNnEtZWlDOTBQc0JZZVU3WmpsbnRNWkFGQkN5TjJ2TjFVUUVoMWdUeWpVQkV3bk5lYXRtLVlrdnVKTjhGekdpd2hreF9vRlBTbV9lUzF2bkNOQUxmYXo3bFRvZWdMN01waERjcjZNemhsODJhU2p1YjQyZ1VSYjc0ZHNEX2hWRlp3TFlp?oc=5",
+   "date": "2026-11-30T06:05:04.000Z",
+   "publisher": "UrduPoint",
+   "lang": "en"
+  },
+  {
+   "title": "Fresh Onion Pakistan Suppliers, Trade & Prices | Market Overview 2026 - Tridge",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBWZW5kYTAzZXBSV0h6OVhSZXYxWDFWWm5xUldjNVJfdlhTQ1B2V1BRcFBXMGU3bzZsb0wyNk1xc3VldDRIcldpOU9EWVZSX1ZxNHMzcVNaaHhxaVAyQ09RSXJtSQ?oc=5",
    "date": "2026-11-29T08:00:00.000Z",
    "publisher": "Tridge",
    "lang": "en"
   },
   {
-   "title": "Fresh Red Onion Suppliers, Export Data & Price Trends | Global Market Overview 2026 - Tridge",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1mNGtpcHN3ckZwdkI4dWhVRFZEdWZ3ck5UNl9nZHNxR211N1htZ2ZSdWh4RERfSTV6Z1pMQkdncXNnYWxEM09WaFdrUTNFNlBjUXowa2h2Tm9FQVNWdWdXWVlEVGw?oc=5",
+   "title": "Fresh Potato Suppliers, Export Data & Price Trends | Global Market Overview 2026 - Tridge",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ZWnJjSG1OenlvaVRVM2xrVDJzYV95UVJfVWlsZWQzeFREZkRxcTRLMUJTaTc4TXloT3hNTEh4TW1meGdUVERveWNMWGJKTEllRmx5M0lpWHpoeERDMUtLMg?oc=5",
    "date": "2026-11-29T08:00:00.000Z",
    "publisher": "Tridge",
    "lang": "en"
@@ -5156,24 +5173,22 @@
   }
  ],
  "report": {
-  "summary_ur": "آج کراچی سبزی منڈی میں لوکی، چھوٹی پیاز اور ایرانی انار کی قیمتوں میں زبردست اضافہ ہوا ہے۔ دوسری طرف لیموں، مٹر اور لہسن کی قیمتوں میں نمایاں کمی آئی ہے۔ بارڈر کی بندش کی وجہ سے پیاز اور ٹماٹر کی رسد پر اثر پڑ سکتا ہے۔",
-  "summary_en": "Today in Karachi Sabzi Mandi, prices for bottle gourd, small onions, and Irani pomegranates saw major increases. On the other hand, lemons, green peas, and garlic recorded sharp drops. Supply risks remain around tomatoes and onions due to border closures.",
+  "summary_ur": "آج سبزی منڈی میں لیموں اور مٹر کی قیمتوں میں نمایاں کمی ہوئی ہے، جبکہ لوکی اور پیاز مہنگے ہو گئے ہیں۔ سرحدی مسائل اور مہنگائی کی وجہ سے منڈی میں کچھ پھل اور سبزیاں اوپر نیچے ہو رہی ہیں۔",
+  "summary_en": "Today at the vegetable market, lemon and green peas prices dropped significantly, while bottle gourd and small onions became expensive. Border issues and market pressures are causing price fluctuations.",
   "points_ur": [
-   "چھوٹی پیاز 330 روپے اور لوکی 230 روپے فی کلو تک پہنچ گئی ہے۔",
-   "لیموں درجہ اول کی قیمت 280 روپے سے کم ہو کر 70 روپے فی کلو ہو گئی ہے۔",
-   "مٹر کلاسک کی قیمت میں 46.7 فیصد کمی آئی اور یہ 80 روپے فی کلو پر فروخت ہو رہا ہے۔",
-   "ایرانی انار کی قیمت میں بڑا اضافہ دیکھا گیا اور یہ 550 روپے فی کلو ہو گیا ہے۔",
-   "تورخم بارڈر کی بندش کی وجہ سے آنے والے دنوں میں سبزیوں کی سپلائی متاثر ہو سکتی ہے۔"
+   "لیموں (درجہ اول) کی قیمت 75 فیصد کم ہو کر 70 روپے کلو رہ گئی ہے۔",
+   "مٹر کلاسک کی قیمت میں 46.7 فیصد کمی ہوئی ہے اور اب یہ 80 روپے کلو ہے۔",
+   "چھوٹی پیاز کی قیمت میں بڑا اضافہ ہوا ہے اور یہ اب 330 روپے کلو تک پہنچ گئی ہے۔",
+   "پاک افغان سرحد کی بندش سے سبزیوں کی سپلائی متاثر ہو سکتی ہے۔"
   ],
   "points_en": [
-   "Small onions surged to PKR 330/kg, while bottle gourd climbed to PKR 230/kg.",
-   "Lemon (Grade 1) dropped sharply from PKR 280/kg down to PKR 70/kg.",
-   "Classic green peas fell by 46.7 percent to PKR 80/kg.",
-   "Irani pomegranate (Grade 1) saw a huge jump, reaching PKR 550/kg.",
-   "Torkham border closure poses transport risks for tomato and onion supplies."
+   "Grade 1 lemon dropped 75 percent to 70 PKR per kg.",
+   "Classic peas decreased by 46.7 percent to 80 PKR per kg.",
+   "Small onion prices surged heavily to 330 PKR per kg.",
+   "Pak-Afghan border closure may cause supply gaps and price pressures."
   ],
-  "advice_ur": "لیموں اور مٹر جیسی سستی ہوتی اشیاء ضرورت کے مطابق خریدیں، لیکن زیادہ مہنگی ہونے والی لوکی اور چھوٹی پیاز کا زیادہ ذخیرہ کرنے سے گریز کریں۔",
-  "advice_en": "Buy fast-falling items like lemons and green peas for quick trade, but avoid over-stocking highly inflated items like bottle gourd and small onions."
+  "advice_ur": "جن اشیاء کی قیمتیں کم ہوئی ہیں جیسے لیموں اور مٹر، انہیں خریدنے پر غور کریں جبکہ مہنگی اشیاء سے فی الحال احتیاط برتیں۔ بازار کی صورتحال دیکھ کر ہی بڑا فیصلہ کریں۔ဓာတ်ပုံများအတွက်၊ ہمیشہ محتاط رہیں۔",
+  "advice_en": ""
  },
  "snapshots": [
   "2026-11-19",
