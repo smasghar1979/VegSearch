@@ -1,16 +1,16 @@
 {
- "date": "2026-12-02",
- "prevDate": "2026-12-01",
+ "date": "2026-12-03",
+ "prevDate": "2026-12-02",
  "today": "2026-12-03",
- "stale": true,
- "generatedAt": "2026-12-03T06:12:26.336Z",
+ "stale": false,
+ "generatedAt": "2026-12-03T09:45:49.401Z",
  "source": {
   "id": "commissioner_karachi",
   "name_en": "Commissioner Karachi Division (Bureau of Supply & Prices / Market Committee)",
   "name_ur": "کمشنر کراچی ڈویژن (بیورو آف سپلائی اینڈ پرائسز / مارکیٹ کمیٹی)",
   "page": "https://commissionerkarachi.gos.pk/price-list",
-  "date": "2026-12-02",
-  "url": "https://commissionerkarachi.gos.pk/storage/price-lists/7qDY8QKd0mFpqZTSv5UBHFWA1R060MYpOflMyAm1.jpg"
+  "date": "2026-12-03",
+  "url": "https://commissionerkarachi.gos.pk/storage/price-lists/GPefrhosyEI2VC58tjInlXVjKhlhkqUuouCYFF1K.jpg"
  },
  "dates": [
   "2026-11-19",
@@ -21,7 +21,8 @@
   "2026-11-27",
   "2026-11-30",
   "2026-12-01",
-  "2026-12-02"
+  "2026-12-02",
+  "2026-12-03"
  ],
  "items": [
   {
@@ -30,8 +31,8 @@
    "ur": "آلو (درجہ اول)",
    "cat": "veg",
    "unit": "kg",
-   "a": 28,
-   "w": 30,
+   "a": null,
+   "w": null,
    "r": null,
    "pa": 28,
    "pw": 30,
@@ -99,8 +100,8 @@
    "ur": "آلو (درجہ دوئم)",
    "cat": "veg",
    "unit": "kg",
-   "a": 24,
-   "w": 25,
+   "a": null,
+   "w": null,
    "r": null,
    "pa": 24,
    "pw": 25,
@@ -162,8 +163,8 @@
    "ur": "پیاز (درجہ اول)",
    "cat": "veg",
    "unit": "kg",
-   "a": 75,
-   "w": 80,
+   "a": null,
+   "w": null,
    "r": null,
    "pa": 75,
    "pw": 80,
@@ -225,8 +226,8 @@
    "ur": "ٹماٹر (درجہ اول)",
    "cat": "veg",
    "unit": "kg",
-   "a": 66,
-   "w": 70,
+   "a": null,
+   "w": null,
    "r": null,
    "pa": 66,
    "pw": 70,
@@ -288,8 +289,8 @@
    "ur": "ٹماٹر (درجہ دوئم)",
    "cat": "veg",
    "unit": "kg",
-   "a": 38,
-   "w": 40,
+   "a": null,
+   "w": null,
    "r": null,
    "pa": 38,
    "pw": 40,
@@ -351,8 +352,8 @@
    "ur": "لہسن (دیسی) (درجہ اول)",
    "cat": "veg",
    "unit": "kg",
-   "a": 179,
-   "w": 190,
+   "a": null,
+   "w": null,
    "r": null,
    "pa": 179,
    "pw": 190,
@@ -414,8 +415,8 @@
    "ur": "لہسن (دیسی) (درجہ دوئم)",
    "cat": "veg",
    "unit": "kg",
-   "a": 150,
-   "w": 160,
+   "a": null,
+   "w": null,
    "r": null,
    "pa": 150,
    "pw": 160,
@@ -477,8 +478,8 @@
    "ur": "ہری مرچ",
    "cat": "veg",
    "unit": "kg",
-   "a": 75,
-   "w": 80,
+   "a": null,
+   "w": null,
    "r": null,
    "pa": 75,
    "pw": 80,
@@ -540,11 +541,11 @@
    "ur": "لیموں (درجہ اول)",
    "cat": "veg",
    "unit": "kg",
-   "a": 66,
-   "w": 70,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": 263,
-   "pw": 280,
+   "pa": 66,
+   "pw": 70,
    "pr": null,
    "series": [
     {
@@ -603,11 +604,11 @@
    "ur": "لیموں (درجہ دوئم)",
    "cat": "veg",
    "unit": "kg",
-   "a": 66,
-   "w": 70,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": 216,
-   "pw": 230,
+   "pa": 66,
+   "pw": 70,
    "pr": null,
    "series": [
     {
@@ -666,11 +667,11 @@
    "ur": "شملہ مرچ (درجہ اول)",
    "cat": "veg",
    "unit": "kg",
-   "a": 56,
-   "w": 60,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": 47,
-   "pw": 50,
+   "pa": 56,
+   "pw": 60,
    "pr": null,
    "series": [
     {
@@ -729,11 +730,11 @@
    "ur": "شملہ مرچ (درجہ دوئم)",
    "cat": "veg",
    "unit": "kg",
-   "a": 38,
-   "w": 40,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": 28,
-   "pw": 30,
+   "pa": 38,
+   "pw": 40,
    "pr": null,
    "series": [
     {
@@ -792,11 +793,11 @@
    "ur": "بند گوبھی (درجہ اول)",
    "cat": "veg",
    "unit": "kg",
-   "a": 38,
-   "w": 40,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": 47,
-   "pw": 50,
+   "pa": 38,
+   "pw": 40,
    "pr": null,
    "series": [
     {
@@ -855,11 +856,11 @@
    "ur": "بند گوبھی (درجہ دوئم)",
    "cat": "veg",
    "unit": "kg",
-   "a": 24,
-   "w": 25,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": 28,
-   "pw": 30,
+   "pa": 24,
+   "pw": 25,
    "pr": null,
    "series": [
     {
@@ -918,11 +919,11 @@
    "ur": "پھول گوبھی (درجہ اول)",
    "cat": "veg",
    "unit": "kg",
-   "a": 103,
-   "w": 110,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": 113,
-   "pw": 120,
+   "pa": 103,
+   "pw": 110,
    "pr": null,
    "series": [
     {
@@ -981,11 +982,11 @@
    "ur": "پھول گوبھی (درجہ دوئم)",
    "cat": "veg",
    "unit": "kg",
-   "a": 47,
-   "w": 50,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": 75,
-   "pw": 80,
+   "pa": 47,
+   "pw": 50,
    "pr": null,
    "series": [
     {
@@ -1044,11 +1045,11 @@
    "ur": "بینگن",
    "cat": "veg",
    "unit": "kg",
-   "a": 38,
-   "w": 40,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": 75,
-   "pw": 80,
+   "pa": 38,
+   "pw": 40,
    "pr": null,
    "series": [
     {
@@ -1107,11 +1108,11 @@
    "ur": "بھنڈی (درجہ اول)",
    "cat": "veg",
    "unit": "kg",
-   "a": 113,
-   "w": 120,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": 150,
-   "pw": 160,
+   "pa": 113,
+   "pw": 120,
    "pr": null,
    "series": [
     {
@@ -1170,11 +1171,11 @@
    "ur": "بھنڈی (درجہ دوئم)",
    "cat": "veg",
    "unit": "kg",
-   "a": 85,
-   "w": 90,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": 94,
-   "pw": 100,
+   "pa": 85,
+   "pw": 90,
    "pr": null,
    "series": [
     {
@@ -1236,8 +1237,8 @@
    "a": null,
    "w": null,
    "r": null,
-   "pa": 75,
-   "pw": 80,
+   "pa": null,
+   "pw": null,
    "pr": null,
    "series": [
     {
@@ -1287,8 +1288,8 @@
    "a": null,
    "w": null,
    "r": null,
-   "pa": 56,
-   "pw": 60,
+   "pa": null,
+   "pw": null,
    "pr": null,
    "series": [
     {
@@ -1335,11 +1336,11 @@
    "ur": "لوکی",
    "cat": "veg",
    "unit": "kg",
-   "a": 216,
-   "w": 230,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": 66,
-   "pw": 70,
+   "pa": 216,
+   "pw": 230,
    "pr": null,
    "series": [
     {
@@ -1398,11 +1399,11 @@
    "ur": "ٹینڈے",
    "cat": "veg",
    "unit": "kg",
-   "a": 188,
-   "w": 200,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": 160,
-   "pw": 170,
+   "pa": 188,
+   "pw": 200,
    "pr": null,
    "series": [
     {
@@ -1461,8 +1462,8 @@
    "ur": "توری (درجہ اول)",
    "cat": "veg",
    "unit": "kg",
-   "a": 66,
-   "w": 70,
+   "a": null,
+   "w": null,
    "r": null,
    "pa": 66,
    "pw": 70,
@@ -1524,11 +1525,11 @@
    "ur": "توری (درجہ دوئم)",
    "cat": "veg",
    "unit": "kg",
-   "a": 66,
-   "w": 70,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": 47,
-   "pw": 50,
+   "pa": 66,
+   "pw": 70,
    "pr": null,
    "series": [
     {
@@ -1587,11 +1588,11 @@
    "ur": "مٹر (درجہ دوئم)",
    "cat": "veg",
    "unit": "kg",
-   "a": 56,
-   "w": 60,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": 132,
-   "pw": 140,
+   "pa": 56,
+   "pw": 60,
    "pr": null,
    "series": [
     {
@@ -1650,11 +1651,11 @@
    "ur": "گاجر",
    "cat": "veg",
    "unit": "kg",
-   "a": 56,
-   "w": 60,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": 47,
-   "pw": 50,
+   "pa": 56,
+   "pw": 60,
    "pr": null,
    "series": [
     {
@@ -1713,11 +1714,11 @@
    "ur": "مولی",
    "cat": "veg",
    "unit": "kg",
-   "a": 38,
-   "w": 40,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": 47,
-   "pw": 50,
+   "pa": 38,
+   "pw": 40,
    "pr": null,
    "series": [
     {
@@ -1776,11 +1777,11 @@
    "ur": "شلجم",
    "cat": "veg",
    "unit": "kg",
-   "a": 56,
-   "w": 60,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": null,
-   "pw": null,
+   "pa": 56,
+   "pw": 60,
    "pr": null,
    "series": [
     {
@@ -1833,11 +1834,11 @@
    "ur": "پالک",
    "cat": "veg",
    "unit": "kg",
-   "a": 66,
-   "w": 70,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": 38,
-   "pw": 40,
+   "pa": 66,
+   "pw": 70,
    "pr": null,
    "series": [
     {
@@ -1896,8 +1897,8 @@
    "ur": "ہرا دھنیا",
    "cat": "veg",
    "unit": "bunch",
-   "a": 5,
-   "w": 6,
+   "a": null,
+   "w": null,
    "r": null,
    "pa": 5,
    "pw": 6,
@@ -1959,8 +1960,8 @@
    "ur": "پودینہ",
    "cat": "veg",
    "unit": "bunch",
-   "a": 7,
-   "w": 8,
+   "a": null,
+   "w": null,
    "r": null,
    "pa": 7,
    "pw": 8,
@@ -2022,11 +2023,11 @@
    "ur": "کھیرا (درجہ اول)",
    "cat": "veg",
    "unit": "kg",
-   "a": 38,
-   "w": 40,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": 66,
-   "pw": 70,
+   "pa": 38,
+   "pw": 40,
    "pr": null,
    "series": [
     {
@@ -2079,11 +2080,11 @@
    "ur": "کھیرا (درجہ دوئم)",
    "cat": "veg",
    "unit": "kg",
-   "a": 56,
-   "w": 60,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": 38,
-   "pw": 40,
+   "pa": 56,
+   "pw": 60,
    "pr": null,
    "series": [
     {
@@ -2139,8 +2140,8 @@
    "a": null,
    "w": null,
    "r": null,
-   "pa": 66,
-   "pw": 70,
+   "pa": null,
+   "pw": null,
    "pr": null,
    "series": [
     {
@@ -2157,8 +2158,8 @@
    "ur": "لال آلو (درجہ اول)",
    "cat": "veg",
    "unit": "kg",
-   "a": 52,
-   "w": 55,
+   "a": null,
+   "w": null,
    "r": null,
    "pa": 52,
    "pw": 55,
@@ -2220,11 +2221,11 @@
    "ur": "پیاز چھوٹی",
    "cat": "veg",
    "unit": "kg",
-   "a": 310,
-   "w": 330,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": 47,
-   "pw": 50,
+   "pa": 310,
+   "pw": 330,
    "pr": null,
    "series": [
     {
@@ -2283,8 +2284,8 @@
    "ur": "ٹنڈا (چائنہ)",
    "cat": "veg",
    "unit": "kg",
-   "a": 113,
-   "w": 120,
+   "a": null,
+   "w": null,
    "r": null,
    "pa": 113,
    "pw": 120,
@@ -2346,11 +2347,11 @@
    "ur": "لہسن چائنہ (پاکستانی)",
    "cat": "veg",
    "unit": "kg",
-   "a": 47,
-   "w": 50,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": 310,
-   "pw": 330,
+   "pa": 47,
+   "pw": 50,
    "pr": null,
    "series": [
     {
@@ -2409,8 +2410,8 @@
    "ur": "ادرک (بینکاک)",
    "cat": "veg",
    "unit": "kg",
-   "a": 235,
-   "w": 250,
+   "a": null,
+   "w": null,
    "r": null,
    "pa": 235,
    "pw": 250,
@@ -2472,8 +2473,8 @@
    "ur": "ادرک (چائنہ)",
    "cat": "veg",
    "unit": "kg",
-   "a": 244,
-   "w": 260,
+   "a": null,
+   "w": null,
    "r": null,
    "pa": 244,
    "pw": 260,
@@ -2535,8 +2536,8 @@
    "ur": "مرچ شہزادی",
    "cat": "veg",
    "unit": "kg",
-   "a": 47,
-   "w": 50,
+   "a": null,
+   "w": null,
    "r": null,
    "pa": 47,
    "pw": 50,
@@ -2598,11 +2599,11 @@
    "ur": "چقندر",
    "cat": "veg",
    "unit": "kg",
-   "a": 38,
-   "w": 40,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": 66,
-   "pw": 70,
+   "pa": 38,
+   "pw": 40,
    "pr": null,
    "series": [
     {
@@ -2661,8 +2662,8 @@
    "ur": "ہری پیاز",
    "cat": "veg",
    "unit": "kg",
-   "a": 75,
-   "w": 80,
+   "a": null,
+   "w": null,
    "r": null,
    "pa": 75,
    "pw": 80,
@@ -2724,11 +2725,11 @@
    "ur": "لوکی گول",
    "cat": "veg",
    "unit": "kg",
-   "a": 263,
-   "w": 280,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": 66,
-   "pw": 70,
+   "pa": 263,
+   "pw": 280,
    "pr": null,
    "series": [
     {
@@ -2787,11 +2788,11 @@
    "ur": "بینگن لمبا",
    "cat": "veg",
    "unit": "kg",
-   "a": 75,
-   "w": 80,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": 38,
-   "pw": 40,
+   "pa": 75,
+   "pw": 80,
    "pr": null,
    "series": [
     {
@@ -2850,11 +2851,11 @@
    "ur": "مٹر کلاسک (درجہ اول)",
    "cat": "veg",
    "unit": "kg",
-   "a": 75,
-   "w": 80,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": 141,
-   "pw": 150,
+   "pa": 75,
+   "pw": 80,
    "pr": null,
    "series": [
     {
@@ -2943,6 +2944,12 @@
      "a": 171,
      "w": 181,
      "r": 208
+    },
+    {
+     "d": "2026-12-03",
+     "a": 171,
+     "w": 181,
+     "r": 208
     }
    ]
   },
@@ -2988,6 +2995,12 @@
      "a": null,
      "w": 160,
      "r": 184
+    },
+    {
+     "d": "2026-12-03",
+     "a": null,
+     "w": 160,
+     "r": 184
     }
    ]
   },
@@ -2997,9 +3010,9 @@
    "ur": "سیب (گولڈن) (درجہ اول)",
    "cat": "fruit",
    "unit": "kg",
-   "a": 236,
-   "w": 250,
-   "r": 288,
+   "a": 229,
+   "w": 243,
+   "r": 279,
    "pa": 236,
    "pw": 250,
    "pr": 288,
@@ -3033,6 +3046,12 @@
      "a": 236,
      "w": 250,
      "r": 288
+    },
+    {
+     "d": "2026-12-03",
+     "a": 229,
+     "w": 243,
+     "r": 279
     }
    ]
   },
@@ -3043,11 +3062,11 @@
    "cat": "fruit",
    "unit": "kg",
    "a": null,
-   "w": 230,
-   "r": 265,
+   "w": null,
+   "r": null,
    "pa": null,
-   "pw": null,
-   "pr": null,
+   "pw": 230,
+   "pr": 265,
    "series": [
     {
      "d": "2026-11-19",
@@ -3081,12 +3100,12 @@
    "ur": "کیلا (درجہ اول)",
    "cat": "fruit",
    "unit": "dozen",
-   "a": 82,
-   "w": 87,
-   "r": 100,
-   "pa": 81,
-   "pw": 86,
-   "pr": 99,
+   "a": 81,
+   "w": 86,
+   "r": 99,
+   "pa": 82,
+   "pw": 87,
+   "pr": 100,
    "series": [
     {
      "d": "2026-11-19",
@@ -3135,6 +3154,12 @@
      "a": 82,
      "w": 87,
      "r": 100
+    },
+    {
+     "d": "2026-12-03",
+     "a": 81,
+     "w": 86,
+     "r": 99
     }
    ]
   },
@@ -3192,6 +3217,12 @@
      "a": null,
      "w": 70,
      "r": 81
+    },
+    {
+     "d": "2026-12-03",
+     "a": null,
+     "w": 70,
+     "r": 81
     }
    ]
   },
@@ -3202,11 +3233,11 @@
    "cat": "fruit",
    "unit": "dozen",
    "a": null,
-   "w": 136,
-   "r": 156,
+   "w": null,
+   "r": null,
    "pa": null,
-   "pw": 140,
-   "pr": 161,
+   "pw": 136,
+   "pr": 156,
    "series": [
     {
      "d": "2026-11-19",
@@ -3253,11 +3284,11 @@
    "cat": "fruit",
    "unit": "dozen",
    "a": null,
-   "w": 115,
-   "r": 132,
+   "w": 130,
+   "r": 150,
    "pa": null,
-   "pw": 120,
-   "pr": 138,
+   "pw": 115,
+   "pr": 132,
    "series": [
     {
      "d": "2026-11-19",
@@ -3300,6 +3331,12 @@
      "a": null,
      "w": 115,
      "r": 132
+    },
+    {
+     "d": "2026-12-03",
+     "a": null,
+     "w": 130,
+     "r": 150
     }
    ]
   },
@@ -3309,12 +3346,12 @@
    "ur": "امرود",
    "cat": "fruit",
    "unit": "kg",
-   "a": 121,
-   "w": 128,
-   "r": 147,
-   "pa": null,
-   "pw": null,
-   "pr": null,
+   "a": 120,
+   "w": 127,
+   "r": 146,
+   "pa": 121,
+   "pw": 128,
+   "pr": 147,
    "series": [
     {
      "d": "2026-11-19",
@@ -3339,6 +3376,12 @@
      "a": 121,
      "w": 128,
      "r": 147
+    },
+    {
+     "d": "2026-12-03",
+     "a": 120,
+     "w": 127,
+     "r": 146
     }
    ]
   },
@@ -3351,9 +3394,9 @@
    "a": 146,
    "w": 155,
    "r": 178,
-   "pa": 148,
-   "pw": 157,
-   "pr": 181,
+   "pa": 146,
+   "pw": 155,
+   "pr": 178,
    "series": [
     {
      "d": "2026-11-19",
@@ -3387,6 +3430,12 @@
     },
     {
      "d": "2026-12-02",
+     "a": 146,
+     "w": 155,
+     "r": 178
+    },
+    {
+     "d": "2026-12-03",
      "a": 146,
      "w": 155,
      "r": 178
@@ -3441,6 +3490,12 @@
      "a": null,
      "w": 130,
      "r": 150
+    },
+    {
+     "d": "2026-12-03",
+     "a": null,
+     "w": 130,
+     "r": 150
     }
    ]
   },
@@ -3450,12 +3505,12 @@
    "ur": "خربوزہ (درجہ اول)",
    "cat": "fruit",
    "unit": "kg",
-   "a": 101,
-   "w": 107,
-   "r": 123,
-   "pa": 105,
-   "pw": 111,
-   "pr": 128,
+   "a": 105,
+   "w": 111,
+   "r": 128,
+   "pa": 101,
+   "pw": 107,
+   "pr": 123,
    "series": [
     {
      "d": "2026-11-19",
@@ -3498,6 +3553,12 @@
      "a": 101,
      "w": 107,
      "r": 123
+    },
+    {
+     "d": "2026-12-03",
+     "a": 105,
+     "w": 111,
+     "r": 128
     }
    ]
   },
@@ -3508,11 +3569,11 @@
    "cat": "fruit",
    "unit": "kg",
    "a": null,
-   "w": 90,
-   "r": 104,
+   "w": 100,
+   "r": 115,
    "pa": null,
-   "pw": 95,
-   "pr": 100,
+   "pw": 90,
+   "pr": 104,
    "series": [
     {
      "d": "2026-11-19",
@@ -3555,6 +3616,12 @@
      "a": null,
      "w": 90,
      "r": 104
+    },
+    {
+     "d": "2026-12-03",
+     "a": null,
+     "w": 100,
+     "r": 115
     }
    ]
   },
@@ -3567,9 +3634,9 @@
    "a": null,
    "w": 100,
    "r": 115,
-   "pa": 123,
-   "pw": 130,
-   "pr": 150,
+   "pa": null,
+   "pw": 100,
+   "pr": 115,
    "series": [
     {
      "d": "2026-11-19",
@@ -3612,6 +3679,12 @@
      "a": null,
      "w": 100,
      "r": 115
+    },
+    {
+     "d": "2026-12-03",
+     "a": null,
+     "w": 100,
+     "r": 115
     }
    ]
   },
@@ -3621,12 +3694,12 @@
    "ur": "چیکو (درجہ اول)",
    "cat": "fruit",
    "unit": "kg",
-   "a": 162,
-   "w": 172,
-   "r": 198,
-   "pa": 166,
-   "pw": 176,
-   "pr": 202,
+   "a": 159,
+   "w": 169,
+   "r": 194,
+   "pa": 162,
+   "pw": 172,
+   "pr": 198,
    "series": [
     {
      "d": "2026-11-19",
@@ -3669,6 +3742,12 @@
      "a": 162,
      "w": 172,
      "r": 198
+    },
+    {
+     "d": "2026-12-03",
+     "a": 159,
+     "w": 169,
+     "r": 194
     }
    ]
   },
@@ -3679,8 +3758,8 @@
    "cat": "fruit",
    "unit": "kg",
    "a": null,
-   "w": 160,
-   "r": 184,
+   "w": 150,
+   "r": 173,
    "pa": null,
    "pw": 160,
    "pr": 184,
@@ -3726,6 +3805,12 @@
      "a": null,
      "w": 160,
      "r": 184
+    },
+    {
+     "d": "2026-12-03",
+     "a": null,
+     "w": 150,
+     "r": 173
     }
    ]
   },
@@ -3736,11 +3821,11 @@
    "cat": "fruit",
    "unit": "kg",
    "a": null,
-   "w": 480,
-   "r": 552,
+   "w": 470,
+   "r": 541,
    "pa": null,
-   "pw": 490,
-   "pr": 564,
+   "pw": 480,
+   "pr": 552,
    "series": [
     {
      "d": "2026-11-19",
@@ -3777,6 +3862,12 @@
      "a": null,
      "w": 480,
      "r": 552
+    },
+    {
+     "d": "2026-12-03",
+     "a": null,
+     "w": 470,
+     "r": 541
     }
    ]
   },
@@ -3787,11 +3878,11 @@
    "cat": "fruit",
    "unit": "kg",
    "a": null,
-   "w": null,
-   "r": null,
+   "w": 181,
+   "r": 208,
    "pa": null,
-   "pw": 181,
-   "pr": 208,
+   "pw": null,
+   "pr": null,
    "series": [
     {
      "d": "2026-11-26",
@@ -3810,6 +3901,12 @@
      "a": null,
      "w": 181,
      "r": 208
+    },
+    {
+     "d": "2026-12-03",
+     "a": null,
+     "w": 181,
+     "r": 208
     }
    ]
   },
@@ -3820,11 +3917,11 @@
    "cat": "fruit",
    "unit": "kg",
    "a": null,
-   "w": null,
-   "r": null,
+   "w": 160,
+   "r": 184,
    "pa": null,
-   "pw": 160,
-   "pr": 184,
+   "pw": null,
+   "pr": null,
    "series": [
     {
      "d": "2026-11-26",
@@ -3843,6 +3940,12 @@
      "a": null,
      "w": 160,
      "r": 184
+    },
+    {
+     "d": "2026-12-03",
+     "a": null,
+     "w": 160,
+     "r": 184
     }
    ]
   },
@@ -3856,8 +3959,8 @@
    "w": null,
    "r": null,
    "pa": null,
-   "pw": 100,
-   "pr": 115,
+   "pw": null,
+   "pr": null,
    "series": [
     {
      "d": "2026-12-01",
@@ -3874,11 +3977,11 @@
    "cat": "fruit",
    "unit": "kg",
    "a": null,
-   "w": null,
-   "r": null,
+   "w": 155,
+   "r": 178,
    "pa": null,
-   "pw": 157,
-   "pr": 181,
+   "pw": null,
+   "pr": null,
    "series": [
     {
      "d": "2026-11-26",
@@ -3897,6 +4000,12 @@
      "a": null,
      "w": 157,
      "r": 181
+    },
+    {
+     "d": "2026-12-03",
+     "a": null,
+     "w": 155,
+     "r": 178
     }
    ]
   },
@@ -3907,11 +4016,11 @@
    "cat": "fruit",
    "unit": "kg",
    "a": null,
-   "w": null,
-   "r": null,
+   "w": 130,
+   "r": 150,
    "pa": null,
-   "pw": 130,
-   "pr": 150,
+   "pw": null,
+   "pr": null,
    "series": [
     {
      "d": "2026-11-26",
@@ -3930,6 +4039,12 @@
      "a": null,
      "w": 130,
      "r": 150
+    },
+    {
+     "d": "2026-12-03",
+     "a": null,
+     "w": 130,
+     "r": 150
     }
    ]
   },
@@ -3940,11 +4055,11 @@
    "cat": "fruit",
    "unit": "kg",
    "a": null,
-   "w": null,
-   "r": null,
+   "w": 100,
+   "r": 115,
    "pa": null,
-   "pw": 95,
-   "pr": 100,
+   "pw": null,
+   "pr": null,
    "series": [
     {
      "d": "2026-11-26",
@@ -3957,6 +4072,12 @@
      "a": null,
      "w": 95,
      "r": 100
+    },
+    {
+     "d": "2026-12-03",
+     "a": null,
+     "w": 100,
+     "r": 115
     }
    ]
   },
@@ -3967,11 +4088,11 @@
    "cat": "fruit",
    "unit": "kg",
    "a": null,
-   "w": null,
-   "r": null,
+   "w": 111,
+   "r": 128,
    "pa": null,
-   "pw": 111,
-   "pr": 128,
+   "pw": null,
+   "pr": null,
    "series": [
     {
      "d": "2026-11-26",
@@ -3984,6 +4105,12 @@
      "a": null,
      "w": 111,
      "r": 128
+    },
+    {
+     "d": "2026-12-03",
+     "a": null,
+     "w": 111,
+     "r": 128
     }
    ]
   },
@@ -3993,9 +4120,9 @@
    "ur": "گریپ فروٹ (درجہ اول)",
    "cat": "fruit",
    "unit": "piece",
-   "a": 18,
-   "w": 19,
-   "r": 22,
+   "a": 19,
+   "w": 20,
+   "r": 23,
    "pa": 18,
    "pw": 19,
    "pr": 22,
@@ -4041,6 +4168,12 @@
      "a": 18,
      "w": 19,
      "r": 22
+    },
+    {
+     "d": "2026-12-03",
+     "a": 19,
+     "w": 20,
+     "r": 23
     }
    ]
   },
@@ -4098,6 +4231,12 @@
      "a": null,
      "w": 15,
      "r": 17
+    },
+    {
+     "d": "2026-12-03",
+     "a": null,
+     "w": 15,
+     "r": 17
     }
    ]
   },
@@ -4108,11 +4247,11 @@
    "cat": "fruit",
    "unit": "kg",
    "a": null,
-   "w": 120,
-   "r": 138,
+   "w": 86,
+   "r": 99,
    "pa": null,
-   "pw": 86,
-   "pr": 99,
+   "pw": 120,
+   "pr": 138,
    "series": [
     {
      "d": "2026-11-19",
@@ -4155,21 +4294,27 @@
      "a": null,
      "w": 120,
      "r": 138
+    },
+    {
+     "d": "2026-12-03",
+     "a": null,
+     "w": 86,
+     "r": 99
     }
    ]
   },
   {
    "id": "amlok",
-   "en": "Amlok (Date Plum)",
-   "ur": "املوک",
+   "en": "Amlok (Date Plum) (Grade 2)",
+   "ur": "املوک (درجہ دوئم)",
    "cat": "fruit",
    "unit": "kg",
-   "a": null,
-   "w": 330,
-   "r": 380,
+   "a": 220,
+   "w": 220,
+   "r": 253,
    "pa": null,
-   "pw": 230,
-   "pr": 265,
+   "pw": 330,
+   "pr": 380,
    "series": [
     {
      "d": "2026-11-19",
@@ -4206,6 +4351,12 @@
      "a": null,
      "w": 330,
      "r": 380
+    },
+    {
+     "d": "2026-12-03",
+     "a": 220,
+     "w": 220,
+     "r": 253
     }
    ]
   },
@@ -4263,6 +4414,12 @@
      "a": null,
      "w": 100,
      "r": 115
+    },
+    {
+     "d": "2026-12-03",
+     "a": null,
+     "w": 100,
+     "r": 115
     }
    ]
   },
@@ -4273,11 +4430,11 @@
    "cat": "fruit",
    "unit": "kg",
    "a": null,
-   "w": 550,
-   "r": 633,
+   "w": 560,
+   "r": 644,
    "pa": null,
-   "pw": 100,
-   "pr": 115,
+   "pw": 550,
+   "pr": 633,
    "series": [
     {
      "d": "2026-11-19",
@@ -4314,6 +4471,12 @@
      "a": null,
      "w": 550,
      "r": 633
+    },
+    {
+     "d": "2026-12-03",
+     "a": null,
+     "w": 560,
+     "r": 644
     }
    ]
   },
@@ -4324,11 +4487,11 @@
    "cat": "fruit",
    "unit": "kg",
    "a": null,
-   "w": null,
-   "r": null,
+   "w": 130,
+   "r": 150,
    "pa": null,
-   "pw": 140,
-   "pr": 161,
+   "pw": null,
+   "pr": null,
    "series": [
     {
      "d": "2026-11-26",
@@ -4341,6 +4504,12 @@
      "a": null,
      "w": 140,
      "r": 161
+    },
+    {
+     "d": "2026-12-03",
+     "a": null,
+     "w": 130,
+     "r": 150
     }
    ]
   },
@@ -4351,8 +4520,8 @@
    "cat": "fruit",
    "unit": "kg",
    "a": null,
-   "w": 400,
-   "r": 460,
+   "w": 390,
+   "r": 449,
    "pa": null,
    "pw": 400,
    "pr": 460,
@@ -4392,6 +4561,12 @@
      "a": null,
      "w": 400,
      "r": 460
+    },
+    {
+     "d": "2026-12-03",
+     "a": null,
+     "w": 390,
+     "r": 449
     }
    ]
   },
@@ -4402,8 +4577,8 @@
    "cat": "fruit",
    "unit": "kg",
    "a": null,
-   "w": 120,
-   "r": 138,
+   "w": 125,
+   "r": 144,
    "pa": null,
    "pw": 120,
    "pr": 138,
@@ -4443,6 +4618,12 @@
      "a": null,
      "w": 120,
      "r": 138
+    },
+    {
+     "d": "2026-12-03",
+     "a": null,
+     "w": 125,
+     "r": 144
     }
    ]
   },
@@ -4500,6 +4681,12 @@
      "a": null,
      "w": 580,
      "r": 667
+    },
+    {
+     "d": "2026-12-03",
+     "a": null,
+     "w": 580,
+     "r": 667
     }
    ]
   },
@@ -4509,10 +4696,10 @@
    "ur": "کھجور (ایرانی مضافاتی) (درجہ دوئم)",
    "cat": "fruit",
    "unit": "kg",
-   "a": null,
+   "a": 283,
    "w": 500,
    "r": 575,
-   "pa": 278,
+   "pa": null,
    "pw": 500,
    "pr": 575,
    "series": [
@@ -4555,6 +4742,12 @@
     {
      "d": "2026-12-02",
      "a": null,
+     "w": 500,
+     "r": 575
+    },
+    {
+     "d": "2026-12-03",
+     "a": 283,
      "w": 500,
      "r": 575
     }
@@ -4611,6 +4804,12 @@
     },
     {
      "d": "2026-12-02",
+     "a": null,
+     "w": 500,
+     "r": 575
+    },
+    {
+     "d": "2026-12-03",
      "a": null,
      "w": 500,
      "r": 575
@@ -4671,6 +4870,12 @@
      "a": null,
      "w": 450,
      "r": 518
+    },
+    {
+     "d": "2026-12-03",
+     "a": null,
+     "w": 450,
+     "r": 518
     }
    ]
   },
@@ -4681,11 +4886,11 @@
    "cat": "fruit",
    "unit": "kg",
    "a": null,
-   "w": null,
-   "r": null,
+   "w": 20,
+   "r": 23,
    "pa": null,
-   "pw": 19,
-   "pr": 22,
+   "pw": null,
+   "pr": null,
    "series": [
     {
      "d": "2026-11-26",
@@ -4698,6 +4903,12 @@
      "a": null,
      "w": 19,
      "r": 22
+    },
+    {
+     "d": "2026-12-03",
+     "a": null,
+     "w": 20,
+     "r": 23
     }
    ]
   },
@@ -4708,11 +4919,11 @@
    "cat": "fruit",
    "unit": "kg",
    "a": null,
-   "w": null,
-   "r": null,
+   "w": 169,
+   "r": 194,
    "pa": null,
-   "pw": 176,
-   "pr": 202,
+   "pw": null,
+   "pr": null,
    "series": [
     {
      "d": "2026-11-26",
@@ -4725,6 +4936,12 @@
      "a": null,
      "w": 176,
      "r": 202
+    },
+    {
+     "d": "2026-12-03",
+     "a": null,
+     "w": 169,
+     "r": 194
     }
    ]
   },
@@ -4735,11 +4952,11 @@
    "cat": "fruit",
    "unit": "kg",
    "a": null,
-   "w": null,
-   "r": null,
+   "w": 15,
+   "r": 17,
    "pa": null,
-   "pw": 15,
-   "pr": 17,
+   "pw": null,
+   "pr": null,
    "series": [
     {
      "d": "2026-11-26",
@@ -4749,6 +4966,12 @@
     },
     {
      "d": "2026-12-01",
+     "a": null,
+     "w": 15,
+     "r": 17
+    },
+    {
+     "d": "2026-12-03",
      "a": null,
      "w": 15,
      "r": 17
@@ -4762,11 +4985,11 @@
    "cat": "fruit",
    "unit": "kg",
    "a": null,
-   "w": null,
-   "r": null,
+   "w": 243,
+   "r": 279,
    "pa": null,
-   "pw": 250,
-   "pr": 288,
+   "pw": null,
+   "pr": null,
    "series": [
     {
      "d": "2026-11-24",
@@ -4791,6 +5014,12 @@
      "a": null,
      "w": 250,
      "r": 288
+    },
+    {
+     "d": "2026-12-03",
+     "a": null,
+     "w": 243,
+     "r": 279
     }
    ]
   },
@@ -4801,11 +5030,11 @@
    "cat": "fruit",
    "unit": "kg",
    "a": null,
-   "w": null,
-   "r": null,
+   "w": 115,
+   "r": 132,
    "pa": null,
-   "pw": 120,
-   "pr": 138,
+   "pw": null,
+   "pr": null,
    "series": [
     {
      "d": "2026-11-26",
@@ -4818,6 +5047,12 @@
      "a": null,
      "w": 120,
      "r": 138
+    },
+    {
+     "d": "2026-12-03",
+     "a": null,
+     "w": 115,
+     "r": 132
     }
    ]
   },
@@ -4828,11 +5063,11 @@
    "cat": "fruit",
    "unit": "kg",
    "a": null,
-   "w": null,
-   "r": null,
+   "w": 70,
+   "r": 81,
    "pa": null,
-   "pw": 70,
-   "pr": 81,
+   "pw": null,
+   "pr": null,
    "series": [
     {
      "d": "2026-11-26",
@@ -4851,21 +5086,60 @@
      "a": null,
      "w": 70,
      "r": 81
+    },
+    {
+     "d": "2026-12-03",
+     "a": null,
+     "w": 70,
+     "r": 81
+    }
+   ]
+  },
+  {
+   "id": "mango_chaunsa_kala",
+   "en": "Mango Chaunsa Grade 2 (Kala)",
+   "ur": "آم چونسا اول (کالا)",
+   "cat": "fruit",
+   "unit": "kg",
+   "a": null,
+   "w": 150,
+   "r": 173,
+   "pa": null,
+   "pw": null,
+   "pr": null,
+   "series": [
+    {
+     "d": "2026-11-26",
+     "a": 160,
+     "w": 184,
+     "r": null
+    },
+    {
+     "d": "2026-12-01",
+     "a": null,
+     "w": 160,
+     "r": 184
+    },
+    {
+     "d": "2026-12-03",
+     "a": null,
+     "w": 150,
+     "r": 173
     }
    ]
   },
   {
    "id": "grapes_round",
-   "en": "Grapes (Round)",
+   "en": "Grapes Round",
    "ur": "انگور گول",
    "cat": "fruit",
    "unit": "kg",
    "a": 283,
    "w": 300,
    "r": 349,
-   "pa": null,
-   "pw": 295,
-   "pr": 339,
+   "pa": 283,
+   "pw": 300,
+   "pr": 349,
    "series": [
     {
      "d": "2026-11-19",
@@ -4902,6 +5176,12 @@
      "a": 283,
      "w": 300,
      "r": 349
+    },
+    {
+     "d": "2026-12-03",
+     "a": 283,
+     "w": 300,
+     "r": 349
     }
    ]
   },
@@ -4911,8 +5191,8 @@
    "ur": "جمیری",
    "cat": "fruit",
    "unit": "kg",
-   "a": 85,
-   "w": 90,
+   "a": null,
+   "w": null,
    "r": null,
    "pa": 85,
    "pw": 90,
@@ -4967,60 +5247,26 @@
      "r": null
     }
    ]
-  },
-  {
-   "id": "mango_chaunsa_kala",
-   "en": "Mango Chaunsa (Kala)",
-   "ur": "آم چونسا اول (کالا)",
-   "cat": "fruit",
-   "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
-   "pa": null,
-   "pw": 160,
-   "pr": 184,
-   "series": [
-    {
-     "d": "2026-11-26",
-     "a": 160,
-     "w": 184,
-     "r": null
-    },
-    {
-     "d": "2026-12-01",
-     "a": null,
-     "w": 160,
-     "r": 184
-    }
-   ]
   }
  ],
  "alerts": [
   {
    "level": "high",
    "items": [
-    "onion"
+    "onion",
+    "onion_small"
    ],
-   "title_ur": "پاکستان بھر میں پیاز کی قیمتوں میں تیزی سے اضافہ",
+   "title_ur": "پاکستان میں پیاز کی قیمتوں میں تیز اضافہ",
    "title_en": "Onion Prices Soar Across Pakistan",
-   "summary_ur": "پاکستان کی منڈیوں میں پیاز کی قیمتیں تیزی سے بڑھ رہی ہیں جس سے کراچی میں خریداروں پر بوجھ بڑھ رہا ہے۔",
-   "summary_en": "Onion prices have surged across Pakistan, driving up kitchen costs in major cities like Karachi.",
+   "summary_ur": "پاکستان کی منڈیوں میں پیاز کی قیمتیں کافی بڑھ گئی ہیں جس کی وجہ سے کراچی میں بھی سبزیاں مہنگی بک رہی ہیں۔",
+   "summary_en": "Onion prices have surged significantly across markets in Pakistan, keeping grocery costs high for consumers in Karachi despite recent fuel drops.",
    "source_indexes": [
-    21,
-    23,
-    25
+    31,
+    33
    ],
-   "expected_effect_en": "High onion prices are likely to persist in Karachi retail markets over the coming days.",
-   "expected_effect_ur": "کراچی کی منڈیوں میں اگلے کچھ دنوں تک پیاز کی قیمتیں تیز رہنے کا امکان ہے۔",
+   "expected_effect_en": "Expect high wholesale and retail onion prices to continue in local markets over the coming days.",
+   "expected_effect_ur": "آنے والے دنوں میں منڈی اور دکانوں پر پیاز کی قیمتیں اونچی رہنے کا امکان ہے۔",
    "sources": [
-    {
-     "title": "Why Tomato and Onion Prices Swing So Sharply in Pakistan, and What It Does to Your Kitchen Budget - UrduPoint",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMzZfNmpwbkZwZ2tIa1YxNXNFZHl2OG5na0FZSmJvWHJsaE9rLTdMelVSeEdheDJRT25MOFBXd1dnMC1LNDRWZk1JMUE4R3ZrSUpudkxrUUNJMWFzQjNOd1VaX2l0NXB2Tk5jSTFYNWxtRnBiV0tuR0RjaDNhN3lURGFLUW1GNTRQeXViT0tsalk1WWxtOWZjYk5HUEtPaDlsbm40MFNpVF91dw?oc=5",
-     "date": "2026-11-30T11:47:18.000Z",
-     "publisher": "UrduPoint",
-     "lang": "en"
-    },
     {
      "title": "Onion prices soar across Pakistan - Bol News",
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15UzF1NVVVOFJiWkhUY3RmRy1tY3BORjQ3ZjJqNG5RYkZJSEJCajdJOGFJTm43RzJ0YVVlOTczX3pKS0Q3cG5rdmRhTmwtak1HYnpadml3c09hX3E4a29hNklwbUY0M2ZyZkxuSUlUbDZnZ21a?oc=5",
@@ -5038,19 +5284,19 @@
    ]
   },
   {
-   "level": "medium",
+   "level": "high",
    "items": [
     "all"
    ],
-   "title_ur": "پاک افغان سرحد کی بندش سے تجارت متاثر",
-   "title_en": "Pakistan-Afghanistan Border Closure Disrupts Produce Trade",
-   "summary_ur": "پاکستان اور افغانستان کی سرحد بند ہونے کی وجہ سے تازہ پھلوں اور سبزیوں کی آمدورفت رک گئی ہے۔",
-   "summary_en": "Closure of the Pakistan-Afghanistan border has disrupted cross-border movement of agricultural goods.",
+   "title_ur": "پاک افغان سرحد بند ہونے سے تجارت متاثر",
+   "title_en": "Pakistan-Afghanistan Border Closure Restricts Produce Trade",
+   "summary_ur": "پاکستان اور افغانستان کی سرحد بند ہونے کی وجہ سے پھلوں اور سبزیوں کی آمدورفت متاثر ہوئی ہے۔",
+   "summary_en": "Border closures between Pakistan and Afghanistan are disrupting regional trade routes for agricultural produce.",
    "source_indexes": [
-    20
+    28
    ],
-   "expected_effect_en": "Could cause minor supply gaps and price pressure on imported or exported produce in Karachi.",
-   "expected_effect_ur": "منڈی میں بعض پھلوں اور سبزیوں کی رسد کم ہو سکتی ہے۔",
+   "expected_effect_en": "Supply of imported Afghan fruits and vegetables will tighten, potentially driving up prices in Karachi markets.",
+   "expected_effect_ur": "افغانستان سے آنے والے پھلوں اور سبزیوں کی قلت ہو سکتی ہے جس سے قیمتیں بڑھیں گی۔",
    "sources": [
     {
      "title": "After Pakistan border closure, Afghanistan shifts foreign trade to Central Asia - Zamin.uz",
@@ -5064,17 +5310,19 @@
   {
    "level": "low",
    "items": [
-    "potato"
+    "potato",
+    "potato_g2",
+    "potato_red"
    ],
    "title_ur": "پاکستان اور روس کے درمیان آلو کی تجارت کا معاہدہ",
-   "title_en": "Pakistan and Russia Sign Barter Trade Deal for Potatoes",
-   "summary_ur": "پاکستان نے روس کے ساتھ آلو اور کنو برآمد کرنے کے بدلے دالیں حاصل کرنے کا معاہدہ کیا ہے۔",
-   "summary_en": "Pakistan has signed a barter agreement to trade potatoes and kinnows to Russia in exchange for pulses.",
+   "title_en": "Pakistan Signs Barter Trade Deal with Russia for Potatoes",
+   "summary_ur": "پاکستان نے روس کو آلو اور کینو فراہم کرنے کے بدلے دالیں حاصل کرنے کا معاہدہ کیا ہے۔",
+   "summary_en": "Pakistan has agreed to exchange potatoes and kinnow with Russia for lentils and chickpeas under a barter agreement.",
    "source_indexes": [
-    4
+    5
    ],
-   "expected_effect_en": "Supports local potato farmers with stable export demand while maintaining local supply.",
-   "expected_effect_ur": "مقامی منڈی میں آلو کی فراہمی پر مثبت اثر پڑے گا۔",
+   "expected_effect_en": "Export demand for local potatoes will increase while opening stable trade avenues.",
+   "expected_effect_ur": "آلو کی برآمد بڑھنے سے منڈی میں آلو کی طلب اور قیمتیں مستحکم رہیں گی۔",
    "sources": [
     {
      "title": "Pakistan, Russia Sign Barter Trade Deals to Exchange Rice, Kinnow, Potatoes for Chickpeas, Lentils - Bloom Pakistan",
@@ -5088,17 +5336,10 @@
  ],
  "news": [
   {
-   "title": "Onion prices crash 30% in 10 days as kharif arrivals rise, export demand weakens - The Economic Times",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNajRhWUF1RmhmUmQweEV5WVN5ZS04ZXBDZm5WLXNQbzlxci1IX3N2QkN3ZFBfZ3pzbzJiVXJzY3RmLTV1c0FFRlI1WTA1SG5ubjNiM1FhSlBLZHRta1M3OFZKTzFGZ3hueEFtTkdYd01IRmoyQ253Y0QyR1VENXVIR2RwUWp2VWpRanJaUjd2V2w1cG9WZmlMM3BvUGo5YjRURnB4bldkbWVUUHV1WGtrSXRrZEROSVJzQ1lYTG1qYmhBd2kwZXdJVGNsTHplYjU4eUFZMC1XcXhEUlYtMGhJTVFkUGJqR1VubVVybi1NbVVabHN5ZFJyTnRn?oc=5",
-   "date": "2026-12-02T18:48:31.000Z",
-   "publisher": "The Economic Times",
-   "lang": "en"
-  },
-  {
-   "title": "Pakistan likely to experience warmer winter, below-normal rainfall in parts: PMD - Geo News",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYnZDQ2h1dnpwTWlOSW5QNkUwYXo2UnRUSDRueGZxZG9wdmRYWVJrSGt3aEFqXzFRdHdFemhRbVpNbHhyTFdWT0h0VzJvZENMbUU5dkxjQ0dLSEdmNmNWRXFta2E4WXFhUTFVWW90NGQzLUEzVWFNTC1LdzA2eXJocHVKZDFZeFFxd1ZIQlF4UFk4bzJ3bEhkYVdLQ2RxQ1hDSU5JdkFlVTdKNnh5T3dfUmJTV0o0QXdPb3c?oc=5",
-   "date": "2026-12-02T16:50:00.000Z",
-   "publisher": "Geo News",
+   "title": "Govt increases petrol by Rs2, keeps diesel unchanged for Dec 3 - The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR2RpZmhwQlpSTGdyZGdTRlFoTWlJUGtsRGUxZlR4M0tTTkY0Wk5fMHhRempyQ1JUdGNtMXV1S3NEMC1aX0NBZEdybzlhMXVZQ3p2S1MzRjN2QjJ4dUpKVXFKN3JvTzBMNTdMVDRCbUNiXzNEWXZpbmxyNlNaTzg1NU4yVmJzWFZOamY4X19TdzdJWU1fd0FjX0tBdjhkUzjSAacBQVVfeXFMTzJaUGtITGNOZHBiWWN2cDM4ZkJCQjAzZEo5c0lUdjgwQmVkZ2t5ZmFxREdMck5scWpaU2dLeGkzVXk1bWxxaHk4TnEzWW5XZmxmejhtQUdSMFJFRE1VX2Zzc1lPem9ocHBoYWFacUw5TC1kM2VyWkZEODRiY196Mk1aR0lZUEZzcDQ1dUpUcHdDT2R2T2lwaS1ydUVyV0N3MDh2R3VtMUE?oc=5",
+   "date": "2026-12-02T20:03:05.000Z",
+   "publisher": "The Express Tribune",
    "lang": "en"
   },
   {
@@ -5106,6 +5347,13 @@
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOTRxM0tXdS05ZzBlaFVRbTVUczNCZ20yeUtmaWswV09xcmg3UUZsNURPcDJ3R2xnN2s4WHhoanJuREZXMnZxQ3ZOVWY4NFlXZGJabWJHc3BKLTc0UDJTaEROc3BwRGJGWFpCaWo0eGtlYmN5SS11VW4zXzdlZHFXNw?oc=5",
    "date": "2026-12-02T13:33:55.000Z",
    "publisher": "Bloom Pakistan",
+   "lang": "en"
+  },
+  {
+   "title": "Dates (Aseel) Price in Jhelum, 30 November 2026: Rs 320–330 - UrduPoint",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVkNvckI1enF0VndYZTBiU05KY0JURDRpa1A0ZGstTnJ0RlZjT0RhWW5tSkRTZmcyd2JvNlZ4aXd1YUJxbVQzXzMtNFJKNVNETk5fRGxVZDItUW1TWXcxUUlHVThDLWhVQ01fcVFROHl6VmN3OWNEcDQ5VUVaVHM4M2ZFb0xXemI4VGdZUWhn?oc=5",
+   "date": "2026-11-30T18:01:22.000Z",
+   "publisher": "UrduPoint",
    "lang": "en"
   },
   {
@@ -5149,46 +5397,25 @@
    "date": "2026-11-30T06:05:04.000Z",
    "publisher": "UrduPoint",
    "lang": "en"
-  },
-  {
-   "title": "Fresh Onion Pakistan Suppliers, Trade & Prices | Market Overview 2026 - Tridge",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBWZW5kYTAzZXBSV0h6OVhSZXYxWDFWWm5xUldjNVJfdlhTQ1B2V1BRcFBXMGU3bzZsb0wyNk1xc3VldDRIcldpOU9EWVZSX1ZxNHMzcVNaaHhxaVAyQ09RSXJtSQ?oc=5",
-   "date": "2026-11-29T08:00:00.000Z",
-   "publisher": "Tridge",
-   "lang": "en"
-  },
-  {
-   "title": "Fresh Potato Suppliers, Export Data & Price Trends | Global Market Overview 2026 - Tridge",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ZWnJjSG1OenlvaVRVM2xrVDJzYV95UVJfVWlsZWQzeFREZkRxcTRLMUJTaTc4TXloT3hNTEh4TW1meGdUVERveWNMWGJKTEllRmx5M0lpWHpoeERDMUtLMg?oc=5",
-   "date": "2026-11-29T08:00:00.000Z",
-   "publisher": "Tridge",
-   "lang": "en"
-  },
-  {
-   "title": "Fresh Garlic Pakistan Suppliers, Trade & Prices | Market Overview 2026 - Tridge",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE40by1ZVzJjWVZDaERwRWlQaGtCWkNEc2lsYkpVTmxCTXhLSDctcERfUFVUYVE4N3ZJYkpDNWd6b2Vna2MwcllBdHdBT0NoTW1FZ29rekVHSzlUMnQzM1o4MzJmNTI?oc=5",
-   "date": "2026-11-29T08:00:00.000Z",
-   "publisher": "Tridge",
-   "lang": "en"
   }
  ],
  "report": {
-  "summary_ur": "آج سبزی منڈی میں لیموں اور مٹر کی قیمتوں میں نمایاں کمی ہوئی ہے، جبکہ لوکی اور پیاز مہنگے ہو گئے ہیں۔ سرحدی مسائل اور مہنگائی کی وجہ سے منڈی میں کچھ پھل اور سبزیاں اوپر نیچے ہو رہی ہیں۔",
-  "summary_en": "Today at the vegetable market, lemon and green peas prices dropped significantly, while bottle gourd and small onions became expensive. Border issues and market pressures are causing price fluctuations.",
+  "summary_ur": "آج کراچی سبزی منڈی میں پھلوں کی قیمتوں میں ملا جلا رجحان ہے۔ پاک افغان سرحد بند ہونے کی وجہ سے درآمدی پھلوں کی سپلائی متاثر ہو سکتی ہے جس سے قیمتیں بڑھنے کا خدشہ ہے۔",
+  "summary_en": "Today in the Karachi fruit market, we see mixed price trends. The Pakistan-Afghanistan border closure may disrupt the supply of imported fruits, potentially leading to price hikes.",
   "points_ur": [
-   "لیموں (درجہ اول) کی قیمت 75 فیصد کم ہو کر 70 روپے کلو رہ گئی ہے۔",
-   "مٹر کلاسک کی قیمت میں 46.7 فیصد کمی ہوئی ہے اور اب یہ 80 روپے کلو ہے۔",
-   "چھوٹی پیاز کی قیمت میں بڑا اضافہ ہوا ہے اور یہ اب 330 روپے کلو تک پہنچ گئی ہے۔",
-   "پاک افغان سرحد کی بندش سے سبزیوں کی سپلائی متاثر ہو سکتی ہے۔"
+   "املوک کی قیمت میں 33.3 فیصد کمی ہوئی ہے اور اب یہ 220 روپے فی کلو ہے۔",
+   "موسمی کی قیمت 13 فیصد اضافے کے ساتھ 130 روپے فی درجن تک پہنچ گئی ہے۔",
+   "گرما کی قیمت میں 28.3 فیصد کی بڑی کمی دیکھی گئی ہے، اب یہ 86 روپے فی کلو ہے۔",
+   "سرحد بند ہونے کی وجہ سے درآمدی پھلوں کی سپلائی میں کمی کا خطرہ ہے۔"
   ],
   "points_en": [
-   "Grade 1 lemon dropped 75 percent to 70 PKR per kg.",
-   "Classic peas decreased by 46.7 percent to 80 PKR per kg.",
-   "Small onion prices surged heavily to 330 PKR per kg.",
-   "Pak-Afghan border closure may cause supply gaps and price pressures."
+   "Amlok prices dropped by 33.3% to 220 PKR per kg.",
+   "Mosambi prices rose by 13% to 130 PKR per dozen.",
+   "Garma melon saw a sharp decline of 28.3%, now at 86 PKR per kg.",
+   "The border closure poses a high risk of supply shortages for imported fruits."
   ],
-  "advice_ur": "جن اشیاء کی قیمتیں کم ہوئی ہیں جیسے لیموں اور مٹر، انہیں خریدنے پر غور کریں جبکہ مہنگی اشیاء سے فی الحال احتیاط برتیں۔ بازار کی صورتحال دیکھ کر ہی بڑا فیصلہ کریں۔ဓာတ်ပုံများအတွက်၊ ہمیشہ محتاط رہیں۔",
-  "advice_en": ""
+  "advice_ur": "سرحد پر غیر یقینی صورتحال کے پیش نظر درآمدی پھلوں کا سٹاک محدود رکھیں اور مقامی موسمی پھلوں پر توجہ دیں۔",
+  "advice_en": "Due to border uncertainty, consider keeping limited stocks of imported items and focus on locally available seasonal fruits."
  },
  "snapshots": [
   "2026-11-19",
@@ -5199,6 +5426,7 @@
   "2026-11-27",
   "2026-11-30",
   "2026-12-01",
-  "2026-12-02"
+  "2026-12-02",
+  "2026-12-03"
  ]
 }
