@@ -1,9 +1,9 @@
 {
  "date": "2026-12-03",
  "prevDate": "2026-12-02",
- "today": "2026-12-03",
- "stale": false,
- "generatedAt": "2026-12-03T09:45:49.401Z",
+ "today": "2026-12-04",
+ "stale": true,
+ "generatedAt": "2026-12-04T05:09:12.077Z",
  "source": {
   "id": "commissioner_karachi",
   "name_en": "Commissioner Karachi Division (Bureau of Supply & Prices / Market Committee)",
@@ -31,8 +31,8 @@
    "ur": "آلو (درجہ اول)",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
+   "a": 28,
+   "w": 30,
    "r": null,
    "pa": 28,
    "pw": 30,
@@ -91,6 +91,12 @@
      "a": 28,
      "w": 30,
      "r": null
+    },
+    {
+     "d": "2026-12-03",
+     "a": 28,
+     "w": 30,
+     "r": null
     }
    ]
   },
@@ -100,8 +106,8 @@
    "ur": "آلو (درجہ دوئم)",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
+   "a": 24,
+   "w": 25,
    "r": null,
    "pa": 24,
    "pw": 25,
@@ -154,6 +160,12 @@
      "a": 24,
      "w": 25,
      "r": null
+    },
+    {
+     "d": "2026-12-03",
+     "a": 24,
+     "w": 25,
+     "r": null
     }
    ]
   },
@@ -163,8 +175,8 @@
    "ur": "پیاز (درجہ اول)",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
+   "a": 75,
+   "w": 80,
    "r": null,
    "pa": 75,
    "pw": 80,
@@ -217,6 +229,12 @@
      "a": 75,
      "w": 80,
      "r": null
+    },
+    {
+     "d": "2026-12-03",
+     "a": 75,
+     "w": 80,
+     "r": null
     }
    ]
   },
@@ -226,8 +244,8 @@
    "ur": "ٹماٹر (درجہ اول)",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
+   "a": 244,
+   "w": 260,
    "r": null,
    "pa": 66,
    "pw": 70,
@@ -280,6 +298,12 @@
      "a": 66,
      "w": 70,
      "r": null
+    },
+    {
+     "d": "2026-12-03",
+     "a": 244,
+     "w": 260,
+     "r": null
     }
    ]
   },
@@ -289,8 +313,8 @@
    "ur": "ٹماٹر (درجہ دوئم)",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
+   "a": 38,
+   "w": 40,
    "r": null,
    "pa": 38,
    "pw": 40,
@@ -343,6 +367,12 @@
      "a": 38,
      "w": 40,
      "r": null
+    },
+    {
+     "d": "2026-12-03",
+     "a": 38,
+     "w": 40,
+     "r": null
     }
    ]
   },
@@ -352,8 +382,8 @@
    "ur": "لہسن (دیسی) (درجہ اول)",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
+   "a": 179,
+   "w": 190,
    "r": null,
    "pa": 179,
    "pw": 190,
@@ -403,6 +433,12 @@
     },
     {
      "d": "2026-12-02",
+     "a": 179,
+     "w": 190,
+     "r": null
+    },
+    {
+     "d": "2026-12-03",
      "a": 179,
      "w": 190,
      "r": null
@@ -478,8 +514,8 @@
    "ur": "ہری مرچ",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
+   "a": 75,
+   "w": 80,
    "r": null,
    "pa": 75,
    "pw": 80,
@@ -532,6 +568,12 @@
      "a": 75,
      "w": 80,
      "r": null
+    },
+    {
+     "d": "2026-12-03",
+     "a": 75,
+     "w": 80,
+     "r": null
     }
    ]
   },
@@ -541,8 +583,8 @@
    "ur": "لیموں (درجہ اول)",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
+   "a": 56,
+   "w": 60,
    "r": null,
    "pa": 66,
    "pw": 70,
@@ -594,6 +636,12 @@
      "d": "2026-12-02",
      "a": 66,
      "w": 70,
+     "r": null
+    },
+    {
+     "d": "2026-12-03",
+     "a": 56,
+     "w": 60,
      "r": null
     }
    ]
@@ -604,8 +652,8 @@
    "ur": "لیموں (درجہ دوئم)",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
+   "a": 56,
+   "w": 60,
    "r": null,
    "pa": 66,
    "pw": 70,
@@ -658,6 +706,12 @@
      "a": 66,
      "w": 70,
      "r": null
+    },
+    {
+     "d": "2026-12-03",
+     "a": 56,
+     "w": 60,
+     "r": null
     }
    ]
   },
@@ -667,8 +721,8 @@
    "ur": "شملہ مرچ (درجہ اول)",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
+   "a": 56,
+   "w": 60,
    "r": null,
    "pa": 56,
    "pw": 60,
@@ -721,6 +775,12 @@
      "a": 56,
      "w": 60,
      "r": null
+    },
+    {
+     "d": "2026-12-03",
+     "a": 56,
+     "w": 60,
+     "r": null
     }
    ]
   },
@@ -730,8 +790,8 @@
    "ur": "شملہ مرچ (درجہ دوئم)",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
+   "a": 24,
+   "w": 25,
    "r": null,
    "pa": 38,
    "pw": 40,
@@ -783,6 +843,12 @@
      "d": "2026-12-02",
      "a": 38,
      "w": 40,
+     "r": null
+    },
+    {
+     "d": "2026-12-03",
+     "a": 24,
+     "w": 25,
      "r": null
     }
    ]
@@ -793,8 +859,8 @@
    "ur": "بند گوبھی (درجہ اول)",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
+   "a": 38,
+   "w": 40,
    "r": null,
    "pa": 38,
    "pw": 40,
@@ -844,6 +910,12 @@
     },
     {
      "d": "2026-12-02",
+     "a": 38,
+     "w": 40,
+     "r": null
+    },
+    {
+     "d": "2026-12-03",
      "a": 38,
      "w": 40,
      "r": null
@@ -856,8 +928,8 @@
    "ur": "بند گوبھی (درجہ دوئم)",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
+   "a": 38,
+   "w": 40,
    "r": null,
    "pa": 24,
    "pw": 25,
@@ -910,6 +982,12 @@
      "a": 24,
      "w": 25,
      "r": null
+    },
+    {
+     "d": "2026-12-03",
+     "a": 38,
+     "w": 40,
+     "r": null
     }
    ]
   },
@@ -919,8 +997,8 @@
    "ur": "پھول گوبھی (درجہ اول)",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
+   "a": 103,
+   "w": 110,
    "r": null,
    "pa": 103,
    "pw": 110,
@@ -973,6 +1051,12 @@
      "a": 103,
      "w": 110,
      "r": null
+    },
+    {
+     "d": "2026-12-03",
+     "a": 103,
+     "w": 110,
+     "r": null
     }
    ]
   },
@@ -982,8 +1066,8 @@
    "ur": "پھول گوبھی (درجہ دوئم)",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
+   "a": 47,
+   "w": 50,
    "r": null,
    "pa": 47,
    "pw": 50,
@@ -1036,6 +1120,12 @@
      "a": 47,
      "w": 50,
      "r": null
+    },
+    {
+     "d": "2026-12-03",
+     "a": 47,
+     "w": 50,
+     "r": null
     }
    ]
   },
@@ -1045,8 +1135,8 @@
    "ur": "بینگن",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
+   "a": 132,
+   "w": 140,
    "r": null,
    "pa": 38,
    "pw": 40,
@@ -1099,6 +1189,12 @@
      "a": 38,
      "w": 40,
      "r": null
+    },
+    {
+     "d": "2026-12-03",
+     "a": 132,
+     "w": 140,
+     "r": null
     }
    ]
   },
@@ -1108,8 +1204,8 @@
    "ur": "بھنڈی (درجہ اول)",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
+   "a": 7,
+   "w": 8,
    "r": null,
    "pa": 113,
    "pw": 120,
@@ -1162,6 +1258,12 @@
      "a": 113,
      "w": 120,
      "r": null
+    },
+    {
+     "d": "2026-12-03",
+     "a": 7,
+     "w": 8,
+     "r": null
     }
    ]
   },
@@ -1171,8 +1273,8 @@
    "ur": "بھنڈی (درجہ دوئم)",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
+   "a": 132,
+   "w": 140,
    "r": null,
    "pa": 85,
    "pw": 90,
@@ -1224,6 +1326,12 @@
      "d": "2026-12-02",
      "a": 85,
      "w": 90,
+     "r": null
+    },
+    {
+     "d": "2026-12-03",
+     "a": 132,
+     "w": 140,
      "r": null
     }
    ]
@@ -1336,8 +1444,8 @@
    "ur": "لوکی",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
+   "a": 66,
+   "w": 70,
    "r": null,
    "pa": 216,
    "pw": 230,
@@ -1390,17 +1498,23 @@
      "a": 216,
      "w": 230,
      "r": null
+    },
+    {
+     "d": "2026-12-03",
+     "a": 66,
+     "w": 70,
+     "r": null
     }
    ]
   },
   {
    "id": "round_gourd",
-   "en": "Round Gourd (Tinda)",
-   "ur": "ٹینڈے",
+   "en": "Round Gourd (Tinda) (Grade 1)",
+   "ur": "ٹینڈے (درجہ اول)",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
+   "a": 188,
+   "w": 200,
    "r": null,
    "pa": 188,
    "pw": 200,
@@ -1453,6 +1567,12 @@
      "a": 188,
      "w": 200,
      "r": null
+    },
+    {
+     "d": "2026-12-03",
+     "a": 188,
+     "w": 200,
+     "r": null
     }
    ]
   },
@@ -1462,8 +1582,8 @@
    "ur": "توری (درجہ اول)",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
+   "a": 66,
+   "w": 70,
    "r": null,
    "pa": 66,
    "pw": 70,
@@ -1516,6 +1636,12 @@
      "a": 66,
      "w": 70,
      "r": null
+    },
+    {
+     "d": "2026-12-03",
+     "a": 66,
+     "w": 70,
+     "r": null
     }
    ]
   },
@@ -1525,8 +1651,8 @@
    "ur": "توری (درجہ دوئم)",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
+   "a": 47,
+   "w": 50,
    "r": null,
    "pa": 66,
    "pw": 70,
@@ -1579,6 +1705,12 @@
      "a": 66,
      "w": 70,
      "r": null
+    },
+    {
+     "d": "2026-12-03",
+     "a": 47,
+     "w": 50,
+     "r": null
     }
    ]
   },
@@ -1588,8 +1720,8 @@
    "ur": "مٹر (درجہ دوئم)",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
+   "a": 85,
+   "w": 90,
    "r": null,
    "pa": 56,
    "pw": 60,
@@ -1642,6 +1774,12 @@
      "a": 56,
      "w": 60,
      "r": null
+    },
+    {
+     "d": "2026-12-03",
+     "a": 85,
+     "w": 90,
+     "r": null
     }
    ]
   },
@@ -1651,8 +1789,8 @@
    "ur": "گاجر",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
+   "a": 56,
+   "w": 60,
    "r": null,
    "pa": 56,
    "pw": 60,
@@ -1702,6 +1840,12 @@
     },
     {
      "d": "2026-12-02",
+     "a": 56,
+     "w": 60,
+     "r": null
+    },
+    {
+     "d": "2026-12-03",
      "a": 56,
      "w": 60,
      "r": null
@@ -1834,8 +1978,8 @@
    "ur": "پالک",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
+   "a": 38,
+   "w": 40,
    "r": null,
    "pa": 66,
    "pw": 70,
@@ -1888,17 +2032,23 @@
      "a": 66,
      "w": 70,
      "r": null
+    },
+    {
+     "d": "2026-12-03",
+     "a": 38,
+     "w": 40,
+     "r": null
     }
    ]
   },
   {
    "id": "coriander",
-   "en": "Coriander",
-   "ur": "ہرا دھنیا",
+   "en": "Coriander (Grade 1)",
+   "ur": "ہرا دھنیا (درجہ اول)",
    "cat": "veg",
    "unit": "bunch",
-   "a": null,
-   "w": null,
+   "a": 5,
+   "w": 6,
    "r": null,
    "pa": 5,
    "pw": 6,
@@ -1951,17 +2101,23 @@
      "a": 5,
      "w": 6,
      "r": null
+    },
+    {
+     "d": "2026-12-03",
+     "a": 5,
+     "w": 6,
+     "r": null
     }
    ]
   },
   {
    "id": "mint",
-   "en": "Mint",
-   "ur": "پودینہ",
+   "en": "Mint (Grade 2)",
+   "ur": "پودینہ (درجہ دوئم)",
    "cat": "veg",
    "unit": "bunch",
-   "a": null,
-   "w": null,
+   "a": 85,
+   "w": 90,
    "r": null,
    "pa": 7,
    "pw": 8,
@@ -2014,6 +2170,12 @@
      "a": 7,
      "w": 8,
      "r": null
+    },
+    {
+     "d": "2026-12-03",
+     "a": 85,
+     "w": 90,
+     "r": null
     }
    ]
   },
@@ -2023,8 +2185,8 @@
    "ur": "کھیرا (درجہ اول)",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
+   "a": 56,
+   "w": 60,
    "r": null,
    "pa": 38,
    "pw": 40,
@@ -2071,6 +2233,12 @@
      "a": 38,
      "w": 40,
      "r": null
+    },
+    {
+     "d": "2026-12-03",
+     "a": 56,
+     "w": 60,
+     "r": null
     }
    ]
   },
@@ -2080,8 +2248,8 @@
    "ur": "کھیرا (درجہ دوئم)",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
+   "a": 38,
+   "w": 40,
    "r": null,
    "pa": 56,
    "pw": 60,
@@ -2128,6 +2296,12 @@
      "a": 56,
      "w": 60,
      "r": null
+    },
+    {
+     "d": "2026-12-03",
+     "a": 38,
+     "w": 40,
+     "r": null
     }
    ]
   },
@@ -2158,8 +2332,8 @@
    "ur": "لال آلو (درجہ اول)",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
+   "a": 52,
+   "w": 55,
    "r": null,
    "pa": 52,
    "pw": 55,
@@ -2212,6 +2386,12 @@
      "a": 52,
      "w": 55,
      "r": null
+    },
+    {
+     "d": "2026-12-03",
+     "a": 52,
+     "w": 55,
+     "r": null
     }
    ]
   },
@@ -2221,8 +2401,8 @@
    "ur": "پیاز چھوٹی",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
+   "a": 47,
+   "w": 50,
    "r": null,
    "pa": 310,
    "pw": 330,
@@ -2275,6 +2455,12 @@
      "a": 310,
      "w": 330,
      "r": null
+    },
+    {
+     "d": "2026-12-03",
+     "a": 47,
+     "w": 50,
+     "r": null
     }
    ]
   },
@@ -2284,8 +2470,8 @@
    "ur": "ٹنڈا (چائنہ)",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
+   "a": 113,
+   "w": 120,
    "r": null,
    "pa": 113,
    "pw": 120,
@@ -2338,6 +2524,12 @@
      "a": 113,
      "w": 120,
      "r": null
+    },
+    {
+     "d": "2026-12-03",
+     "a": 113,
+     "w": 120,
+     "r": null
     }
    ]
   },
@@ -2347,8 +2539,8 @@
    "ur": "لہسن چائنہ (پاکستانی)",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
+   "a": 310,
+   "w": 330,
    "r": null,
    "pa": 47,
    "pw": 50,
@@ -2401,17 +2593,23 @@
      "a": 47,
      "w": 50,
      "r": null
+    },
+    {
+     "d": "2026-12-03",
+     "a": 310,
+     "w": 330,
+     "r": null
     }
    ]
   },
   {
    "id": "ginger_thai",
-   "en": "Ginger (Bangkok/Thai)",
-   "ur": "ادرک (بینکاک)",
+   "en": "Ginger (Bangkok/Thai) (Grade 1)",
+   "ur": "ادرک (بینکاک) (درجہ اول)",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
+   "a": 235,
+   "w": 250,
    "r": null,
    "pa": 235,
    "pw": 250,
@@ -2464,17 +2662,23 @@
      "a": 235,
      "w": 250,
      "r": null
+    },
+    {
+     "d": "2026-12-03",
+     "a": 235,
+     "w": 250,
+     "r": null
     }
    ]
   },
   {
    "id": "ginger_china",
-   "en": "Ginger (China)",
-   "ur": "ادرک (چائنہ)",
+   "en": "Ginger (China) (Grade 1)",
+   "ur": "ادرک (چائنہ) (درجہ اول)",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
+   "a": 66,
+   "w": 70,
    "r": null,
    "pa": 244,
    "pw": 260,
@@ -2527,6 +2731,12 @@
      "a": 244,
      "w": 260,
      "r": null
+    },
+    {
+     "d": "2026-12-03",
+     "a": 66,
+     "w": 70,
+     "r": null
     }
    ]
   },
@@ -2536,8 +2746,8 @@
    "ur": "مرچ شہزادی",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
+   "a": 263,
+   "w": 280,
    "r": null,
    "pa": 47,
    "pw": 50,
@@ -2590,6 +2800,12 @@
      "a": 47,
      "w": 50,
      "r": null
+    },
+    {
+     "d": "2026-12-03",
+     "a": 263,
+     "w": 280,
+     "r": null
     }
    ]
   },
@@ -2599,8 +2815,8 @@
    "ur": "چقندر",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
+   "a": 38,
+   "w": 40,
    "r": null,
    "pa": 38,
    "pw": 40,
@@ -2653,6 +2869,12 @@
      "a": 38,
      "w": 40,
      "r": null
+    },
+    {
+     "d": "2026-12-03",
+     "a": 38,
+     "w": 40,
+     "r": null
     }
    ]
   },
@@ -2662,8 +2884,8 @@
    "ur": "ہری پیاز",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
+   "a": 75,
+   "w": 80,
    "r": null,
    "pa": 75,
    "pw": 80,
@@ -2716,6 +2938,12 @@
      "a": 75,
      "w": 80,
      "r": null
+    },
+    {
+     "d": "2026-12-03",
+     "a": 75,
+     "w": 80,
+     "r": null
     }
    ]
   },
@@ -2725,8 +2953,8 @@
    "ur": "لوکی گول",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
+   "a": 216,
+   "w": 230,
    "r": null,
    "pa": 263,
    "pw": 280,
@@ -2779,6 +3007,12 @@
      "a": 263,
      "w": 280,
      "r": null
+    },
+    {
+     "d": "2026-12-03",
+     "a": 216,
+     "w": 230,
+     "r": null
     }
    ]
   },
@@ -2788,8 +3022,8 @@
    "ur": "بینگن لمبا",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
+   "a": 47,
+   "w": 50,
    "r": null,
    "pa": 75,
    "pw": 80,
@@ -2842,6 +3076,12 @@
      "a": 75,
      "w": 80,
      "r": null
+    },
+    {
+     "d": "2026-12-03",
+     "a": 47,
+     "w": 50,
+     "r": null
     }
    ]
   },
@@ -2851,8 +3091,8 @@
    "ur": "مٹر کلاسک (درجہ اول)",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
+   "a": 150,
+   "w": 160,
    "r": null,
    "pa": 75,
    "pw": 80,
@@ -2898,6 +3138,81 @@
      "d": "2026-12-02",
      "a": 75,
      "w": 80,
+     "r": null
+    },
+    {
+     "d": "2026-12-03",
+     "a": 150,
+     "w": 160,
+     "r": null
+    }
+   ]
+  },
+  {
+   "id": "jameri",
+   "en": "Jameri Lemon",
+   "ur": "جمیری",
+   "cat": "veg",
+   "unit": "kg",
+   "a": 38,
+   "w": 40,
+   "r": null,
+   "pa": 85,
+   "pw": 90,
+   "pr": null,
+   "series": [
+    {
+     "d": "2026-11-19",
+     "a": 85,
+     "w": 90,
+     "r": 104
+    },
+    {
+     "d": "2026-11-24",
+     "a": 85,
+     "w": 90,
+     "r": 104
+    },
+    {
+     "d": "2026-11-25",
+     "a": 85,
+     "w": 90,
+     "r": 104
+    },
+    {
+     "d": "2026-11-26",
+     "a": 85,
+     "w": 90,
+     "r": 104
+    },
+    {
+     "d": "2026-11-27",
+     "a": 85,
+     "w": 90,
+     "r": 104
+    },
+    {
+     "d": "2026-11-30",
+     "a": 85,
+     "w": 90,
+     "r": null
+    },
+    {
+     "d": "2026-12-01",
+     "a": 85,
+     "w": 90,
+     "r": null
+    },
+    {
+     "d": "2026-12-02",
+     "a": 85,
+     "w": 90,
+     "r": null
+    },
+    {
+     "d": "2026-12-03",
+     "a": 38,
+     "w": 40,
      "r": null
     }
    ]
@@ -5184,69 +5499,6 @@
      "r": 349
     }
    ]
-  },
-  {
-   "id": "jameri",
-   "en": "Jameri",
-   "ur": "جمیری",
-   "cat": "fruit",
-   "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
-   "pa": 85,
-   "pw": 90,
-   "pr": null,
-   "series": [
-    {
-     "d": "2026-11-19",
-     "a": 85,
-     "w": 90,
-     "r": 104
-    },
-    {
-     "d": "2026-11-24",
-     "a": 85,
-     "w": 90,
-     "r": 104
-    },
-    {
-     "d": "2026-11-25",
-     "a": 85,
-     "w": 90,
-     "r": 104
-    },
-    {
-     "d": "2026-11-26",
-     "a": 85,
-     "w": 90,
-     "r": 104
-    },
-    {
-     "d": "2026-11-27",
-     "a": 85,
-     "w": 90,
-     "r": 104
-    },
-    {
-     "d": "2026-11-30",
-     "a": 85,
-     "w": 90,
-     "r": null
-    },
-    {
-     "d": "2026-12-01",
-     "a": 85,
-     "w": 90,
-     "r": null
-    },
-    {
-     "d": "2026-12-02",
-     "a": 85,
-     "w": 90,
-     "r": null
-    }
-   ]
   }
  ],
  "alerts": [
@@ -5256,53 +5508,43 @@
     "onion",
     "onion_small"
    ],
-   "title_ur": "پاکستان میں پیاز کی قیمتوں میں تیز اضافہ",
+   "title_ur": "پاکستان بھر میں پیاز کی قیمتوں میں اضافہ",
    "title_en": "Onion Prices Soar Across Pakistan",
-   "summary_ur": "پاکستان کی منڈیوں میں پیاز کی قیمتیں کافی بڑھ گئی ہیں جس کی وجہ سے کراچی میں بھی سبزیاں مہنگی بک رہی ہیں۔",
-   "summary_en": "Onion prices have surged significantly across markets in Pakistan, keeping grocery costs high for consumers in Karachi despite recent fuel drops.",
+   "summary_ur": "پاکستان بھر میں پیاز کی قیمتوں میں تیزی سے اضافہ ریکارڈ کیا جا رہا ہے۔",
+   "summary_en": "Onion prices are experiencing a sharp increase across Pakistan.",
    "source_indexes": [
-    31,
-    33
+    6
    ],
-   "expected_effect_en": "Expect high wholesale and retail onion prices to continue in local markets over the coming days.",
-   "expected_effect_ur": "آنے والے دنوں میں منڈی اور دکانوں پر پیاز کی قیمتیں اونچی رہنے کا امکان ہے۔",
+   "expected_effect_ur": "پیاز کی خریداری پر زیادہ خرچہ آئے گا اور منڈی میں نرخ اوپر رہیں گے۔ kabari/retail prices will remain high for a few days.\nexpected_effect_en: Consumers will face higher costs for onions and retail prices are expected to remain elevated.",
    "sources": [
     {
      "title": "Onion prices soar across Pakistan - Bol News",
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15UzF1NVVVOFJiWkhUY3RmRy1tY3BORjQ3ZjJqNG5RYkZJSEJCajdJOGFJTm43RzJ0YVVlOTczX3pKS0Q3cG5rdmRhTmwtak1HYnpadml3c09hX3E4a29hNklwbUY0M2ZyZkxuSUlUbDZnZ21a?oc=5",
-     "date": "2026-11-30T07:45:07.000Z",
+     "date": "2026-12-03T05:00:20.000Z",
      "publisher": "Bol News",
-     "lang": "en"
-    },
-    {
-     "title": "Petrol Prices Drop by Rs80, But Vegetables and Groceries Remain Expensive in Karachi - Aaj News - Aaj English TV",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1lTTk0SWoyV1ZJS1g3WVVhcmZ4VDFHVTlVOW1OaDl2cHFic1ZpTjg2U1NsR0NTczFtdG9kSlk5SU5SWlJKOEtxSkVWeF9lUlloUmNv0gFTQVVfeXFMTWVNOTRJajJXVklLWDdZVWFyZnhUMUdVOVU5bU5oOXZwcWJzVmlOODZTU2xHQ1NzMW10b2RKWTlJTlJaUko4S3FKRVZ4X2VSWWhSY28?oc=5",
-     "date": "2026-11-30T06:07:06.000Z",
-     "publisher": "Aaj English TV",
      "lang": "en"
     }
    ]
   },
   {
-   "level": "high",
+   "level": "medium",
    "items": [
     "all"
    ],
-   "title_ur": "پاک افغان سرحد بند ہونے سے تجارت متاثر",
-   "title_en": "Pakistan-Afghanistan Border Closure Restricts Produce Trade",
-   "summary_ur": "پاکستان اور افغانستان کی سرحد بند ہونے کی وجہ سے پھلوں اور سبزیوں کی آمدورفت متاثر ہوئی ہے۔",
-   "summary_en": "Border closures between Pakistan and Afghanistan are disrupting regional trade routes for agricultural produce.",
+   "title_ur": "پیٹرول کی قیمتوں میں اضافہ",
+   "title_en": "Government Increases Petrol Prices",
+   "summary_ur": "حکومت نے دسمبر کے لیے پیٹرول کی قیمت میں اضافہ کر دیا ہے جبکہ ڈیزل کی قیمت برقرار رکھی ہے۔",
+   "summary_en": "The government has increased petrol prices for December while keeping diesel unchanged.",
    "source_indexes": [
-    28
+    7
    ],
-   "expected_effect_en": "Supply of imported Afghan fruits and vegetables will tighten, potentially driving up prices in Karachi markets.",
-   "expected_effect_ur": "افغانستان سے آنے والے پھلوں اور سبزیوں کی قلت ہو سکتی ہے جس سے قیمتیں بڑھیں گی۔",
+   "expected_effect_ur": "ٹرانسپورٹ کے اخراجات میں معمولی فرق آ سکتا ہے جس سے سبزیوں کے کرایوں پر اثر پڑ سکتا ہے۔\nexpected_effect_en: Transport costs might experience minor shifts, potentially affecting vegetable freight charges.",
    "sources": [
     {
-     "title": "After Pakistan border closure, Afghanistan shifts foreign trade to Central Asia - Zamin.uz",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPazVxQXlKMXNLbnc4WG9ROW5rRWRaOU9IeWtRalJ2STNOSmE2VGliMlp4TkY2VWVySFFhREpxeWVNWFVST1NBeTdYMUxCUGlRemZtVzVEaG56VkFFdUhsMEFVVlp6YlBHVzlJMXJYVFZsaHBsczYyelpTT1pEMWNKbzFURVlZR19saWhHUmYwQks4aEREQ2J5VWFGRGdXR282OEIyMlN2Vm9ncjFBbGlKWXkzOGhsdmc?oc=5",
-     "date": "2026-11-30T15:12:00.000Z",
-     "publisher": "Zamin.uz",
+     "title": "Govt increases petrol by Rs2, keeps diesel unchanged for Dec 3 - The Express Tribune",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR2RpZmhwQlpSTGdyZGdTRlFoTWlJUGtsRGUxZlR4M0tTTkY0Wk5fMHhRempyQ1JUdGNtMXV1S3NEMC1aX0NBZEdybzlhMXVZQ3p2S1MzRjN2QjJ4dUpKVXFKN3JvTzBMNTdMVDRCbUNiXzNEWXZpbmxyNlNaTzg1NU4yVmJzWFZOamY4X19TdzdJWU1fd0FjX0tBdjhkUzjSAacBQVVfeXFMTzJaUGtITGNOZHBiWWN2cDM4ZkJCQjAzZEo5c0lUdjgwQmVkZ2t5ZmFxREdMck5scWpaU2dLeGkzVXk1bWxxaHk4TnEzWW5XZmxmejhtQUdSMFJFRE1VX2Zzc1lPem9ocHBoYWFacUw5TC1kM2VyWkZEODRiY196Mk1aR0lZUEZzcDQ1dUpUcHdDT2R2T2lwaS1ydUVyV0N3MDh2R3VtMUE?oc=5",
+     "date": "2026-12-02T20:03:05.000Z",
+     "publisher": "The Express Tribune",
      "lang": "en"
     }
    ]
@@ -5310,19 +5552,16 @@
   {
    "level": "low",
    "items": [
-    "potato",
-    "potato_g2",
-    "potato_red"
+    "potato"
    ],
-   "title_ur": "پاکستان اور روس کے درمیان آلو کی تجارت کا معاہدہ",
-   "title_en": "Pakistan Signs Barter Trade Deal with Russia for Potatoes",
-   "summary_ur": "پاکستان نے روس کو آلو اور کینو فراہم کرنے کے بدلے دالیں حاصل کرنے کا معاہدہ کیا ہے۔",
-   "summary_en": "Pakistan has agreed to exchange potatoes and kinnow with Russia for lentils and chickpeas under a barter agreement.",
+   "title_ur": "روس کے ساتھ بارٹر ٹریڈ معاہدہ",
+   "title_en": "Barter Trade Deal Signed with Russia",
+   "summary_ur": "پاکستان اور روس نے آلو اور دیگر اجناس کے تبادلے کے لیے بارٹر ٹریڈ کے معاہدے پر دستخط کیے ہیں۔",
+   "summary_en": "Pakistan and Russia have signed barter trade agreements to exchange items including potatoes.",
    "source_indexes": [
-    5
+    11
    ],
-   "expected_effect_en": "Export demand for local potatoes will increase while opening stable trade avenues.",
-   "expected_effect_ur": "آلو کی برآمد بڑھنے سے منڈی میں آلو کی طلب اور قیمتیں مستحکم رہیں گی۔",
+   "expected_effect_ur": "اس معاہدے سے آلو کی برآمدات کو فروغ مل سکتا ہے جس سے مارکیٹ پر مثبت اثر پڑے گا۔\nexpected_effect_en: This trade deal may boost potato exports, having a positive overall effect on trade.",
    "sources": [
     {
      "title": "Pakistan, Russia Sign Barter Trade Deals to Exchange Rice, Kinnow, Potatoes for Chickpeas, Lentils - Bloom Pakistan",
@@ -5336,10 +5575,59 @@
  ],
  "news": [
   {
+   "title": "60% price rise in a week: Humble potato packs a punch, guts pockets - The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSWlyc0swaXpOV2E2LWZYM0xld1doRFFpbHFTN3p5djl4eWNSY2QtRDR5d1VESVlDYlVyRU1yMUJaWHd1QUlreEFtWERfTEZvZXZoaF9LN2ZtUkZlTjJheXpESTMxRlBUdWxpLU5BVTNvSHRqVnNxenB2N2o5Q0xIVkdfVzBGamtTU0RhRExiTmZ2Y1V2QkZRRS1xZ0VrN1E3YjhuUWl0a3E4cV9aZFZzTENMeGpCM3J4TVVQbUl4UUFhaWpVb3llanJpU05rcW1xbkg5LVl30gHbAUFVX3lxTFBrQ0pzXzhjQnpBZEtUYVJMTUxHVkxOdXhURUxzVmUwT1YtWFBrd1lzQzNHSnJmMHRDVFZFRDZQQ1JVck14VWd2T1Jwa0kyVmxGVWtWNFktaDhPZV9nTk1mQWh6NXpRZDVVeDE0ZlNQSGhtTzl2M05hV3J3b3doeDBUMWRYcEh6dUpTX2tENXQ4LTc2UDJjcTdvM2RMZWdjbkk1S1ZQU0g2UU1WRnd2eThPVC1LNnhiSkxseG5zS0d1YkZESmlKaUtSRGhfUUU0YjB5dWxUb09GQzJTZw?oc=5",
+   "date": "2026-12-03T20:48:00.000Z",
+   "publisher": "The Times of India",
+   "lang": "en"
+  },
+  {
+   "title": "Asheville Onion & Potato Prices: December 3, 2026 USDA Report - News and Statistics - IndexBox",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVXNYVjFpd1dOVzU0dkVWRDFnU1hrSHM4S1hlemZNVGx6MEVXN3RFc2xhdDNzLVc4cG9JUGRaZUhlcVVnWlhnTGY0ekFRd0xHdjN2MHgwUG44RmJ3bmNWVEkyWXNseWJBV0RiZWlNX25XZ1RHU2FhWkREUlU3ZFMxNENTbnhnLUZKTHZERjI4QVB3cDBISFdxejMycWhsa1F2WmxXSEVjZXp1R28?oc=5",
+   "date": "2026-12-03T19:30:43.000Z",
+   "publisher": "IndexBox",
+   "lang": "en"
+  },
+  {
+   "title": "Boston Terminal Market Report: Steady Onion and Potato Prices (Dec 3, 2026) - News and Statistics - IndexBox",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNN0J0cmFNNHJaVmdBYV8weVRVU3ZCRXZtLWlBSTB1ZUNKY2hBV3c1aVJ1QzJmZFdoWFBGeWlXS3hLS2o0dkw5M1o0R0s5ZG5GUlE5b2RGRWxja2h4UUxXWC1OMENiRkNGVzVLZEt3SWVRUUlzNFpFZkNXZlRqZ0tMVlZHbDJ5WHM0TGVZVEs4WTJoVzVUTGpmUGlucXF4UkU5ODVkag?oc=5",
+   "date": "2026-12-03T18:20:25.000Z",
+   "publisher": "IndexBox",
+   "lang": "en"
+  },
+  {
+   "title": "Onion Prices India, 3 Dec 2026: Plunge on Surging Kharif Crop - CMB News",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQkpITEN6cnJTNGRwLVBBRFo1Nmc4QzNyTG5oNTE5V0xzNExTZG5sMUY0bm9wWGpkNlhmTzFHQUVmNU96TnZUZXNJUlNicmZUUEd6Vzl0MkxHakJ4MG5mWktFZlNDSXA1TFVPdEo1WVYxR0xUTzQydWo0UXlic0IxMzhISEpFM0Y2R3c?oc=5",
+   "date": "2026-12-03T08:33:46.000Z",
+   "publisher": "CMB News",
+   "lang": "en"
+  },
+  {
+   "title": "Onion prices soar across Pakistan - Bol News",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15UzF1NVVVOFJiWkhUY3RmRy1tY3BORjQ3ZjJqNG5RYkZJSEJCajdJOGFJTm43RzJ0YVVlOTczX3pKS0Q3cG5rdmRhTmwtak1HYnpadml3c09hX3E4a29hNklwbUY0M2ZyZkxuSUlUbDZnZ21a?oc=5",
+   "date": "2026-12-03T05:00:20.000Z",
+   "publisher": "Bol News",
+   "lang": "en"
+  },
+  {
    "title": "Govt increases petrol by Rs2, keeps diesel unchanged for Dec 3 - The Express Tribune",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR2RpZmhwQlpSTGdyZGdTRlFoTWlJUGtsRGUxZlR4M0tTTkY0Wk5fMHhRempyQ1JUdGNtMXV1S3NEMC1aX0NBZEdybzlhMXVZQ3p2S1MzRjN2QjJ4dUpKVXFKN3JvTzBMNTdMVDRCbUNiXzNEWXZpbmxyNlNaTzg1NU4yVmJzWFZOamY4X19TdzdJWU1fd0FjX0tBdjhkUzjSAacBQVVfeXFMTzJaUGtITGNOZHBiWWN2cDM4ZkJCQjAzZEo5c0lUdjgwQmVkZ2t5ZmFxREdMck5scWpaU2dLeGkzVXk1bWxxaHk4TnEzWW5XZmxmejhtQUdSMFJFRE1VX2Zzc1lPem9ocHBoYWFacUw5TC1kM2VyWkZEODRiY196Mk1aR0lZUEZzcDQ1dUpUcHdDT2R2T2lwaS1ydUVyV0N3MDh2R3VtMUE?oc=5",
    "date": "2026-12-02T20:03:05.000Z",
    "publisher": "The Express Tribune",
+   "lang": "en"
+  },
+  {
+   "title": "Miami Onion and Potato Prices Steady in USDA December 2, 2026 Report - News and Statistics - IndexBox",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdlJQSzJvTWsyRUZWM0I1blM4a1p4YXl1MFBDcWZjc0NKbm1TVGJVRVEzR20xSkZvTTdxMzhMTkVPa0dQYjlPT0lfdEdDbUUzci1FNGVlYkpXYzJiTGVqWl9kSEZ5OTllZXEtQnh5Sk4xV1RoSGhXZHdYbUhMS3NteTYwRGNMMklkemdobDY4VGhyX19Eek5B?oc=5",
+   "date": "2026-12-02T19:20:47.000Z",
+   "publisher": "IndexBox",
+   "lang": "en"
+  },
+  {
+   "title": "Onion prices crash 30% in 10 days as kharif arrivals rise, export demand weakens - The Economic Times",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQTHZkQll6a0dCcF9FN1AtUk9qc0UzZUJLVFVSWC12SVZMOTVBbC1vQWc5Y3BPOTVzdXJTZ1lpSE5vOWVSWmFXVUQ0OHBFUzlKZWtNSWxMUFNMblZ6dXZKLTVSX2dBWnZVMXg1NXBwaktlQlI3RUF0NGNYVmluWW5odEd2UlBJU3FMYTRHWE9jeXZCaS1RZmxCbVVXOVZYRG9VeEd1MllhV1lLamFaSVNFa2ZtX29iemxMbnFoMG1Vck5vOHljTHJldV80QlZGbmlDOUZiX0JpU1JhX3JMNy1VNmRheEhldjE0YXdiZEZR0gHzAUFVX3lxTE1Sb1FQcWpqM2lqLWhjZkZEU2lOQ1ZKb1ZVTEFEY0V3SVBVTUxUbnB2LUVzNkFuYnV4QUU5T1VLU0g5MlhqQXI3UVgzdUF1cWR0VE5iMWh6YV9kY1hjN1d0RG9YV0s1OWZ6VnI2bUJidU9QRkx4cFY1RE1JOUowZkRsd01fSGVmeVdsZGx5TEh1UlFUcks1djF2TjEyTEx6Tlh2Z25HUHoyYV9FOTdrVG0tQWNjeEJlMEdfX0FqanlmZk41RjdIOEhzdVk5WWpUazY3X2hyNmVSTVdRVjJPaFNUVnJnMWlMQ1BFdGdFZ1N6S0dpSQ?oc=5",
+   "date": "2026-12-02T18:48:31.000Z",
+   "publisher": "The Economic Times",
    "lang": "en"
   },
   {
@@ -5350,10 +5638,24 @@
    "lang": "en"
   },
   {
-   "title": "Dates (Aseel) Price in Jhelum, 30 November 2026: Rs 320–330 - UrduPoint",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVkNvckI1enF0VndYZTBiU05KY0JURDRpa1A0ZGstTnJ0RlZjT0RhWW5tSkRTZmcyd2JvNlZ4aXd1YUJxbVQzXzMtNFJKNVNETk5fRGxVZDItUW1TWXcxUUlHVThDLWhVQ01fcVFROHl6VmN3OWNEcDQ5VUVaVHM4M2ZFb0xXemI4VGdZUWhn?oc=5",
-   "date": "2026-11-30T18:01:22.000Z",
-   "publisher": "UrduPoint",
+   "title": "Miami Terminal Market Report: Steady Onion and Potato Prices - News and Statistics - IndexBox",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcExhOGc1MXZEQlVWNVRQdTdXcDlraElTWi1jaVpjblhtQ195d3NxRWlxMlRBMXByc2NrQjZnUkpqSXVITEk3Y3BmVW03X3JWeWZJVklzZUNXX1JFRThVR09OSXc1alV4cWx1akcyTDVjZXRmdHVuOEtITk8zQktsUEdPRzdUdWdQTXg2Z29HN01mLXhGSVRtelc0a2VodVJvMmQ4?oc=5",
+   "date": "2026-12-01T18:30:20.000Z",
+   "publisher": "IndexBox",
+   "lang": "en"
+  },
+  {
+   "title": "Boston Terminal Market: Steady Onions, Mixed Potatoes (Dec 1, 2026) - News and Statistics - IndexBox",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcUswd1ByWmtTa2ZDWWo1YTNfUHpKWE5qUFNUOVVMNllCemVPb2tpMERfbnFsdGdxYXljMVlDTEdqV1BJdncwVHZVeWo1Y3o2VE1ndGhSdDZqaUU5bmRReERrT2VqTllEYTVVZGxUaUoyazhabFZNcWppNzEwaTEwVi1BNDdOenp3NTdENThEcFFqLW8zd3dCdzl3SWJrOFotQXc?oc=5",
+   "date": "2026-12-01T18:10:22.000Z",
+   "publisher": "IndexBox",
+   "lang": "en"
+  },
+  {
+   "title": "First the tomato, then the potato, and now the beans: the sacrifices of a Cuban in the face of inflation - CiberCuba",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdmtEMUVCMkdyU1lzM0hJLUZMSzlGSERsbE9IamdlbG15SmhSZW9QczFEN01YVTl3OUFvVTI5czdqaGplRWV3YkZ5eHQ4RzBKNkFrb251V2hqYURKd0VSX0VSSXY5WHhOcXN4aXNFUktqM2tVbGRyR0RCaGxVakFhV1ljNjk3dEEySGxZTjk1LXBrdEt4bnZaN0JvcDkwQ1dQVU85ajAwTHl6Sk5aLXlQa1JZQ3AweWlJSXlQMnFIMXlWZnc?oc=5",
+   "date": "2026-11-30T20:00:30.000Z",
+   "publisher": "CiberCuba",
    "lang": "en"
   },
   {
@@ -5378,13 +5680,6 @@
    "lang": "en"
   },
   {
-   "title": "Onion prices soar across Pakistan - Bol News",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15UzF1NVVVOFJiWkhUY3RmRy1tY3BORjQ3ZjJqNG5RYkZJSEJCajdJOGFJTm43RzJ0YVVlOTczX3pKS0Q3cG5rdmRhTmwtak1HYnpadml3c09hX3E4a29hNklwbUY0M2ZyZkxuSUlUbDZnZ21a?oc=5",
-   "date": "2026-11-30T07:45:07.000Z",
-   "publisher": "Bol News",
-   "lang": "en"
-  },
-  {
    "title": "Petrol Prices Drop by Rs80, But Vegetables and Groceries Remain Expensive in Karachi - Aaj News - Aaj English TV",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1lTTk0SWoyV1ZJS1g3WVVhcmZ4VDFHVTlVOW1OaDl2cHFic1ZpTjg2U1NsR0NTczFtdG9kSlk5SU5SWlJKOEtxSkVWeF9lUlloUmNv0gFTQVVfeXFMTWVNOTRJajJXVklLWDdZVWFyZnhUMUdVOVU5bU5oOXZwcWJzVmlOODZTU2xHQ1NzMW10b2RKWTlJTlJaUko4S3FKRVZ4X2VSWWhSY28?oc=5",
    "date": "2026-11-30T06:07:06.000Z",
@@ -5400,22 +5695,22 @@
   }
  ],
  "report": {
-  "summary_ur": "آج کراچی سبزی منڈی میں پھلوں کی قیمتوں میں ملا جلا رجحان ہے۔ پاک افغان سرحد بند ہونے کی وجہ سے درآمدی پھلوں کی سپلائی متاثر ہو سکتی ہے جس سے قیمتیں بڑھنے کا خدشہ ہے۔",
-  "summary_en": "Today in the Karachi fruit market, we see mixed price trends. The Pakistan-Afghanistan border closure may disrupt the supply of imported fruits, potentially leading to price hikes.",
+  "summary_ur": "آج کراچی سبزی منڈی میں ٹماٹر اور بینگن کی قیمتوں میں بڑا اضافہ ہوا ہے۔ کچھ اشیاء جیسے بھنڈی اور ادرک سستی ہوئی ہیں۔ پیٹرول کی قیمتوں میں اضافے کی وجہ سے نقل و حمل کے اخراجات بڑھ سکتے ہیں۔",
+  "summary_en": "Today in the Karachi vegetable market, tomato and brinjal prices have seen a sharp increase. Some items like okra and ginger have become cheaper. Due to the increase in petrol prices, transportation costs may rise.",
   "points_ur": [
-   "املوک کی قیمت میں 33.3 فیصد کمی ہوئی ہے اور اب یہ 220 روپے فی کلو ہے۔",
-   "موسمی کی قیمت 13 فیصد اضافے کے ساتھ 130 روپے فی درجن تک پہنچ گئی ہے۔",
-   "گرما کی قیمت میں 28.3 فیصد کی بڑی کمی دیکھی گئی ہے، اب یہ 86 روپے فی کلو ہے۔",
-   "سرحد بند ہونے کی وجہ سے درآمدی پھلوں کی سپلائی میں کمی کا خطرہ ہے۔"
+   "ٹماٹر کی قیمت 260 روپے فی کلو تک پہنچ گئی ہے جو کہ گزشتہ روز 70 روپے تھی۔",
+   "بینگن کی قیمت 140 روپے فی کلو ہو گئی ہے جو کل 40 روپے تھی۔",
+   "بھنڈی کی قیمت میں بڑی کمی دیکھی گئی ہے اور اب یہ 8 روپے فی کلو ہے۔",
+   "پیٹرول کی قیمتوں میں اضافے سے مارکیٹ میں غیر یقینی صورتحال ہے۔"
   ],
   "points_en": [
-   "Amlok prices dropped by 33.3% to 220 PKR per kg.",
-   "Mosambi prices rose by 13% to 130 PKR per dozen.",
-   "Garma melon saw a sharp decline of 28.3%, now at 86 PKR per kg.",
-   "The border closure poses a high risk of supply shortages for imported fruits."
+   "Tomato prices have reached 260 PKR per kg, up from 70 PKR yesterday.",
+   "Brinjal prices have risen to 140 PKR per kg from 40 PKR.",
+   "Okra prices have seen a major drop and are now at 8 PKR per kg.",
+   "The increase in petrol prices is creating uncertainty in the market."
   ],
-  "advice_ur": "سرحد پر غیر یقینی صورتحال کے پیش نظر درآمدی پھلوں کا سٹاک محدود رکھیں اور مقامی موسمی پھلوں پر توجہ دیں۔",
-  "advice_en": "Due to border uncertainty, consider keeping limited stocks of imported items and focus on locally available seasonal fruits."
+  "advice_ur": "ایندھن کی بڑھتی ہوئی قیمتوں کے پیش نظر، آنے والے دنوں میں ممکنہ مہنگائی سے بچنے کے لیے آج ہی ضروری سبزیاں خرید کر ذخیرہ کر لیں۔",
+  "advice_en": "Due to rising fuel costs, try to buy essential vegetables in bulk today to avoid potential price hikes in the coming days."
  },
  "snapshots": [
   "2026-11-19",
