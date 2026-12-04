@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-04T03:52:33.404Z",
+  "generated_at": "2026-12-04T06:29:55.030Z",
   "date_pkt": "2026-12-04",
-  "run_at_pkt": "4 Dec, 8:52 am PKT",
+  "run_at_pkt": "4 Dec, 11:29 am PKT",
   "store_order": [
     "carrefour",
     "metro",
@@ -116,7 +116,7 @@
           "last_checked_date": "2026-12-04",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-04",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "capsicum": {
           "id": "capsicum",
@@ -220,7 +220,7 @@
           "last_checked_date": "2026-12-04",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-04",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "orange": {
           "id": "orange",
@@ -233,7 +233,7 @@
           "last_checked_date": "2026-12-04",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-04",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "onion": {
           "id": "onion",
@@ -282,7 +282,7 @@
       "name_ur": "فریش باسکٹ",
       "url": "https://freshbasket.com.pk",
       "status": "ok",
-      "item_count": 54,
+      "item_count": 50,
       "last_checked_date": "2026-12-04",
       "site_reported_date": null,
       "price_last_changed_date": "2026-12-04",
@@ -298,16 +298,16 @@
           "last_checked_date": "2026-12-04",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-04",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "cucumber": {
           "id": "cucumber",
           "raw_name": "Cucumber/Kheera",
-          "price": 196,
+          "price": 180,
           "unit": "kg",
-          "raw_price": 98,
+          "raw_price": 90,
           "pack_unit": "0.5kg",
-          "original_pack_label": "Rs. 98 / 0.5kg",
+          "original_pack_label": "Rs. 90 / 0.5kg",
           "last_checked_date": "2026-12-04",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-04",
@@ -316,11 +316,11 @@
         "coriander": {
           "id": "coriander",
           "raw_name": "Cilantro/Dhanya - (Bunch)",
-          "price": 28,
+          "price": 25,
           "unit": "bunch",
-          "raw_price": 28,
+          "raw_price": 25,
           "pack_unit": "bunch",
-          "original_pack_label": "Rs. 28 / bunch",
+          "original_pack_label": "Rs. 25 / bunch",
           "last_checked_date": "2026-12-04",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-04",
@@ -389,20 +389,20 @@
           "last_checked_date": "2026-12-04",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-04",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "capsicum": {
           "id": "capsicum",
           "raw_name": "Shimla/Capsicum-(2pc)",
-          "price": 25,
+          "price": 30,
           "unit": "piece",
-          "raw_price": 50,
+          "raw_price": 60,
           "pack_unit": "2 pc",
-          "original_pack_label": "Rs. 50 / 2 pc",
+          "original_pack_label": "Rs. 60 / 2 pc",
           "last_checked_date": "2026-12-04",
           "site_reported_date": null,
-          "price_last_changed_date": "2026-11-27",
-          "status": "unchanged"
+          "price_last_changed_date": "2026-12-04",
+          "status": "updated_today"
         },
         "ginger": {
           "id": "ginger",
@@ -454,7 +454,7 @@
           "last_checked_date": "2026-12-04",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-04",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "beetroot": {
           "id": "beetroot",
@@ -480,7 +480,7 @@
           "last_checked_date": "2026-12-04",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-04",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "spinach": {
           "id": "spinach",
@@ -537,15 +537,15 @@
         "peas": {
           "id": "peas",
           "raw_name": "Peas/Matar",
-          "price": 452,
+          "price": 492,
           "unit": "kg",
-          "raw_price": 113,
+          "raw_price": 123,
           "pack_unit": "0.25kg",
-          "original_pack_label": "Rs. 113 / 0.25kg",
+          "original_pack_label": "Rs. 123 / 0.25kg",
           "last_checked_date": "2026-12-04",
           "site_reported_date": null,
-          "price_last_changed_date": "2026-12-02",
-          "status": "unchanged"
+          "price_last_changed_date": "2026-12-04",
+          "status": "updated_today"
         },
         "cabbage": {
           "id": "cabbage",
@@ -558,20 +558,7 @@
           "last_checked_date": "2026-12-04",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-04",
-          "status": "updated_today"
-        },
-        "mushroom": {
-          "id": "mushroom",
-          "raw_name": "Clean Greens - Baby Button White Mushroom",
-          "price": 395,
-          "unit": "kg",
-          "raw_price": 395,
-          "pack_unit": "1kg",
-          "original_pack_label": "Rs. 395 / 1kg",
-          "last_checked_date": "2026-12-04",
-          "site_reported_date": null,
-          "price_last_changed_date": "2026-12-04",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "curry_leaves": {
           "id": "curry_leaves",
@@ -589,24 +576,24 @@
         "zucchini": {
           "id": "zucchini",
           "raw_name": "Mara Kadoo/Zucchini",
-          "price": 236,
+          "price": 240,
           "unit": "kg",
-          "raw_price": 118,
+          "raw_price": 120,
           "pack_unit": "0.5kg",
-          "original_pack_label": "Rs. 118 / 0.5kg",
+          "original_pack_label": "Rs. 120 / 0.5kg",
           "last_checked_date": "2026-12-04",
           "site_reported_date": null,
-          "price_last_changed_date": "2026-12-01",
-          "status": "unchanged"
+          "price_last_changed_date": "2026-12-04",
+          "status": "updated_today"
         },
         "beans": {
           "id": "beans",
           "raw_name": "French Beans",
-          "price": 240,
+          "price": 260,
           "unit": "kg",
-          "raw_price": 60,
+          "raw_price": 65,
           "pack_unit": "0.25kg",
-          "original_pack_label": "Rs. 60 / 0.25kg",
+          "original_pack_label": "Rs. 65 / 0.25kg",
           "last_checked_date": "2026-12-04",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-04",
@@ -662,7 +649,7 @@
           "last_checked_date": "2026-12-04",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-04",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "brinjal": {
           "id": "brinjal",
@@ -690,17 +677,17 @@
           "price_last_changed_date": "2026-11-27",
           "status": "unchanged"
         },
-        "turnip": {
-          "id": "turnip",
-          "raw_name": "Turnip/Shaljam",
-          "price": 216,
+        "mushroom": {
+          "id": "mushroom",
+          "raw_name": "Clean Greens - Baby Button White Mushroom",
+          "price": 395,
           "unit": "kg",
-          "raw_price": 108,
-          "pack_unit": "0.5kg",
-          "original_pack_label": "Rs. 108 / 0.5kg",
+          "raw_price": 395,
+          "pack_unit": "1kg",
+          "original_pack_label": "Rs. 395 / 1kg",
           "last_checked_date": "2026-12-04",
           "site_reported_date": null,
-          "price_last_changed_date": "2026-12-03",
+          "price_last_changed_date": "2026-12-04",
           "status": "unchanged"
         },
         "radish": {
@@ -714,7 +701,7 @@
           "last_checked_date": "2026-12-04",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-04",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "orange": {
           "id": "orange",
@@ -729,19 +716,6 @@
           "price_last_changed_date": "2026-11-28",
           "status": "unchanged"
         },
-        "banana": {
-          "id": "banana",
-          "raw_name": "Banana/Kela (Semi Ripe)",
-          "price": 28,
-          "unit": "piece",
-          "raw_price": 168,
-          "pack_unit": "6 pc",
-          "original_pack_label": "Rs. 168 / 6 pc",
-          "last_checked_date": "2026-12-04",
-          "site_reported_date": null,
-          "price_last_changed_date": "2026-12-04",
-          "status": "updated_today"
-        },
         "grapes": {
           "id": "grapes",
           "raw_name": "Grape Fruit - (1PCs)",
@@ -750,19 +724,6 @@
           "raw_price": 55,
           "pack_unit": "1 pc",
           "original_pack_label": "Rs. 55 / 1 pc",
-          "last_checked_date": "2026-12-04",
-          "site_reported_date": null,
-          "price_last_changed_date": "2026-11-23",
-          "status": "unchanged"
-        },
-        "papaya": {
-          "id": "papaya",
-          "raw_name": "Papaya - (PC)",
-          "price": 460,
-          "unit": "kg",
-          "raw_price": 460,
-          "pack_unit": "1kg",
-          "original_pack_label": "Rs. 460 / 1kg",
           "last_checked_date": "2026-12-04",
           "site_reported_date": null,
           "price_last_changed_date": "2026-11-23",
@@ -779,20 +740,7 @@
           "last_checked_date": "2026-12-04",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-04",
-          "status": "updated_today"
-        },
-        "kiwi": {
-          "id": "kiwi",
-          "raw_name": "Kiwi - Irani",
-          "price": 1696,
-          "unit": "kg",
-          "raw_price": 848,
-          "pack_unit": "0.5kg",
-          "original_pack_label": "Rs. 848 / 0.5kg",
-          "last_checked_date": "2026-12-04",
-          "site_reported_date": null,
-          "price_last_changed_date": "2026-12-04",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "melon": {
           "id": "melon",
@@ -805,20 +753,7 @@
           "last_checked_date": "2026-12-04",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-04",
-          "status": "updated_today"
-        },
-        "guava": {
-          "id": "guava",
-          "raw_name": "Guava/Amrood ( 1-Kg )",
-          "price": 395,
-          "unit": "kg",
-          "raw_price": 395,
-          "pack_unit": "1kg",
-          "original_pack_label": "Rs. 395 / 1kg",
-          "last_checked_date": "2026-12-04",
-          "site_reported_date": null,
-          "price_last_changed_date": "2026-12-04",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "apple_golden": {
           "id": "apple_golden",
@@ -844,7 +779,7 @@
           "last_checked_date": "2026-12-04",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-04",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "coconut": {
           "id": "coconut",
@@ -854,19 +789,6 @@
           "raw_price": 550,
           "pack_unit": "1 pc",
           "original_pack_label": "Rs. 550 / 1 pc",
-          "last_checked_date": "2026-12-04",
-          "site_reported_date": null,
-          "price_last_changed_date": "2026-12-02",
-          "status": "unchanged"
-        },
-        "pomegranate": {
-          "id": "pomegranate",
-          "raw_name": "Pro B - Aqua Kefir Pomegranate (250ml)",
-          "price": 550,
-          "unit": "kg",
-          "raw_price": 550,
-          "pack_unit": "1kg",
-          "original_pack_label": "Rs. 550 / 1kg",
           "last_checked_date": "2026-12-04",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-02",
@@ -898,6 +820,19 @@
           "price_last_changed_date": "2026-12-03",
           "status": "unchanged"
         },
+        "pomegranate": {
+          "id": "pomegranate",
+          "raw_name": "Pro B - Aqua Kefir Pomegranate (250ml)",
+          "price": 550,
+          "unit": "kg",
+          "raw_price": 550,
+          "pack_unit": "1kg",
+          "original_pack_label": "Rs. 550 / 1kg",
+          "last_checked_date": "2026-12-04",
+          "site_reported_date": null,
+          "price_last_changed_date": "2026-12-02",
+          "status": "unchanged"
+        },
         "pear": {
           "id": "pear",
           "raw_name": "Pear  China (1Kg)",
@@ -924,6 +859,19 @@
           "price_last_changed_date": "2026-12-02",
           "status": "unchanged"
         },
+        "banana": {
+          "id": "banana",
+          "raw_name": "TBB - Banana Bread (Single Slice)",
+          "price": 299,
+          "unit": "dozen",
+          "raw_price": 299,
+          "pack_unit": "dozen",
+          "original_pack_label": "Rs. 299 / dozen",
+          "last_checked_date": "2026-12-04",
+          "site_reported_date": null,
+          "price_last_changed_date": "2026-12-04",
+          "status": "updated_today"
+        },
         "falsa": {
           "id": "falsa",
           "raw_name": "Pro B - Aqua Kefir Falsa Black Salt (250ml)",
@@ -948,7 +896,7 @@
           "last_checked_date": "2026-12-04",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-04",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "apricot": {
           "id": "apricot",
@@ -974,7 +922,7 @@
           "last_checked_date": "2026-12-04",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-04",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "cherry": {
           "id": "cherry",
