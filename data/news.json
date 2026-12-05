@@ -6,14 +6,14 @@
     "onion"
    ],
    "title_ur": "پیاز کی قیمتوں میں اضافے کی اطلاعات",
-   "title_en": "Reports of Rising Onion Prices Across Pakistan",
-   "summary_ur": "ملک کے بعض علاقوں میں پیاز کی قیمتیں تیز ہونے کی خبریں موصول ہوئی ہیں۔",
-   "summary_en": "Surging onion prices have been reported in various regional markets across the country.",
+   "title_en": "Reports of surging onion prices in local markets",
+   "summary_ur": "ملک کے کچھ حصوں میں پیاز کی قیمتوں میں اچانک اضافے کی خبریں سامنے آئی ہیں۔",
+   "summary_en": "Reports indicate sharp price increases for onions across several domestic markets prior to fresh crop arrivals.",
    "source_indexes": [
-    28
+    33
    ],
-   "expected_effect_en": "Possible temporary upward pressure on onion prices in Karachi mandi if supply fluctuates.",
-   "expected_effect_ur": "اگر سپلائی متاثر ہوئی تو کراچی میں پیاز کی قیمت پر کچھ دباؤ آ سکتا ہے۔",
+   "expected_effect_en": "Temporary price volatility for onions in Karachi mandis until winter crop arrivals normalize.",
+   "expected_effect_ur": "کراچی منڈی میں نئی فصل کی مکمل آمد تک پیاز کی قیمتوں میں اتار چڑھاؤ آ سکتا ہے۔",
    "sources": [
     {
      "title": "Onion prices soar across Pakistan - Bol News",
@@ -27,90 +27,17 @@
   {
    "level": "medium",
    "items": [
-    "all"
-   ],
-   "title_ur": "کم بارشوں اور گرم سردی کی پیشگوئی",
-   "title_en": "PMD Forecasts Warmer Winter and Less Rainfall",
-   "summary_ur": "محکمہ موسمیات نے ملک میں غیر معمولی گرم سردیوں اور کم بارشوں کا اندیشہ ظاہر کیا ہے۔",
-   "summary_en": "The Pakistan Meteorological Department expects warmer winter temperatures and below-normal rainfall.",
-   "source_indexes": [
-    32
-   ],
-   "expected_effect_en": "Dry and warmer weather could affect crop yields and water availability for vegetables.",
-   "expected_effect_ur": "خشک موسم سے سبر یوں کی پیداوار اور معیار پر اثر پڑ سکتا ہے۔",
-   "sources": [
-    {
-     "title": "Pakistan likely to experience warmer winter, below-normal rainfall in parts: PMD - Geo News",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYnZDQ2h1dnpwTWlOSW5QNkUwYXo2UnRUSDRueGZxZG9wdmRYWVJrSGt3aEFqXzFRdHdFemhRbVpNbHhyTFdWT0h0VzJvZENMbUU5dkxjQ0dLSEdmNmNWRXFta2E4WXFhUTFVWW90NGQzLUEzVWFNTC1LdzA2eXJocHVKZDFZeFFxd1ZIQlF4UFk4bzJ3bEhkYVdLQ2RxQ1hDSU5JdkFlVTdKNnh5T3dfUmJTV0o0QXdPb3c?oc=5",
-     "date": "2026-12-02T16:50:00.000Z",
-     "publisher": "Geo News",
-     "lang": "en"
-    }
-   ]
-  },
-  {
-   "level": "low",
-   "items": [
-    "onion",
-    "tomato"
-   ],
-   "title_ur": "پیاز اور ٹماٹر کی قیمتوں میں کمی",
-   "title_en": "Onion and Tomato Prices Decrease in Weekly SPI",
-   "summary_ur": "پاکستان میں ہفتہ وار مہنگائی میں 0.26 فیصد کمی آئی ہے جس کی بڑی وجہ پیاز اور ٹماٹر کے دام گرنا ہے۔",
-   "summary_en": "Weekly SPI inflation in Pakistan fell by 0.26 percent due to lower prices of onions and tomatoes.",
-   "source_indexes": [
-    10,
-    16,
-    18,
-    27
-   ],
-   "expected_effect_en": "Retail and wholesale prices for onions and tomatoes are easing in Karachi markets.",
-   "expected_effect_ur": "کراچی منڈی میں پیاز اور ٹماٹر کے دام تھوڑے سستے ہونے کی امید ہے۔",
-   "sources": [
-    {
-     "title": "Weekly inflation falls by 0.26pc, annual rate reaches 9.91pc: PBS - samaa tv",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOM3JodFZVcVFXT01HRGwwdmVyRWxqUjFvU19CbmJKYlF5dFlHRXBiVlBDZGVzREV6dUg0aVlPYVdlS3lGWVFoLTNmXy1oZEJKdlFMZUR3bFNXSjVaUWFYSzVPRHI0RDUtYlkzN2JVckZteEk1UnFHel9paUFzdmdvb0s0VkRvSUtSWTNTcW5zRTlacHh4MUd2Sl8zLUhUYVc4Y2tBOWpFT252Q29pUlE?oc=5",
-     "date": "2026-12-04T12:26:43.000Z",
-     "publisher": "samaa tv",
-     "lang": "en"
-    },
-    {
-     "title": "Pakistan’s Weekly SPI Drops 0.26% as Onion and Tomato Prices Fall - Bloom Pakistan",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdUl3bTVoWDU5UHp4MWJNWWNMZWtIYnVHZGVodnZtejRkMm1KWFRBYW1Mb3dMd0RQYUtPUm5oUUd4NEdYVkxVUGp0Mi05Smx5S2xzUnN6N041amExQmJaMzY2UVhzVTAtMXVjOF9vcTQ0VTV1blFGcU9OcXU5R19wRVl6dEFtdjhjRmt6YWpnNFo0TFVG?oc=5",
-     "date": "2026-12-04T10:13:38.000Z",
-     "publisher": "Bloom Pakistan",
-     "lang": "en"
-    },
-    {
-     "title": "Which everyday items became cheaper in Pakistan this week? - Pakistan Connect",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ZaUw5TG5hLVZ2T2VzYjZoVGlSdU94eHNlcHk4bGl0LUVqbm5ZZjdQZGJPcTNsV1NweE9tRnNBUGRZM1BmUnpGT0tPZENLeTZEc2VwS2xTbVM0YW0yR1JxZWlRdGV0VHYzdm1BN3NaeXJrR2lIWElYamRKNWRnQQ?oc=5",
-     "date": "2026-12-04T09:46:35.000Z",
-     "publisher": "Pakistan Connect",
-     "lang": "en"
-    },
-    {
-     "title": "Weekly inflation in Pakistan falls 0.26% as food prices ease - Pkrevenue.com",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1DWFVFT1Y5TERzTzg1TWhZYkZjV25WbTZXMDlabEwwaWNKQWZFZ21ZT1FNZVIxY3ktaHZWdHAyWWRuYnRtbXVuM2tHVmg2NnA4VkdjT2ZiTjRJQjlGSWlKTWY5bFRuMTAxSXp1N0lmOFM2Zw?oc=5",
-     "date": "2026-12-03T08:00:00.000Z",
-     "publisher": "Pkrevenue.com",
-     "lang": "en"
-    }
-   ]
-  },
-  {
-   "level": "low",
-   "items": [
     "potato"
    ],
-   "title_ur": "روس کے ساتھ آلو کی ایکسپورٹ کا معاہدہ",
-   "title_en": "Pakistan and Russia Sign Barter Deal for Potatoes",
-   "summary_ur": "پاکستان اور روس نے آلو کے بدلے دالیں لینے کا باہمی تجارت کا معاہدہ کیا ہے۔",
-   "summary_en": "Pakistan signed a barter trade agreement to exchange potatoes and kinnow for Russian chickpeas and lentils.",
+   "title_ur": "روس کو آلو کی برآمد سے مقامی سپلائی پر اثر",
+   "title_en": "Pakistan signs barter deal exporting potatoes to Russia",
+   "summary_ur": "پاکستان اور روس کے درمیان آلو اور دیگر اجناس کی بارٹر تجارت کا معاہدہ طے پا گیا ہے۔",
+   "summary_en": "Pakistan and Russia have signed a barter trade agreement to exchange domestic potatoes, rice, and kinnow for Russian pulses.",
    "source_indexes": [
-    33
+    36
    ],
-   "expected_effect_en": "Export demand may support potato prices in local wholesale mandis.",
-   "expected_effect_ur": "آلو کی بیرون ملک مانگ سے مقامی منڈیوں میں آلو کے ریٹ مستحکم رہیں گے۔",
+   "expected_effect_en": "Higher export demand may reduce local availability of potatoes, potentially putting upward pressure on wholesale prices.",
+   "expected_effect_ur": "آلو کی برآمد بڑھنے سے مقامی منڈیوں میں سپلائی پر دباؤ اور قیمتوں میں اضافہ ہو سکتا ہے۔",
    "sources": [
     {
      "title": "Pakistan, Russia Sign Barter Trade Deals to Exchange Rice, Kinnow, Potatoes for Chickpeas, Lentils - Bloom Pakistan",
@@ -124,36 +51,38 @@
   {
    "level": "low",
    "items": [
-    "all"
+    "onion",
+    "tomato"
    ],
-   "title_ur": "پیٹرول کی قیمت میں معمولی اضافہ",
-   "title_en": "Petrol Price Increased by Rs2 Per Litre",
-   "summary_ur": "حکومت نے پیٹرول کی قیمت میں 2 روپے فی لیٹر کا اضافہ کر دیا ہے۔",
-   "summary_en": "The government has increased petrol prices by Rs2 per litre for the first half of December.",
+   "title_ur": "پیاز اور ٹماٹر کی قیمتوں میں کمی",
+   "title_en": "Onion and tomato prices decline in weekly SPI data",
+   "summary_ur": "پاکستان میں ہفتہ وار مہنگائی کی رپورٹ کے مطابق پیاز اور ٹماٹر کی قیمتوں میں کمی درج کی گئی ہے۔",
+   "summary_en": "Recent weekly sensitive price indicator (SPI) data shows easing food inflation in Pakistan, led by a reduction in tomato and onion prices.",
    "source_indexes": [
-    30
+    20,
+    22
    ],
-   "expected_effect_en": "Minor increase in goods transport costs to Karachi wholesale markets.",
-   "expected_effect_ur": "منڈی تک سبزی لانے کے کرائے میں معمولی اضافہ ہو سکتا ہے۔",
+   "expected_effect_en": "Short-term relief in Karachi retail markets with stable supply of onions and tomatoes.",
+   "expected_effect_ur": "کراچی کی مارکیٹ میں پیاز اور ٹماٹر کی سپلائی بہتر رہے گی اور قیمتیں مستحکم رہیں گی۔",
    "sources": [
     {
-     "title": "Govt increases petrol by Rs2, keeps diesel unchanged for Dec 3 - The Express Tribune",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR2RpZmhwQlpSTGdyZGdTRlFoTWlJUGtsRGUxZlR4M0tTTkY0Wk5fMHhRempyQ1JUdGNtMXV1S3NEMC1aX0NBZEdybzlhMXVZQ3p2S1MzRjN2QjJ4dUpKVXFKN3JvTzBMNTdMVDRCbUNiXzNEWXZpbmxyNlNaTzg1NU4yVmJzWFZOamY4X19TdzdJWU1fd0FjX0tBdjhkUzjSAacBQVVfeXFMTzJaUGtITGNOZHBiWWN2cDM4ZkJCQjAzZEo5c0lUdjgwQmVkZ2t5ZmFxREdMck5scWpaU2dLeGkzVXk1bWxxaHk4TnEzWW5XZmxmejhtQUdSMFJFRE1VX2Zzc1lPem9ocHBoYWFacUw5TC1kM2VyWkZEODRiY196Mk1aR0lZUEZzcDQ1dUpUcHdDT2R2T2lwaS1ydUVyV0N3MDh2R3VtMUE?oc=5",
-     "date": "2026-12-02T20:03:05.000Z",
-     "publisher": "The Express Tribune",
+     "title": "Pakistan’s Weekly SPI Drops 0.26% as Onion and Tomato Prices Fall - Bloom Pakistan",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdUl3bTVoWDU5UHp4MWJNWWNMZWtIYnVHZGVodnZtejRkMm1KWFRBYW1Mb3dMd0RQYUtPUm5oUUd4NEdYVkxVUGp0Mi05Smx5S2xzUnN6N041amExQmJaMzY2UVhzVTAtMXVjOF9vcTQ0VTV1blFGcU9OcXU5R19wRVl6dEFtdjhjRmt6YWpnNFo0TFVG?oc=5",
+     "date": "2026-12-04T10:13:38.000Z",
+     "publisher": "Bloom Pakistan",
+     "lang": "en"
+    },
+    {
+     "title": "Which everyday items became cheaper in Pakistan this week? - Pakistan Connect",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ZaUw5TG5hLVZ2T2VzYjZoVGlSdU94eHNlcHk4bGl0LUVqbm5ZZjdQZGJPcTNsV1NweE9tRnNBUGRZM1BmUnpGT0tPZENLeTZEc2VwS2xTbVM0YW0yR1JxZWlRdGV0VHYzdm1BN3NaeXJrR2lIWElYamRKNWRnQQ?oc=5",
+     "date": "2026-12-04T09:46:35.000Z",
+     "publisher": "Pakistan Connect",
      "lang": "en"
     }
    ]
   }
  ],
  "articles": [
-  {
-   "title": "Weekly inflation falls by 0.26pc, annual rate reaches 9.91pc: PBS - samaa tv",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOM3JodFZVcVFXT01HRGwwdmVyRWxqUjFvU19CbmJKYlF5dFlHRXBiVlBDZGVzREV6dUg0aVlPYVdlS3lGWVFoLTNmXy1oZEJKdlFMZUR3bFNXSjVaUWFYSzVPRHI0RDUtYlkzN2JVckZteEk1UnFHel9paUFzdmdvb0s0VkRvSUtSWTNTcW5zRTlacHh4MUd2Sl8zLUhUYVc4Y2tBOWpFT252Q29pUlE?oc=5",
-   "date": "2026-12-04T12:26:43.000Z",
-   "publisher": "samaa tv",
-   "lang": "en"
-  },
   {
    "title": "Pakistan’s Weekly SPI Drops 0.26% as Onion and Tomato Prices Fall - Bloom Pakistan",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdUl3bTVoWDU5UHp4MWJNWWNMZWtIYnVHZGVodnZtejRkMm1KWFRBYW1Mb3dMd0RQYUtPUm5oUUd4NEdYVkxVUGp0Mi05Smx5S2xzUnN6N041amExQmJaMzY2UVhzVTAtMXVjOF9vcTQ0VTV1blFGcU9OcXU5R19wRVl6dEFtdjhjRmt6YWpnNFo0TFVG?oc=5",
@@ -169,24 +98,10 @@
    "lang": "en"
   },
   {
-   "title": "Weekly inflation in Pakistan falls 0.26% as food prices ease - Pkrevenue.com",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1DWFVFT1Y5TERzTzg1TWhZYkZjV25WbTZXMDlabEwwaWNKQWZFZ21ZT1FNZVIxY3ktaHZWdHAyWWRuYnRtbXVuM2tHVmg2NnA4VkdjT2ZiTjRJQjlGSWlKTWY5bFRuMTAxSXp1N0lmOFM2Zw?oc=5",
-   "date": "2026-12-03T08:00:00.000Z",
-   "publisher": "Pkrevenue.com",
-   "lang": "en"
-  },
-  {
    "title": "Onion prices soar across Pakistan - Bol News",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15UzF1NVVVOFJiWkhUY3RmRy1tY3BORjQ3ZjJqNG5RYkZJSEJCajdJOGFJTm43RzJ0YVVlOTczX3pKS0Q3cG5rdmRhTmwtak1HYnpadml3c09hX3E4a29hNklwbUY0M2ZyZkxuSUlUbDZnZ21a?oc=5",
    "date": "2026-12-03T05:00:20.000Z",
    "publisher": "Bol News",
-   "lang": "en"
-  },
-  {
-   "title": "Govt increases petrol by Rs2, keeps diesel unchanged for Dec 3 - The Express Tribune",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR2RpZmhwQlpSTGdyZGdTRlFoTWlJUGtsRGUxZlR4M0tTTkY0Wk5fMHhRempyQ1JUdGNtMXV1S3NEMC1aX0NBZEdybzlhMXVZQ3p2S1MzRjN2QjJ4dUpKVXFKN3JvTzBMNTdMVDRCbUNiXzNEWXZpbmxyNlNaTzg1NU4yVmJzWFZOamY4X19TdzdJWU1fd0FjX0tBdjhkUzjSAacBQVVfeXFMTzJaUGtITGNOZHBiWWN2cDM4ZkJCQjAzZEo5c0lUdjgwQmVkZ2t5ZmFxREdMck5scWpaU2dLeGkzVXk1bWxxaHk4TnEzWW5XZmxmejhtQUdSMFJFRE1VX2Zzc1lPem9ocHBoYWFacUw5TC1kM2VyWkZEODRiY196Mk1aR0lZUEZzcDQ1dUpUcHdDT2R2T2lwaS1ydUVyV0N3MDh2R3VtMUE?oc=5",
-   "date": "2026-12-02T20:03:05.000Z",
-   "publisher": "The Express Tribune",
    "lang": "en"
   },
   {
@@ -204,5 +119,5 @@
    "lang": "en"
   }
  ],
- "updatedAt": "2026-12-05T04:56:37.390Z"
+ "updatedAt": "2026-12-05T08:18:08.791Z"
 }
