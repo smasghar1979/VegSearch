@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T03:30:59.995Z",
+  "updated_at": "2026-12-05T06:22:12.348Z",
   "date_pkt": "2026-12-05",
   "stores": {
     "carrefour": {},
@@ -1079,10 +1079,10 @@
     },
     "freshbasket": {
       "tomato": {
-        "price": 120,
+        "price": 132,
         "last_checked_date": "2026-12-05",
         "site_reported_date": null,
-        "price_last_changed_date": "2026-12-04",
+        "price_last_changed_date": "2026-12-05",
         "log": [
           {
             "d": "2026-11-23",
@@ -1134,7 +1134,7 @@
           },
           {
             "d": "2026-12-05",
-            "p": 120
+            "p": 132
           }
         ]
       },
@@ -1379,10 +1379,10 @@
         ]
       },
       "carrot": {
-        "price": 210,
+        "price": 200,
         "last_checked_date": "2026-12-05",
         "site_reported_date": null,
-        "price_last_changed_date": "2026-12-03",
+        "price_last_changed_date": "2026-12-05",
         "log": [
           {
             "d": "2026-11-23",
@@ -1434,7 +1434,7 @@
           },
           {
             "d": "2026-12-05",
-            "p": 210
+            "p": 200
           }
         ]
       },
@@ -1559,10 +1559,10 @@
         ]
       },
       "capsicum": {
-        "price": 30,
+        "price": 25,
         "last_checked_date": "2026-12-05",
         "site_reported_date": null,
-        "price_last_changed_date": "2026-12-04",
+        "price_last_changed_date": "2026-12-05",
         "log": [
           {
             "d": "2026-11-23",
@@ -1614,7 +1614,7 @@
           },
           {
             "d": "2026-12-05",
-            "p": 30
+            "p": 25
           }
         ]
       },
@@ -1859,10 +1859,10 @@
         ]
       },
       "beetroot": {
-        "price": 166,
+        "price": 150,
         "last_checked_date": "2026-12-05",
         "site_reported_date": null,
-        "price_last_changed_date": "2026-12-01",
+        "price_last_changed_date": "2026-12-05",
         "log": [
           {
             "d": "2026-11-23",
@@ -1914,7 +1914,7 @@
           },
           {
             "d": "2026-12-05",
-            "p": 166
+            "p": 150
           }
         ]
       },
@@ -2035,10 +2035,10 @@
         ]
       },
       "ridge_gourd": {
-        "price": 290,
+        "price": 280,
         "last_checked_date": "2026-12-05",
         "site_reported_date": null,
-        "price_last_changed_date": "2026-12-03",
+        "price_last_changed_date": "2026-12-05",
         "log": [
           {
             "d": "2026-11-23",
@@ -2090,7 +2090,7 @@
           },
           {
             "d": "2026-12-05",
-            "p": 290
+            "p": 280
           }
         ]
       },
@@ -2155,10 +2155,10 @@
         ]
       },
       "peas": {
-        "price": 492,
+        "price": 460,
         "last_checked_date": "2026-12-05",
         "site_reported_date": null,
-        "price_last_changed_date": "2026-12-04",
+        "price_last_changed_date": "2026-12-05",
         "log": [
           {
             "d": "2026-11-23",
@@ -2210,15 +2210,15 @@
           },
           {
             "d": "2026-12-05",
-            "p": 492
+            "p": 460
           }
         ]
       },
       "cabbage": {
-        "price": 120,
+        "price": 140,
         "last_checked_date": "2026-12-05",
         "site_reported_date": null,
-        "price_last_changed_date": "2026-12-04",
+        "price_last_changed_date": "2026-12-05",
         "log": [
           {
             "d": "2026-11-23",
@@ -2270,7 +2270,7 @@
           },
           {
             "d": "2026-12-05",
-            "p": 120
+            "p": 140
           }
         ]
       },
@@ -2335,10 +2335,10 @@
         ]
       },
       "mushroom": {
-        "price": 395,
+        "price": 1350,
         "last_checked_date": "2026-12-05",
         "site_reported_date": null,
-        "price_last_changed_date": "2026-12-04",
+        "price_last_changed_date": "2026-12-05",
         "log": [
           {
             "d": "2026-11-23",
@@ -2390,7 +2390,7 @@
           },
           {
             "d": "2026-12-05",
-            "p": 395
+            "p": 1350
           }
         ]
       },
@@ -2515,10 +2515,10 @@
         ]
       },
       "beans": {
-        "price": 260,
+        "price": 240,
         "last_checked_date": "2026-12-05",
         "site_reported_date": null,
-        "price_last_changed_date": "2026-12-04",
+        "price_last_changed_date": "2026-12-05",
         "log": [
           {
             "d": "2026-11-23",
@@ -2570,7 +2570,7 @@
           },
           {
             "d": "2026-12-05",
-            "p": 260
+            "p": 240
           }
         ]
       },
@@ -2635,10 +2635,10 @@
         ]
       },
       "brinjal_long": {
-        "price": 196,
+        "price": 150,
         "last_checked_date": "2026-12-05",
         "site_reported_date": null,
-        "price_last_changed_date": "2026-12-01",
+        "price_last_changed_date": "2026-12-05",
         "log": [
           {
             "d": "2026-11-23",
@@ -2686,7 +2686,7 @@
           },
           {
             "d": "2026-12-05",
-            "p": 196
+            "p": 150
           }
         ]
       },
@@ -2807,10 +2807,10 @@
         ]
       },
       "brinjal": {
-        "price": 160,
+        "price": 130,
         "last_checked_date": "2026-12-05",
         "site_reported_date": null,
-        "price_last_changed_date": "2026-11-23",
+        "price_last_changed_date": "2026-12-05",
         "log": [
           {
             "d": "2026-11-23",
@@ -2862,7 +2862,7 @@
           },
           {
             "d": "2026-12-05",
-            "p": 160
+            "p": 130
           }
         ]
       },
@@ -2927,10 +2927,10 @@
         ]
       },
       "turnip": {
-        "price": 216,
+        "price": 210,
         "last_checked_date": "2026-12-05",
         "site_reported_date": null,
-        "price_last_changed_date": "2026-12-03",
+        "price_last_changed_date": "2026-12-05",
         "log": [
           {
             "d": "2026-11-23",
@@ -2974,15 +2974,15 @@
           },
           {
             "d": "2026-12-05",
-            "p": 216
+            "p": 210
           }
         ]
       },
       "radish": {
-        "price": 30,
+        "price": 110,
         "last_checked_date": "2026-12-05",
         "site_reported_date": null,
-        "price_last_changed_date": "2026-12-04",
+        "price_last_changed_date": "2026-12-05",
         "log": [
           {
             "d": "2026-11-23",
@@ -3034,7 +3034,7 @@
           },
           {
             "d": "2026-12-05",
-            "p": 30
+            "p": 110
           }
         ]
       },
@@ -3455,10 +3455,10 @@
         ]
       },
       "guava": {
-        "price": 395,
+        "price": 475,
         "last_checked_date": "2026-12-05",
         "site_reported_date": null,
-        "price_last_changed_date": "2026-12-04",
+        "price_last_changed_date": "2026-12-05",
         "log": [
           {
             "d": "2026-11-23",
@@ -3510,7 +3510,7 @@
           },
           {
             "d": "2026-12-05",
-            "p": 395
+            "p": 475
           }
         ]
       },
