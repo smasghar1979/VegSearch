@@ -1,20 +1,19 @@
 {
  "alerts": [
   {
-   "level": "high",
+   "level": "medium",
    "items": [
-    "onion",
-    "onion_small"
+    "onion"
    ],
-   "title_ur": "پاکستان بھر میں پیاز کی قیمتوں میں تیز اضافہ",
-   "title_en": "Sharp surge in onion prices across Pakistan",
-   "summary_ur": "پاکستان کی مختلف منڈیوں میں پیاز کی قیمتیں تیزی سے بڑھ رہی ہیں۔",
-   "summary_en": "Reports indicate a sharp increase in onion prices across markets in Pakistan.",
+   "title_ur": "پیاز کی قیمتوں میں اضافے کی اطلاعات",
+   "title_en": "Reports of Rising Onion Prices Across Pakistan",
+   "summary_ur": "ملک کے بعض علاقوں میں پیاز کی قیمتیں تیز ہونے کی خبریں موصول ہوئی ہیں۔",
+   "summary_en": "Surging onion prices have been reported in various regional markets across the country.",
    "source_indexes": [
-    9
+    28
    ],
-   "expected_effect_en": "Onion prices in Karachi retail and wholesale markets are expected to remain elevated in the coming days.",
-   "expected_effect_ur": "کراچی میں پیاز کی قیمتیں آنے والے دنوں میں تیز رہ سکتی ہیں۔",
+   "expected_effect_en": "Possible temporary upward pressure on onion prices in Karachi mandi if supply fluctuates.",
+   "expected_effect_ur": "اگر سپلائی متاثر ہوئی تو کراچی میں پیاز کی قیمت پر کچھ دباؤ آ سکتا ہے۔",
    "sources": [
     {
      "title": "Onion prices soar across Pakistan - Bol News",
@@ -28,42 +27,17 @@
   {
    "level": "medium",
    "items": [
-    "potato",
-    "potato_g2"
-   ],
-   "title_ur": "پاکستان اور روس کا آلو برآمد کرنے کا معاہدہ",
-   "title_en": "Pakistan-Russia barter trade deal for potato exports",
-   "summary_ur": "پاکستان اور روس کے درمیان آلو اور کینو برآمد کر کے دالیں منگوانے کا بارٹر معاہدہ ہوا ہے۔",
-   "summary_en": "Pakistan signed a barter deal to export potatoes and kinnows to Russia in exchange for pulses.",
-   "source_indexes": [
-    14
-   ],
-   "expected_effect_en": "Increased exports may reduce local potato supply slightly, putting mild upward pressure on domestic prices.",
-   "expected_effect_ur": "آلو باہر بھیجنے سے مقامی منڈی میں سپلائی پر تھوڑا اثر پڑ سکتا ہے اور قیمتیں بڑھ سکتی ہیں۔",
-   "sources": [
-    {
-     "title": "Pakistan, Russia Sign Barter Trade Deals to Exchange Rice, Kinnow, Potatoes for Chickpeas, Lentils - Bloom Pakistan",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOTRxM0tXdS05ZzBlaFVRbTVUczNCZ20yeUtmaWswV09xcmg3UUZsNURPcDJ3R2xnN2s4WHhoanJuREZXMnZxQ3ZOVWY4NFlXZGJabWJHc3BKLTc0UDJTaEROc3BwRGJGWFpCaWo0eGtlYmN5SS11VW4zXzdlZHFXNw?oc=5",
-     "date": "2026-12-02T13:33:55.000Z",
-     "publisher": "Bloom Pakistan",
-     "lang": "en"
-    }
-   ]
-  },
-  {
-   "level": "medium",
-   "items": [
     "all"
    ],
-   "title_ur": "سردیوں میں کم بارش اور غیر معمولی گرمی کا خدشہ",
-   "title_en": "PMD forecasts warmer winter and below-normal rainfall",
-   "summary_ur": "محکمہ موسمیات نے اس بار سردیوں میں کم بارشوں اور زیادہ درجہ حرارت کی پیشگوئی کی ہے۔",
-   "summary_en": "Pakistan Meteorological Department predicts a warmer winter with below-normal rainfall across parts of the country.",
+   "title_ur": "کم بارشوں اور گرم سردی کی پیشگوئی",
+   "title_en": "PMD Forecasts Warmer Winter and Less Rainfall",
+   "summary_ur": "محکمہ موسمیات نے ملک میں غیر معمولی گرم سردیوں اور کم بارشوں کا اندیشہ ظاہر کیا ہے۔",
+   "summary_en": "The Pakistan Meteorological Department expects warmer winter temperatures and below-normal rainfall.",
    "source_indexes": [
-    13
+    32
    ],
-   "expected_effect_en": "Unfavorable weather could lower yields for winter fresh produce, potentially causing supply shortages later.",
-   "expected_effect_ur": "موسمی اثرات کی وجہ سے سبزیوں اور پھلوں کی پیداوار متاثر ہو سکتی ہے جس سے سپلائی کم ہو سکتی ہے۔",
+   "expected_effect_en": "Dry and warmer weather could affect crop yields and water availability for vegetables.",
+   "expected_effect_ur": "خشک موسم سے سبر یوں کی پیداوار اور معیار پر اثر پڑ سکتا ہے۔",
    "sources": [
     {
      "title": "Pakistan likely to experience warmer winter, below-normal rainfall in parts: PMD - Geo News",
@@ -77,23 +51,72 @@
   {
    "level": "low",
    "items": [
-    "onion"
+    "onion",
+    "tomato"
    ],
-   "title_ur": "پنجاب میں آف سیزن پیاز کی کاشت پر کام",
-   "title_en": "Punjab promotes off-season onion varieties",
-   "summary_ur": "پنجاب حکومت پیاز کے بحران پر قابو پانے کے لیے بے وقت کی قسمیں اگانے پر کام کر رہی ہے۔",
-   "summary_en": "Punjab government aims to control onion price fluctuations through off-season crop cultivation.",
+   "title_ur": "پیاز اور ٹماٹر کی قیمتوں میں کمی",
+   "title_en": "Onion and Tomato Prices Decrease in Weekly SPI",
+   "summary_ur": "پاکستان میں ہفتہ وار مہنگائی میں 0.26 فیصد کمی آئی ہے جس کی بڑی وجہ پیاز اور ٹماٹر کے دام گرنا ہے۔",
+   "summary_en": "Weekly SPI inflation in Pakistan fell by 0.26 percent due to lower prices of onions and tomatoes.",
    "source_indexes": [
-    31
+    10,
+    16,
+    18,
+    27
    ],
-   "expected_effect_en": "May help stabilize long-term onion supply and reduce sudden price shocks in future seasons.",
-   "expected_effect_ur": "اس قدم سے آگے چل کر پیاز کی فراہمی میں بہتری اور قیمتوں میں استحکام آ سکتا ہے۔",
+   "expected_effect_en": "Retail and wholesale prices for onions and tomatoes are easing in Karachi markets.",
+   "expected_effect_ur": "کراچی منڈی میں پیاز اور ٹماٹر کے دام تھوڑے سستے ہونے کی امید ہے۔",
    "sources": [
     {
-     "title": "Punjab seeks to control onion prices through off-season varieties - https://greenpost.com.pk/",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRGxyUWo0NW9LVGtnS2piSkdWYmhwYk5ObVFMU2lQQnYtbGRsd3laY2RVN0QxSFdEWUh5R212ZUtsUGhEdzB4RmlfaEtSdjVLLUVKZ0NyQVBMYXRsTnh0YXFwT0VZMWtJS1pLalRuMlhNUElSV2QySzBRbVNQWjlOMUZDUzNGNHpOT0NLQnRiUzR3TVhLMlE?oc=5",
-     "date": "2026-12-01T03:38:37.000Z",
-     "publisher": "https://greenpost.com.pk/",
+     "title": "Weekly inflation falls by 0.26pc, annual rate reaches 9.91pc: PBS - samaa tv",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOM3JodFZVcVFXT01HRGwwdmVyRWxqUjFvU19CbmJKYlF5dFlHRXBiVlBDZGVzREV6dUg0aVlPYVdlS3lGWVFoLTNmXy1oZEJKdlFMZUR3bFNXSjVaUWFYSzVPRHI0RDUtYlkzN2JVckZteEk1UnFHel9paUFzdmdvb0s0VkRvSUtSWTNTcW5zRTlacHh4MUd2Sl8zLUhUYVc4Y2tBOWpFT252Q29pUlE?oc=5",
+     "date": "2026-12-04T12:26:43.000Z",
+     "publisher": "samaa tv",
+     "lang": "en"
+    },
+    {
+     "title": "Pakistan’s Weekly SPI Drops 0.26% as Onion and Tomato Prices Fall - Bloom Pakistan",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdUl3bTVoWDU5UHp4MWJNWWNMZWtIYnVHZGVodnZtejRkMm1KWFRBYW1Mb3dMd0RQYUtPUm5oUUd4NEdYVkxVUGp0Mi05Smx5S2xzUnN6N041amExQmJaMzY2UVhzVTAtMXVjOF9vcTQ0VTV1blFGcU9OcXU5R19wRVl6dEFtdjhjRmt6YWpnNFo0TFVG?oc=5",
+     "date": "2026-12-04T10:13:38.000Z",
+     "publisher": "Bloom Pakistan",
+     "lang": "en"
+    },
+    {
+     "title": "Which everyday items became cheaper in Pakistan this week? - Pakistan Connect",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ZaUw5TG5hLVZ2T2VzYjZoVGlSdU94eHNlcHk4bGl0LUVqbm5ZZjdQZGJPcTNsV1NweE9tRnNBUGRZM1BmUnpGT0tPZENLeTZEc2VwS2xTbVM0YW0yR1JxZWlRdGV0VHYzdm1BN3NaeXJrR2lIWElYamRKNWRnQQ?oc=5",
+     "date": "2026-12-04T09:46:35.000Z",
+     "publisher": "Pakistan Connect",
+     "lang": "en"
+    },
+    {
+     "title": "Weekly inflation in Pakistan falls 0.26% as food prices ease - Pkrevenue.com",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1DWFVFT1Y5TERzTzg1TWhZYkZjV25WbTZXMDlabEwwaWNKQWZFZ21ZT1FNZVIxY3ktaHZWdHAyWWRuYnRtbXVuM2tHVmg2NnA4VkdjT2ZiTjRJQjlGSWlKTWY5bFRuMTAxSXp1N0lmOFM2Zw?oc=5",
+     "date": "2026-12-03T08:00:00.000Z",
+     "publisher": "Pkrevenue.com",
+     "lang": "en"
+    }
+   ]
+  },
+  {
+   "level": "low",
+   "items": [
+    "potato"
+   ],
+   "title_ur": "روس کے ساتھ آلو کی ایکسپورٹ کا معاہدہ",
+   "title_en": "Pakistan and Russia Sign Barter Deal for Potatoes",
+   "summary_ur": "پاکستان اور روس نے آلو کے بدلے دالیں لینے کا باہمی تجارت کا معاہدہ کیا ہے۔",
+   "summary_en": "Pakistan signed a barter trade agreement to exchange potatoes and kinnow for Russian chickpeas and lentils.",
+   "source_indexes": [
+    33
+   ],
+   "expected_effect_en": "Export demand may support potato prices in local wholesale mandis.",
+   "expected_effect_ur": "آلو کی بیرون ملک مانگ سے مقامی منڈیوں میں آلو کے ریٹ مستحکم رہیں گے۔",
+   "sources": [
+    {
+     "title": "Pakistan, Russia Sign Barter Trade Deals to Exchange Rice, Kinnow, Potatoes for Chickpeas, Lentils - Bloom Pakistan",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOTRxM0tXdS05ZzBlaFVRbTVUczNCZ20yeUtmaWswV09xcmg3UUZsNURPcDJ3R2xnN2s4WHhoanJuREZXMnZxQ3ZOVWY4NFlXZGJabWJHc3BKLTc0UDJTaEROc3BwRGJGWFpCaWo0eGtlYmN5SS11VW4zXzdlZHFXNw?oc=5",
+     "date": "2026-12-02T13:33:55.000Z",
+     "publisher": "Bloom Pakistan",
      "lang": "en"
     }
    ]
@@ -103,15 +126,15 @@
    "items": [
     "all"
    ],
-   "title_ur": "پیٹرول کی قیمت میں 2 روپے فی لیٹر اضافہ",
-   "title_en": "Government hikes petrol price by Rs2 per litre",
-   "summary_ur": "حکومت نے پیٹرول 2 روپے مہنگا کر دیا ہے جبکہ ڈیزل کی قیمت برقرار رکھی ہے۔",
-   "summary_en": "The government increased petrol prices by Rs2 per litre while keeping diesel prices unchanged.",
+   "title_ur": "پیٹرول کی قیمت میں معمولی اضافہ",
+   "title_en": "Petrol Price Increased by Rs2 Per Litre",
+   "summary_ur": "حکومت نے پیٹرول کی قیمت میں 2 روپے فی لیٹر کا اضافہ کر دیا ہے۔",
+   "summary_en": "The government has increased petrol prices by Rs2 per litre for the first half of December.",
    "source_indexes": [
-    10
+    30
    ],
-   "expected_effect_en": "Minor increase in transport costs for retail supply vehicles in urban areas.",
-   "expected_effect_ur": "منڈی سے دکانوں تک سبزی اور پھل لانے کا کرایہ معمولی حد تک بڑھ سکتا ہے۔",
+   "expected_effect_en": "Minor increase in goods transport costs to Karachi wholesale markets.",
+   "expected_effect_ur": "منڈی تک سبزی لانے کے کرائے میں معمولی اضافہ ہو سکتا ہے۔",
    "sources": [
     {
      "title": "Govt increases petrol by Rs2, keeps diesel unchanged for Dec 3 - The Express Tribune",
@@ -124,6 +147,34 @@
   }
  ],
  "articles": [
+  {
+   "title": "Weekly inflation falls by 0.26pc, annual rate reaches 9.91pc: PBS - samaa tv",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOM3JodFZVcVFXT01HRGwwdmVyRWxqUjFvU19CbmJKYlF5dFlHRXBiVlBDZGVzREV6dUg0aVlPYVdlS3lGWVFoLTNmXy1oZEJKdlFMZUR3bFNXSjVaUWFYSzVPRHI0RDUtYlkzN2JVckZteEk1UnFHel9paUFzdmdvb0s0VkRvSUtSWTNTcW5zRTlacHh4MUd2Sl8zLUhUYVc4Y2tBOWpFT252Q29pUlE?oc=5",
+   "date": "2026-12-04T12:26:43.000Z",
+   "publisher": "samaa tv",
+   "lang": "en"
+  },
+  {
+   "title": "Pakistan’s Weekly SPI Drops 0.26% as Onion and Tomato Prices Fall - Bloom Pakistan",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdUl3bTVoWDU5UHp4MWJNWWNMZWtIYnVHZGVodnZtejRkMm1KWFRBYW1Mb3dMd0RQYUtPUm5oUUd4NEdYVkxVUGp0Mi05Smx5S2xzUnN6N041amExQmJaMzY2UVhzVTAtMXVjOF9vcTQ0VTV1blFGcU9OcXU5R19wRVl6dEFtdjhjRmt6YWpnNFo0TFVG?oc=5",
+   "date": "2026-12-04T10:13:38.000Z",
+   "publisher": "Bloom Pakistan",
+   "lang": "en"
+  },
+  {
+   "title": "Which everyday items became cheaper in Pakistan this week? - Pakistan Connect",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ZaUw5TG5hLVZ2T2VzYjZoVGlSdU94eHNlcHk4bGl0LUVqbm5ZZjdQZGJPcTNsV1NweE9tRnNBUGRZM1BmUnpGT0tPZENLeTZEc2VwS2xTbVM0YW0yR1JxZWlRdGV0VHYzdm1BN3NaeXJrR2lIWElYamRKNWRnQQ?oc=5",
+   "date": "2026-12-04T09:46:35.000Z",
+   "publisher": "Pakistan Connect",
+   "lang": "en"
+  },
+  {
+   "title": "Weekly inflation in Pakistan falls 0.26% as food prices ease - Pkrevenue.com",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1DWFVFT1Y5TERzTzg1TWhZYkZjV25WbTZXMDlabEwwaWNKQWZFZ21ZT1FNZVIxY3ktaHZWdHAyWWRuYnRtbXVuM2tHVmg2NnA4VkdjT2ZiTjRJQjlGSWlKTWY5bFRuMTAxSXp1N0lmOFM2Zw?oc=5",
+   "date": "2026-12-03T08:00:00.000Z",
+   "publisher": "Pkrevenue.com",
+   "lang": "en"
+  },
   {
    "title": "Onion prices soar across Pakistan - Bol News",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15UzF1NVVVOFJiWkhUY3RmRy1tY3BORjQ3ZjJqNG5RYkZJSEJCajdJOGFJTm43RzJ0YVVlOTczX3pKS0Q3cG5rdmRhTmwtak1HYnpadml3c09hX3E4a29hNklwbUY0M2ZyZkxuSUlUbDZnZ21a?oc=5",
@@ -151,28 +202,7 @@
    "date": "2026-12-02T13:33:55.000Z",
    "publisher": "Bloom Pakistan",
    "lang": "en"
-  },
-  {
-   "title": "Punjab seeks to control onion prices through off-season varieties - https://greenpost.com.pk/",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRGxyUWo0NW9LVGtnS2piSkdWYmhwYk5ObVFMU2lQQnYtbGRsd3laY2RVN0QxSFdEWUh5R212ZUtsUGhEdzB4RmlfaEtSdjVLLUVKZ0NyQVBMYXRsTnh0YXFwT0VZMWtJS1pLalRuMlhNUElSV2QySzBRbVNQWjlOMUZDUzNGNHpOT0NLQnRiUzR3TVhLMlE?oc=5",
-   "date": "2026-12-01T03:38:37.000Z",
-   "publisher": "https://greenpost.com.pk/",
-   "lang": "en"
-  },
-  {
-   "title": "Why Tomato and Onion Prices Swing So Sharply in Pakistan, and What It Does to Your Kitchen Budget - UrduPoint",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMzZfNmpwbkZwZ2tIa1YxNXNFZHl2OG5na0FZSmJvWHJsaE9rLTdMelVSeEdheDJRT25MOFBXd1dnMC1LNDRWZk1JMUE4R3ZrSUpudkxrUUNJMWFzQjNOd1VaX2l0NXB2Tk5jSTFYNWxtRnBiV0tuR0RjaDNhN3lURGFLUW1GNTRQeXViT0tsalk1WWxtOWZjYk5HUEtPaDlsbm40MFNpVF91dw?oc=5",
-   "date": "2026-11-30T11:47:18.000Z",
-   "publisher": "UrduPoint",
-   "lang": "en"
-  },
-  {
-   "title": "Explained: Will Pakistan-Bangladesh Trade MoU Affect Indian Onion Exports? - Free Press Journal",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcGpMWG5ZMFktS0ROSDN4OGpKLWJLSU1NeS1kdmcxYlAxS1VVUXc4TDdHVzBFM1JZZWktVVV1ZHNBSzdnM1JTTjh2YUYyeTMzeWhlU2dfNEtETnpZZFpueWJiLXFVZEhYRDdrb3hOMGFqTjBKZFdtSjN0R1oyNERBejF0d2EwTkRfbjdLUDNkX2MyMXpWTk9feG1SYnZ5S1pQOEEtZzJVQjJqcVZMY3fSAbMBQVVfeXFMUGhfeEJlWm9POVNzQkJXNGd1UjBmdXJUYlF5N0p1YXZiOVFoc0xqUkQ5RGJuVW9pVWk4WU1jMnc4ZGQyakMxRjFKUXNOckZHVWhTenRQN1dqcDc4NDh4djhnS191MGw1UUtXSUxSaGpnU3ZWNnBTUWlQUld4QnFBX3hBeHA4ODJONWpGVWRKOE55YjBLYlE3Y2NLdXRqQnp6eXpsYWhKZVNKN2JwMnlIVFFYbWc?oc=5",
-   "date": "2026-11-30T09:56:39.000Z",
-   "publisher": "Free Press Journal",
-   "lang": "en"
   }
  ],
- "updatedAt": "2026-12-04T08:36:13.207Z"
+ "updatedAt": "2026-12-05T04:56:37.390Z"
 }
