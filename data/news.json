@@ -3,67 +3,23 @@
   {
    "level": "medium",
    "items": [
-    "onion"
-   ],
-   "title_ur": "پیاز کی قیمتوں میں اضافے کی اطلاعات",
-   "title_en": "Reports of surging onion prices in local markets",
-   "summary_ur": "ملک کے کچھ حصوں میں پیاز کی قیمتوں میں اچانک اضافے کی خبریں سامنے آئی ہیں۔",
-   "summary_en": "Reports indicate sharp price increases for onions across several domestic markets prior to fresh crop arrivals.",
-   "source_indexes": [
-    33
-   ],
-   "expected_effect_en": "Temporary price volatility for onions in Karachi mandis until winter crop arrivals normalize.",
-   "expected_effect_ur": "کراچی منڈی میں نئی فصل کی مکمل آمد تک پیاز کی قیمتوں میں اتار چڑھاؤ آ سکتا ہے۔",
-   "sources": [
-    {
-     "title": "Onion prices soar across Pakistan - Bol News",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15UzF1NVVVOFJiWkhUY3RmRy1tY3BORjQ3ZjJqNG5RYkZJSEJCajdJOGFJTm43RzJ0YVVlOTczX3pKS0Q3cG5rdmRhTmwtak1HYnpadml3c09hX3E4a29hNklwbUY0M2ZyZkxuSUlUbDZnZ21a?oc=5",
-     "date": "2026-12-03T05:00:20.000Z",
-     "publisher": "Bol News",
-     "lang": "en"
-    }
-   ]
-  },
-  {
-   "level": "medium",
-   "items": [
-    "potato"
-   ],
-   "title_ur": "روس کو آلو کی برآمد سے مقامی سپلائی پر اثر",
-   "title_en": "Pakistan signs barter deal exporting potatoes to Russia",
-   "summary_ur": "پاکستان اور روس کے درمیان آلو اور دیگر اجناس کی بارٹر تجارت کا معاہدہ طے پا گیا ہے۔",
-   "summary_en": "Pakistan and Russia have signed a barter trade agreement to exchange domestic potatoes, rice, and kinnow for Russian pulses.",
-   "source_indexes": [
-    36
-   ],
-   "expected_effect_en": "Higher export demand may reduce local availability of potatoes, potentially putting upward pressure on wholesale prices.",
-   "expected_effect_ur": "آلو کی برآمد بڑھنے سے مقامی منڈیوں میں سپلائی پر دباؤ اور قیمتوں میں اضافہ ہو سکتا ہے۔",
-   "sources": [
-    {
-     "title": "Pakistan, Russia Sign Barter Trade Deals to Exchange Rice, Kinnow, Potatoes for Chickpeas, Lentils - Bloom Pakistan",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOTRxM0tXdS05ZzBlaFVRbTVUczNCZ20yeUtmaWswV09xcmg3UUZsNURPcDJ3R2xnN2s4WHhoanJuREZXMnZxQ3ZOVWY4NFlXZGJabWJHc3BKLTc0UDJTaEROc3BwRGJGWFpCaWo0eGtlYmN5SS11VW4zXzdlZHFXNw?oc=5",
-     "date": "2026-12-02T13:33:55.000Z",
-     "publisher": "Bloom Pakistan",
-     "lang": "en"
-    }
-   ]
-  },
-  {
-   "level": "low",
-   "items": [
     "onion",
-    "tomato"
+    "onion_small",
+    "tomato",
+    "tomato_g2"
    ],
-   "title_ur": "پیاز اور ٹماٹر کی قیمتوں میں کمی",
-   "title_en": "Onion and tomato prices decline in weekly SPI data",
-   "summary_ur": "پاکستان میں ہفتہ وار مہنگائی کی رپورٹ کے مطابق پیاز اور ٹماٹر کی قیمتوں میں کمی درج کی گئی ہے۔",
-   "summary_en": "Recent weekly sensitive price indicator (SPI) data shows easing food inflation in Pakistan, led by a reduction in tomato and onion prices.",
+   "title_ur": "پیاز اور ٹماٹر کی قیمتوں میں اتار چڑھاؤ",
+   "title_en": "Price Fluctuations for Onions and Tomatoes Across Pakistan",
+   "summary_ur": "سرکاری اعداد و شمار کے مطابق ہفتہ وار بنیادوں پر پیاز اور ٹماٹر کی قیمتوں میں کچھ کمی آئی ہے، لیکن کئی منڈیوں میں پیاز کے دام ابھی بھی چڑھے ہوئے ہیں۔",
+   "summary_en": "Official weekly data reports a slight reduction in onion and tomato prices, though regional wholesale reports highlight persistent pressure on onion rates.",
    "source_indexes": [
-    20,
-    22
+    22,
+    25,
+    38,
+    40
    ],
-   "expected_effect_en": "Short-term relief in Karachi retail markets with stable supply of onions and tomatoes.",
-   "expected_effect_ur": "کراچی کی مارکیٹ میں پیاز اور ٹماٹر کی سپلائی بہتر رہے گی اور قیمتیں مستحکم رہیں گی۔",
+   "expected_effect_en": "Karachi retail markets may see short-term volatility in onion and tomato prices before supplies stabilize.",
+   "expected_effect_ur": "کراچی کی منڈیوں میں پیاز اور ٹماٹر کے ریٹ میں عارضی اتار چڑھاؤ جاری رہ سکتا ہے۔",
    "sources": [
     {
      "title": "Pakistan’s Weekly SPI Drops 0.26% as Onion and Tomato Prices Fall - Bloom Pakistan",
@@ -78,16 +34,126 @@
      "date": "2026-12-04T09:46:35.000Z",
      "publisher": "Pakistan Connect",
      "lang": "en"
+    },
+    {
+     "title": "Weekly inflation in Pakistan falls 0.26% as food prices ease - Pkrevenue.com",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1DWFVFT1Y5TERzTzg1TWhZYkZjV25WbTZXMDlabEwwaWNKQWZFZ21ZT1FNZVIxY3ktaHZWdHAyWWRuYnRtbXVuM2tHVmg2NnA4VkdjT2ZiTjRJQjlGSWlKTWY5bFRuMTAxSXp1N0lmOFM2Zw?oc=5",
+     "date": "2026-12-03T08:00:00.000Z",
+     "publisher": "Pkrevenue.com",
+     "lang": "en"
+    },
+    {
+     "title": "Onion prices soar across Pakistan - Bol News",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15UzF1NVVVOFJiWkhUY3RmRy1tY3BORjQ3ZjJqNG5RYkZJSEJCajdJOGFJTm43RzJ0YVVlOTczX3pKS0Q3cG5rdmRhTmwtak1HYnpadml3c09hX3E4a29hNklwbUY0M2ZyZkxuSUlUbDZnZ21a?oc=5",
+     "date": "2026-12-03T05:00:20.000Z",
+     "publisher": "Bol News",
+     "lang": "en"
+    }
+   ]
+  },
+  {
+   "level": "low",
+   "items": [
+    "potato",
+    "potato_g2",
+    "potato_new"
+   ],
+   "title_ur": "پاکستان اور روس کے درمیان آلو کی تجارت کا معاہدہ",
+   "title_en": "Pakistan and Russia Sign Barter Trade Agreement Including Potatoes",
+   "summary_ur": "پاکستان اور روس کے درمیان بارٹر تجارت کا معاہدہ طے پایا ہے جس کے تحت پاکستان سے آلو، کنو اور چاول روس بھیجے جائیں گے۔",
+   "summary_en": "Pakistan and Russia have entered into a barter trade deal involving the export of Pakistani potatoes, kinnow, and rice in exchange for pulses.",
+   "source_indexes": [
+    44
+   ],
+   "expected_effect_en": "Barter exports may absorb new potato crop supplies without causing an immediate shortage in local mandis.",
+   "expected_effect_ur": "نئی فصل کی آمد کی وجہ سے آلو کی مقامی سپلائی مستحکم رہے گی اور برآمد سے ریٹ متوازن رہیں گے۔",
+   "sources": [
+    {
+     "title": "Pakistan, Russia Sign Barter Trade Deals to Exchange Rice, Kinnow, Potatoes for Chickpeas, Lentils - Bloom Pakistan",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOTRxM0tXdS05ZzBlaFVRbTVUczNCZ20yeUtmaWswV09xcmg3UUZsNURPcDJ3R2xnN2s4WHhoanJuREZXMnZxQ3ZOVWY4NFlXZGJabWJHc3BKLTc0UDJTaEROc3BwRGJGWFpCaWo0eGtlYmN5SS11VW4zXzdlZHFXNw?oc=5",
+     "date": "2026-12-02T13:33:55.000Z",
+     "publisher": "Bloom Pakistan",
+     "lang": "en"
     }
    ]
   }
  ],
  "articles": [
   {
+   "title": "Asheville Market Report: Onion and Potato Prices, December 4, 2026 - News and Statistics - IndexBox",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPN3RPTGt1bVNNZUw0Y3Q4UTRPTC0yUEhkZUtiVWNsNFlrQzM2eUdRc08wWGl4SU1jTFVPSWN4NGRoUDFrazNidFlCY01rTTA3dmxBdTU2MHdveVhXVWdUYUpzVU03dlRQMU5FLTk3WTVOY3c2YzQ0cEpyTWlIb3NpbmtmSHpjaTdnMU1wc2ttLTM2VGg5cHNzNWVLYUZJUF9WNmRZMXpiWjRqWU5yUnc?oc=5",
+   "date": "2026-12-04T20:10:23.000Z",
+   "publisher": "IndexBox",
+   "lang": "en"
+  },
+  {
+   "title": "Detroit Terminal Market Onion and Potato Prices Steady - Dec 4, 2026 - News and Statistics - IndexBox",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQY0NxLUxGUE9pUFdQS3I5Q01TOU9rOERTdXhhLXI4WFloS2hmbkN0Um9GcVFtUC1mMWgxeHR0bDl5R05nVHhxUlRSOTI2OG9VWHlCQXpyXzRFTC1ldVVnY2RLT3lvVV9QT3N0amhyZWp6THJJVGVQRldfQ3E5WUZfWjdHSnFWMFFkUnJyVXZGODhvVVM5elBjM2JB?oc=5",
+   "date": "2026-12-04T19:40:33.000Z",
+   "publisher": "IndexBox",
+   "lang": "en"
+  },
+  {
+   "title": "Chicago Onions and Potatoes Market Steady - USDA Report Dec 4, 2026 - News and Statistics - IndexBox",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQek9aSzFPWkVxRW12Q0lld281RFh4OWF6V09TYXc1a1BEZ2VTR2l5TjFwNlZCWExUZTctTUIyR2hsSkNrMnJVUEFSQXBZYWpjX3VfMVdGYVpYN014anMtcFRrUkloMElyclhzM3ZEMFlDOGZtcmpOYnN5V0E0SHBoeXBuSGM0WVJLSnBvRTRjcw?oc=5",
+   "date": "2026-12-04T19:30:33.000Z",
+   "publisher": "IndexBox",
+   "lang": "en"
+  },
+  {
+   "title": "Atlanta Terminal Market Report: Steady Onion and Potato Prices (Dec 4, 2026) - News and Statistics - IndexBox",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMGJWMVo0b25WalFpLXh0NHg3VlY5Y3Fyd0xVT21pR1I5czRvU2RqTFhNZndLUVdnZ0V2a00zUXdzWmFSbHRGMjFoWmZWUS1YaFJUQVp0a2JNRkVjSWNnSGVLY25aWkJzeHd3cXNicXNLYVg0cjZ4WjR1UWRJQkpUTGpDS1VzaC1JR1NMN21pSVlwZjhybzAwWVZvRXN5TTlpVFFhVmJtTVpnTWFNZkE?oc=5",
+   "date": "2026-12-04T19:20:22.000Z",
+   "publisher": "IndexBox",
+   "lang": "en"
+  },
+  {
+   "title": "Potato Crisis: West Bengal offers transport sops, storage extension - The Economic Times",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZ2o1VTlTajN5R0hqZWtLN0VaYjZxYjhTemoyeWZIakRteTV6cmFFaGREZm9aWWtsUHJXVFo2dXZUSVo2djMzUXByUnU2emZaOXh4MUJOb0NqTXRVejZBV3oyTGtlSWlhNFRiQzZSdGNVZVhLODRsejNnUkJoR3NBdXVfaDVNRGV5TG4wQWlLRl90RW04T1dYa1NOT050SGoybjZKdEREbmxZOExlc1JGbER1bW03Qm1mNlppQmNuRl90c1Q3dWJJbjNBcVJHR2JPV3BUU2VJT0IwT3dM0gHiAUFVX3lxTFBYanFEX3dBOHVtbHBRZENId2o1ekNhMF93T25lRnFJUWlWdlRqYVFoZk1ZaU5zNEZGSVhDbk9iTDI3dncyV3Z3NUVZeUpwQUJKd1ZQUjVrUGYwVF9iN3NLck9QWm8xMEhQX1RMdHROLUpvMUlQbVRQbmx4ZlFpSVlSREplLU5iemdUZThEUll4bktRSl9nR2FucXlXMGhoX2lTbTFUbktzaU1nTG50ck9hZDRaU2pNakJWR0tNal8yOThqZmZ1NXFjT2I5ZDRkYUdyV1laOGVtR3hWb3FYeGw2dWc?oc=5",
+   "date": "2026-12-04T18:52:29.000Z",
+   "publisher": "The Economic Times",
+   "lang": "en"
+  },
+  {
+   "title": "With Kharif arrivals, onion prices coming down, says government - The Hindu",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbG1XcFkzZGFKcHBXem8tVmpaSjBBa3A1Z3J1eWJpSjFNcXdMR2o3c1F0WVFST0Q4YThGcFdFeEJPdzdkODlZR0c0M2p3U3ZiX0NwT3FwVl8yVktaM0JHRmxwdEo2SXc4S05aNEN2eGlTeTB6VmFXcWozTjB0NkZyV2xObTdpS2pqTVlScHRBdFFGbFdwaU9mRFJWeUF5MWJFeWdXeWk3YkE5bDQ5RmF6SkluQXdGWkktSTlYLdIBwwFBVV95cUxPNzltblVaMF9EbzR6dy1NWHI1aW40QjhOT0xaSVRCSlhna1hMZVNScVQzWGM4eXpjbFBybDNGc2p6ejhwWE1Wd1FqTjdDZGZZQUIybFpiVnloaV8wRktYVzRyZGZUdkJBVjA5U3FUUnVNalo2SkNmSzBuZG83QUxMZ1pLZHlHaFJTWnRXNG1OVXFVamJBSUVIZjlMM1pva3dmajh6VTRGTDVZdEF1UldqSjNBUGRBNnB0NnBXQ2lBZW00dFU?oc=5",
+   "date": "2026-12-04T17:29:03.000Z",
+   "publisher": "The Hindu",
+   "lang": "en"
+  },
+  {
+   "title": "Onion Prices Fall 41% as Fresh Kharif Arrivals Boost Supply - Global Governance News",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOUJjMmdpYWxwYVRLcXEtY2M1N25FXzhkR2VwT2xpT0dyclBCS2FpaWxteWZjeWFjYmtIVXA1NGhYcjZiWTlubC1hc1ZxVUZjdTF4bjh4clQ5dzlhVHNIZVhRRW0zT2ZKY0JJelJKdm9kay1HUkx2Y0dfUmxZc2VjdmpWaWkzTzJabUdqNHllTFpQa1hVdGlV?oc=5",
+   "date": "2026-12-04T15:50:59.000Z",
+   "publisher": "Global Governance News",
+   "lang": "en"
+  },
+  {
+   "title": "Onion wholesale prices fall 41% in a month on higher kharif arrivals: Govt - Jammu Links News",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQam9aNHJCWWdKU3dncWZCM0RETU1iYTRyYVFlQW82SVNKNGsyTUpUR3NmQ2xwQ1docmlCZWIzcWFrcE95SFRYMzJ3VjVWcWJudWNaWERuVHFyZFFQeHhjS0tPa0FIVm1oSWs1ZVR1NkRsZFFPYzVsSERGa0VSQUlLRXh4RTFiQmlTSXl3S2hVOGtENDNCM3NWM1MzTlZhVXdPeDlIX3NpNA?oc=5",
+   "date": "2026-12-04T11:00:29.000Z",
+   "publisher": "Jammu Links News",
+   "lang": "en"
+  },
+  {
+   "title": "All-India average onion mandi price drops 41% as fresh Kharif supplies surge - Big News Network.com",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQjJjdk9tZnhaUEJSRXBmZVk3SjJzN1J0bnJpbmxBcWhoTmpJMWZKcHFLR2pjNUxJc1pUZWthRFdPRDhfX0RmQU1oQmwtOG5jczA2NFUzQ0VPTDR0TmJzMlZMaTlQOXdfTV9pOWZPOFJMRjZTaEJOUUJjT3g2YXdQS0Y1R1B1SG5kbXdGTWFTWHdDTHJUZDhTMlJBdmJfTElST0VOeloxQnRXMS0yY2o1OEVmWHNRNDNlWW1YU1p3?oc=5",
+   "date": "2026-12-04T10:33:00.000Z",
+   "publisher": "Big News Network.com",
+   "lang": "en"
+  },
+  {
    "title": "Pakistan’s Weekly SPI Drops 0.26% as Onion and Tomato Prices Fall - Bloom Pakistan",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdUl3bTVoWDU5UHp4MWJNWWNMZWtIYnVHZGVodnZtejRkMm1KWFRBYW1Mb3dMd0RQYUtPUm5oUUd4NEdYVkxVUGp0Mi05Smx5S2xzUnN6N041amExQmJaMzY2UVhzVTAtMXVjOF9vcTQ0VTV1blFGcU9OcXU5R19wRVl6dEFtdjhjRmt6YWpnNFo0TFVG?oc=5",
    "date": "2026-12-04T10:13:38.000Z",
    "publisher": "Bloom Pakistan",
+   "lang": "en"
+  },
+  {
+   "title": "Onion wholesale prices fall 41% in a month as fresh kharif supplies flood mandis - Business Upturn",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdTFXNlN4UFAxTHF1YTkxX0NWTmxNY1Znc2hMV1hXMjVmNThRZWZiMGJ5QjlRdnhJclpmV240V3dYWkNpXzVsU3dSa2Ztc09LcVU5ZllCSnpXQjJZYWtFWXBqZ0hJWk02VUpUSUlCM3ZXeGN5bWZURzc0UG1XRndwbkp3dnc3ekNvTjVaNkpsUER1amIyUHNJczNSazZ0RTVpQTdnSTFuRXBnbWRTMEhKLXVaT1I1WFN2dHd0akV2N1hZYVRTUEVEXw?oc=5",
+   "date": "2026-12-04T10:10:38.000Z",
+   "publisher": "Business Upturn",
    "lang": "en"
   },
   {
@@ -98,6 +164,55 @@
    "lang": "en"
   },
   {
+   "title": "Onion prices fall 41% in a month as fresh kharif arrivals boost supply - The Economic Times",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOQjg3Mm1pcDg1N3B1UGtseDQweWpHX2thWUFzVzhFa2dMdHAwUGljY3p1ZmtPOEFxUjMtLXRIQmtacF93Z0N3NGFyZmEtY0VMQnp5a3UyYWxtbU9fSzI5VGhoN0FzNGM4bGtXQU5WUk8wUWlhczlmU3BGbm9Ua1V4TWxhSGJxajNpam1lVVQtbmNjOXBGUjVMZm9QYXVHakFTbm83UGtCM0Z6QUt2X2k5Z3NCc3RLQU5aQ0Zvd1BhUDJtR3BsaUl3bDNOUFgzLVN4LU5XNkdxWGJ4ODZaSkpHNmxn0gHnAUFVX3lxTE5uVnB0M0hleHVJWmh3RE5fRzZpT2x0eks4OEo0Z1VKbEUyMXF5SjNYY0hhN3AxWmlGSFNZU0RDTUdTSjByb0dQQkhZOVVCRzUwb1A5TG95dm1Ob1c2TFNBSGtYZkZ1R19sRG1ONmRSeWwyVEZGWDBTUHh1aURKNFpIeUhPSXFFQzBuQm95cFJIdjY1Q1ZEVDlxYzM3eG1XbGw2elptaEtXcXR4MTZBUnc3OTlrMjhPVWhRcU5IMDJqakJaY2ExdUx4WHkxUnF3dUtJdXFpdlFZU2ZRbDVTZFJqVHdjdUVQaw?oc=5",
+   "date": "2026-12-04T09:15:57.000Z",
+   "publisher": "The Economic Times",
+   "lang": "en"
+  },
+  {
+   "title": "Average Onion Mandi Prices Decline Nearly 41 Pc As Fresh Kharif Crop Arrives - Ommcom News",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORENUbzVhdTRMLWdQU0pJdHJnT25jUGE4cWwydXctNlVsUThUZ0FBeElzbGFGRUdHNW91SV9ZUjJZbkFfTEFVblQySEplTzdiNFh4Qk5Yc0NBaWJqMXJQOWN0a1pFZGdOQm5UQjFhT3BkQ2RtOUQyVXZMVnBTQ2NYOU9yeUVlVVllSU80MkE1dnFKejB6MkFrY1FMQjBrZ1VrMTAtU2ZvUzU4QXRVcDEyTDdpc00?oc=5",
+   "date": "2026-12-04T08:53:21.000Z",
+   "publisher": "Ommcom News",
+   "lang": "en"
+  },
+  {
+   "title": "60% price rise in a week: Humble potato packs a punch, guts pockets - The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSWlyc0swaXpOV2E2LWZYM0xld1doRFFpbHFTN3p5djl4eWNSY2QtRDR5d1VESVlDYlVyRU1yMUJaWHd1QUlreEFtWERfTEZvZXZoaF9LN2ZtUkZlTjJheXpESTMxRlBUdWxpLU5BVTNvSHRqVnNxenB2N2o5Q0xIVkdfVzBGamtTU0RhRExiTmZ2Y1V2QkZRRS1xZ0VrN1E3YjhuUWl0a3E4cV9aZFZzTENMeGpCM3J4TVVQbUl4UUFhaWpVb3llanJpU05rcW1xbkg5LVl30gHbAUFVX3lxTFBrQ0pzXzhjQnpBZEtUYVJMTUxHVkxOdXhURUxzVmUwT1YtWFBrd1lzQzNHSnJmMHRDVFZFRDZQQ1JVck14VWd2T1Jwa0kyVmxGVWtWNFktaDhPZV9nTk1mQWh6NXpRZDVVeDE0ZlNQSGhtTzl2M05hV3J3b3doeDBUMWRYcEh6dUpTX2tENXQ4LTc2UDJjcTdvM2RMZWdjbkk1S1ZQU0g2UU1WRnd2eThPVC1LNnhiSkxseG5zS0d1YkZESmlKaUtSRGhfUUU0YjB5dWxUb09GQzJTZw?oc=5",
+   "date": "2026-12-03T20:48:00.000Z",
+   "publisher": "The Times of India",
+   "lang": "en"
+  },
+  {
+   "title": "Boston Terminal Market Report: Steady Onion and Potato Prices (Dec 3, 2026) - News and Statistics - IndexBox",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNN0J0cmFNNHJaVmdBYV8weVRVU3ZCRXZtLWlBSTB1ZUNKY2hBV3c1aVJ1QzJmZFdoWFBGeWlXS3hLS2o0dkw5M1o0R0s5ZG5GUlE5b2RGRWxja2h4UUxXWC1OMENiRkNGVzVLZEt3SWVRUUlzNFpFZkNXZlRqZ0tMVlZHbDJ5WHM0TGVZVEs4WTJoVzVUTGpmUGlucXF4UkU5ODVkag?oc=5",
+   "date": "2026-12-03T18:20:25.000Z",
+   "publisher": "IndexBox",
+   "lang": "en"
+  },
+  {
+   "title": "Potato prices in Ukraine could rise by 50% by the end of winter - UA.NEWS",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQ3Y2YkN0T3lDV2dqUlg5LTE5UEJ2Q2ZONWdzbGlpVUdvc2Y2dV8xOUZnUWpjcWlhTmRNTzFMSGVDbDd4V2lmR0kzSjRpcDBiMG5BNVl2RHlPLWpfbGNTblVicnVWMWY2OGFUTGNYUDQ5dVVhQTNWbXVIVDRiMS1fRXFkLVBzV1VxbkhRUzRkUQ?oc=5",
+   "date": "2026-12-03T13:08:37.000Z",
+   "publisher": "UA.NEWS",
+   "lang": "en"
+  },
+  {
+   "title": "Onion Prices India, 3 Dec 2026: Plunge on Surging Kharif Crop - CMB News",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQkpITEN6cnJTNGRwLVBBRFo1Nmc4QzNyTG5oNTE5V0xzNExTZG5sMUY0bm9wWGpkNlhmTzFHQUVmNU96TnZUZXNJUlNicmZUUEd6Vzl0MkxHakJ4MG5mWktFZlNDSXA1TFVPdEo1WVYxR0xUTzQydWo0UXlic0IxMzhISEpFM0Y2R3c?oc=5",
+   "date": "2026-12-03T08:33:46.000Z",
+   "publisher": "CMB News",
+   "lang": "en"
+  },
+  {
+   "title": "Weekly inflation in Pakistan falls 0.26% as food prices ease - Pkrevenue.com",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1DWFVFT1Y5TERzTzg1TWhZYkZjV25WbTZXMDlabEwwaWNKQWZFZ21ZT1FNZVIxY3ktaHZWdHAyWWRuYnRtbXVuM2tHVmg2NnA4VkdjT2ZiTjRJQjlGSWlKTWY5bFRuMTAxSXp1N0lmOFM2Zw?oc=5",
+   "date": "2026-12-03T08:00:00.000Z",
+   "publisher": "Pkrevenue.com",
+   "lang": "en"
+  },
+  {
    "title": "Onion prices soar across Pakistan - Bol News",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15UzF1NVVVOFJiWkhUY3RmRy1tY3BORjQ3ZjJqNG5RYkZJSEJCajdJOGFJTm43RzJ0YVVlOTczX3pKS0Q3cG5rdmRhTmwtak1HYnpadml3c09hX3E4a29hNklwbUY0M2ZyZkxuSUlUbDZnZ21a?oc=5",
    "date": "2026-12-03T05:00:20.000Z",
@@ -105,10 +220,17 @@
    "lang": "en"
   },
   {
-   "title": "Pakistan likely to experience warmer winter, below-normal rainfall in parts: PMD - Geo News",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYnZDQ2h1dnpwTWlOSW5QNkUwYXo2UnRUSDRueGZxZG9wdmRYWVJrSGt3aEFqXzFRdHdFemhRbVpNbHhyTFdWT0h0VzJvZENMbUU5dkxjQ0dLSEdmNmNWRXFta2E4WXFhUTFVWW90NGQzLUEzVWFNTC1LdzA2eXJocHVKZDFZeFFxd1ZIQlF4UFk4bzJ3bEhkYVdLQ2RxQ1hDSU5JdkFlVTdKNnh5T3dfUmJTV0o0QXdPb3c?oc=5",
-   "date": "2026-12-02T16:50:00.000Z",
-   "publisher": "Geo News",
+   "title": "Miami Onion and Potato Prices Steady in USDA December 2, 2026 Report - News and Statistics - IndexBox",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdlJQSzJvTWsyRUZWM0I1blM4a1p4YXl1MFBDcWZjc0NKbm1TVGJVRVEzR20xSkZvTTdxMzhMTkVPa0dQYjlPT0lfdEdDbUUzci1FNGVlYkpXYzJiTGVqWl9kSEZ5OTllZXEtQnh5Sk4xV1RoSGhXZHdYbUhMS3NteTYwRGNMMklkemdobDY4VGhyX19Eek5B?oc=5",
+   "date": "2026-12-02T19:20:47.000Z",
+   "publisher": "IndexBox",
+   "lang": "en"
+  },
+  {
+   "title": "Onion prices crash 30% in 10 days as kharif arrivals rise, export demand weakens - The Economic Times",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQTHZkQll6a0dCcF9FN1AtUk9qc0UzZUJLVFVSWC12SVZMOTVBbC1vQWc5Y3BPOTVzdXJTZ1lpSE5vOWVSWmFXVUQ0OHBFUzlKZWtNSWxMUFNMblZ6dXZKLTVSX2dBWnZVMXg1NXBwaktlQlI3RUF0NGNYVmluWW5odEd2UlBJU3FMYTRHWE9jeXZCaS1RZmxCbVVXOVZYRG9VeEd1MllhV1lLamFaSVNFa2ZtX29iemxMbnFoMG1Vck5vOHljTHJldV80QlZGbmlDOUZiX0JpU1JhX3JMNy1VNmRheEhldjE0YXdiZEZR0gHzAUFVX3lxTE1Sb1FQcWpqM2lqLWhjZkZEU2lOQ1ZKb1ZVTEFEY0V3SVBVTUxUbnB2LUVzNkFuYnV4QUU5T1VLU0g5MlhqQXI3UVgzdUF1cWR0VE5iMWh6YV9kY1hjN1d0RG9YV0s1OWZ6VnI2bUJidU9QRkx4cFY1RE1JOUowZkRsd01fSGVmeVdsZGx5TEh1UlFUcks1djF2TjEyTEx6Tlh2Z25HUHoyYV9FOTdrVG0tQWNjeEJlMEdfX0FqanlmZk41RjdIOEhzdVk5WWpUazY3X2hyNmVSTVdRVjJPaFNUVnJnMWlMQ1BFdGdFZ1N6S0dpSQ?oc=5",
+   "date": "2026-12-02T18:48:31.000Z",
+   "publisher": "The Economic Times",
    "lang": "en"
   },
   {
@@ -119,5 +241,5 @@
    "lang": "en"
   }
  ],
- "updatedAt": "2026-12-05T08:18:08.791Z"
+ "updatedAt": "2026-12-06T04:58:40.634Z"
 }
