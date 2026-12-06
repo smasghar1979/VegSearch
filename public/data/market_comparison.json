@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-06T03:19:09.145Z",
+  "generated_at": "2026-12-06T06:22:01.998Z",
   "date_pkt": "2026-12-06",
-  "run_at_pkt": "6 Dec, 8:19 am PKT",
+  "run_at_pkt": "6 Dec, 11:22 am PKT",
   "store_order": [
     "carrefour",
     "metro",
@@ -282,7 +282,7 @@
       "name_ur": "فریش باسکٹ",
       "url": "https://freshbasket.com.pk",
       "status": "ok",
-      "item_count": 56,
+      "item_count": 55,
       "last_checked_date": "2026-12-06",
       "site_reported_date": null,
       "price_last_changed_date": "2026-12-06",
@@ -376,19 +376,6 @@
           "last_checked_date": "2026-12-06",
           "site_reported_date": null,
           "price_last_changed_date": "2026-11-23",
-          "status": "unchanged"
-        },
-        "potato": {
-          "id": "potato",
-          "raw_name": "Potato Loose",
-          "price": 80,
-          "unit": "kg",
-          "raw_price": 80,
-          "pack_unit": "1kg",
-          "original_pack_label": "Rs. 80 / 1kg",
-          "last_checked_date": "2026-12-06",
-          "site_reported_date": null,
-          "price_last_changed_date": "2026-12-04",
           "status": "unchanged"
         },
         "capsicum": {
@@ -485,67 +472,67 @@
         "spinach": {
           "id": "spinach",
           "raw_name": "Palak/Spinach",
-          "price": 150,
+          "price": 130,
           "unit": "kg",
-          "raw_price": 75,
+          "raw_price": 65,
           "pack_unit": "0.5kg",
-          "original_pack_label": "Rs. 75 / 0.5kg",
+          "original_pack_label": "Rs. 65 / 0.5kg",
           "last_checked_date": "2026-12-06",
           "site_reported_date": null,
-          "price_last_changed_date": "2026-12-03",
-          "status": "unchanged"
+          "price_last_changed_date": "2026-12-06",
+          "status": "updated_today"
         },
         "bottle_gourd": {
           "id": "bottle_gourd",
           "raw_name": "Long Gourd/Loki",
-          "price": 230,
+          "price": 210,
           "unit": "kg",
-          "raw_price": 115,
+          "raw_price": 105,
           "pack_unit": "0.5kg",
-          "original_pack_label": "Rs. 115 / 0.5kg",
+          "original_pack_label": "Rs. 105 / 0.5kg",
           "last_checked_date": "2026-12-06",
           "site_reported_date": null,
-          "price_last_changed_date": "2026-12-03",
-          "status": "unchanged"
+          "price_last_changed_date": "2026-12-06",
+          "status": "updated_today"
         },
         "ridge_gourd": {
           "id": "ridge_gourd",
           "raw_name": "Turai",
-          "price": 280,
+          "price": 260,
           "unit": "kg",
-          "raw_price": 140,
+          "raw_price": 130,
           "pack_unit": "0.5kg",
-          "original_pack_label": "Rs. 140 / 0.5kg",
+          "original_pack_label": "Rs. 130 / 0.5kg",
           "last_checked_date": "2026-12-06",
           "site_reported_date": null,
-          "price_last_changed_date": "2026-12-05",
-          "status": "unchanged"
+          "price_last_changed_date": "2026-12-06",
+          "status": "updated_today"
         },
         "garlic_china": {
           "id": "garlic_china",
           "raw_name": "Garlic - China",
-          "price": 612,
+          "price": 596,
           "unit": "kg",
-          "raw_price": 153,
+          "raw_price": 149,
           "pack_unit": "0.25kg",
-          "original_pack_label": "Rs. 153 / 0.25kg",
+          "original_pack_label": "Rs. 149 / 0.25kg",
           "last_checked_date": "2026-12-06",
           "site_reported_date": null,
-          "price_last_changed_date": "2026-12-01",
-          "status": "unchanged"
+          "price_last_changed_date": "2026-12-06",
+          "status": "updated_today"
         },
         "peas": {
           "id": "peas",
           "raw_name": "Peas/Matar",
-          "price": 460,
+          "price": 496,
           "unit": "kg",
-          "raw_price": 115,
+          "raw_price": 124,
           "pack_unit": "0.25kg",
-          "original_pack_label": "Rs. 115 / 0.25kg",
+          "original_pack_label": "Rs. 124 / 0.25kg",
           "last_checked_date": "2026-12-06",
           "site_reported_date": null,
-          "price_last_changed_date": "2026-12-05",
-          "status": "unchanged"
+          "price_last_changed_date": "2026-12-06",
+          "status": "updated_today"
         },
         "cabbage": {
           "id": "cabbage",
@@ -571,7 +558,7 @@
           "last_checked_date": "2026-12-06",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-06",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "curry_leaves": {
           "id": "curry_leaves",
@@ -602,15 +589,15 @@
         "beans": {
           "id": "beans",
           "raw_name": "French Beans",
-          "price": 240,
+          "price": 220,
           "unit": "kg",
-          "raw_price": 60,
+          "raw_price": 55,
           "pack_unit": "0.25kg",
-          "original_pack_label": "Rs. 60 / 0.25kg",
+          "original_pack_label": "Rs. 55 / 0.25kg",
           "last_checked_date": "2026-12-06",
           "site_reported_date": null,
-          "price_last_changed_date": "2026-12-05",
-          "status": "unchanged"
+          "price_last_changed_date": "2026-12-06",
+          "status": "updated_today"
         },
         "garlic_local": {
           "id": "garlic_local",
@@ -628,15 +615,15 @@
         "brinjal_long": {
           "id": "brinjal_long",
           "raw_name": "Baingan/Brinjal - Long",
-          "price": 150,
+          "price": 160,
           "unit": "kg",
-          "raw_price": 75,
+          "raw_price": 80,
           "pack_unit": "0.5kg",
-          "original_pack_label": "Rs. 75 / 0.5kg",
+          "original_pack_label": "Rs. 80 / 0.5kg",
           "last_checked_date": "2026-12-06",
           "site_reported_date": null,
-          "price_last_changed_date": "2026-12-05",
-          "status": "unchanged"
+          "price_last_changed_date": "2026-12-06",
+          "status": "updated_today"
         },
         "sweet_potato": {
           "id": "sweet_potato",
@@ -677,6 +664,19 @@
           "price_last_changed_date": "2026-12-05",
           "status": "unchanged"
         },
+        "potato": {
+          "id": "potato",
+          "raw_name": "Potato Loose",
+          "price": 80,
+          "unit": "kg",
+          "raw_price": 80,
+          "pack_unit": "1kg",
+          "original_pack_label": "Rs. 80 / 1kg",
+          "last_checked_date": "2026-12-06",
+          "site_reported_date": null,
+          "price_last_changed_date": "2026-12-04",
+          "status": "unchanged"
+        },
         "taro": {
           "id": "taro",
           "raw_name": "Arvi",
@@ -714,19 +714,6 @@
           "last_checked_date": "2026-12-06",
           "site_reported_date": null,
           "price_last_changed_date": "2026-11-28",
-          "status": "unchanged"
-        },
-        "fenugreek": {
-          "id": "fenugreek",
-          "raw_name": "Small Methi (5 Bunch)",
-          "price": 75,
-          "unit": "bunch",
-          "raw_price": 75,
-          "pack_unit": "bunch",
-          "original_pack_label": "Rs. 75 / bunch",
-          "last_checked_date": "2026-12-06",
-          "site_reported_date": null,
-          "price_last_changed_date": "2026-11-24",
           "status": "unchanged"
         },
         "banana": {
@@ -807,19 +794,6 @@
           "price_last_changed_date": "2026-12-04",
           "status": "unchanged"
         },
-        "guava": {
-          "id": "guava",
-          "raw_name": "Guava/Amrood ( 1-Kg )",
-          "price": 395,
-          "unit": "kg",
-          "raw_price": 395,
-          "pack_unit": "1kg",
-          "original_pack_label": "Rs. 395 / 1kg",
-          "last_checked_date": "2026-12-06",
-          "site_reported_date": null,
-          "price_last_changed_date": "2026-12-06",
-          "status": "updated_today"
-        },
         "apple_golden": {
           "id": "apple_golden",
           "raw_name": "Apple - Golden",
@@ -872,6 +846,19 @@
           "price_last_changed_date": "2026-12-02",
           "status": "unchanged"
         },
+        "guava": {
+          "id": "guava",
+          "raw_name": "Guava/Amrood - Larkhana-Per Kg",
+          "price": 475,
+          "unit": "kg",
+          "raw_price": 475,
+          "pack_unit": "1kg",
+          "original_pack_label": "Rs. 475 / 1kg",
+          "last_checked_date": "2026-12-06",
+          "site_reported_date": null,
+          "price_last_changed_date": "2026-12-06",
+          "status": "updated_today"
+        },
         "pomegranate_kandhari": {
           "id": "pomegranate_kandhari",
           "raw_name": "Anaar/Pomegranate - Kandhari - ( kg )",
@@ -909,7 +896,7 @@
           "last_checked_date": "2026-12-06",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-06",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "mango": {
           "id": "mango",
@@ -935,7 +922,7 @@
           "last_checked_date": "2026-12-06",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-06",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "mango_chaunsa": {
           "id": "mango_chaunsa",
@@ -1125,7 +1112,7 @@
           "last_checked_date": "2026-12-06",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-06",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "chikoo": {
           "id": "chikoo",
@@ -1268,7 +1255,7 @@
           "last_checked_date": "2026-12-06",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-06",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "coconut": {
           "id": "coconut",
