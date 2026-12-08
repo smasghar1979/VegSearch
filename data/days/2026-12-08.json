@@ -1,0 +1,50 @@
+{
+ "date": "2026-12-08",
+ "source": {
+  "id": "commissioner_karachi",
+  "name_en": "Commissioner Karachi Division (Bureau of Supply & Prices / Market Committee)",
+  "name_ur": "کمشنر کراچی ڈویژن (بیورو آف سپلائی اینڈ پرائسز / مارکیٹ کمیٹی)",
+  "page": "https://commissionerkarachi.gos.pk/price-list",
+  "date": "2026-12-08",
+  "url": "https://commissionerkarachi.gos.pk/storage/price-lists/sqknrXuUM7Y9bNXJLw5w6OfTiytKnyGsV7UmFWSo.jpg"
+ },
+ "files": [
+  {
+   "kind": "fruits",
+   "url": "https://commissionerkarachi.gos.pk/storage/price-lists/sqknrXuUM7Y9bNXJLw5w6OfTiytKnyGsV7UmFWSo.jpg",
+   "count": 1,
+   "listedDate": "2026-12-08",
+   "printedDate": "2026-12-08"
+  },
+  {
+   "kind": "vegetables",
+   "url": "https://commissionerkarachi.gos.pk/storage/price-lists/GSmpKRnX9CBfq9A45lVE0ZGyOhV1YkOWty024cVm.jpg",
+   "count": 1,
+   "listedDate": "2026-12-08",
+   "printedDate": "2026-12-08"
+  }
+ ],
+ "items": [
+  {
+   "id": "banana",
+   "en": "Banana (Grade 1)",
+   "ur": "کیلا (درجہ اول)",
+   "cat": "fruit",
+   "unit": "dozen",
+   "a": 85,
+   "w": 90,
+   "r": null
+  },
+  {
+   "id": "potato",
+   "en": "Potato (Grade 1)",
+   "ur": "آلو (درجہ اول)",
+   "cat": "veg",
+   "unit": "kg",
+   "a": 28,
+   "w": 3058,
+   "r": null
+  }
+ ],
+ "updatedAt": "2026-12-08T08:40:31.141Z"
+}

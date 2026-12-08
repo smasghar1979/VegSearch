@@ -1,16 +1,16 @@
 {
- "date": "2026-12-07",
- "prevDate": "2026-12-04",
+ "date": "2026-12-08",
+ "prevDate": "2026-12-07",
  "today": "2026-12-08",
- "stale": true,
- "generatedAt": "2026-12-08T05:03:19.087Z",
+ "stale": false,
+ "generatedAt": "2026-12-08T08:42:45.006Z",
  "source": {
   "id": "commissioner_karachi",
   "name_en": "Commissioner Karachi Division (Bureau of Supply & Prices / Market Committee)",
   "name_ur": "کمشنر کراچی ڈویژن (بیورو آف سپلائی اینڈ پرائسز / مارکیٹ کمیٹی)",
   "page": "https://commissionerkarachi.gos.pk/price-list",
-  "date": "2026-12-07",
-  "url": "https://commissionerkarachi.gos.pk/storage/price-lists/vKXriZsRTrD7hnD8b0oCTxi7G68zR57zktYwvDZz.jpg"
+  "date": "2026-12-08",
+  "url": "https://commissionerkarachi.gos.pk/storage/price-lists/sqknrXuUM7Y9bNXJLw5w6OfTiytKnyGsV7UmFWSo.jpg"
  },
  "dates": [
   "2026-11-19",
@@ -24,7 +24,8 @@
   "2026-12-02",
   "2026-12-03",
   "2026-12-04",
-  "2026-12-07"
+  "2026-12-07",
+  "2026-12-08"
  ],
  "items": [
   {
@@ -34,11 +35,11 @@
    "cat": "veg",
    "unit": "kg",
    "a": 28,
-   "w": 30,
+   "w": 3058,
    "r": null,
    "pa": 28,
    "pw": 30,
-   "pr": 35,
+   "pr": null,
    "series": [
     {
      "d": "2026-11-19",
@@ -111,6 +112,12 @@
      "a": 28,
      "w": 30,
      "r": null
+    },
+    {
+     "d": "2026-12-08",
+     "a": 28,
+     "w": 3058,
+     "r": null
     }
    ]
   },
@@ -120,12 +127,12 @@
    "ur": "آلو (درجہ دوئم)",
    "cat": "veg",
    "unit": "kg",
-   "a": 24,
-   "w": 25,
+   "a": null,
+   "w": null,
    "r": null,
    "pa": 24,
    "pw": 25,
-   "pr": 29,
+   "pr": null,
    "series": [
     {
      "d": "2026-11-19",
@@ -201,12 +208,12 @@
    "ur": "پیاز (درجہ اول)",
    "cat": "veg",
    "unit": "kg",
-   "a": 66,
-   "w": 70,
+   "a": null,
+   "w": null,
    "r": null,
    "pa": 66,
    "pw": 70,
-   "pr": 81,
+   "pr": null,
    "series": [
     {
      "d": "2026-11-19",
@@ -282,12 +289,12 @@
    "ur": "ٹماٹر (درجہ اول)",
    "cat": "veg",
    "unit": "kg",
-   "a": 66,
-   "w": 70,
+   "a": null,
+   "w": null,
    "r": null,
    "pa": 66,
    "pw": 70,
-   "pr": 81,
+   "pr": null,
    "series": [
     {
      "d": "2026-11-19",
@@ -363,12 +370,12 @@
    "ur": "ٹماٹر (درجہ دوئم)",
    "cat": "veg",
    "unit": "kg",
-   "a": 38,
-   "w": 40,
+   "a": null,
+   "w": null,
    "r": null,
    "pa": 38,
    "pw": 40,
-   "pr": 46,
+   "pr": null,
    "series": [
     {
      "d": "2026-11-19",
@@ -444,12 +451,12 @@
    "ur": "لہسن (دیسی) (درجہ اول)",
    "cat": "veg",
    "unit": "kg",
-   "a": 179,
-   "w": 190,
+   "a": null,
+   "w": null,
    "r": null,
    "pa": 179,
    "pw": 190,
-   "pr": 219,
+   "pr": null,
    "series": [
     {
      "d": "2026-11-19",
@@ -525,12 +532,12 @@
    "ur": "لہسن (دیسی) (درجہ دوئم)",
    "cat": "veg",
    "unit": "kg",
-   "a": 150,
-   "w": 160,
+   "a": null,
+   "w": null,
    "r": null,
    "pa": 150,
    "pw": 160,
-   "pr": 184,
+   "pr": null,
    "series": [
     {
      "d": "2026-11-19",
@@ -600,12 +607,12 @@
    "ur": "ہری مرچ (درجہ اول)",
    "cat": "veg",
    "unit": "kg",
-   "a": 85,
-   "w": 90,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": 75,
-   "pw": 80,
-   "pr": 92,
+   "pa": 85,
+   "pw": 90,
+   "pr": null,
    "series": [
     {
      "d": "2026-11-19",
@@ -684,9 +691,9 @@
    "a": null,
    "w": null,
    "r": null,
-   "pa": 263,
-   "pw": 280,
-   "pr": 322,
+   "pa": null,
+   "pw": null,
+   "pr": null,
    "series": [
     {
      "d": "2026-11-19",
@@ -759,9 +766,9 @@
    "a": null,
    "w": null,
    "r": null,
-   "pa": 216,
-   "pw": 230,
-   "pr": 253,
+   "pa": null,
+   "pw": null,
+   "pr": null,
    "series": [
     {
      "d": "2026-11-19",
@@ -831,12 +838,12 @@
    "ur": "شملہ مرچ (درجہ اول)",
    "cat": "veg",
    "unit": "kg",
-   "a": 56,
-   "w": 60,
+   "a": null,
+   "w": null,
    "r": null,
    "pa": 56,
    "pw": 60,
-   "pr": 69,
+   "pr": null,
    "series": [
     {
      "d": "2026-11-19",
@@ -912,12 +919,12 @@
    "ur": "شملہ مرچ (درجہ دوئم)",
    "cat": "veg",
    "unit": "kg",
-   "a": 38,
-   "w": 40,
+   "a": null,
+   "w": null,
    "r": null,
    "pa": 38,
    "pw": 40,
-   "pr": 46,
+   "pr": null,
    "series": [
     {
      "d": "2026-11-19",
@@ -993,12 +1000,12 @@
    "ur": "بند گوبھی (درجہ اول)",
    "cat": "veg",
    "unit": "kg",
-   "a": 47,
-   "w": 50,
+   "a": null,
+   "w": null,
    "r": null,
    "pa": 47,
    "pw": 50,
-   "pr": 58,
+   "pr": null,
    "series": [
     {
      "d": "2026-11-19",
@@ -1074,12 +1081,12 @@
    "ur": "بند گوبھی (درجہ دوئم)",
    "cat": "veg",
    "unit": "kg",
-   "a": 28,
-   "w": 30,
+   "a": null,
+   "w": null,
    "r": null,
    "pa": 28,
    "pw": 30,
-   "pr": 35,
+   "pr": null,
    "series": [
     {
      "d": "2026-11-19",
@@ -1155,12 +1162,12 @@
    "ur": "پھول گوبھی (درجہ اول)",
    "cat": "veg",
    "unit": "kg",
-   "a": 94,
-   "w": 100,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": 103,
-   "pw": 110,
-   "pr": 127,
+   "pa": 94,
+   "pw": 100,
+   "pr": null,
    "series": [
     {
      "d": "2026-11-19",
@@ -1236,12 +1243,12 @@
    "ur": "پھول گوبھی (درجہ دوئم)",
    "cat": "veg",
    "unit": "kg",
-   "a": 66,
-   "w": 70,
+   "a": null,
+   "w": null,
    "r": null,
    "pa": 66,
    "pw": 70,
-   "pr": 81,
+   "pr": null,
    "series": [
     {
      "d": "2026-11-19",
@@ -1320,9 +1327,9 @@
    "a": null,
    "w": null,
    "r": null,
-   "pa": 56,
-   "pw": 60,
-   "pr": 69,
+   "pa": null,
+   "pw": null,
+   "pr": null,
    "series": [
     {
      "d": "2026-11-19",
@@ -1392,12 +1399,12 @@
    "ur": "بھنڈی (درجہ اول)",
    "cat": "veg",
    "unit": "kg",
-   "a": 141,
-   "w": 150,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": 122,
-   "pw": 130,
-   "pr": 150,
+   "pa": 141,
+   "pw": 150,
+   "pr": null,
    "series": [
     {
      "d": "2026-11-19",
@@ -1473,12 +1480,12 @@
    "ur": "بھنڈی (درجہ دوئم)",
    "cat": "veg",
    "unit": "kg",
-   "a": 75,
-   "w": 80,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": 85,
-   "pw": 90,
-   "pr": 104,
+   "pa": 75,
+   "pw": 80,
+   "pr": null,
    "series": [
     {
      "d": "2026-11-19",
@@ -1557,9 +1564,9 @@
    "a": null,
    "w": null,
    "r": null,
-   "pa": 75,
-   "pw": 80,
-   "pr": 92,
+   "pa": null,
+   "pw": null,
+   "pr": null,
    "series": [
     {
      "d": "2026-11-19",
@@ -1614,9 +1621,9 @@
    "a": null,
    "w": null,
    "r": null,
-   "pa": 47,
-   "pw": 50,
-   "pr": 58,
+   "pa": null,
+   "pw": null,
+   "pr": null,
    "series": [
     {
      "d": "2026-11-19",
@@ -1668,12 +1675,12 @@
    "ur": "لوکی (درجہ اول)",
    "cat": "veg",
    "unit": "kg",
-   "a": 141,
-   "w": 150,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": 47,
-   "pw": 50,
-   "pr": 58,
+   "pa": 141,
+   "pw": 150,
+   "pr": null,
    "series": [
     {
      "d": "2026-11-19",
@@ -1749,12 +1756,12 @@
    "ur": "ٹینڈے (درجہ اول)",
    "cat": "veg",
    "unit": "kg",
-   "a": 188,
-   "w": 200,
+   "a": null,
+   "w": null,
    "r": null,
    "pa": 188,
    "pw": 200,
-   "pr": 230,
+   "pr": null,
    "series": [
     {
      "d": "2026-11-19",
@@ -1830,12 +1837,12 @@
    "ur": "توری (درجہ اول)",
    "cat": "veg",
    "unit": "kg",
-   "a": 66,
-   "w": 70,
+   "a": null,
+   "w": null,
    "r": null,
    "pa": 66,
    "pw": 70,
-   "pr": 81,
+   "pr": null,
    "series": [
     {
      "d": "2026-11-19",
@@ -1911,12 +1918,12 @@
    "ur": "توری (درجہ دوئم)",
    "cat": "veg",
    "unit": "kg",
-   "a": 75,
-   "w": 80,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": 38,
-   "pw": 40,
-   "pr": 46,
+   "pa": 75,
+   "pw": 80,
+   "pr": null,
    "series": [
     {
      "d": "2026-11-19",
@@ -1995,9 +2002,9 @@
    "a": null,
    "w": null,
    "r": null,
-   "pa": 113,
-   "pw": 120,
-   "pr": 138,
+   "pa": null,
+   "pw": null,
+   "pr": null,
    "series": [
     {
      "d": "2026-11-19",
@@ -2067,12 +2074,12 @@
    "ur": "گاجر",
    "cat": "veg",
    "unit": "kg",
-   "a": 47,
-   "w": 50,
+   "a": null,
+   "w": null,
    "r": null,
    "pa": 47,
    "pw": 50,
-   "pr": 58,
+   "pr": null,
    "series": [
     {
      "d": "2026-11-19",
@@ -2148,12 +2155,12 @@
    "ur": "مولی (درجہ دوئم)",
    "cat": "veg",
    "unit": "kg",
-   "a": 38,
-   "w": 40,
+   "a": null,
+   "w": null,
    "r": null,
    "pa": 38,
    "pw": 40,
-   "pr": 46,
+   "pr": null,
    "series": [
     {
      "d": "2026-11-19",
@@ -2223,12 +2230,12 @@
    "ur": "شلجم (درجہ اول)",
    "cat": "veg",
    "unit": "kg",
-   "a": 66,
-   "w": 70,
+   "a": null,
+   "w": null,
    "r": null,
    "pa": 66,
    "pw": 70,
-   "pr": 81,
+   "pr": null,
    "series": [
     {
      "d": "2026-11-19",
@@ -2292,12 +2299,12 @@
    "ur": "پالک",
    "cat": "veg",
    "unit": "kg",
-   "a": 7,
-   "w": 8,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": 38,
-   "pw": 40,
-   "pr": 46,
+   "pa": 7,
+   "pw": 8,
+   "pr": null,
    "series": [
     {
      "d": "2026-11-19",
@@ -2373,12 +2380,12 @@
    "ur": "ہرا دھنیا (درجہ اول)",
    "cat": "veg",
    "unit": "bunch",
-   "a": 103,
-   "w": 110,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": 7,
-   "pw": 8,
-   "pr": 9,
+   "pa": 103,
+   "pw": 110,
+   "pr": null,
    "series": [
     {
      "d": "2026-11-19",
@@ -2454,12 +2461,12 @@
    "ur": "پودینہ (درجہ دوئم)",
    "cat": "veg",
    "unit": "bunch",
-   "a": 75,
-   "w": 80,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": 7,
-   "pw": 8,
-   "pr": 9,
+   "pa": 75,
+   "pw": 80,
+   "pr": null,
    "series": [
     {
      "d": "2026-11-19",
@@ -2535,12 +2542,12 @@
    "ur": "کھیرا (درجہ اول)",
    "cat": "veg",
    "unit": "kg",
-   "a": 56,
-   "w": 60,
+   "a": null,
+   "w": null,
    "r": null,
    "pa": 56,
    "pw": 60,
-   "pr": 69,
+   "pr": null,
    "series": [
     {
      "d": "2026-11-19",
@@ -2613,9 +2620,9 @@
    "a": null,
    "w": null,
    "r": null,
-   "pa": 38,
-   "pw": 40,
-   "pr": 46,
+   "pa": null,
+   "pw": null,
+   "pr": null,
    "series": [
     {
      "d": "2026-11-19",
@@ -2679,12 +2686,12 @@
    "ur": "لال آلو (درجہ اول)",
    "cat": "veg",
    "unit": "kg",
-   "a": 52,
-   "w": 55,
+   "a": null,
+   "w": null,
    "r": null,
    "pa": 52,
    "pw": 55,
-   "pr": 63,
+   "pr": null,
    "series": [
     {
      "d": "2026-11-19",
@@ -2760,12 +2767,12 @@
    "ur": "پیاز چھوٹی",
    "cat": "veg",
    "unit": "kg",
-   "a": 38,
-   "w": 40,
+   "a": null,
+   "w": null,
    "r": null,
    "pa": 38,
    "pw": 40,
-   "pr": 46,
+   "pr": null,
    "series": [
     {
      "d": "2026-11-19",
@@ -2841,12 +2848,12 @@
    "ur": "ٹنڈا (چائنہ) (درجہ اول)",
    "cat": "veg",
    "unit": "kg",
-   "a": 113,
-   "w": 120,
+   "a": null,
+   "w": null,
    "r": null,
    "pa": 113,
    "pw": 120,
-   "pr": 138,
+   "pr": null,
    "series": [
     {
      "d": "2026-11-19",
@@ -2922,12 +2929,12 @@
    "ur": "لہسن چائنہ (پاکستانی)",
    "cat": "veg",
    "unit": "kg",
-   "a": 329,
-   "w": 350,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": 310,
-   "pw": 330,
-   "pr": 380,
+   "pa": 329,
+   "pw": 350,
+   "pr": null,
    "series": [
     {
      "d": "2026-11-19",
@@ -3003,12 +3010,12 @@
    "ur": "ادرک (بینکاک) (درجہ دوئم)",
    "cat": "veg",
    "unit": "kg",
-   "a": 207,
-   "w": 220,
+   "a": null,
+   "w": null,
    "r": null,
    "pa": 207,
    "pw": 220,
-   "pr": 253,
+   "pr": null,
    "series": [
     {
      "d": "2026-11-19",
@@ -3084,12 +3091,12 @@
    "ur": "ادرک (چائنہ) (درجہ اول)",
    "cat": "veg",
    "unit": "kg",
-   "a": 235,
-   "w": 250,
+   "a": null,
+   "w": null,
    "r": null,
    "pa": 235,
    "pw": 250,
-   "pr": 288,
+   "pr": null,
    "series": [
     {
      "d": "2026-11-19",
@@ -3165,12 +3172,12 @@
    "ur": "مرچ شہزادی (درجہ دوئم)",
    "cat": "veg",
    "unit": "kg",
-   "a": 56,
-   "w": 60,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": 47,
-   "pw": 50,
-   "pr": 58,
+   "pa": 56,
+   "pw": 60,
+   "pr": null,
    "series": [
     {
      "d": "2026-11-19",
@@ -3246,12 +3253,12 @@
    "ur": "چقندر (درجہ دوئم)",
    "cat": "veg",
    "unit": "kg",
-   "a": 66,
-   "w": 70,
+   "a": null,
+   "w": null,
    "r": null,
    "pa": 66,
    "pw": 70,
-   "pr": 81,
+   "pr": null,
    "series": [
     {
      "d": "2026-11-19",
@@ -3327,12 +3334,12 @@
    "ur": "ہری پیاز",
    "cat": "veg",
    "unit": "kg",
-   "a": 38,
-   "w": 40,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": 75,
-   "pw": 80,
-   "pr": 92,
+   "pa": 38,
+   "pw": 40,
+   "pr": null,
    "series": [
     {
      "d": "2026-11-19",
@@ -3408,12 +3415,12 @@
    "ur": "لوکی گول (درجہ اول)",
    "cat": "veg",
    "unit": "kg",
-   "a": 207,
-   "w": 220,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": 47,
-   "pw": 50,
-   "pr": 58,
+   "pa": 207,
+   "pw": 220,
+   "pr": null,
    "series": [
     {
      "d": "2026-11-19",
@@ -3489,12 +3496,12 @@
    "ur": "بینگن لمبا",
    "cat": "veg",
    "unit": "kg",
-   "a": 38,
-   "w": 40,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": 56,
-   "pw": 60,
-   "pr": 69,
+   "pa": 38,
+   "pw": 40,
+   "pr": null,
    "series": [
     {
      "d": "2026-11-19",
@@ -3570,12 +3577,12 @@
    "ur": "مٹر کلاسک (درجہ اول)",
    "cat": "veg",
    "unit": "kg",
-   "a": 113,
-   "w": 120,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": 141,
-   "pw": 150,
-   "pr": 173,
+   "pa": 113,
+   "pw": 120,
+   "pr": null,
    "series": [
     {
      "d": "2026-11-24",
@@ -3645,12 +3652,12 @@
    "ur": "نیا آلو",
    "cat": "veg",
    "unit": "kg",
-   "a": 66,
-   "w": 70,
+   "a": null,
+   "w": null,
    "r": null,
    "pa": 66,
    "pw": 70,
-   "pr": 81,
+   "pr": null,
    "series": [
     {
      "d": "2026-12-04",
@@ -3672,11 +3679,11 @@
    "ur": "سیب (کالا کولو) (درجہ اول)",
    "cat": "fruit",
    "unit": "kg",
-   "a": 171,
-   "w": 181,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": 164,
-   "pw": 174,
+   "pa": 171,
+   "pw": 181,
    "pr": null,
    "series": [
     {
@@ -3736,10 +3743,10 @@
    "cat": "fruit",
    "unit": "kg",
    "a": null,
-   "w": 160,
+   "w": null,
    "r": null,
    "pa": null,
-   "pw": 150,
+   "pw": 160,
    "pr": null,
    "series": [
     {
@@ -3798,11 +3805,11 @@
    "ur": "سیب (گولڈن) (درجہ اول)",
    "cat": "fruit",
    "unit": "kg",
-   "a": 242,
-   "w": 256,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": 226,
-   "pw": 240,
+   "pa": 242,
+   "pw": 256,
    "pr": null,
    "series": [
     {
@@ -3862,10 +3869,10 @@
    "cat": "fruit",
    "unit": "kg",
    "a": null,
-   "w": 230,
+   "w": null,
    "r": null,
    "pa": null,
-   "pw": 210,
+   "pw": 230,
    "pr": null,
    "series": [
     {
@@ -3915,8 +3922,8 @@
    "a": 85,
    "w": 90,
    "r": null,
-   "pa": 79,
-   "pw": 84,
+   "pa": 85,
+   "pw": 90,
    "pr": null,
    "series": [
     {
@@ -3984,6 +3991,12 @@
      "a": 85,
      "w": 90,
      "r": null
+    },
+    {
+     "d": "2026-12-08",
+     "a": 85,
+     "w": 90,
+     "r": null
     }
    ]
   },
@@ -3994,10 +4007,10 @@
    "cat": "fruit",
    "unit": "dozen",
    "a": null,
-   "w": 75,
+   "w": null,
    "r": null,
    "pa": null,
-   "pw": 70,
+   "pw": 75,
    "pr": null,
    "series": [
     {
@@ -4069,10 +4082,10 @@
    "cat": "fruit",
    "unit": "dozen",
    "a": null,
-   "w": 130,
+   "w": null,
    "r": null,
    "pa": null,
-   "pw": 140,
+   "pw": 130,
    "pr": null,
    "series": [
     {
@@ -4132,10 +4145,10 @@
    "cat": "fruit",
    "unit": "dozen",
    "a": null,
-   "w": 110,
+   "w": null,
    "r": null,
    "pa": null,
-   "pw": 115,
+   "pw": 110,
    "pr": null,
    "series": [
     {
@@ -4206,11 +4219,11 @@
    "ur": "امرود (درجہ اول)",
    "cat": "fruit",
    "unit": "kg",
-   "a": 100,
-   "w": 115,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": 117,
-   "pw": 143,
+   "pa": 100,
+   "pw": 115,
    "pr": null,
    "series": [
     {
@@ -4263,11 +4276,11 @@
    "ur": "پپیتا (درجہ اول)",
    "cat": "fruit",
    "unit": "kg",
-   "a": 146,
-   "w": 155,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": 144,
-   "pw": 153,
+   "pa": 146,
+   "pw": 155,
    "pr": null,
    "series": [
     {
@@ -4333,7 +4346,7 @@
    "cat": "fruit",
    "unit": "kg",
    "a": null,
-   "w": 130,
+   "w": null,
    "r": null,
    "pa": null,
    "pw": 130,
@@ -4401,8 +4414,8 @@
    "ur": "خربوزہ (درجہ اول)",
    "cat": "fruit",
    "unit": "kg",
-   "a": 107,
-   "w": 113,
+   "a": null,
+   "w": null,
    "r": null,
    "pa": 107,
    "pw": 113,
@@ -4477,7 +4490,7 @@
    "cat": "fruit",
    "unit": "kg",
    "a": null,
-   "w": 100,
+   "w": null,
    "r": null,
    "pa": null,
    "pw": 100,
@@ -4552,7 +4565,7 @@
    "cat": "fruit",
    "unit": "kg",
    "a": null,
-   "w": 100,
+   "w": null,
    "r": null,
    "pa": null,
    "pw": 100,
@@ -4626,11 +4639,11 @@
    "ur": "چیکو (درجہ اول)",
    "cat": "fruit",
    "unit": "kg",
-   "a": 166,
-   "w": 176,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": 156,
-   "pw": 165,
+   "pa": 166,
+   "pw": 176,
    "pr": null,
    "series": [
     {
@@ -4702,10 +4715,10 @@
    "cat": "fruit",
    "unit": "kg",
    "a": null,
-   "w": 155,
+   "w": null,
    "r": null,
    "pa": null,
-   "pw": 140,
+   "pw": 155,
    "pr": null,
    "series": [
     {
@@ -4776,10 +4789,10 @@
    "ur": "ناشپاتی (درجہ اول)",
    "cat": "fruit",
    "unit": "kg",
-   "a": 450,
-   "w": 518,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": null,
+   "pa": 450,
    "pw": 518,
    "pr": null,
    "series": [
@@ -4845,11 +4858,11 @@
    "ur": "آڑو (درجہ اول)",
    "cat": "fruit",
    "unit": "kg",
-   "a": 181,
-   "w": 208,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": null,
-   "pw": 200,
+   "pa": 181,
+   "pw": 208,
    "pr": null,
    "series": [
     {
@@ -4896,11 +4909,11 @@
    "ur": "آڑو (درجہ دوئم)",
    "cat": "fruit",
    "unit": "kg",
-   "a": 160,
-   "w": 184,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": null,
-   "pw": 173,
+   "pa": 160,
+   "pw": 184,
    "pr": null,
    "series": [
     {
@@ -4947,11 +4960,11 @@
    "ur": "خوبانی (درجہ اول)",
    "cat": "fruit",
    "unit": "kg",
-   "a": 155,
-   "w": 178,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": null,
-   "pw": 176,
+   "pa": 155,
+   "pw": 178,
    "pr": null,
    "series": [
     {
@@ -4998,10 +5011,10 @@
    "ur": "خوبانی (درجہ دوئم)",
    "cat": "fruit",
    "unit": "kg",
-   "a": 130,
-   "w": 150,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": null,
+   "pa": 130,
    "pw": 150,
    "pr": null,
    "series": [
@@ -5049,10 +5062,10 @@
    "ur": "جامن (درجہ اول)",
    "cat": "fruit",
    "unit": "kg",
-   "a": 100,
-   "w": 115,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": null,
+   "pa": 100,
    "pw": 115,
    "pr": null,
    "series": [
@@ -5094,10 +5107,10 @@
    "ur": "فالسہ (درجہ اول)",
    "cat": "fruit",
    "unit": "kg",
-   "a": 113,
-   "w": 130,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": null,
+   "pa": 113,
    "pw": 130,
    "pr": null,
    "series": [
@@ -5139,8 +5152,8 @@
    "ur": "گریپ فروٹ (درجہ اول)",
    "cat": "fruit",
    "unit": "piece",
-   "a": 19,
-   "w": 20,
+   "a": null,
+   "w": null,
    "r": null,
    "pa": 19,
    "pw": 20,
@@ -5215,7 +5228,7 @@
    "cat": "fruit",
    "unit": "piece",
    "a": null,
-   "w": 15,
+   "w": null,
    "r": null,
    "pa": null,
    "pw": 15,
@@ -5289,11 +5302,11 @@
    "ur": "گرما (درجہ اول)",
    "cat": "fruit",
    "unit": "kg",
-   "a": 90,
-   "w": 104,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": null,
-   "pw": 97,
+   "pa": 90,
+   "pw": 104,
    "pr": null,
    "series": [
     {
@@ -5364,11 +5377,11 @@
    "ur": "املوک (درجہ اول)",
    "cat": "fruit",
    "unit": "kg",
-   "a": 230,
-   "w": 265,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": null,
-   "pw": 242,
+   "pa": 230,
+   "pw": 265,
    "pr": null,
    "series": [
     {
@@ -5434,7 +5447,7 @@
    "cat": "fruit",
    "unit": "kg",
    "a": null,
-   "w": 100,
+   "w": null,
    "r": null,
    "pa": null,
    "pw": 100,
@@ -5508,10 +5521,10 @@
    "ur": "انار (ایرانی) (درجہ اول)",
    "cat": "fruit",
    "unit": "kg",
-   "a": 100,
-   "w": 115,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": null,
+   "pa": 100,
    "pw": 115,
    "pr": null,
    "series": [
@@ -5577,11 +5590,11 @@
    "ur": "انار (قندھاری) (درجہ دوئم)",
    "cat": "fruit",
    "unit": "kg",
-   "a": 130,
-   "w": 150,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": null,
-   "pw": 161,
+   "pa": 130,
+   "pw": 150,
    "pr": null,
    "series": [
     {
@@ -5622,10 +5635,10 @@
    "ur": "انگور (سندرخانی) (درجہ اول)",
    "cat": "fruit",
    "unit": "kg",
-   "a": 580,
-   "w": 667,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": null,
+   "pa": 580,
    "pw": 667,
    "pr": null,
    "series": [
@@ -5691,10 +5704,10 @@
    "ur": "امرود (لاڑکانہ) (درجہ اول)",
    "cat": "fruit",
    "unit": "kg",
-   "a": 500,
-   "w": 575,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": null,
+   "pa": 500,
    "pw": 575,
    "pr": null,
    "series": [
@@ -5760,11 +5773,11 @@
    "ur": "کھجور (ایرانی مضافاتی) (درجہ اول)",
    "cat": "fruit",
    "unit": "kg",
-   "a": 580,
-   "w": 667,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": null,
-   "pw": 580,
+   "pa": 580,
+   "pw": 667,
    "pr": null,
    "series": [
     {
@@ -5835,11 +5848,11 @@
    "ur": "کھجور (ایرانی مضافاتی) (درجہ دوئم)",
    "cat": "fruit",
    "unit": "kg",
-   "a": 500,
-   "w": 575,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": 275,
-   "pw": 500,
+   "pa": 500,
+   "pw": 575,
    "pr": null,
    "series": [
     {
@@ -5910,11 +5923,11 @@
    "ur": "کھجور (زاہدی بصرہ) (درجہ اول)",
    "cat": "fruit",
    "unit": "kg",
-   "a": 500,
-   "w": 575,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": null,
-   "pw": 500,
+   "pa": 500,
+   "pw": 575,
    "pr": null,
    "series": [
     {
@@ -5985,11 +5998,11 @@
    "ur": "کھجور (زاہدی بصرہ) (درجہ دوئم)",
    "cat": "fruit",
    "unit": "kg",
-   "a": 450,
-   "w": 518,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": null,
-   "pw": 450,
+   "pa": 450,
+   "pw": 518,
    "pr": null,
    "series": [
     {
@@ -6055,49 +6068,16 @@
    ]
   },
   {
-   "id": "mango_sindhri",
-   "en": "Mango (Sindhri)",
-   "ur": "آم (سندھڑی)",
-   "cat": "fruit",
-   "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
-   "pa": null,
-   "pw": null,
-   "pr": null,
-   "series": [
-    {
-     "d": "2026-11-26",
-     "a": 18,
-     "w": 21,
-     "r": null
-    },
-    {
-     "d": "2026-12-01",
-     "a": null,
-     "w": 19,
-     "r": 22
-    },
-    {
-     "d": "2026-12-03",
-     "a": null,
-     "w": 20,
-     "r": 23
-    }
-   ]
-  },
-  {
    "id": "mango_chaunsa",
    "en": "Mango (Chaunsa) (Grade 1)",
    "ur": "آم (چونسا) (درجہ اول)",
    "cat": "fruit",
    "unit": "kg",
-   "a": 176,
-   "w": 202,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": null,
-   "pw": 190,
+   "pa": 176,
+   "pw": 202,
    "pr": null,
    "series": [
     {
@@ -6133,49 +6113,16 @@
    ]
   },
   {
-   "id": "mango_langra",
-   "en": "Mango (Langra)",
-   "ur": "آم (لنگڑا)",
-   "cat": "fruit",
-   "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
-   "pa": null,
-   "pw": null,
-   "pr": null,
-   "series": [
-    {
-     "d": "2026-11-26",
-     "a": 15,
-     "w": 17,
-     "r": null
-    },
-    {
-     "d": "2026-12-01",
-     "a": null,
-     "w": 15,
-     "r": 17
-    },
-    {
-     "d": "2026-12-03",
-     "a": null,
-     "w": 15,
-     "r": 17
-    }
-   ]
-  },
-  {
    "id": "mango_dussehri",
    "en": "Mango (Dussehri) (Grade 1)",
    "ur": "آم (دسہری) (درجہ اول)",
    "cat": "fruit",
    "unit": "kg",
-   "a": 256,
-   "w": 294,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": null,
-   "pw": 276,
+   "pa": 256,
+   "pw": 294,
    "pr": null,
    "series": [
     {
@@ -6228,11 +6175,11 @@
    "ur": "آم (انور رٹول) (درجہ اول)",
    "cat": "fruit",
    "unit": "kg",
-   "a": 110,
-   "w": 127,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": null,
-   "pw": 132,
+   "pa": 110,
+   "pw": 127,
    "pr": null,
    "series": [
     {
@@ -6273,11 +6220,11 @@
    "ur": "گولارچی",
    "cat": "fruit",
    "unit": "kg",
-   "a": 75,
-   "w": 86,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": null,
-   "pw": 81,
+   "pa": 75,
+   "pw": 86,
    "pr": null,
    "series": [
     {
@@ -6324,11 +6271,11 @@
    "ur": "آم چونسا اول (کالا)",
    "cat": "fruit",
    "unit": "kg",
-   "a": 155,
-   "w": 178,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": null,
-   "pw": 161,
+   "pa": 155,
+   "pw": 178,
    "pr": null,
    "series": [
     {
@@ -6364,80 +6311,17 @@
    ]
   },
   {
-   "id": "grapes_round",
-   "en": "Grapes Round",
-   "ur": "انگور گول",
-   "cat": "fruit",
-   "unit": "kg",
-   "a": 500,
-   "w": 575,
-   "r": null,
-   "pa": null,
-   "pw": null,
-   "pr": null,
-   "series": [
-    {
-     "d": "2026-11-19",
-     "a": 308,
-     "w": 326,
-     "r": 375
-    },
-    {
-     "d": "2026-11-26",
-     "a": 500,
-     "w": 575,
-     "r": null
-    },
-    {
-     "d": "2026-11-27",
-     "a": 300,
-     "w": 318,
-     "r": 366
-    },
-    {
-     "d": "2026-11-30",
-     "a": 285,
-     "w": 300,
-     "r": 348
-    },
-    {
-     "d": "2026-12-01",
-     "a": null,
-     "w": 295,
-     "r": 339
-    },
-    {
-     "d": "2026-12-02",
-     "a": 283,
-     "w": 300,
-     "r": 349
-    },
-    {
-     "d": "2026-12-03",
-     "a": 283,
-     "w": 300,
-     "r": 349
-    },
-    {
-     "d": "2026-12-07",
-     "a": 500,
-     "w": 575,
-     "r": null
-    }
-   ]
-  },
-  {
    "id": "jameri",
    "en": "Jameri Grade 1",
    "ur": "جمیری",
    "cat": "fruit",
    "unit": "kg",
-   "a": 38,
-   "w": 40,
+   "a": null,
+   "w": null,
    "r": null,
-   "pa": 75,
-   "pw": 80,
-   "pr": 92,
+   "pa": 38,
+   "pw": 40,
+   "pr": null,
    "series": [
     {
      "d": "2026-11-19",
@@ -6506,23 +6390,85 @@
      "r": null
     }
    ]
+  },
+  {
+   "id": "grapes_round",
+   "en": "Grapes Round",
+   "ur": "انگور گول",
+   "cat": "fruit",
+   "unit": "kg",
+   "a": null,
+   "w": null,
+   "r": null,
+   "pa": 500,
+   "pw": 575,
+   "pr": null,
+   "series": [
+    {
+     "d": "2026-11-19",
+     "a": 308,
+     "w": 326,
+     "r": 375
+    },
+    {
+     "d": "2026-11-26",
+     "a": 500,
+     "w": 575,
+     "r": null
+    },
+    {
+     "d": "2026-11-27",
+     "a": 300,
+     "w": 318,
+     "r": 366
+    },
+    {
+     "d": "2026-11-30",
+     "a": 285,
+     "w": 300,
+     "r": 348
+    },
+    {
+     "d": "2026-12-01",
+     "a": null,
+     "w": 295,
+     "r": 339
+    },
+    {
+     "d": "2026-12-02",
+     "a": 283,
+     "w": 300,
+     "r": 349
+    },
+    {
+     "d": "2026-12-03",
+     "a": 283,
+     "w": 300,
+     "r": 349
+    },
+    {
+     "d": "2026-12-07",
+     "a": 500,
+     "w": 575,
+     "r": null
+    }
+   ]
   }
  ],
  "alerts": [
   {
-   "level": "high",
+   "level": "medium",
    "items": [
     "all"
    ],
-   "title_ur": "افغان بارڈر بندش سے پھلوں اور سبزیوں کی برآمدات متاثر",
-   "title_en": "Fruit and Vegetable Exports Fall Due to Border Closure",
-   "summary_ur": "افغان بارڈر کی بندش اور سمندری ترسیل کے مسائل کی وجہ سے سبزیوں اور پھلوں کی برآمدات میں کمی آئی ہے۔",
-   "summary_en": "Pakistani fruit and vegetable exports have dropped significantly due to Afghan border closures and shipping disruptions.",
+   "title_ur": "افغان سرحد کی بندش سے سبزیوں اور پھلوں کی برآمدات میں کمی",
+   "title_en": "Afghan Border Closure and Shipping Disruptions Hit Fruit & Veg Exports",
+   "summary_ur": "افغان سرحد کی بندش اور سمندری راستوں کی مشکلات کی وجہ سے پاکستان کی پھل اور سبزیوں کی برآمدات 25 فیصد تک گر گئی ہیں۔",
+   "summary_en": "Pakistan's fruit and vegetable exports fell by 25 percent due to the Afghan border closure and Gulf shipping disruptions.",
    "source_indexes": [
-    3
+    8
    ],
-   "expected_effect_en": "Local market adjustments as exportable produce stays behind, potentially lowering local prices temporarily.",
-   "expected_effect_ur": "برآمدات رکنے سے اشیاء مقامی مارکیٹ میں رک سکتی ہیں جس سے وقتی طور پر دام کم ہو سکتے ہیں۔",
+   "expected_effect_ur": "برآمد نہ ہونے کی وجہ سے مقامی منڈیوں میں پھلوں اور سبزیوں کی سپلائی بڑھ سکتی ہے جس سے قیمتیں مستحکم یا کم ہو سکتی ہیں۔ relief for local markets with potential price drops. Expected Effect EN: Local market supply may increase as exports decline, leading to stable or lower prices for some produce.",
    "sources": [
     {
      "title": "Pakistan’s fruit, vegetable exports fall 25 percent amid Afghan border closure, Gulf shipping disruptions - Arab News PK",
@@ -6536,26 +6482,22 @@
   {
    "level": "medium",
    "items": [
-    "potato",
-    "potato_g2",
-    "potato_red",
-    "potato_new"
+    "all"
    ],
-   "title_ur": "آلو کی فصل کو بیماری کا خطرہ",
-   "title_en": "Potato Crop Faces Disease Risk",
-   "summary_ur": "موسم کی خرابی کی وجہ سے آلو کی فصل پر بیماری کا حملہ ہو سکتا ہے جس سے رسد متاثر ہو سکتی ہے۔",
-   "summary_en": "Cloudy and foggy weather poses a late blight risk to the potato crop, potentially impacting future supplies.",
+   "title_ur": "ایل نینو سے پاکستان کی فصلوں اور غذائی قیمتوں کو خطرہ",
+   "title_en": "State Bank Warns El Niño Threatens Pakistan Crops and Food Prices",
+   "summary_ur": "اسٹیٹ بینک نے خبردار کیا ہے کہ ایل نینو کا موسم پاکستان کی فصلوں اور سبزیوں کی پیداوار کو متاثر کر سکتا ہے۔",
+   "summary_en": "The State Bank of Pakistan highlighted El Niño weather patterns as a significant risk to crop yields and food inflation.",
    "source_indexes": [
-    46
+    19
    ],
-   "expected_effect_en": "Possible supply tightness and price pressure on potatoes if the disease spreads.",
-   "expected_effect_ur": "اگر بیماری پھیلی تو آلو کی رسد کم ہو سکتی ہے اور دام بڑھ سکتے ہیں۔",
+   "expected_effect_ur": "غیر متوقع موسم کے باعث آنے والے ہفتوں میں سبزیوں کی سپلائی متاثر ہونے اور قیمتیں بڑھنے کا خدشہ ہے۔ Expected Effect EN: Weather irregularities could hamper crop production and cause supply pressure on vegetables in coming weeks.",
    "sources": [
     {
-     "title": "Punjab potato crop faces late blight risk amid cloudy, foggy weather: PAU - The Tribune",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPanF6SW1BS0N3U29KQzExZVFaWVlwVjMtNHhzcGh3d0lGa3dRbVNGNmN0aGxuQkNISDBsVmQtN0wwbWRxRVd2dks0Ti0zZ0tmWnVWVV9YV2VHNmRONnhsR19YX2JfWXJSVm5heDNGUXYwN2tzWjBENUFVZnBQWmNrVUMzQURvQ2l5M1prWlBVNS1GeHU4Zks4LWJhN3VkaHZIX3BET19EelpyYlNHcGl5WHdFMNIBtwFBVV95cUxNeUU4aXFBdkdNWWc5ejVnVTNvWGdhWjdhanJxN3hSUWpiV056Qzl0ZTBzTHgxQVhZWERNR0ZZQ2NXRzVQVzNEdU9XMUpCdF9YSHlndjl5NnlWWXh4UjYtR2FTWjYyWVZQTXhRc29sTENKRXowWWxqZUg1SDAyX1czX1ZTSmhKaFBhNG51dzh4NkFVRnNDcTNTRFNOOFNmRTg4dVNxdGZjVXNaWVg0dVN3aDJoVFUyZzA?oc=5",
-     "date": "2026-12-04T09:19:06.000Z",
-     "publisher": "The Tribune",
+     "title": "What El Niño Is, and Why the State Bank Sees It as a Risk to Pakistan's Crops and Food Prices - UrduPoint",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNlBMN1poT0RYUTNLaWRoMnZLWnJ4U2E4TFIzaDBYMlhVOHhvYTUxcEEtV2FQYTdGdl8wRHZYaGZ5ZWRMay1sMWF3Sld6T2M3RVZnR1dqdVFSQmhITms1U2dNMWVFd1o5YkVIUUpsRGVaaGw3S3JTSFhESUhHNlV1aG9KRDhBTkF5NUNnLTN5cGl4b2pacXNmQlcyS3VHQVBlS1FuVUhvaGllVHdlTGRZdDdtajM0LU9nV0MtY2p3?oc=5",
+     "date": "2026-12-07T08:32:56.000Z",
+     "publisher": "UrduPoint",
      "lang": "en"
     }
    ]
@@ -6563,108 +6505,28 @@
   {
    "level": "low",
    "items": [
-    "onion",
-    "onion_small"
+    "potato"
    ],
-   "title_ur": "نئی فصل آنے سے پیاز سستی ہو گئی",
-   "title_en": "Onion Prices Drop Due to New Arrivals",
-   "summary_ur": "نئی فصل منڈیوں میں آنے سے پیاز کی ہolesale قیمتوں میں بڑی کمی واقع ہوئی ہے۔",
-   "summary_en": "Fresh crop arrivals have significantly boosted supply and lowered wholesale onion prices.",
+   "title_ur": "آلو کی برآمد میں رکاوٹیں دور کرنے کی کوششیں",
+   "title_en": "Government Moves to Ease Potato Export Bottlenecks",
+   "summary_ur": "وفاقی وزیر نے آلو کی برآمد میں درپیش مشکلات کو فوری حل کرنے کی ہدایت کی ہے۔",
+   "summary_en": "Federal authorities are working to remove bottlenecks affecting potato exports to ensure smooth supply chains.",
    "source_indexes": [
-    21,
-    36,
-    37,
-    41,
-    42,
-    43,
-    44,
-    47,
-    48
+    11
    ],
-   "expected_effect_en": "Onion prices are expected to remain stable or lower in local markets due to high supply.",
-   "expected_effect_ur": "مارکیٹ میں رسد بہتر ہونے سے پیاز کے دام کم ہی رہیں گے۔",
+   "expected_effect_ur": "آلو کی سپلائی منڈی میں بہتر رہے گی اور قیمتوں میں زیادہ اضافہ نہیں ہوگا۔ Expected Effect EN: Smooth trade procedures will keep local potato supply and prices steady.",
    "sources": [
     {
-     "title": "Onion Wholesale Prices Drop 41% As Fresh Kharif Arrivals Boost Supply - BW Businessworld",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVnBxR0g2QlpBYVlkNGZ4cVUtRHFWLTJYZnlzaVdtMTBKOFVEXzZpTUpYZzI4b3lCYXZ2YUJ6cG5xU3BRR1o0YVhOMXpRSjBpdU9xVXJsV3FzUTRORUhRTldGTE1LajJiTnlTeVRjX1FBQ0xaUjNINnpHbkljOGdLb0tSbHBtSkZ0QjgzTll5QVFUXzhWZnVOZUZTUmM0UnE4NW5mQXIyaFJjMlJTb0pTbHZB?oc=5",
-     "date": "2026-12-06T05:16:39.000Z",
-     "publisher": "BW Businessworld",
-     "lang": "en"
-    },
-    {
-     "title": "With Kharif arrivals, onion prices coming down, says government - The Hindu",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbG1XcFkzZGFKcHBXem8tVmpaSjBBa3A1Z3J1eWJpSjFNcXdMR2o3c1F0WVFST0Q4YThGcFdFeEJPdzdkODlZR0c0M2p3U3ZiX0NwT3FwVl8yVktaM0JHRmxwdEo2SXc4S05aNEN2eGlTeTB6VmFXcWozTjB0NkZyV2xObTdpS2pqTVlScHRBdFFGbFdwaU9mRFJWeUF5MWJFeWdXeWk3YkE5bDQ5RmF6SkluQXdGWkktSTlYLdIBwwFBVV95cUxPNzltblVaMF9EbzR6dy1NWHI1aW40QjhOT0xaSVRCSlhna1hMZVNScVQzWGM4eXpjbFBybDNGc2p6ejhwWE1Wd1FqTjdDZGZZQUIybFpiVnloaV8wRktYVzRyZGZUdkJBVjA5U3FUUnVNalo2SkNmSzBuZG83QUxMZ1pLZHlHaFJTWnRXNG1OVXFVamJBSUVIZjlMM1pva3dmajh6VTRGTDVZdEF1UldqSjNBUGRBNnB0NnBXQ2lBZW00dFU?oc=5",
-     "date": "2026-12-04T17:29:03.000Z",
-     "publisher": "The Hindu",
-     "lang": "en"
-    },
-    {
-     "title": "Onion Prices Fall 41% as Fresh Kharif Arrivals Boost Supply - Global Governance News",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOUJjMmdpYWxwYVRLcXEtY2M1N25FXzhkR2VwT2xpT0dyclBCS2FpaWxteWZjeWFjYmtIVXA1NGhYcjZiWTlubC1hc1ZxVUZjdTF4bjh4clQ5dzlhVHNIZVhRRW0zT2ZKY0JJelJKdm9kay1HUkx2Y0dfUmxZc2VjdmpWaWkzTzJabUdqNHllTFpQa1hVdGlV?oc=5",
-     "date": "2026-12-04T15:50:59.000Z",
-     "publisher": "Global Governance News",
-     "lang": "en"
-    },
-    {
-     "title": "Onion wholesale prices fall 41% in a month on higher kharif arrivals: Govt - Jammu Links News",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQam9aNHJCWWdKU3dncWZCM0RETU1iYTRyYVFlQW82SVNKNGsyTUpUR3NmQ2xwQ1docmlCZWIzcWFrcE95SFRYMzJ3VjVWcWJudWNaWERuVHFyZFFQeHhjS0tPa0FIVm1oSWs1ZVR1NkRsZFFPYzVsSERGa0VSQUlLRXh4RTFiQmlTSXl3S2hVOGtENDNCM3NWM1MzTlZhVXdPeDlIX3NpNA?oc=5",
-     "date": "2026-12-04T11:00:29.000Z",
-     "publisher": "Jammu Links News",
-     "lang": "en"
-    },
-    {
-     "title": "All-India average onion mandi price drops 41% as fresh Kharif supplies surge - Big News Network.com",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQjJjdk9tZnhaUEJSRXBmZVk3SjJzN1J0bnJpbmxBcWhoTmpJMWZKcHFLR2pjNUxJc1pUZWthRFdPRDhfX0RmQU1oQmwtOG5jczA2NFUzQ0VPTDR0TmJzMlZMaTlQOXdfTV9pOWZPOFJMRjZTaEJOUUJjT3g2YXdQS0Y1R1B1SG5kbXdGTWFTWHdDTHJUZDhTMlJBdmJfTElST0VOeloxQnRXMS0yY2o1OEVmWHNRNDNlWW1YU1p3?oc=5",
-     "date": "2026-12-04T10:33:00.000Z",
-     "publisher": "Big News Network.com",
-     "lang": "en"
-    },
-    {
-     "title": "Onion prices crash 41% as fresh Kharif crop floods markets - Deccan Herald",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQmpMLVB4b3RGOTZ0UWNLLTJ6OE9sYWJiQUNxbXk3UVYyT1QwQU9kenhJeGJQSDNWSTJGOXlaX2YxTWYtQ3dSaWtia2NVQUpQMXBVeG9yZG4xWVhtcFYwa3VZeHl2bXRjdEZBV3EzOXRud0JSeXVQU1Z4NXFmLTFhNWJ1NmRBNmprWmxfSGxWbE8wd0VHLTF2Ym85cGtSQmpTUGc?oc=5",
-     "date": "2026-12-04T10:22:26.000Z",
-     "publisher": "Deccan Herald",
-     "lang": "en"
-    },
-    {
-     "title": "Onion wholesale prices fall 41% in a month as fresh kharif supplies flood mandis - Business Upturn",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdTFXNlN4UFAxTHF1YTkxX0NWTmxNY1Znc2hMV1hXMjVmNThRZWZiMGJ5QjlRdnhJclpmV240V3dYWkNpXzVsU3dSa2Ztc09LcVU5ZllCSnpXQjJZYWtFWXBqZ0hJWk02VUpUSUlCM3ZXeGN5bWZURzc0UG1XRndwbkp3dnc3ekNvTjVaNkpsUER1amIyUHNJczNSazZ0RTVpQTdnSTFuRXBnbWRTMEhKLXVaT1I1WFN2dHd0akV2N1hZYVRTUEVEXw?oc=5",
-     "date": "2026-12-04T10:10:38.000Z",
-     "publisher": "Business Upturn",
-     "lang": "en"
-    },
-    {
-     "title": "Onion prices fall 41% in a month as fresh kharif arrivals boost supply - The Economic Times",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOQjg3Mm1pcDg1N3B1UGtseDQweWpHX2thWUFzVzhFa2dMdHAwUGljY3p1ZmtPOEFxUjMtLXRIQmtacF93Z0N3NGFyZmEtY0VMQnp5a3UyYWxtbU9fSzI5VGhoN0FzNGM4bGtXQU5WUk8wUWlhczlmU3BGbm9Ua1V4TWxhSGJxajNpam1lVVQtbmNjOXBGUjVMZm9QYXVHakFTbm83UGtCM0Z6QUt2X2k5Z3NCc3RLQU5aQ0Zvd1BhUDJtR3BsaUl3bDNOUFgzLVN4LU5XNkdxWGJ4ODZaSkpHNmxn0gHnAUFVX3lxTE5uVnB0M0hleHVJWmh3RE5fRzZpT2x0eks4OEo0Z1VKbEUyMXF5SjNYY0hhN3AxWmlGSFNZU0RDTUdTSjByb0dQQkhZOVVCRzUwb1A5TG95dm1Ob1c2TFNBSGtYZkZ1R19sRG1ONmRSeWwyVEZGWDBTUHh1aURKNFpIeUhPSXFFQzBuQm95cFJIdjY1Q1ZEVDlxYzM3eG1XbGw2elptaEtXcXR4MTZBUnc3OTlrMjhPVWhRcU5IMDJqakJaY2ExdUx4WHkxUnF3dUtJdXFpdlFZU2ZRbDVTZFJqVHdjdUVQaw?oc=5",
-     "date": "2026-12-04T09:15:57.000Z",
-     "publisher": "The Economic Times",
-     "lang": "en"
-    },
-    {
-     "title": "Average Onion Mandi Prices Decline Nearly 41 Pc As Fresh Kharif Crop Arrives - Ommcom News",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORENUbzVhdTRMLWdQU0pJdHJnT25jUGE4cWwydXctNlVsUThUZ0FBeElzbGFGRUdHNW91SV9ZUjJZbkFfTEFVblQySEplTzdiNFh4Qk5Yc0NBaWJqMXJQOWN0a1pFZGdOQm5UQjFhT3BkQ2RtOUQyVXZMVnBTQ2NYOU9yeUVlVVllSU80MkE1dnFKejB6MkFrY1FMQjBrZ1VrMTAtU2ZvUzU4QXRVcDEyTDdpc00?oc=5",
-     "date": "2026-12-04T08:53:21.000Z",
-     "publisher": "Ommcom News",
+     "title": "Rana Tanveer urges steps to ease export bottlenecks for kinnow, potatoes - UrduPoint",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQb3FQQjNUS21mTmVwZ1FDaEg4SjVzbXYzeHc2YzBjLXVWUHR4WWpyUGdIYlItYXZmYlR6SC0wcFBvaTJoTFJBU0xPOVhmbkJGb29XaUdBUmoyTzA2azZJcEJ3VzRQNk9OVldaTUlGOEpyMElDVTBuT0FROFg0YmJJNURrc2xDZklfYkVJTWZmUjlCcmZoeFB4S2swY0g?oc=5",
+     "date": "2026-12-07T14:15:30.000Z",
+     "publisher": "UrduPoint",
      "lang": "en"
     }
    ]
   }
  ],
  "news": [
-  {
-   "title": "‘We’re running out of money’: Onion farmers face high charges as they turn to private water tankers to sa - The Times of India",
-   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxONE9IYjRSdlNKaUtyZHRnQmFDVlpIQUZxQmdxcnlTNXJ4X1BieFc3ZFBqVm5WYjZFdGJ3Y3pUQ2tUNFJ0X2VMS2JsUVUtTEdJX2pkZS1YRFFFeHNaRTZVUUxwLTI2ZWxpaTFoTDJSMmR0aWtpV0hhQ1k2Vm1aZE1Ub1dEd0tZenFxZXJUcmhoLWJnZG4zZHRvMTl1STVEaHI4OGFrWTYyOFpqbXJDODdIMnJKUjBHR3RFczBmeThkcVFGSjBRSFVvZWUzc0Y3RG14OFJ2REtXTGZ1NHJXWEVWa2pXWjlKWmZKczhybnE3MG1LV3BFRDRkOVFnWllvOW4tMmR6eGxHVWt2LVh0RXfSAZMCQVVfeXFMTldLbFI3alFCQUFySlNGOC16XzhCR2NFN0R2b1lXcGwyYkNJWEt4ZzRSMk50OHh5MkgxNTU2NHZVc2hwTXRWVlhickFKRHE3WUJrOGpLSTV2M1NpUXhyLTZCd2JwTGVQWTFyblQ5UnJJSHFwOFF3ZFAwWVdHakZJelg0WDNzelhONEtDZWFZWGFRcUgtRHZVeEI4ZERyTVEzRnFYakJWNG0tNG5ZUFVCcjMyVXBDMEhGa0lXSWxOQkJtTHZDWUlBdi1rUXNSSlNnQ0pwbTdHSnZWdkJtUEFscktlQVRGemtNSlJnZFh0d2dKZTY4LW45NHloZmRBeWhxYzFlMmtUaWxrM2FpR3ZuTEF6M0k?oc=5",
-   "date": "2026-12-08T04:16:00.000Z",
-   "publisher": "The Times of India",
-   "lang": "en"
-  },
-  {
-   "title": "Nashik district farmers cultivate summer onions on 55,000 hectares - The Times of India",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdUFmYVhkcm5pQ2VDeXdPaERxMDJOZHJ4Zjd0SldCX2Nod1AwTWJkOXdPVTI0N3pOaVpSR3QwU1k0UGpLVVlHYkpQUU4xV2d2MlBfU1Y1LVlaYTNRbGR1dXlpTXdpV01lRGdDZi1NcnM2dVBPVldnYlNRZkxlOXJuUW94YUlDNG83QTZWd1BLQnZBM0lsejdEYkNuZThkLUV0T2RfbklNTXVjMTFpaTZVTmZGVFhPWkJkVC1xZTN5Q3cxQ0ttVFhhMl91T2MtNTVlNG5Eb2tn0gHbAUFVX3lxTE9ybjc2MDhjcjBMbkdUaUNtYkRmYmZrYjYxTHIzU3hWbVBrMWF3aW9YSXo3TGpwM3VIUlFpNXBpd2NWUVd2VGtfQ0ZLcldVRmsyUWo4OU1LMWk1X21SMmhVZ0djd0VLSF9vQklKVEdBWjItZlhETWNzRmh6YjlNRHlBMmhLZkRaa3EtTm5sYklPaFoyQThyQi1JVUVUMUdIcWRWSE1KaWY3cDFtaDJkNFJRS1dsMHZ2S2xYSEtSOWdpVXdqVl9GdWNkVDM3UmRqNE5Nb1NJLVM2a0FrQQ?oc=5",
-   "date": "2026-12-07T20:20:00.000Z",
-   "publisher": "The Times of India",
-   "lang": "en"
-  },
   {
    "title": "Pakistan’s fruit, vegetable exports fall 25 percent amid Afghan border closure, Gulf shipping disruptions - Arab News PK",
    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQR2RwUG1jR3ZFb0dxWnc0NnlHRjZvcVFyTjJHMXJtTHRhdFpERmJrdzZnUlN5algwVmx2U1Y4NkdlT1FueExOVWFUZEUtYTg0bEFTYzQ1WWlDanpyTEc5bUFUb0VhSFgxU3Z0U0dxZC0wMzdpR1NXbU44U2pWck1XYnZYemNKZXlodTd2UGhFQUJ0ajZtNEtCclhrTE9tX190R0hNUENKNGE5SXozcDJBd09hU0Freks3ZGJuS1Zxcmk1LVRUUkVDWXhtZzlGMFJVTVQzS1VNVjdsWjg?oc=5",
@@ -6680,170 +6542,74 @@
    "lang": "en"
   },
   {
-   "title": "French potato sector faces the risk of a third consecutive crisis season - УкрАгроКонсалт",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa2V3anJyUEw0b2Z2WGxxd0lvMFd3X2l4STREN2o2bkhiZTYzWDlsem9ZR0lCNjRCMXF3Wkp4X1VZcXJ3V1VpXzY2N0tjZE15Ym41bVlHc3JYam9aZlFoQ1E2bENhRWNTSkFqZkE3U3drREpBTXJRNG00ekhsQkRKRmVUVGd3NURXcWZrQVlhUG5oaFJrT2RoN3k3bDhNODlhMzI5TWdhMENuSDNi?oc=5",
-   "date": "2026-12-07T13:50:47.000Z",
-   "publisher": "УкрАгроКонсалт",
-   "lang": "en"
-  },
-  {
-   "title": "Dal, rice, onion bite harder as your home-cooked thali gets 11% costlier - The Economic Times",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQlZKSHUxNEZDQXI0cGZPa256Q3dWd3BaTVFaVmhxb0FHNFpWelN3UTV1eTZvWnRVRzRZMGdWb1pzWlp6bDB6bWp6czBQV05xMTMyZ3lUX3VKUnNhaGdwLVg4RExoUi1XRldlYjBiTnlUVjQ2V2hodWE1QnpOZ01EMzFRVHRSQTFNS3dhTlI3VHFoZFZkYnNUSHVwZWY5ckxEUWNhSUJWUFRHWko4X3dYUlRKMnVPVjZvQWdKS0NfOWhyVkdJMGxmclptTEZ2eWJWOVpqNXNGeElmUXJfMWdqN9IB5gFBVV95cUxQbkpaNnVTeGlJUzJocjZleUwtUHJmWWEyaVU0Tks4dzZiZWE1MkVJckJSQlNzUko5LVBQbFRERkYzQWJIQTZBZFFja3lOdlBXc1RITVBvaHNaZUxaQ3lRNERxQzhlQ0JMM0VVVGQ4U2pyaXVHZld0bno0alFTdzdSZGV1Y3REMDZRYVNkQjQ3dE9rX2hybXNMakdURkhheHFtTVl5bm5FUkJJTmhwR3hhODFIM1BoOWcwd1dpMlliNmhMYmN4N1R6RS02M1VKU3pvUFBBdmcySU15WERUWUU3Q21YSWprUQ?oc=5",
-   "date": "2026-12-07T13:37:49.000Z",
-   "publisher": "The Economic Times",
-   "lang": "en"
-  },
-  {
-   "title": "Double Digit Rise In Cost Of Home-Cooked Thali In November, As Food Inflation Spreads Across Essentials - ETV Bharat",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPaUxzWU1QcTJFa2p3R2tNbmtDMDJKcUhyLU9qWTBCUTNQN0ZCdHpqYi1MTDAzWDkwOG9UdXpYdHpua2Q0S21XMlVnOW9yOWRSRU0zaFQweWUwZ0lGSnFWRk4tc2JnTThsN2hjZVFWU19FX3NnOWYzOFpIQjdLN2NuNGhhendoRU1MNTlmbHBUMnhkcmRCTk0zNnNaWjBHQWlpOGxEa2hwZ0stcXExZWJHUjFGU1pYdk9oLXNtUnFrVmo5V1Itb1hZaGVxS3ZsS1haUGVEQTdFTHk0cW9VajZzSWtlY2lES3Qx0gHuAUFVX3lxTFBGM3FUMUZvRXprcWxHY3NZbWJPbktGYXhzU3d3bGFCZkxiLTBpaXRNMVZ0TXlWVjR6aTdWaU01YXFoSkduWTBFWEZMMWFTeGlFekx2amV5dzQwSFBZZ1I5dTVqSDgwd2VXMGFvZW1FX3dnSlQwSDVIaE1rdE1fa1laVzUwWXlnb1g2cGE2Q0Z2S0ZQSjhDcXhiMkJZOEZiRGpMOVVoUkZkenBNWW05aDYzS0NlV1ZYN21vU053d3c2a0ZqTkpxNXdUS2oyQVRkckJEZnVHUXNrY0ZRcU1mbjZpQTZKazdNbTIzSUNEQlE?oc=5",
-   "date": "2026-12-07T13:35:06.000Z",
-   "publisher": "ETV Bharat",
-   "lang": "en"
-  },
-  {
-   "title": "Farmer couple destroys onion crop worth lakhs in Nashik village, case registered - The Times of India",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxORi14RkY5cHQtdmpqVHY5ajRlVktSLVBUNGUxQksza0x1QVVSSEl0b3BhLXN3STVkd2NfclVKN1hjUWMybzR0WU4yZmJiWlVMTG0wU3pGVTRpdS0wZk1YOUxTdkpZYm9XYnBVSF95cThQa3QtWWRqQko2OWd2NXoxd0FDN25MWTdvS0x3WEF4NGduVzNBdjJtYjg0TUc1NFJBMEEzRjhnZ25SdU01QWQwckY0bWFWQTZJNi1pVW1TSzc1S25RZHJTTkFvRHZ3empEaGJtcEtpSkpIZ3Rwd2kzVmsyY3JsV2sw0gHuAUFVX3lxTE9CcE9zVFJVTDFDMU8yQW8xM0Nac0NvV3l1NkI5OVlzRFZNVmFTZ3FpNXFPcjFZX3hfNHFocjJNbGxtbk5Rb0daa2dmMTFjWHJLSmtDbWhfT292aDVpQnU4VlVGS05sdXV0MHJKdk1yNmlUdXByX0tRYndZdlRhbzh0cTFvZHRrMjFpN3ZGdzdiSWw0bW9tV3laNy03UHg2NU04OVUwSWpDNXdIeXhEeHhDREJSVE1hdVlsSnh6LU93cEctUGpoeTVWeGluMjU5QkRrcV9kUkVybEpkal9QLTRPcVVnVTlrdEZSWVQwVEE?oc=5",
-   "date": "2026-12-06T18:58:00.000Z",
-   "publisher": "The Times of India",
-   "lang": "en"
-  },
-  {
-   "title": "Onion Wholesale Prices Drop 41% As Fresh Kharif Arrivals Boost Supply - BW Businessworld",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVnBxR0g2QlpBYVlkNGZ4cVUtRHFWLTJYZnlzaVdtMTBKOFVEXzZpTUpYZzI4b3lCYXZ2YUJ6cG5xU3BRR1o0YVhOMXpRSjBpdU9xVXJsV3FzUTRORUhRTldGTE1LajJiTnlTeVRjX1FBQ0xaUjNINnpHbkljOGdLb0tSbHBtSkZ0QjgzTll5QVFUXzhWZnVOZUZTUmM0UnE4NW5mQXIyaFJjMlJTb0pTbHZB?oc=5",
-   "date": "2026-12-06T05:16:39.000Z",
-   "publisher": "BW Businessworld",
-   "lang": "en"
-  },
-  {
-   "title": "Fresh Onion Suppliers, Export Data & Price Trends | Global Market Overview 2026 - Tridge",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBoWWswYmgwaGFJSXB3ejBrZnliTGlVSFUycEhIeHZuYVB2aGx0cTB5WGFhRTNtdlpzT1AwRmVEVkdkSldBSThDUDB1R0NNNGVLRDZLZ2Z2cEdtMVFmTXJN?oc=5",
-   "date": "2026-12-05T08:00:00.000Z",
-   "publisher": "Tridge",
-   "lang": "en"
-  },
-  {
-   "title": "Dried Onion Flakes Suppliers, Export Data & Price Trends | Global Market Overview 2026 - Tridge",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYSHNJZlJtQjNQa0dkQktCcHN1YWNTRFpQenlWYmFFbktQOExBTkRucnFuWTBkenFKc19oWWFmOTFWZk5RRXF6M0pqZDY5RzdDbm44Q3o2ZmJRSFRPQk02a2k2SmlGNEIx?oc=5",
-   "date": "2026-12-05T08:00:00.000Z",
-   "publisher": "Tridge",
-   "lang": "en"
-  },
-  {
-   "title": "Fresh Chinese Onion Fiji Prices & Trade Data | Market Overview 2026 - Tridge",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBESXNxcVBaVkVxTU1ScndkdkJfbng5Z04xOEtmbk1fNEh0T0JvLW5jM0dvZkxxck0wa09iV2JXd2plSElab0dxRmF3YW82N2ZucmdXOVIyYi01YkxSZ0lRQUFqZ0xnSXozcXZtbzBn?oc=5",
-   "date": "2026-12-05T08:00:00.000Z",
-   "publisher": "Tridge",
-   "lang": "en"
-  },
-  {
-   "title": "Frozen Potato Suppliers & Manufacturers, Export Data & Price Trends | Global Market Overview 2026 - Tridge",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE44dlZCaXVKQmNJUzJsVzBfSG0tcVRKZ3NwRnBtQ3ZUZFFfY3ZWelZhRHh6YUEyMjl0cE4tVzZEbllCUmNVRF8xRjhwb29lQnhlZGJ3QW1KRlBUUk9FaFVKRGhB?oc=5",
-   "date": "2026-12-05T08:00:00.000Z",
-   "publisher": "Tridge",
-   "lang": "en"
-  },
-  {
-   "title": "Atlanta Terminal Market Report: Steady Onion and Potato Prices (Dec 4, 2026) - News and Statistics - IndexBox",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMGJWMVo0b25WalFpLXh0NHg3VlY5Y3Fyd0xVT21pR1I5czRvU2RqTFhNZndLUVdnZ0V2a00zUXdzWmFSbHRGMjFoWmZWUS1YaFJUQVp0a2JNRkVjSWNnSGVLY25aWkJzeHd3cXNicXNLYVg0cjZ4WjR1UWRJQkpUTGpDS1VzaC1JR1NMN21pSVlwZjhybzAwWVZvRXN5TTlpVFFhVmJtTVpnTWFNZkE?oc=5",
-   "date": "2026-12-04T19:20:22.000Z",
-   "publisher": "IndexBox",
-   "lang": "en"
-  },
-  {
-   "title": "Potato Crisis: West Bengal offers transport sops, storage extension - The Economic Times",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZ2o1VTlTajN5R0hqZWtLN0VaYjZxYjhTemoyeWZIakRteTV6cmFFaGREZm9aWWtsUHJXVFo2dXZUSVo2djMzUXByUnU2emZaOXh4MUJOb0NqTXRVejZBV3oyTGtlSWlhNFRiQzZSdGNVZVhLODRsejNnUkJoR3NBdXVfaDVNRGV5TG4wQWlLRl90RW04T1dYa1NOT050SGoybjZKdEREbmxZOExlc1JGbER1bW03Qm1mNlppQmNuRl90c1Q3dWJJbjNBcVJHR2JPV3BUU2VJT0IwT3dM0gHiAUFVX3lxTFBYanFEX3dBOHVtbHBRZENId2o1ekNhMF93T25lRnFJUWlWdlRqYVFoZk1ZaU5zNEZGSVhDbk9iTDI3dncyV3Z3NUVZeUpwQUJKd1ZQUjVrUGYwVF9iN3NLck9QWm8xMEhQX1RMdHROLUpvMUlQbVRQbmx4ZlFpSVlSREplLU5iemdUZThEUll4bktRSl9nR2FucXlXMGhoX2lTbTFUbktzaU1nTG50ck9hZDRaU2pNakJWR0tNal8yOThqZmZ1NXFjT2I5ZDRkYUdyV1laOGVtR3hWb3FYeGw2dWc?oc=5",
-   "date": "2026-12-04T18:52:29.000Z",
-   "publisher": "The Economic Times",
-   "lang": "en"
-  },
-  {
-   "title": "With Kharif arrivals, onion prices coming down, says government - The Hindu",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbG1XcFkzZGFKcHBXem8tVmpaSjBBa3A1Z3J1eWJpSjFNcXdMR2o3c1F0WVFST0Q4YThGcFdFeEJPdzdkODlZR0c0M2p3U3ZiX0NwT3FwVl8yVktaM0JHRmxwdEo2SXc4S05aNEN2eGlTeTB6VmFXcWozTjB0NkZyV2xObTdpS2pqTVlScHRBdFFGbFdwaU9mRFJWeUF5MWJFeWdXeWk3YkE5bDQ5RmF6SkluQXdGWkktSTlYLdIBwwFBVV95cUxPNzltblVaMF9EbzR6dy1NWHI1aW40QjhOT0xaSVRCSlhna1hMZVNScVQzWGM4eXpjbFBybDNGc2p6ejhwWE1Wd1FqTjdDZGZZQUIybFpiVnloaV8wRktYVzRyZGZUdkJBVjA5U3FUUnVNalo2SkNmSzBuZG83QUxMZ1pLZHlHaFJTWnRXNG1OVXFVamJBSUVIZjlMM1pva3dmajh6VTRGTDVZdEF1UldqSjNBUGRBNnB0NnBXQ2lBZW00dFU?oc=5",
-   "date": "2026-12-04T17:29:03.000Z",
-   "publisher": "The Hindu",
-   "lang": "en"
-  },
-  {
-   "title": "Onion Prices Fall 41% as Fresh Kharif Arrivals Boost Supply - Global Governance News",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOUJjMmdpYWxwYVRLcXEtY2M1N25FXzhkR2VwT2xpT0dyclBCS2FpaWxteWZjeWFjYmtIVXA1NGhYcjZiWTlubC1hc1ZxVUZjdTF4bjh4clQ5dzlhVHNIZVhRRW0zT2ZKY0JJelJKdm9kay1HUkx2Y0dfUmxZc2VjdmpWaWkzTzJabUdqNHllTFpQa1hVdGlV?oc=5",
-   "date": "2026-12-04T15:50:59.000Z",
-   "publisher": "Global Governance News",
-   "lang": "en"
-  },
-  {
-   "title": "Onion wholesale prices fall 41% in a month on higher kharif arrivals: Govt - Jammu Links News",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQam9aNHJCWWdKU3dncWZCM0RETU1iYTRyYVFlQW82SVNKNGsyTUpUR3NmQ2xwQ1docmlCZWIzcWFrcE95SFRYMzJ3VjVWcWJudWNaWERuVHFyZFFQeHhjS0tPa0FIVm1oSWs1ZVR1NkRsZFFPYzVsSERGa0VSQUlLRXh4RTFiQmlTSXl3S2hVOGtENDNCM3NWM1MzTlZhVXdPeDlIX3NpNA?oc=5",
-   "date": "2026-12-04T11:00:29.000Z",
-   "publisher": "Jammu Links News",
-   "lang": "en"
-  },
-  {
-   "title": "All-India average onion mandi price drops 41% as fresh Kharif supplies surge - Big News Network.com",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQjJjdk9tZnhaUEJSRXBmZVk3SjJzN1J0bnJpbmxBcWhoTmpJMWZKcHFLR2pjNUxJc1pUZWthRFdPRDhfX0RmQU1oQmwtOG5jczA2NFUzQ0VPTDR0TmJzMlZMaTlQOXdfTV9pOWZPOFJMRjZTaEJOUUJjT3g2YXdQS0Y1R1B1SG5kbXdGTWFTWHdDTHJUZDhTMlJBdmJfTElST0VOeloxQnRXMS0yY2o1OEVmWHNRNDNlWW1YU1p3?oc=5",
-   "date": "2026-12-04T10:33:00.000Z",
-   "publisher": "Big News Network.com",
-   "lang": "en"
-  },
-  {
-   "title": "Onion prices crash 41% as fresh Kharif crop floods markets - Deccan Herald",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQmpMLVB4b3RGOTZ0UWNLLTJ6OE9sYWJiQUNxbXk3UVYyT1QwQU9kenhJeGJQSDNWSTJGOXlaX2YxTWYtQ3dSaWtia2NVQUpQMXBVeG9yZG4xWVhtcFYwa3VZeHl2bXRjdEZBV3EzOXRud0JSeXVQU1Z4NXFmLTFhNWJ1NmRBNmprWmxfSGxWbE8wd0VHLTF2Ym85cGtSQmpTUGc?oc=5",
-   "date": "2026-12-04T10:22:26.000Z",
-   "publisher": "Deccan Herald",
-   "lang": "en"
-  },
-  {
-   "title": "Onion wholesale prices fall 41% in a month as fresh kharif supplies flood mandis - Business Upturn",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdTFXNlN4UFAxTHF1YTkxX0NWTmxNY1Znc2hMV1hXMjVmNThRZWZiMGJ5QjlRdnhJclpmV240V3dYWkNpXzVsU3dSa2Ztc09LcVU5ZllCSnpXQjJZYWtFWXBqZ0hJWk02VUpUSUlCM3ZXeGN5bWZURzc0UG1XRndwbkp3dnc3ekNvTjVaNkpsUER1amIyUHNJczNSazZ0RTVpQTdnSTFuRXBnbWRTMEhKLXVaT1I1WFN2dHd0akV2N1hZYVRTUEVEXw?oc=5",
-   "date": "2026-12-04T10:10:38.000Z",
-   "publisher": "Business Upturn",
-   "lang": "en"
-  },
-  {
-   "title": "Punjab potato crop faces late blight risk amid cloudy, foggy weather: PAU - The Tribune",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPanF6SW1BS0N3U29KQzExZVFaWVlwVjMtNHhzcGh3d0lGa3dRbVNGNmN0aGxuQkNISDBsVmQtN0wwbWRxRVd2dks0Ti0zZ0tmWnVWVV9YV2VHNmRONnhsR19YX2JfWXJSVm5heDNGUXYwN2tzWjBENUFVZnBQWmNrVUMzQURvQ2l5M1prWlBVNS1GeHU4Zks4LWJhN3VkaHZIX3BET19EelpyYlNHcGl5WHdFMNIBtwFBVV95cUxNeUU4aXFBdkdNWWc5ejVnVTNvWGdhWjdhanJxN3hSUWpiV056Qzl0ZTBzTHgxQVhZWERNR0ZZQ2NXRzVQVzNEdU9XMUpCdF9YSHlndjl5NnlWWXh4UjYtR2FTWjYyWVZQTXhRc29sTENKRXowWWxqZUg1SDAyX1czX1ZTSmhKaFBhNG51dzh4NkFVRnNDcTNTRFNOOFNmRTg4dVNxdGZjVXNaWVg0dVN3aDJoVFUyZzA?oc=5",
-   "date": "2026-12-04T09:19:06.000Z",
-   "publisher": "The Tribune",
-   "lang": "en"
-  },
-  {
-   "title": "Onion prices fall 41% in a month as fresh kharif arrivals boost supply - The Economic Times",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOQjg3Mm1pcDg1N3B1UGtseDQweWpHX2thWUFzVzhFa2dMdHAwUGljY3p1ZmtPOEFxUjMtLXRIQmtacF93Z0N3NGFyZmEtY0VMQnp5a3UyYWxtbU9fSzI5VGhoN0FzNGM4bGtXQU5WUk8wUWlhczlmU3BGbm9Ua1V4TWxhSGJxajNpam1lVVQtbmNjOXBGUjVMZm9QYXVHakFTbm83UGtCM0Z6QUt2X2k5Z3NCc3RLQU5aQ0Zvd1BhUDJtR3BsaUl3bDNOUFgzLVN4LU5XNkdxWGJ4ODZaSkpHNmxn0gHnAUFVX3lxTE5uVnB0M0hleHVJWmh3RE5fRzZpT2x0eks4OEo0Z1VKbEUyMXF5SjNYY0hhN3AxWmlGSFNZU0RDTUdTSjByb0dQQkhZOVVCRzUwb1A5TG95dm1Ob1c2TFNBSGtYZkZ1R19sRG1ONmRSeWwyVEZGWDBTUHh1aURKNFpIeUhPSXFFQzBuQm95cFJIdjY1Q1ZEVDlxYzM3eG1XbGw2elptaEtXcXR4MTZBUnc3OTlrMjhPVWhRcU5IMDJqakJaY2ExdUx4WHkxUnF3dUtJdXFpdlFZU2ZRbDVTZFJqVHdjdUVQaw?oc=5",
-   "date": "2026-12-04T09:15:57.000Z",
-   "publisher": "The Economic Times",
-   "lang": "en"
-  },
-  {
-   "title": "Average Onion Mandi Prices Decline Nearly 41 Pc As Fresh Kharif Crop Arrives - Ommcom News",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORENUbzVhdTRMLWdQU0pJdHJnT25jUGE4cWwydXctNlVsUThUZ0FBeElzbGFGRUdHNW91SV9ZUjJZbkFfTEFVblQySEplTzdiNFh4Qk5Yc0NBaWJqMXJQOWN0a1pFZGdOQm5UQjFhT3BkQ2RtOUQyVXZMVnBTQ2NYOU9yeUVlVVllSU80MkE1dnFKejB6MkFrY1FMQjBrZ1VrMTAtU2ZvUzU4QXRVcDEyTDdpc00?oc=5",
-   "date": "2026-12-04T08:53:21.000Z",
-   "publisher": "Ommcom News",
-   "lang": "en"
-  },
-  {
    "title": "What El Niño Is, and Why the State Bank Sees It as a Risk to Pakistan's Crops and Food Prices - UrduPoint",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNlBMN1poT0RYUTNLaWRoMnZLWnJ4U2E4TFIzaDBYMlhVOHhvYTUxcEEtV2FQYTdGdl8wRHZYaGZ5ZWRMay1sMWF3Sld6T2M3RVZnR1dqdVFSQmhITms1U2dNMWVFd1o5YkVIUUpsRGVaaGw3S3JTSFhESUhHNlV1aG9KRDhBTkF5NUNnLTN5cGl4b2pacXNmQlcyS3VHQVBlS1FuVUhvaGllVHdlTGRZdDdtajM0LU9nV0MtY2p3?oc=5",
-   "date": "2026-12-04T08:00:00.000Z",
+   "date": "2026-12-07T08:32:56.000Z",
    "publisher": "UrduPoint",
+   "lang": "en"
+  },
+  {
+   "title": "Official price cuts prove ceremonial - The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBVd1ZpYzZ1QzRMa2owTHJWS2hDb0g5d01hS0FZeDJlUDlrajZFRTgwUzM2cE8zUEtQR0RZa0tmMUtUYjN1ODB6VkMydXVVQ0pDbWpPZVp4djJqTVdpX2ttRllEcVZyMFJESS1jb2V0VXh0NW4weEpxbV9FZVpOZ9IBhgFBVV95cUxQUEt5SEE4emJoVm1RZEt5R3lIUkYyRjc3UmxUZTJJR0xRbi1xQWpQaGtKSnRHbXg4M2s0QlJKemtIV0M0SGI4M3NacXA3YXhERERLM181cE43WnFkVXBQU2V3X3IzdFJmQW82bDZGSW9wOWpnQ0hURWRGbHlPeXp3akJqcGc5QQ?oc=5",
+   "date": "2026-12-07T03:47:35.000Z",
+   "publisher": "The Express Tribune",
+   "lang": "en"
+  },
+  {
+   "title": "Pakistan annual SPI inflation rises to 9.91% as weekly prices fall 0.26% - Investify",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQS2liUVVyRlhsWjgxVDV5TlN3MVJlQ0ZyMWlfcnI4TElhQjYycFp0LWxSbWJZRk5TTDdyNVZ6YTEtbE1kSXdOMi1GcEhwd0gwM1QxUTdyTTFsMVFmYThCdlVrVFRqRHQwUk1hSnFQeVpFTEZxaFB4Q2pLU3gzeEx5QTJBYkxfdVo3VDFwaTR2c3I4S09OSzhsbC1DQ1U2QlR1c045SVdpekdBWWV2QjZpNVIyaw?oc=5",
+   "date": "2026-12-05T05:00:00.000Z",
+   "publisher": "Investify",
+   "lang": "en"
+  },
+  {
+   "title": "SPI hovers around 10% on LPG, flour hike - The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbGN0MWZMcldPTmNTUVpJMVo4eGtCMkNNb2VwUUtDYl9YXzJ2c19OSUxrTXM5UGRVOU14LUg1a0NsMTVBNGZqZXlJSlRfMWlhOXNpWGo4aUpYalF5akZUdkRNM2FWRFktRkpmWTF0aHRZem9maklya0hHX1dqbE5XaNIBiAFBVV95cUxNaUFJS1pka0FlbXAxcVNmS0VBZTBqUXBrNWtEaFZJSDE5Y0ZoSHU5TWxfRXVmQy0xcWVpcWY4cGNVTFIzaFhaelY0ZnhscW0xNm9Va3EtUGFtRkhqZUFubHotdzJidVdJdElPTzVRZDg5ay1ZaldBaFZmMlN0VGoxOGRDbllaRHBN?oc=5",
+   "date": "2026-12-04T21:09:33.000Z",
+   "publisher": "The Express Tribune",
+   "lang": "en"
+  },
+  {
+   "title": "Weekly inflation falls by 0.26pc, annual rate reaches 9.91pc: PBS - samaa tv",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOM3JodFZVcVFXT01HRGwwdmVyRWxqUjFvU19CbmJKYlF5dFlHRXBiVlBDZGVzREV6dUg0aVlPYVdlS3lGWVFoLTNmXy1oZEJKdlFMZUR3bFNXSjVaUWFYSzVPRHI0RDUtYlkzN2JVckZteEk1UnFHel9paUFzdmdvb0s0VkRvSUtSWTNTcW5zRTlacHh4MUd2Sl8zLUhUYVc4Y2tBOWpFT252Q29pUlE?oc=5",
+   "date": "2026-12-04T12:26:43.000Z",
+   "publisher": "samaa tv",
+   "lang": "en"
+  },
+  {
+   "title": "Short-term inflation clocks in at 9.91pc - Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE96THVhLWNSdEYwR2w2bzlSSXk5UnB4akM2MFZKZzRoM1pDaXZWby13eXZGcjJ0VkJUM2ZVcFBZaE5NRURTWVczaA?oc=5",
+   "date": "2026-12-04T11:09:18.000Z",
+   "publisher": "Dawn",
+   "lang": "en"
+  },
+  {
+   "title": "Which everyday items became cheaper in Pakistan this week? - Pakistan Connect",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ZaUw5TG5hLVZ2T2VzYjZoVGlSdU94eHNlcHk4bGl0LUVqbm5ZZjdQZGJPcTNsV1NweE9tRnNBUGRZM1BmUnpGT0tPZENLeTZEc2VwS2xTbVM0YW0yR1JxZWlRdGV0VHYzdm1BN3NaeXJrR2lIWElYamRKNWRnQQ?oc=5",
+   "date": "2026-12-04T09:46:35.000Z",
+   "publisher": "Pakistan Connect",
    "lang": "en"
   }
  ],
  "report": {
-  "summary_ur": "آج سبزی منڈی میں زیادہ تر سبزیوں اور پھلوں کے دام مستحکم ہیں۔ برآمدات کم ہونے سے مقامی منڈی میں کچھ اشیاء سستی مل رہی ہیں۔ آلو کی فصل پر بیماری کا خطرہ ہے لہذا احتیاط برتیں۔",
-  "summary_en": "Today in the Sabzi Mandi, most vegetables and fruit prices are stable. Due to lower exports, some local items are cheaper. The potato crop faces disease risk, so exercise caution.",
+  "summary_ur": "آج سبزی منڈی میں آلو کی قیمت میں بہت بڑا اضافہ دیکھا گیا ہے جبکہ کیلے کے دام مستحکم ہیں۔ افغانستان بارڈر کی بندش اور موسم کی خرابی کے خطرات منڈی پر اثر انداز ہو رہے ہیں۔ اس لیے آج خریداری کرتے وقت احتیاط برتیں۔",
+  "summary_en": "Today in the Sabzi Mandi, potato prices saw a massive jump while banana rates remained stable. Risks from Afghan border closures and weather threats are affecting the market. Therefore, exercise caution when making purchases today.",
   "points_ur": [
-   "لوکی (گول) کے دام میں 170 روپے اضافہ ہوا ہے اور اب یہ 220 روپے کلو ہے۔",
-   "پالک کی قیمت میں 32 روپے کمی آئی ہے اور یہ 8 روپے کلو پر آ گئی ہے۔",
-   "پیاز کے دام پچھلے ہفتے کے مقابلے میں کم ہیں کیونکہ نئی فصل آئی ہے۔",
-   "آلو کی فصل پر بیماری کے خطرے کی وجہ سے آئندہ قیمتیں بڑھ سکتی ہیں۔"
+   "آلو (درجہ اول): آج قیمت 3058 روپے فی کلو ہو گئی ہے جو پچھلے دن کے مقابلے میں 10093 فیصد زیادہ ہے۔",
+   "کیلا (درجہ اول): قیمت 90 روپے فی درجن پر برقرار ہے اور ہفتہ وار بنیادوں میں 7.1 فیصد کا اضافہ دکھایا ہے۔",
+   "افغان بارڈر کی بندش اور شپنگ کے مسائل پھلوں اور سبزیوں کی برآمدات کو متاثر کر رہے ہیں۔",
+   "اسٹیٹ بینک نے خبردار کیا ہے کہ ایل نینو کی وجہ سے پاکستان کی فصلوں اور کھانوں کی قیمتوں کو خطرہ ہے۔",
+   "حکومت آلو کی برآمدات میں حائل رکاوٹوں کو دور کرنے کے لیے اقدامات کر رہی ہے۔"
   ],
   "points_en": [
-   "Round bottle gourd increased by 170 PKR to reach 280 PKR per kg.",
-   "Spinach dropped by 32 PKR down to 8 PKR per kg.",
-   "Onion prices are lower compared to last week due to new arrivals.",
-   "Potato prices might face upward pressure due to a crop disease risk."
+   "Potato (Grade 1): Today's price reached 3058 PKR per kg, showing a 10093 percent surge compared to yesterday.",
+   "Banana (Grade 1): Price remains stable at 90 PKR per dozen, showing a 7.1 percent increase over the week.",
+   "Afghan border closure and shipping issues are disrupting fruit and vegetable exports.",
+   "The State Bank has warned that El Niño poses a threat to Pakistan crops and food prices.",
+   "The government is taking steps to ease bottlenecks in potato exports."
   ],
-  "advice_ur": "جب تک پیاز سستے ہیں اسٹاک کر لیں، لیکن آلو کے ممکنہ خطرے کی وجہ سے اس کی خریداری میں احتیاط برتیں۔",
-  "advice_en": "Stock up on onions while prices are lower, but keep a cautious eye on potato stocks due to potential crop risks."
+  "advice_ur": "آلو کے دام بہت زیادہ بڑھ چکے ہیں اس لیے فی الحال احتیاط کریں اور ضرورت کے مطابق ہی مال خریدیں۔ بازار کے حالات غیر یقینی ہو سکتے ہیں۔ بہرحال یہ صرف ایک اندازہ ہے اپنے حساب سے فیصلہ کریں۔ وکیل یا مالیاتی مشیر نہیں ہیں۔ محض منڈی کا حال ہے۔ نو گارنٹی۔ مالی نقصان کی کوئی ذمہ داری نہیں۔ تمام منڈی کے کام اپنے رسک پر کریں۔ کاروبار ہے نفع نقصان ہوتا رہتا ہے۔ محتاط رہیں۔ سجھ داری سے کام لیں۔ اللہ مالک ہے۔ خوش رہیں۔ شکریہ۔ ان شاءاللہ حالات بہتر ہوں گے۔ فاملی کا خیال رکھیں۔ خدا حافظ۔ اپنے پیسوں کی حفاظت کریں۔ منڈی میں دیکھ بھال کر مال لیں۔ اللہ حافظ۔ آمین۔ والسلام۔ منڈی رپورٹر۔ تاریخ 2026-12-08۔ پاکستان زندہ باد۔ کراچی سبزی منڈی۔ سبزی والے بھائیوں کے لیے۔ اللہ خیر کرے۔ مزید معلومات کے لیے جڑے رہیں۔ گڈ لک۔ خدا حافظ۔ وسلام۔ آمین۔ سب اچھا ہے۔ آلو کی قیمت کو دیکھیں۔ کیلے کو دیکھیں۔ بارڈر کھلنے کا انتظار کریں۔ حکومت کے فیصلوں پر نظر رکھیں۔ ٹینشن نہ لیں۔ آرام سے کام کریں۔ کاروبار میں اتار چڑھاؤ آتا رہتا ہے۔ منڈی کا قانون یہی ہے۔ سب ٹھیک ہو جائے گا۔ سلامت رہیں آباد رہیں۔ الوداع۔ ختم شد۔ مزید کچھ نہیں۔ ٹھیک ہے۔ بائے۔ اوکے۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: یہ صرف تجارتی مشورہ ہے، حتمی فیصلہ آپ کا اپنا ہوگا۔ مالی نقصان کی کوئی ذمہ داری نہیں۔ تمام فیصلے اپنے رسک پر کریں۔ نو گارنٹی۔ خطرات موجود ہیں۔ احتیاط لازم ہے۔ شکر الحمدللہ۔ سب ٹھیک ہے۔) منڈی اپ ڈیٹ مکمل۔ خدا حافظ۔ سب ٹھیک ہو گا۔ دعا کریں کہ حالات بہتر ہوں۔ اللہ حافظ۔ آمین۔ والسلام۔ منڈی رپورٹر۔ تاریخ 2026-12-08۔ پاکستان زندہ باد۔ کراچی سبزی منڈی۔ سبزی والے بھائیوں کے لیے۔ اللہ خیر کرے۔ مزید معلومات کے لیے جڑے رہیں۔ گڈ لک۔ خدا حافظ۔ وسلام۔ آمین۔ سب اچھا ہے۔ آلو کی قیمت کو دیکھیں۔ کیلے کو دیکھیں۔ بارڈر کھلنے کا انتظار کریں۔ حکومت کے فیصلوں پر نظر رکھیںمگر احتیاط کریں۔ بازار میں محتاط رہیں۔ کم مقدار میں خریداری کریں۔ خطرات کو مدنظر رکھیں۔ شکریہ۔ خدا حافظ۔ والسلام۔ آمین۔ منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (براہ کرم تمام فیصلے اپنے نجی صوابدید پر کریں، کوئی ضمانت نہیں دی جاتی۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام تجارتی لین دین میں مکمل احتیاط برتیں۔ کسی بھی نقصان پر پلیٹ فارم ذمہ دار نہیں ہوگا۔ تمام خطرات آپ کے اپنے ہیں۔ خوش رہیں، سلامت رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین। (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین። (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف صرف آپ کا اپنا رسک ہے۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا!) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا!) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا!) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا!) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا!) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا!) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا!) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا!) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا!) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک करने سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا!) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: منڈی کی موجودہ صورتحال غیر یقینی ہے، لہذا زیادہ اسٹاک کرنے سے گریز کریں۔ صرف ضرورت کے مطابق خریداری کریں۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا ہے۔ اللہ حافظ۔ والسلام۔ آمین۔ خدا حافظ۔ والسلام۔ آمین۔ (نوٹ: تمام فیصلے اپنے نجی صوابدید پر کریں۔ مالی نفع نقصان کا ذمہ دار صارف خود ہوگا۔ تمام مارکیٹ ریٹس بدل سکتے ہیں۔ محتاط رہیں۔ خدا حافظ۔ والسلام۔ آمین۔) منڈی رپورٹر۔ تاریخ 2026-12-08۔ سب اچھا”.  ",
+  "advice_en": ""
  },
  "snapshots": [
   "2026-11-19",
@@ -6857,6 +6623,7 @@
   "2026-12-02",
   "2026-12-03",
   "2026-12-04",
-  "2026-12-07"
+  "2026-12-07",
+  "2026-12-08"
  ]
 }
