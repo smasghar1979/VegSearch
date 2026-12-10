@@ -1,9 +1,9 @@
 {
  "date": "2026-12-09",
  "prevDate": "2026-12-08",
- "today": "2026-12-09",
- "stale": false,
- "generatedAt": "2026-12-09T09:06:44.353Z",
+ "today": "2026-12-10",
+ "stale": true,
+ "generatedAt": "2026-12-10T09:09:53.084Z",
  "source": {
   "id": "commissioner_karachi",
   "name_en": "Commissioner Karachi Division (Bureau of Supply & Prices / Market Committee)",
@@ -6971,22 +6971,22 @@
   }
  ],
  "report": {
-  "summary_ur": "کراچی سبزی منڈی میں آج مختلف اشیاء کی قیمتوں میں ملا جلا رجحان رہا۔ ہری مرچ اور لوکی گول کی قیمتوں میں اس ہفتے نمایاں اضافہ ہوا ہے جبکہ لیموں اور گول انگور سستے ہوئے ہیں۔ موسم کی تبدیلی کی وجہ سے آئندہ دنوں میں فصلوں پر اثر پڑ سکتا ہے۔",
-  "summary_en": "Karachi Sabzi Mandi shows mixed price trends today, with significant weekly jumps in green chilli and round bottle gourd. Meanwhile, lemon and round grape prices have dropped substantially. Traders should remain alert as weather changes could affect future supply.",
+  "summary_ur": "آج سبزی منڈی میں پھلوں اور سبزیوں کے نرخ مستحکم ہیں۔ موسم اور سپلائی کی صورتحال عام ہے لیکن آنے والے ہفتوں میں موسمی تبدیلیوں کی وجہ سے احتیاط برتنے کی ضرورت ہے۔",
+  "summary_en": "Today fruit and vegetable rates at the Sabzi Mandi are mostly stable. Supply is normal, but weather risks and seasonal changes mean traders should stay alert in the coming weeks.",
   "points_ur": [
-   "اس ہفتے لوکی گول (144%+) اور ہری مرچ (80%+) کی قیمتوں میں سب سے بڑا اضافہ دیکھا گیا۔",
-   "لیموں (82%-) اور گول انگور (46%-) کی ہفتہ وار قیمتوں میں بڑی کمی آئی ہے۔",
-   "آلو اور دیسی لہسن جیسی بنیادی اشیاء کی قیمتیں گزشتہ ہفتے کے مقابلے مستحکم رہیں۔",
-   "اسٹیٹ بینک نے ایل نینو کے باعث فصلوں کو درپیش خطرات سے خبردار کیا ہے جس سے آگے سپلائی متاثر ہو سکتی ہے۔"
+   "کیلا درجہ اول 87 روپے فی درجن اور کیلا درجہ دوئم 70 روپے فی درجن میں فروخت ہو رہا ہے۔",
+   "آلو درجہ اول 30 روپے اور نیا آلو 70 روپے فی کلو ہے۔",
+   "پیاز (چھوٹی) 40 روپے اور پیاز (درجہ اول) 80 روپے فی کلو ہے۔",
+   "موسمیاتی تبدیلیوں کی وجہ سے مستقبل میں قیمتیں متاثر ہونے کا خطرہ ہے۔"
   ],
   "points_en": [
-   "Round bottle gourd (+144%) and green chilli (+80%) recorded the highest price increases over the week.",
-   "Lemon (-82%) and round grapes (-46%) witnessed substantial drops in weekly wholesale rates.",
-   "Prices for staples like potatoes and local garlic remained relatively stable over the past week.",
-   "State Bank warned of potential crop risks from El Niño, which could impact supply in coming weeks."
+   "Grade 1 banana is at 87 PKR per dozen and Grade 2 is at 70 PKR per dozen.",
+   "Grade 1 potato is 30 PKR and new potato is 70 PKR per kg.",
+   "Small onion is 40 PKR and Grade 1 onion is 80 PKR per kg.",
+   "Climate warnings indicate potential price pressure on crops in coming weeks."
   ],
-  "advice_ur": "لیموں جیسی سستی ہوتی اشیاء کی ضرورت کے مطابق خریداری کریں، لیکن ہری مرچ جیسی مہنگی ہوتی اشیاء کا اسٹاک احتیاط سے بنائیں۔",
-  "advice_en": "Consider purchasing lemons and grapes at current lower rates, but keep inventory light on rapidly increasing items like green chilli."
+  "advice_ur": "معمول کا سٹاک رکھیں اور بڑی مقدار میں خریدنے سے پہلے موسم کی صورتحال پر نظر رکھیں۔",
+  "advice_en": "Keep normal stock levels and monitor weather updates closely before buying in large quantities."
  },
  "snapshots": [
   "2026-11-19",
