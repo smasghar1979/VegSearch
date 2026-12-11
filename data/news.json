@@ -3,25 +3,50 @@
   {
    "level": "low",
    "items": [
-    "potato",
-    "potato_new",
     "kinnow",
-    "kinnow_g2"
+    "kinnow_g2",
+    "potato",
+    "potato_g2",
+    "potato_new"
    ],
-   "title_ur": "کنو اور آلو کی برآمدات بڑھانے کے لیے اقدامات کی ہدایت",
-   "title_en": "Efforts to Ease Export Bottlenecks for Kinnow and Potatoes",
-   "summary_ur": "وفاقی وزیر نے نئی فصل کے پیش نظر کنو اور آلو کی برآمد میں رکاوٹیں دور کرنے کی ہدایت کی ہے۔",
-   "summary_en": "Federal Minister Rana Tanveer has directed authorities to remove bottlenecks and facilitate exports for kinnow and potatoes.",
+   "title_ur": "کینو اور آلو کی برآمدات آسان بنانے کے احکامات",
+   "title_en": "Government pushes to ease export bottlenecks for kinnow and potatoes",
+   "summary_ur": "وفاقی وزیر رانا تنویر نے کینو اور آلو کی برآمد میں حائل رکاوٹیں ترجیحی بنیادوں پر دور کرنے کی ہدایت کی ہے۔",
+   "summary_en": "Federal Minister Rana Tanveer has directed relevant departments to resolve export hurdles for kinnow and potato crops.",
    "source_indexes": [
-    25
+    24
    ],
-   "expected_effect_en": "Higher exports may help clear domestic seasonal surplus, while excessive outward shipments could slightly firm up local market rates.",
-   "expected_effect_ur": "برآمدات بڑھنے سے نئی فصل کی کھپت ہوگی اور منڈی میں قیمتیں مستحکم یا قدرے بہتر رہ سکتی ہیں۔",
+   "expected_effect_en": "Smoother export flow will support mandi rates as winter harvesting picks up.",
+   "expected_effect_ur": "برآمدات کی روانی سے منڈیوں میں نئی فصل کی قیمتوں کو سہارا ملنے کی توقع ہے۔",
    "sources": [
     {
      "title": "Rana Tanveer urges steps to ease export bottlenecks for kinnow, potatoes - UrduPoint",
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQb3FQQjNUS21mTmVwZ1FDaEg4SjVzbXYzeHc2YzBjLXVWUHR4WWpyUGdIYlItYXZmYlR6SC0wcFBvaTJoTFJBU0xPOVhmbkJGb29XaUdBUmoyTzA2azZJcEJ3VzRQNk9OVldaTUlGOEpyMElDVTBuT0FROFg0YmJJNURrc2xDZklfYkVJTWZmUjlCcmZoeFB4S2swY0g?oc=5",
      "date": "2026-12-07T14:15:30.000Z",
+     "publisher": "UrduPoint",
+     "lang": "en"
+    }
+   ]
+  },
+  {
+   "level": "low",
+   "items": [
+    "all"
+   ],
+   "title_ur": "کراچی میں گراں فروشی پر دکانیں سیل اور بھاری جرمانے",
+   "title_en": "Karachi administration cracks down on retail overcharging",
+   "summary_ur": "کراچی میں منافع خوری کے خلاف کارروائی کے دوران 102 دکانیں سیل اور ایک ہزار سے زائد دکانداروں پر جرمانے عائد کیے گئے۔",
+   "summary_en": "Karachi authorities sealed 102 shops and fined over 1,000 retailers for selling essential food items above official rates.",
+   "source_indexes": [
+    13
+   ],
+   "expected_effect_en": "Tighter price inspections are likely to force retailers to sell closer to official vegetable and fruit rates.",
+   "expected_effect_ur": "انتظامیہ کی سختی کی وجہ سے ریٹیل دکاندار سرکاری ریٹ لسٹ پر عمل کرنے کے پابند ہوں گے۔",
+   "sources": [
+    {
+     "title": "Karachi Seals 102 Shops, Fines 1,023 Overcharging Shopkeepers - UrduPoint",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLWNRUVpRUlpBb3lCQk50MlZET3kzSi1jYV9QWTRMWXlzb2xzd0xKT3l4U2FmdE8yS3hIamdsOWd0X3pxbWNha043cU9wdERoSXZSakM1RXhnRUJNSzkyVDktV3RMZGpnMlRsbzRhRW9Hc2U0Zy11dC1kTHZRcVZ0RlIzeDlfck5pTDZBWnNjUzdLdkRsaUFEeg?oc=5",
+     "date": "2026-12-08T13:45:50.000Z",
      "publisher": "UrduPoint",
      "lang": "en"
     }
@@ -58,5 +83,5 @@
    "lang": "en"
   }
  ],
- "updatedAt": "2026-12-11T05:38:12.945Z"
+ "updatedAt": "2026-12-11T08:57:56.357Z"
 }
