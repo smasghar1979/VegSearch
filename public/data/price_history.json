@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T03:54:47.695Z",
+  "updated_at": "2026-12-12T06:52:29.540Z",
   "date_pkt": "2026-12-12",
   "stores": {
     "carrefour": {},
@@ -2023,10 +2023,10 @@
         ]
       },
       "carrot": {
-        "price": 190,
+        "price": 196,
         "last_checked_date": "2026-12-12",
         "site_reported_date": null,
-        "price_last_changed_date": "2026-12-09",
+        "price_last_changed_date": "2026-12-12",
         "log": [
           {
             "d": "2026-11-23",
@@ -2106,7 +2106,7 @@
           },
           {
             "d": "2026-12-12",
-            "p": 190
+            "p": 196
           }
         ]
       },
@@ -2727,10 +2727,10 @@
         ]
       },
       "beetroot": {
-        "price": 140,
+        "price": 136,
         "last_checked_date": "2026-12-12",
         "site_reported_date": null,
-        "price_last_changed_date": "2026-12-11",
+        "price_last_changed_date": "2026-12-12",
         "log": [
           {
             "d": "2026-11-23",
@@ -2810,15 +2810,15 @@
           },
           {
             "d": "2026-12-12",
-            "p": 140
+            "p": 136
           }
         ]
       },
       "cauliflower": {
-        "price": 240,
+        "price": 220,
         "last_checked_date": "2026-12-12",
         "site_reported_date": null,
-        "price_last_changed_date": "2026-12-11",
+        "price_last_changed_date": "2026-12-12",
         "log": [
           {
             "d": "2026-11-23",
@@ -2898,7 +2898,7 @@
           },
           {
             "d": "2026-12-12",
-            "p": 240
+            "p": 220
           }
         ]
       },
@@ -2987,10 +2987,10 @@
         ]
       },
       "ridge_gourd": {
-        "price": 250,
+        "price": 230,
         "last_checked_date": "2026-12-12",
         "site_reported_date": null,
-        "price_last_changed_date": "2026-12-09",
+        "price_last_changed_date": "2026-12-12",
         "log": [
           {
             "d": "2026-11-23",
@@ -3070,7 +3070,7 @@
           },
           {
             "d": "2026-12-12",
-            "p": 250
+            "p": 230
           }
         ]
       },
@@ -3163,10 +3163,10 @@
         ]
       },
       "peas": {
-        "price": 332,
+        "price": 432,
         "last_checked_date": "2026-12-12",
         "site_reported_date": null,
-        "price_last_changed_date": "2026-12-10",
+        "price_last_changed_date": "2026-12-12",
         "log": [
           {
             "d": "2026-11-23",
@@ -3246,7 +3246,7 @@
           },
           {
             "d": "2026-12-12",
-            "p": 332
+            "p": 432
           }
         ]
       },
@@ -3691,10 +3691,10 @@
         ]
       },
       "beans": {
-        "price": 160,
+        "price": 196,
         "last_checked_date": "2026-12-12",
         "site_reported_date": null,
-        "price_last_changed_date": "2026-12-10",
+        "price_last_changed_date": "2026-12-12",
         "log": [
           {
             "d": "2026-11-23",
@@ -3774,7 +3774,7 @@
           },
           {
             "d": "2026-12-12",
-            "p": 160
+            "p": 196
           }
         ]
       },
@@ -4119,10 +4119,10 @@
         ]
       },
       "brinjal": {
-        "price": 130,
+        "price": 120,
         "last_checked_date": "2026-12-12",
         "site_reported_date": null,
-        "price_last_changed_date": "2026-12-11",
+        "price_last_changed_date": "2026-12-12",
         "log": [
           {
             "d": "2026-11-23",
@@ -4202,7 +4202,7 @@
           },
           {
             "d": "2026-12-12",
-            "p": 130
+            "p": 120
           }
         ]
       },
@@ -4295,10 +4295,10 @@
         ]
       },
       "turnip": {
-        "price": 200,
+        "price": 170,
         "last_checked_date": "2026-12-12",
         "site_reported_date": null,
-        "price_last_changed_date": "2026-12-11",
+        "price_last_changed_date": "2026-12-12",
         "log": [
           {
             "d": "2026-11-23",
@@ -4366,7 +4366,7 @@
           },
           {
             "d": "2026-12-12",
-            "p": 200
+            "p": 170
           }
         ]
       },
@@ -9514,10 +9514,10 @@
         ]
       },
       "turnip": {
-        "price": 160,
+        "price": 200,
         "last_checked_date": "2026-12-12",
         "site_reported_date": null,
-        "price_last_changed_date": "2026-12-10",
+        "price_last_changed_date": "2026-12-12",
         "log": [
           {
             "d": "2026-11-27",
@@ -9577,7 +9577,7 @@
           },
           {
             "d": "2026-12-12",
-            "p": 160
+            "p": 200
           }
         ]
       },
