@@ -1,9 +1,9 @@
 {
  "date": "2026-12-11",
  "prevDate": "2026-12-10",
- "today": "2026-12-11",
- "stale": false,
- "generatedAt": "2026-12-11T08:57:56.362Z",
+ "today": "2026-12-12",
+ "stale": true,
+ "generatedAt": "2026-12-12T08:50:14.701Z",
  "source": {
   "id": "commissioner_karachi",
   "name_en": "Commissioner Karachi Division (Bureau of Supply & Prices / Market Committee)",
@@ -4879,8 +4879,8 @@
    "ur": "کیلا (درجہ اول)",
    "cat": "fruit",
    "unit": "dozen",
-   "a": 85,
-   "w": 0,
+   "a": null,
+   "w": 90,
    "r": null,
    "pa": 82,
    "pw": 87,
@@ -4972,8 +4972,8 @@
     },
     {
      "d": "2026-12-11",
-     "a": 85,
-     "w": 0,
+     "a": null,
+     "w": 90,
      "r": null
     }
    ]
@@ -7642,59 +7642,125 @@
  ],
  "alerts": [
   {
-   "level": "low",
+   "level": "medium",
    "items": [
-    "kinnow",
-    "kinnow_g2",
-    "potato",
-    "potato_g2",
-    "potato_new"
+    "apple_kala_kulu",
+    "apple_kala_kulu_g2",
+    "apple_golden",
+    "pomegranate_kandhari_g2",
+    "tomato",
+    "onion"
    ],
-   "title_ur": "کینو اور آلو کی برآمدات آسان بنانے کے احکامات",
-   "title_en": "Government pushes to ease export bottlenecks for kinnow and potatoes",
-   "summary_ur": "وفاقی وزیر رانا تنویر نے کینو اور آلو کی برآمد میں حائل رکاوٹیں ترجیحی بنیادوں پر دور کرنے کی ہدایت کی ہے۔",
-   "summary_en": "Federal Minister Rana Tanveer has directed relevant departments to resolve export hurdles for kinnow and potato crops.",
+   "title_ur": "پاک افغان بارڈر کی بندش سے پھلوں اور سبزیوں کی ترسیل متاثر",
+   "title_en": "Pak-Afghan Border Closure Continues to Disrupt Produce Trade",
+   "summary_ur": "پاکستان اور افغانستان کے درمیان تجارتی راستے بند رہنے سے باہمی تجارت معطل ہے جس سے پھلوں اور سبزیوں کی آمدورفت رک گئی ہے۔",
+   "summary_en": "Persistent closure of Pak-Afghan border crossings has suspended bilateral trade, halting the movement of imported fruits and transit produce.",
    "source_indexes": [
-    24
-   ],
-   "expected_effect_en": "Smoother export flow will support mandi rates as winter harvesting picks up.",
-   "expected_effect_ur": "برآمدات کی روانی سے منڈیوں میں نئی فصل کی قیمتوں کو سہارا ملنے کی توقع ہے۔",
-   "sources": [
-    {
-     "title": "Rana Tanveer urges steps to ease export bottlenecks for kinnow, potatoes - UrduPoint",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQb3FQQjNUS21mTmVwZ1FDaEg4SjVzbXYzeHc2YzBjLXVWUHR4WWpyUGdIYlItYXZmYlR6SC0wcFBvaTJoTFJBU0xPOVhmbkJGb29XaUdBUmoyTzA2azZJcEJ3VzRQNk9OVldaTUlGOEpyMElDVTBuT0FROFg0YmJJNURrc2xDZklfYkVJTWZmUjlCcmZoeFB4S2swY0g?oc=5",
-     "date": "2026-12-07T14:15:30.000Z",
-     "publisher": "UrduPoint",
-     "lang": "en"
-    }
-   ]
-  },
-  {
-   "level": "low",
-   "items": [
-    "all"
-   ],
-   "title_ur": "کراچی میں گراں فروشی پر دکانیں سیل اور بھاری جرمانے",
-   "title_en": "Karachi administration cracks down on retail overcharging",
-   "summary_ur": "کراچی میں منافع خوری کے خلاف کارروائی کے دوران 102 دکانیں سیل اور ایک ہزار سے زائد دکانداروں پر جرمانے عائد کیے گئے۔",
-   "summary_en": "Karachi authorities sealed 102 shops and fined over 1,000 retailers for selling essential food items above official rates.",
-   "source_indexes": [
+    0,
+    1,
+    2,
+    7,
+    10,
     13
    ],
-   "expected_effect_en": "Tighter price inspections are likely to force retailers to sell closer to official vegetable and fruit rates.",
-   "expected_effect_ur": "انتظامیہ کی سختی کی وجہ سے ریٹیل دکاندار سرکاری ریٹ لسٹ پر عمل کرنے کے پابند ہوں گے۔",
+   "expected_effect_en": "Shortage and firm prices likely for Afghan apples and pomegranates in local markets.",
+   "expected_effect_ur": "افغان سیب اور انار کی مارکیٹ میں کمی کی وجہ سے قیمتیں اونچی رہنے کا خدشہ ہے۔",
    "sources": [
     {
-     "title": "Karachi Seals 102 Shops, Fines 1,023 Overcharging Shopkeepers - UrduPoint",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLWNRUVpRUlpBb3lCQk50MlZET3kzSi1jYV9QWTRMWXlzb2xzd0xKT3l4U2FmdE8yS3hIamdsOWd0X3pxbWNha043cU9wdERoSXZSakM1RXhnRUJNSzkyVDktV3RMZGpnMlRsbzRhRW9Hc2U0Zy11dC1kTHZRcVZ0RlIzeDlfck5pTDZBWnNjUzdLdkRsaUFEeg?oc=5",
-     "date": "2026-12-08T13:45:50.000Z",
-     "publisher": "UrduPoint",
+     "title": "Pakistan’s Exports to Afghanistan Fall by $1.3 Billion - Bloom Pakistan",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMG9OOU9MWDFIMEUxSWxJWmwyT0hPN2M0cmg2bm9WY2ZDZmVOcGdnNWtNT1VrSVlpTE13dGw0RTNyWUFQQnM0ZGxpeUo1S1RFQngwMGRrRWZvMWZxYVA1blJ2TVZ3d050UW9JQWpoN3hqMEhFZy04RnRaVXZUZk13QXl2SG1NQQ?oc=5",
+     "date": "2026-12-12T07:58:34.000Z",
+     "publisher": "Bloom Pakistan",
+     "lang": "en"
+    },
+    {
+     "title": "Pakistan-Afghanistan trade remains suspended in FY27 - Profit by Pakistan Today",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRVJ1dEJPVDI4T1dkdlpVTldhbE1rZ3JCMEZKMjZWSVVrS3VDLUZsWjVZMXdoYWZVOXlrUVU4dWFEaHV2YWwzamFMUld5RXFpYVBXMGZRNmJnTVZFaVltb211dWVwenVJZ3I2a2EyRnZPOFlzMElpNVBfc3ZraDJWRkQ0ZzVkZUFQSmdhWFBlRmxxbjRRaUJGNUg5SUxiLWxfa2xHb0RVc1o4b1RlZ2RNOFJqS19IcmlJRTZKbGhSV3RlcVB0NXQzRk9DbTRBTU0?oc=5",
+     "date": "2026-12-12T05:20:46.000Z",
+     "publisher": "Profit by Pakistan Today",
+     "lang": "en"
+    },
+    {
+     "title": "How Much Has Pakistan Lost Due to Pak-Afghan Border Closure? Ministry of Commerce Reveals Figures - Tribal News Network",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZXE2aVpLdjk3WFA0S3hCd2VSWThxVndkNmFrN0tJQUZIckswSkhkLVBlV3NHb1lxQ2stWjk5OXJ1VU9SdXpUY1E2SkJIUTM0QS1iY1V3U1VhNmJaVFR0SFVuREFzQjVyU1ZKcWstS0w2NEEzY2lXQ2Ytd1RNRUxiX0Q0b014Y09PNVM5d1czZEhIa3BkU19EZDBHQ1IxYUtleFhvS3AteGVtNUQ4R0FVWXpleXRoWGtyeHZJ?oc=5",
+     "date": "2026-12-12T05:17:09.000Z",
+     "publisher": "Tribal News Network",
+     "lang": "en"
+    },
+    {
+     "title": "Why Pakistan Keeps Afghan Border Crossings Shut Until Securi - ИФЗ РАН",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSV9Zd2oxTHhTWUNuekdFY0xWTnFpd3lHZ1ZZc096UThTbmEyTEpCeVFKa1kzZXJ5dS1iNGRWSFQ2aEdLYTFXOTY1ZTMzQlQ3RnNuNUl6SURYLUxubU5fME80ZE1pNHFDMElwSjZPZVRkU3NCOHQ5SEU4OG1pSEJoSXNXTkxfQ1F2MTE4NWdsTQ?oc=5",
+     "date": "2026-12-11T18:16:52.000Z",
+     "publisher": "ИФЗ РАН",
+     "lang": "en"
+    },
+    {
+     "title": "Tariq Fazal Chaudhry Says Border Closure Hurts Afghanistan Trade - Times of Islamabad",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR2FfSmlteUoyQVliRlVURER4MVBuWlU1aHJkVDJhQ2YzOEM1QzF3dEp5SDNwUWVCTWx4RnZYaTFOMm9wX3hRY3h5cGh3bGl6cWVlWnh3azlwLU0zTVJCS1JmQmdKVjJLd1dIVFNoVVptYnVuOHJPQkpjTnpXVHZOd0JMVjNCcllQdjlmQzh4RDRuQWplZks3R2hCdDRMRDg0S2VESVRaY3A?oc=5",
+     "date": "2026-12-11T14:26:08.000Z",
+     "publisher": "Times of Islamabad",
+     "lang": "en"
+    },
+    {
+     "title": "Minister says Islamabad in touch with Kabul over border closure as Pakistan's exports plunge by $1.3bn - HUM News English",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1VLVl1RGtnMWxWMHhUd3Vjdm5POGRDTEEwZDYzRGkxS1Q4S25OazMwZEVKZWUzdWc0TnM0SW1Nd0VUOUlUQWs0VU1SV1ZBQ3Vu?oc=5",
+     "date": "2026-12-11T12:40:44.000Z",
+     "publisher": "HUM News English",
      "lang": "en"
     }
    ]
   }
  ],
  "news": [
+  {
+   "title": "Pakistan’s Exports to Afghanistan Fall by $1.3 Billion - Bloom Pakistan",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMG9OOU9MWDFIMEUxSWxJWmwyT0hPN2M0cmg2bm9WY2ZDZmVOcGdnNWtNT1VrSVlpTE13dGw0RTNyWUFQQnM0ZGxpeUo1S1RFQngwMGRrRWZvMWZxYVA1blJ2TVZ3d050UW9JQWpoN3hqMEhFZy04RnRaVXZUZk13QXl2SG1NQQ?oc=5",
+   "date": "2026-12-12T07:58:34.000Z",
+   "publisher": "Bloom Pakistan",
+   "lang": "en"
+  },
+  {
+   "title": "Pakistan-Afghanistan trade remains suspended in FY27 - Profit by Pakistan Today",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRVJ1dEJPVDI4T1dkdlpVTldhbE1rZ3JCMEZKMjZWSVVrS3VDLUZsWjVZMXdoYWZVOXlrUVU4dWFEaHV2YWwzamFMUld5RXFpYVBXMGZRNmJnTVZFaVltb211dWVwenVJZ3I2a2EyRnZPOFlzMElpNVBfc3ZraDJWRkQ0ZzVkZUFQSmdhWFBlRmxxbjRRaUJGNUg5SUxiLWxfa2xHb0RVc1o4b1RlZ2RNOFJqS19IcmlJRTZKbGhSV3RlcVB0NXQzRk9DbTRBTU0?oc=5",
+   "date": "2026-12-12T05:20:46.000Z",
+   "publisher": "Profit by Pakistan Today",
+   "lang": "en"
+  },
+  {
+   "title": "How Much Has Pakistan Lost Due to Pak-Afghan Border Closure? Ministry of Commerce Reveals Figures - Tribal News Network",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZXE2aVpLdjk3WFA0S3hCd2VSWThxVndkNmFrN0tJQUZIckswSkhkLVBlV3NHb1lxQ2stWjk5OXJ1VU9SdXpUY1E2SkJIUTM0QS1iY1V3U1VhNmJaVFR0SFVuREFzQjVyU1ZKcWstS0w2NEEzY2lXQ2Ytd1RNRUxiX0Q0b014Y09PNVM5d1czZEhIa3BkU19EZDBHQ1IxYUtleFhvS3AteGVtNUQ4R0FVWXpleXRoWGtyeHZJ?oc=5",
+   "date": "2026-12-12T05:17:09.000Z",
+   "publisher": "Tribal News Network",
+   "lang": "en"
+  },
+  {
+   "title": "Food, energy keep short-term inflation high - Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9ZbERrWEJ1Wl83V3FfQ2haRGFlRzlDTk1pXzJhaUw0UC1kSE54cDliMkNZbHg1aGowT21oRm5aTEpRd1pQY1pwQg?oc=5",
+   "date": "2026-12-12T02:21:18.000Z",
+   "publisher": "Dawn",
+   "lang": "en"
+  },
+  {
+   "title": "Why Pakistan Keeps Afghan Border Crossings Shut Until Securi - ИФЗ РАН",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSV9Zd2oxTHhTWUNuekdFY0xWTnFpd3lHZ1ZZc096UThTbmEyTEpCeVFKa1kzZXJ5dS1iNGRWSFQ2aEdLYTFXOTY1ZTMzQlQ3RnNuNUl6SURYLUxubU5fME80ZE1pNHFDMElwSjZPZVRkU3NCOHQ5SEU4OG1pSEJoSXNXTkxfQ1F2MTE4NWdsTQ?oc=5",
+   "date": "2026-12-11T18:16:52.000Z",
+   "publisher": "ИФЗ РАН",
+   "lang": "en"
+  },
+  {
+   "title": "Tariq Fazal Chaudhry Says Border Closure Hurts Afghanistan Trade - Times of Islamabad",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR2FfSmlteUoyQVliRlVURER4MVBuWlU1aHJkVDJhQ2YzOEM1QzF3dEp5SDNwUWVCTWx4RnZYaTFOMm9wX3hRY3h5cGh3bGl6cWVlWnh3azlwLU0zTVJCS1JmQmdKVjJLd1dIVFNoVVptYnVuOHJPQkpjTnpXVHZOd0JMVjNCcllQdjlmQzh4RDRuQWplZks3R2hCdDRMRDg0S2VESVRaY3A?oc=5",
+   "date": "2026-12-11T14:26:08.000Z",
+   "publisher": "Times of Islamabad",
+   "lang": "en"
+  },
+  {
+   "title": "Minister says Islamabad in touch with Kabul over border closure as Pakistan's exports plunge by $1.3bn - HUM News English",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1VLVl1RGtnMWxWMHhUd3Vjdm5POGRDTEEwZDYzRGkxS1Q4S25OazMwZEVKZWUzdWc0TnM0SW1Nd0VUOUlUQWs0VU1SV1ZBQ3Vu?oc=5",
+   "date": "2026-12-11T12:40:44.000Z",
+   "publisher": "HUM News English",
+   "lang": "en"
+  },
   {
    "title": "Punjab developing off-season onion varieties to improve supplies during lean months-INP - Independent News Pakistan",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdkNISVlsQ0JjTjBOQ01UZXMzNkcyQzExNTNMRkt2R0Y1LTBZS2ZxZnFYVWlMZlZaOVpkVUZ5ajdoR1JZQmJYbGt1dXlkWmduOEROb3puY2FBNmdkalRLV05Zb0Iwb1VqQ2M4NkE2ck5QODZIaGYtNExSZ3FVNkpJb3RjaDJyUDNyaXc5Um1tZGtVSTVSTUMza0VxakpQT0o4Nm5DcmhQRFpCX2FWQTBQTTZUdzBWYzJXT2VjN2hTUU9nOUFFdUdtR2xVUEtFTHc?oc=5",
@@ -7715,34 +7781,25 @@
    "date": "2026-12-08T13:09:13.000Z",
    "publisher": "UrduPoint",
    "lang": "en"
-  },
-  {
-   "title": "Rana Tanveer urges steps to ease export bottlenecks for kinnow, potatoes - UrduPoint",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQb3FQQjNUS21mTmVwZ1FDaEg4SjVzbXYzeHc2YzBjLXVWUHR4WWpyUGdIYlItYXZmYlR6SC0wcFBvaTJoTFJBU0xPOVhmbkJGb29XaUdBUmoyTzA2azZJcEJ3VzRQNk9OVldaTUlGOEpyMElDVTBuT0FROFg0YmJJNURrc2xDZklfYkVJTWZmUjlCcmZoeFB4S2swY0g?oc=5",
-   "date": "2026-12-07T14:15:30.000Z",
-   "publisher": "UrduPoint",
-   "lang": "en"
   }
  ],
  "report": {
-  "summary_ur": "آج کراچی سبزی منڈی میں زیادہ تر اشیاء کے نرخ مستحکم رہے۔ گزشتہ ایک ہفتے کے دوران ہری مرچ اور دھنیا مہنگے ہوئے ہیں جبکہ پھول گوبھی، لیموں اور لوکی کی قیمتوں میں نمایاں کمی آئی ہے۔ انتظامیہ کی جانب سے بازاروں میں قیمتوں کی سخت چیکنگ جاری ہے۔",
-  "summary_en": "Wholesale prices in Karachi Sabzi Mandi remained stable today compared to yesterday. Over the past week, green chillies and coriander became costlier, while cauliflower, lemons, and gourds saw significant price drops. Local authorities are actively checking retail prices across the city.",
+  "summary_ur": "آج کراچی سبزی منڈی میں زیادہ تر اشیاء کی قیمتیں مستحکم رہیں۔ کیلے کی قیمت میں 3 روپے کا معمولی اضافہ ہوا ہے جبکہ پاک افغان بارڈر کی بندش سے پیاز اور ٹماٹر کی سپلائی متاثر ہو سکتی ہے۔",
+  "summary_en": "Wholesale prices in Karachi Sabzi Mandi remained mostly stable today. Banana Grade 1 rose slightly by PKR 3 to PKR 90 per dozen, while the Pak-Afghan border closure poses supply risks for tomatoes and onions.",
   "points_ur": [
-   "آج منڈی میں روزانہ کی بنیاد پر تمام اہم سبزیوں کے ریٹ مستحکم رہے۔",
-   "گزشتہ ایک ہفتے میں ہری مرچ (100 روپے) اور ہرا دھنیا مہنگے ہوئے ہیں۔",
-   "پھول گوبھی (70 روپے)، لیموں (200 روپے) اور لوکی (40 روپے) کے نرخوں میں ایک ہفتے کے دوران بڑی کمی آئی ہے۔",
-   "آلو کی برآمدی رکاوٹیں دور ہونے سے منڈی کی مانگ میں بہتری کی امید ہے۔",
-   "انتظامیہ کی ریٹیل چیکنگ کے باعث سرکاری نرخوں پر عمل درآمد ضروری ہے۔"
+   "کیلا (درجہ اول) 3 روپے اضافے کے ساتھ 90 روپے درجن ہو گیا۔",
+   "گزشتہ 7 دنوں میں پھول گوبھی، کریلا اور لوکی کی قیمتوں میں 40 فیصد سے زائد کمی آئی ہے۔",
+   "ہری مرچ میں 25 فیصد اور ہرا دھنیا میں 33.3 فیصد ہفتہ وار اضافہ دیکھا گیا ہے۔",
+   "پاک افغان بارڈر کی بندش کی وجہ سے انپورٹڈ پھلوں، پیاز اور ٹماٹر کی آمد متاثر ہو سکتی ہے۔"
   ],
   "points_en": [
-   "Wholesale rates remained flat today with no daily price changes on active stock.",
-   "Green Chilli (PKR 100/kg) and Coriander have trended higher over the past week.",
-   "Cauliflower (PKR 70/kg), Lemon (PKR 200/kg), and Bottle Gourd (PKR 40/kg) saw strong weekly price drops.",
-   "Government efforts to ease potato exports may support wholesale rates as fresh harvests arrive.",
-   "Karachi administration is conducting price inspections at retail markets."
+   "Banana Grade 1 increased by PKR 3 to PKR 90 per dozen today.",
+   "Cauliflower, bitter gourd, and bottle gourd prices dropped by over 40% over the last 7 days.",
+   "Green chilli and coriander prices increased by 25% and 33.3% respectively over the week.",
+   "Pak-Afghan border closure continues to pose supply risks for onions, tomatoes, and apples."
   ],
-  "advice_ur": "روزمرہ کی ضروری اشیاء ضرورت کے مطابق خریدیں اور سستی ہوتی ہوئی سردیوں کی سبزیوں پر محتاط انداز میں خریدی کریں۔",
-  "advice_en": "Stock up cautiously on fast-moving daily staples, and buy dropping winter veggies like cauliflower according to immediate demand."
+  "advice_ur": "بارڈر کی بندش کے پیش نظر پیاز اور ٹماٹر کا اسٹاک محتاط انداز میں رکھیں اور سستی سبزیوں کی جلد فروخت پر توجہ دیں۔",
+  "advice_en": "Maintain cautious stock levels for onions and tomatoes due to border closure risks, while focusing on quick turnover for cheap seasonal vegetables."
  },
  "snapshots": [
   "2026-11-19",

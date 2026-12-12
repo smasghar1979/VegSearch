@@ -10,18 +10,18 @@
  },
  "files": [
   {
-   "kind": "fruits",
-   "url": "https://commissionerkarachi.gos.pk/storage/price-lists/D4Exb6LK8MzLQDnxlOuKo8II2k2oYNvSlUgJ8TfI.jpg",
-   "count": 1,
-   "listedDate": "2026-12-11",
-   "printedDate": "2026-12-11"
-  },
-  {
    "kind": "vegetables",
    "url": "https://commissionerkarachi.gos.pk/storage/price-lists/z0ZrqYAvfZ0jMhNPzXZjmQGbFtYxblpgu6eE02iU.jpg",
    "count": 48,
    "listedDate": "2026-12-11",
    "printedDate": "2026-12-10"
+  },
+  {
+   "kind": "fruits",
+   "url": "https://commissionerkarachi.gos.pk/storage/price-lists/D4Exb6LK8MzLQDnxlOuKo8II2k2oYNvSlUgJ8TfI.jpg",
+   "count": 1,
+   "listedDate": "2026-12-11",
+   "printedDate": "2026-12-11"
   }
  ],
  "items": [
@@ -31,8 +31,8 @@
    "ur": "کیلا (درجہ اول)",
    "cat": "fruit",
    "unit": "dozen",
-   "a": 85,
-   "w": 0,
+   "a": null,
+   "w": 90,
    "r": null
   },
   {
@@ -516,5 +516,5 @@
    "r": null
   }
  ],
- "updatedAt": "2026-12-11T08:57:08.285Z"
+ "updatedAt": "2026-12-12T08:47:59.872Z"
 }
