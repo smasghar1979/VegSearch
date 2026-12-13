@@ -3,7 +3,7 @@
  "prevDate": "2026-12-10",
  "today": "2026-12-13",
  "stale": true,
- "generatedAt": "2026-12-13T06:04:34.807Z",
+ "generatedAt": "2026-12-13T08:56:19.500Z",
  "source": {
   "id": "commissioner_karachi",
   "name_en": "Commissioner Karachi Division (Bureau of Supply & Prices / Market Committee)",
@@ -8162,22 +8162,22 @@
   }
  ],
  "report": {
-  "summary_ur": "کراچی منڈی میں آج سبزیوں کی قیمتیں زیادہ تر مستحکم ہیں، لیکن انگور کے ریٹ میں بڑا اضافہ دیکھا گیا ہے۔ ناشپاتی اور امرود کی قیمتوں میں کمی آئی ہے۔ پاک افغان سرحد بند ہونے کی وجہ سے سیب، انگور اور پیاز کی رسد پر دباؤ رہ سکتا ہے۔",
-  "summary_en": "Vegetable prices in Karachi Mandi remained largely stable today, but grape prices jumped sharply. Pears and local guavas saw price drops. Border closures with Afghanistan could keep imported fruit and onion supplies tight.",
+  "summary_ur": "کراچی سبزی منڈی میں آج بیشتر سبزیوں کی قیمتیں مستحکم رہیں جبکہ پھلوں خصوصاً انگور کے نرخوں میں بڑا اضافہ دیکھا گیا۔ پاک افغان سرحد کی بندش سے آنے والے دنوں میں پھلوں کی رسد پر مزید دباؤ آ سکتا ہے۔",
+  "summary_en": "Wholesale vegetable rates remained largely stable today in Karachi, while fruit prices saw sharp increases, particularly for grapes. The Pak-Afghan border closure may keep imported fruit supplies tight in the coming days.",
   "points_ur": [
-   "انگور کے نرخوں میں تیزی آئی، سندرخانی 180 روپے بڑھ کر 580 روپے اور گول انگور 500 روپے فی کلو ہو گیا۔",
-   "ناشپاتی 60 روپے سستی ہو کر 450 روپے فی کلو اور عام امرود 105 روپے فی کلو پر آ گیا۔",
-   "بنیادی سبزیاں جیسے پیاز 90 روپے، ٹماٹر 60 روپے اور مٹر 130 روپے فی کلو پر مستحکم رہیں۔",
-   "پاک افغان بارڈر کی بندش کے باعث آنے والے دنوں میں سیب اور انگور کی سپلائی متاثر رہ سکتی ہے۔"
+   "سندرخانی انگور 180 روپے اضافے کے ساتھ 580 روپے فی کلو اور گول انگور 500 روپے فی کلو تک پہنچ گئے۔",
+   "روزمرہ کی اہم سبزیاں جیسے پیاز 90 روپے اور ٹماٹر 60 روپے فی کلو پر مستحکم رہیں۔",
+   "ناشپاتی 60 روپے کمی کے بعد 450 روپے اور امرود گر کر 105 روپے فی کلو پر آگیا۔",
+   "افغان بارڈر بندش کی وجہ سے سیب اور انگور کی منڈی میں آمد متاثر رہنے کا خطرہ ہے۔"
   ],
   "points_en": [
-   "Grapes saw a sharp jump, with Sundarkhani rising by Rs 180 to Rs 580/kg and round grapes reaching Rs 500/kg.",
-   "Pear dropped by Rs 60 to Rs 450/kg, while regular guava declined to Rs 105/kg.",
-   "Major staples like onions (Rs 90/kg), tomatoes (Rs 60/kg), and peas (Rs 130/kg) remained unchanged today.",
-   "Pak-Afghan border closure poses supply risks that may keep imported apples and grapes expensive."
+   "Sundarkhani grapes surged by PKR 180 to PKR 580/kg, while round grapes reached PKR 500/kg.",
+   "Essential vegetables stayed steady, with onions at PKR 90/kg and tomatoes at PKR 60/kg.",
+   "Pears fell by PKR 60 to PKR 450/kg, and standard guava eased to PKR 105/kg.",
+   "Border closures with Afghanistan pose an ongoing supply risk for imported apples and grapes."
   ],
-  "advice_ur": "انگور جیسے اچانک مہنگے ہونے والے پھل زیادہ جمع نہ کریں اور مستحکم روزمرہ سبزیوں کے عام اسٹاک کو ترجیح دیں۔",
-  "advice_en": "Avoid overstocking high-priced fruits like grapes due to volatility, and keep steady inventory of staple vegetables."
+  "advice_ur": "انگور اور دیگر امپورٹڈ پھلوں کی خریداری میں محتاط رہیں اور سبزیوں میں صرف ضروری مقدار کا ہی اسٹاک رکھیں۔-en: Buy grapes and imported fruits cautiously amid uncertain supply, while keeping vegetable inventory limited to daily turnover needs.",
+  "advice_en": ""
  },
  "snapshots": [
   "2026-11-19",
