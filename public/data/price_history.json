@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-12T06:52:29.540Z",
-  "date_pkt": "2026-12-12",
+  "updated_at": "2026-12-13T04:09:26.271Z",
+  "date_pkt": "2026-12-13",
   "stores": {
     "carrefour": {},
     "metro": {
@@ -88,6 +88,10 @@
           },
           {
             "d": "2026-12-12",
+            "p": 112
+          },
+          {
+            "d": "2026-12-13",
             "p": 112
           }
         ]
@@ -177,6 +181,10 @@
           {
             "d": "2026-12-12",
             "p": 112
+          },
+          {
+            "d": "2026-12-13",
+            "p": 112
           }
         ]
       },
@@ -264,6 +272,10 @@
           },
           {
             "d": "2026-12-12",
+            "p": 34
+          },
+          {
+            "d": "2026-12-13",
             "p": 34
           }
         ]
@@ -353,6 +365,10 @@
           {
             "d": "2026-12-12",
             "p": 80
+          },
+          {
+            "d": "2026-12-13",
+            "p": 80
           }
         ]
       },
@@ -440,6 +456,10 @@
           },
           {
             "d": "2026-12-12",
+            "p": 88
+          },
+          {
+            "d": "2026-12-13",
             "p": 88
           }
         ]
@@ -529,6 +549,10 @@
           {
             "d": "2026-12-12",
             "p": 39
+          },
+          {
+            "d": "2026-12-13",
+            "p": 39
           }
         ]
       },
@@ -616,6 +640,10 @@
           },
           {
             "d": "2026-12-12",
+            "p": 39
+          },
+          {
+            "d": "2026-12-13",
             "p": 39
           }
         ]
@@ -705,6 +733,10 @@
           {
             "d": "2026-12-12",
             "p": 29
+          },
+          {
+            "d": "2026-12-13",
+            "p": 29
           }
         ]
       },
@@ -792,6 +824,10 @@
           },
           {
             "d": "2026-12-12",
+            "p": 129
+          },
+          {
+            "d": "2026-12-13",
             "p": 129
           }
         ]
@@ -881,6 +917,10 @@
           {
             "d": "2026-12-12",
             "p": 299
+          },
+          {
+            "d": "2026-12-13",
+            "p": 299
           }
         ]
       },
@@ -968,6 +1008,10 @@
           },
           {
             "d": "2026-12-12",
+            "p": 107
+          },
+          {
+            "d": "2026-12-13",
             "p": 107
           }
         ]
@@ -1057,6 +1101,10 @@
           {
             "d": "2026-12-12",
             "p": 29
+          },
+          {
+            "d": "2026-12-13",
+            "p": 29
           }
         ]
       },
@@ -1144,6 +1192,10 @@
           },
           {
             "d": "2026-12-12",
+            "p": 29
+          },
+          {
+            "d": "2026-12-13",
             "p": 29
           }
         ]
@@ -1285,6 +1337,10 @@
           {
             "d": "2026-12-12",
             "p": 812
+          },
+          {
+            "d": "2026-12-13",
+            "p": 812
           }
         ]
       },
@@ -1372,6 +1428,10 @@
           },
           {
             "d": "2026-12-12",
+            "p": 579
+          },
+          {
+            "d": "2026-12-13",
             "p": 579
           }
         ]
@@ -1461,6 +1521,10 @@
           {
             "d": "2026-12-12",
             "p": 3000
+          },
+          {
+            "d": "2026-12-13",
+            "p": 3000
           }
         ]
       },
@@ -1533,6 +1597,10 @@
           {
             "d": "2026-12-12",
             "p": 74
+          },
+          {
+            "d": "2026-12-13",
+            "p": 74
           }
         ]
       },
@@ -1577,6 +1645,10 @@
           {
             "d": "2026-12-12",
             "p": 44
+          },
+          {
+            "d": "2026-12-13",
+            "p": 44
           }
         ]
       }
@@ -1584,7 +1656,7 @@
     "freshbasket": {
       "tomato": {
         "price": 112,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-08",
         "log": [
@@ -1667,12 +1739,16 @@
           {
             "d": "2026-12-12",
             "p": 112
+          },
+          {
+            "d": "2026-12-13",
+            "p": 112
           }
         ]
       },
       "cucumber": {
         "price": 150,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-07",
         "log": [
@@ -1755,12 +1831,16 @@
           {
             "d": "2026-12-12",
             "p": 150
+          },
+          {
+            "d": "2026-12-13",
+            "p": 150
           }
         ]
       },
       "coriander": {
         "price": 20,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-09",
         "log": [
@@ -1843,12 +1923,16 @@
           {
             "d": "2026-12-12",
             "p": 20
+          },
+          {
+            "d": "2026-12-13",
+            "p": 20
           }
         ]
       },
       "onion": {
         "price": 90,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-11",
         "log": [
@@ -1931,12 +2015,16 @@
           {
             "d": "2026-12-12",
             "p": 90
+          },
+          {
+            "d": "2026-12-13",
+            "p": 90
           }
         ]
       },
       "lemon": {
         "price": 392,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-11",
         "log": [
@@ -2019,12 +2107,16 @@
           {
             "d": "2026-12-12",
             "p": 392
+          },
+          {
+            "d": "2026-12-13",
+            "p": 392
           }
         ]
       },
       "carrot": {
         "price": 196,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-12",
         "log": [
@@ -2107,12 +2199,16 @@
           {
             "d": "2026-12-12",
             "p": 196
+          },
+          {
+            "d": "2026-12-13",
+            "p": 196
           }
         ]
       },
       "mint": {
         "price": 20,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-11",
         "log": [
@@ -2195,12 +2291,16 @@
           {
             "d": "2026-12-12",
             "p": 20
+          },
+          {
+            "d": "2026-12-13",
+            "p": 20
           }
         ]
       },
       "potato": {
         "price": 80,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-09",
         "log": [
@@ -2283,12 +2383,16 @@
           {
             "d": "2026-12-12",
             "p": 80
+          },
+          {
+            "d": "2026-12-13",
+            "p": 80
           }
         ]
       },
       "capsicum": {
         "price": 25,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-05",
         "log": [
@@ -2371,12 +2475,16 @@
           {
             "d": "2026-12-12",
             "p": 25
+          },
+          {
+            "d": "2026-12-13",
+            "p": 25
           }
         ]
       },
       "ginger": {
         "price": 480,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-11-23",
         "log": [
@@ -2459,12 +2567,16 @@
           {
             "d": "2026-12-12",
             "p": 480
+          },
+          {
+            "d": "2026-12-13",
+            "p": 480
           }
         ]
       },
       "green_chilli": {
         "price": 200,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-11-26",
         "log": [
@@ -2547,12 +2659,16 @@
           {
             "d": "2026-12-12",
             "p": 200
+          },
+          {
+            "d": "2026-12-13",
+            "p": 200
           }
         ]
       },
       "potato_red": {
         "price": 140,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-10",
         "log": [
@@ -2635,12 +2751,16 @@
           {
             "d": "2026-12-12",
             "p": 140
+          },
+          {
+            "d": "2026-12-13",
+            "p": 140
           }
         ]
       },
       "okra": {
         "price": 240,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-08",
         "log": [
@@ -2723,12 +2843,16 @@
           {
             "d": "2026-12-12",
             "p": 240
+          },
+          {
+            "d": "2026-12-13",
+            "p": 240
           }
         ]
       },
       "beetroot": {
         "price": 136,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-12",
         "log": [
@@ -2811,12 +2935,16 @@
           {
             "d": "2026-12-12",
             "p": 136
+          },
+          {
+            "d": "2026-12-13",
+            "p": 136
           }
         ]
       },
       "cauliflower": {
         "price": 220,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-12",
         "log": [
@@ -2899,12 +3027,16 @@
           {
             "d": "2026-12-12",
             "p": 220
+          },
+          {
+            "d": "2026-12-13",
+            "p": 220
           }
         ]
       },
       "bottle_gourd": {
         "price": 220,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-11",
         "log": [
@@ -2983,12 +3115,16 @@
           {
             "d": "2026-12-12",
             "p": 220
+          },
+          {
+            "d": "2026-12-13",
+            "p": 220
           }
         ]
       },
       "ridge_gourd": {
         "price": 230,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-12",
         "log": [
@@ -3071,12 +3207,16 @@
           {
             "d": "2026-12-12",
             "p": 230
+          },
+          {
+            "d": "2026-12-13",
+            "p": 230
           }
         ]
       },
       "garlic_china": {
         "price": 596,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-06",
         "log": [
@@ -3159,12 +3299,16 @@
           {
             "d": "2026-12-12",
             "p": 596
+          },
+          {
+            "d": "2026-12-13",
+            "p": 596
           }
         ]
       },
       "peas": {
         "price": 432,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-12",
         "log": [
@@ -3247,12 +3391,16 @@
           {
             "d": "2026-12-12",
             "p": 432
+          },
+          {
+            "d": "2026-12-13",
+            "p": 432
           }
         ]
       },
       "cabbage": {
         "price": 120,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-10",
         "log": [
@@ -3335,12 +3483,16 @@
           {
             "d": "2026-12-12",
             "p": 120
+          },
+          {
+            "d": "2026-12-13",
+            "p": 120
           }
         ]
       },
       "spinach": {
         "price": 140,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-09",
         "log": [
@@ -3423,12 +3575,16 @@
           {
             "d": "2026-12-12",
             "p": 140
+          },
+          {
+            "d": "2026-12-13",
+            "p": 140
           }
         ]
       },
       "mushroom": {
         "price": 395,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-12",
         "log": [
@@ -3511,12 +3667,16 @@
           {
             "d": "2026-12-12",
             "p": 395
+          },
+          {
+            "d": "2026-12-13",
+            "p": 395
           }
         ]
       },
       "curry_leaves": {
         "price": 20,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-11-30",
         "log": [
@@ -3599,12 +3759,16 @@
           {
             "d": "2026-12-12",
             "p": 20
+          },
+          {
+            "d": "2026-12-13",
+            "p": 20
           }
         ]
       },
       "zucchini": {
         "price": 240,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-11",
         "log": [
@@ -3687,12 +3851,16 @@
           {
             "d": "2026-12-12",
             "p": 240
+          },
+          {
+            "d": "2026-12-13",
+            "p": 240
           }
         ]
       },
       "beans": {
         "price": 196,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-12",
         "log": [
@@ -3775,12 +3943,16 @@
           {
             "d": "2026-12-12",
             "p": 196
+          },
+          {
+            "d": "2026-12-13",
+            "p": 196
           }
         ]
       },
       "garlic_local": {
         "price": 492,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-11",
         "log": [
@@ -3863,12 +4035,16 @@
           {
             "d": "2026-12-12",
             "p": 492
+          },
+          {
+            "d": "2026-12-13",
+            "p": 492
           }
         ]
       },
       "brinjal_long": {
         "price": 130,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-10",
         "log": [
@@ -3946,6 +4122,10 @@
           },
           {
             "d": "2026-12-12",
+            "p": 130
+          },
+          {
+            "d": "2026-12-13",
             "p": 130
           }
         ]
@@ -4036,7 +4216,7 @@
       },
       "bitter_gourd": {
         "price": 180,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-11",
         "log": [
@@ -4115,12 +4295,16 @@
           {
             "d": "2026-12-12",
             "p": 180
+          },
+          {
+            "d": "2026-12-13",
+            "p": 180
           }
         ]
       },
       "brinjal": {
         "price": 120,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-12",
         "log": [
@@ -4203,12 +4387,16 @@
           {
             "d": "2026-12-12",
             "p": 120
+          },
+          {
+            "d": "2026-12-13",
+            "p": 120
           }
         ]
       },
       "taro": {
         "price": 250,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-11",
         "log": [
@@ -4291,12 +4479,16 @@
           {
             "d": "2026-12-12",
             "p": 250
+          },
+          {
+            "d": "2026-12-13",
+            "p": 250
           }
         ]
       },
       "turnip": {
         "price": 170,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-12",
         "log": [
@@ -4367,12 +4559,16 @@
           {
             "d": "2026-12-12",
             "p": 170
+          },
+          {
+            "d": "2026-12-13",
+            "p": 170
           }
         ]
       },
       "radish": {
         "price": 110,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-12",
         "log": [
@@ -4455,12 +4651,16 @@
           {
             "d": "2026-12-12",
             "p": 110
+          },
+          {
+            "d": "2026-12-13",
+            "p": 110
           }
         ]
       },
       "orange": {
         "price": 24,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-10",
         "log": [
@@ -4543,12 +4743,16 @@
           {
             "d": "2026-12-12",
             "p": 24
+          },
+          {
+            "d": "2026-12-13",
+            "p": 24
           }
         ]
       },
       "banana": {
         "price": 28,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-05",
         "log": [
@@ -4631,12 +4835,16 @@
           {
             "d": "2026-12-12",
             "p": 28
+          },
+          {
+            "d": "2026-12-13",
+            "p": 28
           }
         ]
       },
       "grapes": {
         "price": 65,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-07",
         "log": [
@@ -4719,12 +4927,16 @@
           {
             "d": "2026-12-12",
             "p": 65
+          },
+          {
+            "d": "2026-12-13",
+            "p": 65
           }
         ]
       },
       "papaya": {
         "price": 460,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-11-23",
         "log": [
@@ -4807,14 +5019,18 @@
           {
             "d": "2026-12-12",
             "p": 460
+          },
+          {
+            "d": "2026-12-13",
+            "p": 460
           }
         ]
       },
       "apple": {
-        "price": 95,
-        "last_checked_date": "2026-12-12",
+        "price": 360,
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
-        "price_last_changed_date": "2026-12-05",
+        "price_last_changed_date": "2026-12-13",
         "log": [
           {
             "d": "2026-11-23",
@@ -4895,6 +5111,10 @@
           {
             "d": "2026-12-12",
             "p": 95
+          },
+          {
+            "d": "2026-12-13",
+            "p": 360
           }
         ]
       },
@@ -4980,7 +5200,7 @@
       },
       "melon": {
         "price": 295,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-07",
         "log": [
@@ -5059,12 +5279,16 @@
           {
             "d": "2026-12-12",
             "p": 295
+          },
+          {
+            "d": "2026-12-13",
+            "p": 295
           }
         ]
       },
       "guava": {
         "price": 475,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-11",
         "log": [
@@ -5147,12 +5371,16 @@
           {
             "d": "2026-12-12",
             "p": 475
+          },
+          {
+            "d": "2026-12-13",
+            "p": 475
           }
         ]
       },
       "apple_golden": {
         "price": 695,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-11",
         "log": [
@@ -5235,14 +5463,18 @@
           {
             "d": "2026-12-12",
             "p": 695
+          },
+          {
+            "d": "2026-12-13",
+            "p": 695
           }
         ]
       },
       "mosambi": {
-        "price": 27,
-        "last_checked_date": "2026-12-12",
+        "price": 28,
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
-        "price_last_changed_date": "2026-12-05",
+        "price_last_changed_date": "2026-12-13",
         "log": [
           {
             "d": "2026-11-23",
@@ -5323,12 +5555,16 @@
           {
             "d": "2026-12-12",
             "p": 27
+          },
+          {
+            "d": "2026-12-13",
+            "p": 28
           }
         ]
       },
       "coconut": {
         "price": 550,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-02",
         "log": [
@@ -5411,12 +5647,16 @@
           {
             "d": "2026-12-12",
             "p": 550
+          },
+          {
+            "d": "2026-12-13",
+            "p": 550
           }
         ]
       },
       "pomegranate": {
         "price": 1995,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-09",
         "log": [
@@ -5499,6 +5739,10 @@
           {
             "d": "2026-12-12",
             "p": 1995
+          },
+          {
+            "d": "2026-12-13",
+            "p": 1995
           }
         ]
       },
@@ -5524,7 +5768,7 @@
       },
       "pomegranate_kandhari": {
         "price": 1995,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-09",
         "log": [
@@ -5607,6 +5851,10 @@
           {
             "d": "2026-12-12",
             "p": 1995
+          },
+          {
+            "d": "2026-12-13",
+            "p": 1995
           }
         ]
       },
@@ -5652,7 +5900,7 @@
       },
       "pear": {
         "price": 780,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-06",
         "log": [
@@ -5735,12 +5983,16 @@
           {
             "d": "2026-12-12",
             "p": 780
+          },
+          {
+            "d": "2026-12-13",
+            "p": 780
           }
         ]
       },
       "pineapple": {
         "price": 425,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-10",
         "log": [
@@ -5819,6 +6071,10 @@
           {
             "d": "2026-12-12",
             "p": 425
+          },
+          {
+            "d": "2026-12-13",
+            "p": 425
           }
         ]
       },
@@ -5896,7 +6152,7 @@
       },
       "strawberry": {
         "price": 150,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-12",
         "log": [
@@ -5979,14 +6235,18 @@
           {
             "d": "2026-12-12",
             "p": 150
+          },
+          {
+            "d": "2026-12-13",
+            "p": 150
           }
         ]
       },
       "dates": {
-        "price": 7200,
-        "last_checked_date": "2026-12-12",
+        "price": 245,
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
-        "price_last_changed_date": "2026-12-10",
+        "price_last_changed_date": "2026-12-13",
         "log": [
           {
             "d": "2026-11-23",
@@ -6015,14 +6275,18 @@
           {
             "d": "2026-12-12",
             "p": 7200
+          },
+          {
+            "d": "2026-12-13",
+            "p": 245
           }
         ]
       },
       "mango_chaunsa": {
-        "price": 85,
-        "last_checked_date": "2026-12-12",
+        "price": 420,
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
-        "price_last_changed_date": "2026-12-05",
+        "price_last_changed_date": "2026-12-13",
         "log": [
           {
             "d": "2026-11-23",
@@ -6079,6 +6343,10 @@
           {
             "d": "2026-12-12",
             "p": 85
+          },
+          {
+            "d": "2026-12-13",
+            "p": 420
           }
         ]
       },
@@ -6132,7 +6400,7 @@
       },
       "mango": {
         "price": 150,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-12",
         "log": [
@@ -6210,6 +6478,10 @@
           },
           {
             "d": "2026-12-12",
+            "p": 150
+          },
+          {
+            "d": "2026-12-13",
             "p": 150
           }
         ]
@@ -6488,7 +6760,7 @@
       },
       "pomegranate_irani": {
         "price": 2095,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-11",
         "log": [
@@ -6507,12 +6779,16 @@
           {
             "d": "2026-12-12",
             "p": 2095
+          },
+          {
+            "d": "2026-12-13",
+            "p": 2095
           }
         ]
       },
       "apple_irani": {
         "price": 680,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-11",
         "log": [
@@ -6522,6 +6798,10 @@
           },
           {
             "d": "2026-12-12",
+            "p": 680
+          },
+          {
+            "d": "2026-12-13",
             "p": 680
           }
         ]
@@ -6535,7 +6815,7 @@
     "royalbasket": {
       "papaya": {
         "price": 450,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-11-23",
         "log": [
@@ -6617,13 +6897,17 @@
           },
           {
             "d": "2026-12-12",
+            "p": 450
+          },
+          {
+            "d": "2026-12-13",
             "p": 450
           }
         ]
       },
       "pomegranate": {
         "price": 800,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-11-23",
         "log": [
@@ -6705,13 +6989,17 @@
           },
           {
             "d": "2026-12-12",
+            "p": 800
+          },
+          {
+            "d": "2026-12-13",
             "p": 800
           }
         ]
       },
       "pineapple": {
         "price": 188,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-11-23",
         "log": [
@@ -6794,12 +7082,16 @@
           {
             "d": "2026-12-12",
             "p": 188
+          },
+          {
+            "d": "2026-12-13",
+            "p": 188
           }
         ]
       },
       "banana": {
         "price": 28,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-11-29",
         "log": [
@@ -6882,12 +7174,16 @@
           {
             "d": "2026-12-12",
             "p": 28
+          },
+          {
+            "d": "2026-12-13",
+            "p": 28
           }
         ]
       },
       "chikoo": {
         "price": 452,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-08",
         "log": [
@@ -6970,12 +7266,16 @@
           {
             "d": "2026-12-12",
             "p": 452
+          },
+          {
+            "d": "2026-12-13",
+            "p": 452
           }
         ]
       },
       "grapes": {
         "price": 616,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-11",
         "log": [
@@ -7050,6 +7350,10 @@
           {
             "d": "2026-12-12",
             "p": 616
+          },
+          {
+            "d": "2026-12-13",
+            "p": 616
           }
         ]
       },
@@ -7107,7 +7411,7 @@
       },
       "apple": {
         "price": 350,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-11",
         "log": [
@@ -7190,12 +7494,16 @@
           {
             "d": "2026-12-12",
             "p": 350
+          },
+          {
+            "d": "2026-12-13",
+            "p": 350
           }
         ]
       },
       "apple_golden": {
         "price": 680,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-11",
         "log": [
@@ -7278,12 +7586,16 @@
           {
             "d": "2026-12-12",
             "p": 680
+          },
+          {
+            "d": "2026-12-13",
+            "p": 680
           }
         ]
       },
       "persimmon": {
         "price": 784,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-05",
         "log": [
@@ -7366,12 +7678,16 @@
           {
             "d": "2026-12-12",
             "p": 784
+          },
+          {
+            "d": "2026-12-13",
+            "p": 784
           }
         ]
       },
       "pear": {
         "price": 784,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-03",
         "log": [
@@ -7454,12 +7770,16 @@
           {
             "d": "2026-12-12",
             "p": 784
+          },
+          {
+            "d": "2026-12-13",
+            "p": 784
           }
         ]
       },
       "mosambi": {
         "price": 27,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-06",
         "log": [
@@ -7542,12 +7862,16 @@
           {
             "d": "2026-12-12",
             "p": 27
+          },
+          {
+            "d": "2026-12-13",
+            "p": 27
           }
         ]
       },
       "grapefruit": {
         "price": 64,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-08",
         "log": [
@@ -7630,12 +7954,16 @@
           {
             "d": "2026-12-12",
             "p": 64
+          },
+          {
+            "d": "2026-12-13",
+            "p": 64
           }
         ]
       },
       "coconut": {
         "price": 580,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-08",
         "log": [
@@ -7718,12 +8046,16 @@
           {
             "d": "2026-12-12",
             "p": 580
+          },
+          {
+            "d": "2026-12-13",
+            "p": 580
           }
         ]
       },
       "kiwi": {
         "price": 1700,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-07",
         "log": [
@@ -7806,12 +8138,16 @@
           {
             "d": "2026-12-12",
             "p": 1700
+          },
+          {
+            "d": "2026-12-13",
+            "p": 1700
           }
         ]
       },
       "apple_kala_kulu": {
         "price": 712,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-11-25",
         "log": [
@@ -7894,12 +8230,16 @@
           {
             "d": "2026-12-12",
             "p": 712
+          },
+          {
+            "d": "2026-12-13",
+            "p": 712
           }
         ]
       },
       "lemon": {
         "price": 27,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-08",
         "log": [
@@ -7982,12 +8322,16 @@
           {
             "d": "2026-12-12",
             "p": 27
+          },
+          {
+            "d": "2026-12-13",
+            "p": 27
           }
         ]
       },
       "guava": {
         "price": 468,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-03",
         "log": [
@@ -8070,12 +8414,16 @@
           {
             "d": "2026-12-12",
             "p": 468
+          },
+          {
+            "d": "2026-12-13",
+            "p": 468
           }
         ]
       },
       "garlic_local": {
         "price": 480,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-11",
         "log": [
@@ -8158,12 +8506,16 @@
           {
             "d": "2026-12-12",
             "p": 480
+          },
+          {
+            "d": "2026-12-13",
+            "p": 480
           }
         ]
       },
       "orange": {
         "price": 800,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-12",
         "log": [
@@ -8246,12 +8598,16 @@
           {
             "d": "2026-12-12",
             "p": 800
+          },
+          {
+            "d": "2026-12-13",
+            "p": 800
           }
         ]
       },
       "mushroom": {
         "price": 855.26,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-11-23",
         "log": [
@@ -8334,12 +8690,16 @@
           {
             "d": "2026-12-12",
             "p": 855.26
+          },
+          {
+            "d": "2026-12-13",
+            "p": 855.26
           }
         ]
       },
       "strawberry": {
         "price": 199,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-11-25",
         "log": [
@@ -8422,12 +8782,16 @@
           {
             "d": "2026-12-12",
             "p": 199
+          },
+          {
+            "d": "2026-12-13",
+            "p": 199
           }
         ]
       },
       "tomato": {
         "price": 1560,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-11-23",
         "log": [
@@ -8510,12 +8874,16 @@
           {
             "d": "2026-12-12",
             "p": 1560
+          },
+          {
+            "d": "2026-12-13",
+            "p": 1560
           }
         ]
       },
       "ginger": {
         "price": 3660,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-03",
         "log": [
@@ -8598,12 +8966,16 @@
           {
             "d": "2026-12-12",
             "p": 3660
+          },
+          {
+            "d": "2026-12-13",
+            "p": 3660
           }
         ]
       },
       "carrot": {
         "price": 188,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-09",
         "log": [
@@ -8686,12 +9058,16 @@
           {
             "d": "2026-12-12",
             "p": 188
+          },
+          {
+            "d": "2026-12-13",
+            "p": 188
           }
         ]
       },
       "brinjal": {
         "price": 160,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-09",
         "log": [
@@ -8774,12 +9150,16 @@
           {
             "d": "2026-12-12",
             "p": 160
+          },
+          {
+            "d": "2026-12-13",
+            "p": 160
           }
         ]
       },
       "onion": {
         "price": 148,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-09",
         "log": [
@@ -8862,6 +9242,10 @@
           {
             "d": "2026-12-12",
             "p": 148
+          },
+          {
+            "d": "2026-12-13",
+            "p": 148
           }
         ]
       },
@@ -8911,7 +9295,7 @@
       },
       "green_chilli": {
         "price": 2973.33,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-11-23",
         "log": [
@@ -8993,13 +9377,17 @@
           },
           {
             "d": "2026-12-12",
+            "p": 2973.33
+          },
+          {
+            "d": "2026-12-13",
             "p": 2973.33
           }
         ]
       },
       "mango": {
         "price": 750,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-02",
         "log": [
@@ -9081,13 +9469,17 @@
           },
           {
             "d": "2026-12-12",
+            "p": 750
+          },
+          {
+            "d": "2026-12-13",
             "p": 750
           }
         ]
       },
       "peach": {
         "price": 750,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-02",
         "log": [
@@ -9170,12 +9562,16 @@
           {
             "d": "2026-12-12",
             "p": 750
+          },
+          {
+            "d": "2026-12-13",
+            "p": 750
           }
         ]
       },
       "watermelon": {
         "price": 370,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-11-23",
         "log": [
@@ -9257,13 +9653,17 @@
           },
           {
             "d": "2026-12-12",
+            "p": 370
+          },
+          {
+            "d": "2026-12-13",
             "p": 370
           }
         ]
       },
       "dates": {
         "price": 980,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-11-23",
         "log": [
@@ -9345,13 +9745,17 @@
           },
           {
             "d": "2026-12-12",
+            "p": 980
+          },
+          {
+            "d": "2026-12-13",
             "p": 980
           }
         ]
       },
       "dates_muzafati": {
         "price": 1460,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-11-23",
         "log": [
@@ -9434,12 +9838,16 @@
           {
             "d": "2026-12-12",
             "p": 1460
+          },
+          {
+            "d": "2026-12-13",
+            "p": 1460
           }
         ]
       },
       "cabbage": {
         "price": 132,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-09",
         "log": [
@@ -9510,12 +9918,16 @@
           {
             "d": "2026-12-12",
             "p": 132
+          },
+          {
+            "d": "2026-12-13",
+            "p": 132
           }
         ]
       },
       "turnip": {
         "price": 200,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-12",
         "log": [
@@ -9578,6 +9990,10 @@
           {
             "d": "2026-12-12",
             "p": 200
+          },
+          {
+            "d": "2026-12-13",
+            "p": 200
           }
         ]
       },
@@ -9595,7 +10011,7 @@
       },
       "potato": {
         "price": 1170,
-        "last_checked_date": "2026-12-12",
+        "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-02",
         "log": [
@@ -9641,6 +10057,10 @@
           },
           {
             "d": "2026-12-12",
+            "p": 1170
+          },
+          {
+            "d": "2026-12-13",
             "p": 1170
           }
         ]
