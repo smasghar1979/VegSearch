@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T04:09:26.271Z",
+  "updated_at": "2026-12-13T07:25:19.517Z",
   "date_pkt": "2026-12-13",
   "stores": {
     "carrefour": {},
@@ -2851,10 +2851,10 @@
         ]
       },
       "beetroot": {
-        "price": 136,
+        "price": 120,
         "last_checked_date": "2026-12-13",
         "site_reported_date": null,
-        "price_last_changed_date": "2026-12-12",
+        "price_last_changed_date": "2026-12-13",
         "log": [
           {
             "d": "2026-11-23",
@@ -2938,7 +2938,7 @@
           },
           {
             "d": "2026-12-13",
-            "p": 136
+            "p": 120
           }
         ]
       },
@@ -3307,10 +3307,10 @@
         ]
       },
       "peas": {
-        "price": 432,
+        "price": 452,
         "last_checked_date": "2026-12-13",
         "site_reported_date": null,
-        "price_last_changed_date": "2026-12-12",
+        "price_last_changed_date": "2026-12-13",
         "log": [
           {
             "d": "2026-11-23",
@@ -3394,7 +3394,7 @@
           },
           {
             "d": "2026-12-13",
-            "p": 432
+            "p": 452
           }
         ]
       },
@@ -3583,10 +3583,10 @@
         ]
       },
       "mushroom": {
-        "price": 395,
+        "price": 2380,
         "last_checked_date": "2026-12-13",
         "site_reported_date": null,
-        "price_last_changed_date": "2026-12-12",
+        "price_last_changed_date": "2026-12-13",
         "log": [
           {
             "d": "2026-11-23",
@@ -3670,7 +3670,7 @@
           },
           {
             "d": "2026-12-13",
-            "p": 395
+            "p": 2380
           }
         ]
       },
@@ -3767,10 +3767,10 @@
         ]
       },
       "zucchini": {
-        "price": 240,
+        "price": 230,
         "last_checked_date": "2026-12-13",
         "site_reported_date": null,
-        "price_last_changed_date": "2026-12-11",
+        "price_last_changed_date": "2026-12-13",
         "log": [
           {
             "d": "2026-11-23",
@@ -3854,15 +3854,15 @@
           },
           {
             "d": "2026-12-13",
-            "p": 240
+            "p": 230
           }
         ]
       },
       "beans": {
-        "price": 196,
+        "price": 160,
         "last_checked_date": "2026-12-13",
         "site_reported_date": null,
-        "price_last_changed_date": "2026-12-12",
+        "price_last_changed_date": "2026-12-13",
         "log": [
           {
             "d": "2026-11-23",
@@ -3946,7 +3946,7 @@
           },
           {
             "d": "2026-12-13",
-            "p": 196
+            "p": 160
           }
         ]
       },
@@ -4487,10 +4487,10 @@
         ]
       },
       "turnip": {
-        "price": 170,
+        "price": 200,
         "last_checked_date": "2026-12-13",
         "site_reported_date": null,
-        "price_last_changed_date": "2026-12-12",
+        "price_last_changed_date": "2026-12-13",
         "log": [
           {
             "d": "2026-11-23",
@@ -4562,7 +4562,7 @@
           },
           {
             "d": "2026-12-13",
-            "p": 170
+            "p": 200
           }
         ]
       },
@@ -5027,7 +5027,7 @@
         ]
       },
       "apple": {
-        "price": 360,
+        "price": 450,
         "last_checked_date": "2026-12-13",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-13",
@@ -5114,7 +5114,7 @@
           },
           {
             "d": "2026-12-13",
-            "p": 360
+            "p": 450
           }
         ]
       },
@@ -7778,10 +7778,10 @@
         ]
       },
       "mosambi": {
-        "price": 27,
+        "price": 28,
         "last_checked_date": "2026-12-13",
         "site_reported_date": null,
-        "price_last_changed_date": "2026-12-06",
+        "price_last_changed_date": "2026-12-13",
         "log": [
           {
             "d": "2026-11-23",
@@ -7865,7 +7865,7 @@
           },
           {
             "d": "2026-12-13",
-            "p": 27
+            "p": 28
           }
         ]
       },
@@ -9478,10 +9478,10 @@
         ]
       },
       "peach": {
-        "price": 750,
+        "price": 254,
         "last_checked_date": "2026-12-13",
         "site_reported_date": null,
-        "price_last_changed_date": "2026-12-02",
+        "price_last_changed_date": "2026-12-13",
         "log": [
           {
             "d": "2026-11-23",
@@ -9565,7 +9565,7 @@
           },
           {
             "d": "2026-12-13",
-            "p": 750
+            "p": 254
           }
         ]
       },
