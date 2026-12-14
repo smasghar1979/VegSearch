@@ -3,27 +3,26 @@
   {
    "level": "medium",
    "items": [
-    "apple_kala_kulu",
-    "apple_golden",
-    "grapes_sundarkhani",
     "tomato",
-    "onion"
+    "onion",
+    "apple_kala_kulu",
+    "pomegranate_kandhari_g2"
    ],
-   "title_ur": "پاک افغان بارڈر بندش سے تجارتی تعطل",
-   "title_en": "Pak-Afghan Border Closure Suspends Bilateral Trade",
-   "summary_ur": "پاک افغان سرحد کی بندش کے باعث دوطرفہ تجارت معطل ہے جس سے پھلوں اور سبزیوں کی ترسیل متاثر ہو رہی ہے۔",
-   "summary_en": "Continued closure of Pakistan-Afghanistan border crossings has halted bilateral trade, disrupting fruit and vegetable supplies.",
+   "title_ur": "پاک افغان بارڈر کی بندش سے پھلوں اور سبزیوں کی سپلائی متاثر",
+   "title_en": "Pak-Afghan Border Closure Disrupts Produce Trade",
+   "summary_ur": "پاک افغان سرحد پر تجارت معطل رہنے سے افغانستان سے آنے والے پھلوں اور سبزیوں کی گاڑیوں کی آمد متاثر ہو رہی ہے۔",
+   "summary_en": "Continued suspension of trade at the Pak-Afghan border crossings is limiting cross-border supplies of imported fruits and vegetables.",
    "source_indexes": [
-    0,
-    2,
-    3,
-    4,
     8,
+    10,
+    11,
     12,
-    15
+    16,
+    19,
+    22
    ],
-   "expected_effect_en": "Arrivals of Afghan fruits such as apples and grapes into Karachi wholesale markets will be constrained, keeping prices elevated.",
-   "expected_effect_ur": "کراچی منڈی میں افغان سیب اور انگور کی آمد کم رہے گی جس سے ان کی قیمتوں میں تیزی کا خدشہ ہے۔",
+   "expected_effect_en": "Reduced arrivals may keep prices of imported apples, pomegranates, and vegetables high in local markets.",
+   "expected_effect_ur": "رسد میں کمی سے منڈی میں افغانی سیب، انار اور سبزیوں کے ریٹ تیز رہنے کا امکان ہے۔",
    "sources": [
     {
      "title": "Pakistan’s Exports to Afghanistan Decline by $1.3 Billion - TechJuice",
@@ -75,9 +74,61 @@
      "lang": "en"
     }
    ]
+  },
+  {
+   "level": "medium",
+   "items": [
+    "all"
+   ],
+   "title_ur": "مہنگائی کی نئی لہر سے سبزیوں کے داموں میں اضافہ",
+   "title_en": "Fresh Inflation Wave Pushing Up Vegetable Prices",
+   "summary_ur": "ملک میں مہنگائی کی تازہ لہر کی وجہ سے روزمرہ استعمال کی بنیادی سبزیوں کی قیمتوں میں تیزی ریکارڈ کی جا رہی ہے۔",
+   "summary_en": "A new inflationary wave across Pakistan has led to sharp increases in the prices of key kitchen vegetables.",
+   "source_indexes": [
+    6
+   ],
+   "expected_effect_en": "Retail buyers and mandi traders should expect continued price pressure across major vegetables in the coming days.",
+   "expected_effect_ur": "آنے والے دنوں میں کراچی کی منڈیوں اور دکانوں پر سبزیوں کی قیمتیں مزید سخت رہ سکتی ہیں۔",
+   "sources": [
+    {
+     "title": "New Inflation Wave Makes Flour, Vegetables and Gas Unaffordable - Aaj News - Aaj English TV",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOVZNY1pDWWUwNG4ydXlwQ1RRbUh6c3V0UlhYTENkbmF0VjFUZldLTi1nb2tkRTBnVW5ER0p1azRmaXhPQjcxQ29DNGxDTjhHODc2MkxYY3ZyRVpwQzEwaEJpUG1GeF81eTF0SEdzT1V4Q19Mc0JZZ2piNGpSSFlTeS04UEJTV003STlNWE1EQjRoNzdmODdHSFRLSEV2b2NmblNBdDlMMWJyMDJMeUHSAVNBVV95cUxNalJYWVNwSGZja05VNEdPZW1qQzV1R2ZKc1k0N0huQlVPX0d5SVpySUxSRjdZUGFtMlhkYjJlX3NCTUoySVJsWURJbjlFS29CbTVmSQ?oc=5",
+     "date": "2026-12-13T08:52:07.000Z",
+     "publisher": "Aaj English TV",
+     "lang": "en"
+    }
+   ]
   }
  ],
  "articles": [
+  {
+   "title": "Onion prices crash by 55% in a month; Bhujbal seeks Centre’s intervention - The Hindu",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNeUNHOG15RVE1STZhcGdlN3RrSjljVU5kaW01SU5jLXA3Tlh5ek1PZV9GZUtFNGRfYWNjZWtIRWVpYllXSFRBMzRmd3VxaWh0aGg3bkJ3ekVod0lWaDd3UEZEX0pjMW10c3EtS3RLU29NQmNtLVdqMGc2S2RMU3draTAzdXZOczNoV0RfRlRiaWg2bTFJZmZ6OFZiMy1zb2FzOTlxUGlJQ0NwMTlFaWxzbVdrMkNnS25aR1pBRGY2TGVlZDduVW4yNjh2ejJ1QXVBSll0Z2psRzfSAd8BQVVfeXFMTUppcm9rNExQMHRmVEVhaGg1cDl4UnVualNsVUJ1OEN1VXc1M2RERlVqM293MWRJNHg5dW44dmEzODF3M2pya2NCZDd5dEVVaDB2akpCeW1POHlLQlR6cm9Rcnl3RDN2Sk9zS3M5bHFlSDRVN0ZWMlUwcjZoQjEyWmRiaHBxU00xeWNLS3lna3R4Sm1mVUctY2QyRTlSRFVydm1udjNocXVrX095WHNXd2NSTWlYOHpoOE1nSnZaN2lFS0dnbndUNHBETGRQWEFuTFFUOURzWko2YlZFblhoSQ?oc=5",
+   "date": "2026-12-13T15:53:21.000Z",
+   "publisher": "The Hindu",
+   "lang": "en"
+  },
+  {
+   "title": "Farmers announce to protest outside Punjab Assembly on Dec 24 - 24 News HD",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSUhldktEQ2daeUIzZ3dpQWwtYVJEYzdCdkFlWHkyTXRzMUQ5NXZZdTFQRnRQaHNHR0lrWWd0ZGhORllEYXhVODNOU0VhWXlKaXA0QWZjZzJldy1weXFva2hxbzdQbjRJckE1SnJRVjBDR3M2NkJrZ21OdVpNU0JZMDNENU82WEYyYUJUZDdjWkJPZHk0OUE?oc=5",
+   "date": "2026-12-13T14:08:00.000Z",
+   "publisher": "24 News HD",
+   "lang": "en"
+  },
+  {
+   "title": "New Inflation Wave Makes Flour, Vegetables and Gas Unaffordable - Aaj News - Aaj English TV",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOVZNY1pDWWUwNG4ydXlwQ1RRbUh6c3V0UlhYTENkbmF0VjFUZldLTi1nb2tkRTBnVW5ER0p1azRmaXhPQjcxQ29DNGxDTjhHODc2MkxYY3ZyRVpwQzEwaEJpUG1GeF81eTF0SEdzT1V4Q19Mc0JZZ2piNGpSSFlTeS04UEJTV003STlNWE1EQjRoNzdmODdHSFRLSEV2b2NmblNBdDlMMWJyMDJMeUHSAVNBVV95cUxNalJYWVNwSGZja05VNEdPZW1qQzV1R2ZKc1k0N0huQlVPX0d5SVpySUxSRjdZUGFtMlhkYjJlX3NCTUoySVJsWURJbjlFS29CbTVmSQ?oc=5",
+   "date": "2026-12-13T08:52:07.000Z",
+   "publisher": "Aaj English TV",
+   "lang": "en"
+  },
+  {
+   "title": "Organic Produce Offers New Livelihoods for Khyber Pakhtunkhwa Farmers and Sellers - UrduPoint",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQlpmRnl4UHBNQzdRRGFjandvQzQ3c0Fnem96T2VWUWpod0JxY1Y4MVMtaF9EYTBxd1ROMkg0ZlZ3RW5ReUdKMTdDSlZwUVJ2S09sUkw2d3JKRDk1ZUhDZ3VaUzFCRTQzUi1Wb0hVcEZsQm1Ua2tpazNuWVQ1dFI1OHVTaHVWeXBvbl9ieXVKZG56bnBVbHRUbmVFeUlrblU?oc=5",
+   "date": "2026-12-13T07:25:16.000Z",
+   "publisher": "UrduPoint",
+   "lang": "en"
+  },
   {
    "title": "Pakistan’s Exports to Afghanistan Decline by $1.3 Billion - TechJuice",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeWtyN3lhOTVGSVJwQ2ZTNnJKaFhqa1p5UTRiSThYR05NakVJbkFTZ2xsV0hzdjNPbVJ3QVVvQm5TaGp3WlVMVWh5YWR1MktzLWhyMGRhNnB4Z3l2Zmw1Z2xzZnV4TWNuYWJLZENHcU5wM0NXbHdkZmtTOC1RanlFQ1VRQ082UUc4?oc=5",
@@ -114,13 +165,6 @@
    "lang": "en"
   },
   {
-   "title": "What India Can Learn from Egypt to Strengthen Fresh Potato Exports - PotatoPro",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX3VQUzhxRDJ0am5FZnFTLTg5WVFwcmJMZ1JTekkzREgtb0U4aHFGMExHVk9XUXY3SVRRWTgtbjdhREVsdk5jRXNxSm5MQVI2X3plSlRqeHZoV1NwS3VYek9UZ0M5SVZ3bW5vNWhPNThuaFBQM1JFczV2REk1YVFITXNfaWlvYUVzUzZ6NEdTODBxSFFNVm50YXBLNDJ3UQ?oc=5",
-   "date": "2026-12-11T16:33:17.000Z",
-   "publisher": "PotatoPro",
-   "lang": "en"
-  },
-  {
    "title": "Tariq Fazal Chaudhry Says Border Closure Hurts Afghanistan Trade - Times of Islamabad",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR2FfSmlteUoyQVliRlVURER4MVBuWlU1aHJkVDJhQ2YzOEM1QzF3dEp5SDNwUWVCTWx4RnZYaTFOMm9wX3hRY3h5cGh3bGl6cWVlWnh3azlwLU0zTVJCS1JmQmdKVjJLd1dIVFNoVVptYnVuOHJPQkpjTnpXVHZOd0JMVjNCcllQdjlmQzh4RDRuQWplZks3R2hCdDRMRDg0S2VESVRaY3A?oc=5",
    "date": "2026-12-11T14:26:08.000Z",
@@ -142,26 +186,33 @@
    "lang": "en"
   },
   {
-   "title": "Detroit Terminal Market: Steady Onion and Potato Prices (Dec 10, 2026) - News and Statistics - IndexBox",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNU1RUQ2FkcVo1eTFEeW1jeTFCOGN3Wk41SWhrZVhyZHZzUnlsT3dXSnRKbW5INWxrY040M2lpVmczcHdLdHZ3cjlJc3J2QjRxY0dTeTRYemlfQWxReDQ3YkFZRTVmdHFzVHpQREczR1hVMWFkdnJCdFNEdjZ5cjQ3ZjNlNVJKcm9UNDR0cFVKcmpCNGtDOUdSeklR?oc=5",
-   "date": "2026-12-10T18:30:22.000Z",
-   "publisher": "IndexBox",
+   "title": "What India Can Learn from Egypt to Strengthen Fresh Potato Exports - PotatoPro",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPajdSMW02OVhXSVQydUhLQlNVVzEwRUhRcVlXRUZGdnVzRF9mQVpHT1o5UVJhZElzUW9RaUljWmhMb21ISTJPdGFNWmhaMUFRb2VtV1gwNEhMR0JfeVlqaENEcUtSTmtFZDNnZk1xd0NXUi1xa3NTVVpldU1yNjI3VWpLaHJwTGlpVTJUTnZqZU9yd3BSekplVmVR?oc=5",
+   "date": "2026-12-11T10:22:49.000Z",
+   "publisher": "PotatoPro",
+   "lang": "en"
+  },
+  {
+   "title": "Fresh Onion Price in Pakistan 2026: Weekly Prices - Tridge",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBWZW5kYTAzZXBSV0h6OVhSZXYxWDFWWm5xUldjNVJfdlhTQ1B2V1BRcFBXMGU3bzZsb0wyNk1xc3VldDRIcldpOU9EWVZSX1ZxNHMzcVNaaHhxaVAyQ09RSXJtSQ?oc=5",
+   "date": "2026-12-11T08:00:00.000Z",
+   "publisher": "Tridge",
+   "lang": "en"
+  },
+  {
+   "title": "Fresh Potato Price: 0.17 USD/kg (Dec 2026) - Tridge",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ZWnJjSG1OenlvaVRVM2xrVDJzYV95UVJfVWlsZWQzeFREZkRxcTRLMUJTaTc4TXloT3hNTEh4TW1meGdUVERveWNMWGJKTEllRmx5M0lpWHpoeERDMUtLMg?oc=5",
+   "date": "2026-12-11T08:00:00.000Z",
+   "publisher": "Tridge",
    "lang": "en"
   },
   {
    "title": "Onion prices plunge 48% at Lasalgaon APMC over three weeks as arrivals surge & demand weakens - The Times of India",
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQSzVjczQtN1oyUU9OWXZrNHh3eGxhTXFUaXltcjA0ZFZ2VW0wUEs5aU9mWFlySmZzdUJicUd6UVZYOUkwb2RvczhBV21kN0RWYnRrWnpGUzhpS3c3U0pZSVhZMmxCS2YyY3pIWE52VDNFa0YtckVkajlRZ3FBa0V4WVlRa0lja0RUYTVKTnNkOTJ6U3Z0clhwc0IxVmM4WXlZc1VMTVZVTTNRMlNaVHRIMkZzNXV2a1plRzJkQVBqVnZJcUE5QXlZUVVIRzFKb3FtRGFuQlliWXpLTHRFQ1dmak1uaEI3ZGlDdXByeXJ4U3cwRHQ0VXpUMlJQdVfSAfwBQVVfeXFMUEs1Y3M0LTdaMlFPTll2azR4d3hsYU1xVGl5bXIwNGRWdlVtMFBLOWlPZlhZckpmc3VCYnFHelFWWDlJMG9kb3M4QVdtZDdEVmJ0a1p6RlM4aUt3N1NKWUlYWTJsQktmMmN6SFhOdlQzRWtGLXJFZGo5UWdxQWtFeFlZUWtJY2tEVGE1Sk5zZDkyelN2dHJYcHNCMVZjOFl5WXNVTE1WVU0zUTJTWlR0SDJGczV1dmtaZUcyZEFQalZ2SXFBOUF5WVFVSEcxSm9xbURhbkJZYll6S0x0RUNXZmpNbmhCN2RpQ3VwcnlyeFN3MER0NFV6VDJSUHVX?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQNDA0Ry1CRFdmbUI5Z29ramZNV19sNG1hLVJKZG9UM1F0NExMZDRoUVp2d21sdWN0UnVxbE1vbGlDR3R0NnJOZ2FIXy1KYzVNSXkwM05ySm1UaVZUV3JfUmNZRXVaMWYtdTctZk5KWlBlY0lJczdoTXluRVNMQ25ESjI5T3M1b0x3b1ZRZGZGa1hYcTRic09HNTZNdDRyeWI0RHNfQV9iME01Q29jWThFWExjTGRlSUNhaDAyNk84cnloZTRVSUFUZ25zQ3hiMTBoZnFhYV9QZzlwVW5NTlhZUzhzdmx3UURYaHlON1JDT2pSQWlDVmFJ0gH8AUFVX3lxTFBLNWNzNC03WjJRT05Zdms0eHd4bGFNcVRpeW1yMDRkVnZVbTBQSzlpT2ZYWXJKZnN1QmJxR3pRVlg5STBvZG9zOEFXbWQ3RFZidGtaekZTOGlLdzdTSllJWFkybEJLZjJjekhYTnZUM0VrRi1yRWRqOVFncUFrRXhZWVFrSWNrRFRhNUpOc2Q5MnpTdnRyWHBzQjFWYzhZeVlzVUxNVlVNM1EyU1pUdEgyRnM1dXZrWmVHMmRBUGpWdklxQTlBeVlRVUhHMUpvcW1EYW5CWWJZektMdEVDV2ZqTW5oQjdkaUN1cHJ5cnhTdzBEdDRVelQyUlB1Vw?oc=5",
    "date": "2026-12-10T18:13:00.000Z",
    "publisher": "The Times of India",
    "lang": "en"
-  },
-  {
-   "title": "Punjab developing off-season onion varieties to improve supplies during lean months-INP - Independent News Pakistan",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdkNISVlsQ0JjTjBOQ01UZXMzNkcyQzExNTNMRkt2R0Y1LTBZS2ZxZnFYVWlMZlZaOVpkVUZ5ajdoR1JZQmJYbGt1dXlkWmduOEROb3puY2FBNmdkalRLV05Zb0Iwb1VqQ2M4NkE2ck5QODZIaGYtNExSZ3FVNkpJb3RjaDJyUDNyaXc5Um1tZGtVSTVSTUMza0VxakpQT0o4Nm5DcmhQRFpCX2FWQTBQTTZUdzBWYzJXT2VjN2hTUU9nOUFFdUdtR2xVUEtFTHc?oc=5",
-   "date": "2026-12-09T09:44:38.000Z",
-   "publisher": "Independent News Pakistan",
-   "lang": "en"
   }
  ],
- "updatedAt": "2026-12-13T06:04:34.804Z"
+ "updatedAt": "2026-12-14T05:39:41.542Z"
 }
