@@ -1,94 +1,19 @@
 {
  "alerts": [
   {
-   "level": "medium",
-   "items": [
-    "tomato",
-    "onion",
-    "apple_kala_kulu",
-    "pomegranate_kandhari_g2"
-   ],
-   "title_ur": "پاک افغان بارڈر کی بندش سے پھلوں اور سبزیوں کی سپلائی متاثر",
-   "title_en": "Pak-Afghan Border Closure Disrupts Produce Trade",
-   "summary_ur": "پاک افغان سرحد پر تجارت معطل رہنے سے افغانستان سے آنے والے پھلوں اور سبزیوں کی گاڑیوں کی آمد متاثر ہو رہی ہے۔",
-   "summary_en": "Continued suspension of trade at the Pak-Afghan border crossings is limiting cross-border supplies of imported fruits and vegetables.",
-   "source_indexes": [
-    8,
-    10,
-    11,
-    12,
-    16,
-    19,
-    22
-   ],
-   "expected_effect_en": "Reduced arrivals may keep prices of imported apples, pomegranates, and vegetables high in local markets.",
-   "expected_effect_ur": "رسد میں کمی سے منڈی میں افغانی سیب، انار اور سبزیوں کے ریٹ تیز رہنے کا امکان ہے۔",
-   "sources": [
-    {
-     "title": "Pakistan’s Exports to Afghanistan Decline by $1.3 Billion - TechJuice",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeWtyN3lhOTVGSVJwQ2ZTNnJKaFhqa1p5UTRiSThYR05NakVJbkFTZ2xsV0hzdjNPbVJ3QVVvQm5TaGp3WlVMVWh5YWR1MktzLWhyMGRhNnB4Z3l2Zmw1Z2xzZnV4TWNuYWJLZENHcU5wM0NXbHdkZmtTOC1RanlFQ1VRQ082UUc4?oc=5",
-     "date": "2026-12-12T21:07:23.000Z",
-     "publisher": "TechJuice",
-     "lang": "en"
-    },
-    {
-     "title": "Pakistan’s Exports to Afghanistan Fall by $1.3 Billion - Bloom Pakistan",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMG9OOU9MWDFIMEUxSWxJWmwyT0hPN2M0cmg2bm9WY2ZDZmVOcGdnNWtNT1VrSVlpTE13dGw0RTNyWUFQQnM0ZGxpeUo1S1RFQngwMGRrRWZvMWZxYVA1blJ2TVZ3d050UW9JQWpoN3hqMEhFZy04RnRaVXZUZk13QXl2SG1NQQ?oc=5",
-     "date": "2026-12-12T08:19:45.000Z",
-     "publisher": "Bloom Pakistan",
-     "lang": "en"
-    },
-    {
-     "title": "Pakistan-Afghanistan trade remains suspended in FY27 - Profit by Pakistan Today",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRVJ1dEJPVDI4T1dkdlpVTldhbE1rZ3JCMEZKMjZWSVVrS3VDLUZsWjVZMXdoYWZVOXlrUVU4dWFEaHV2YWwzamFMUld5RXFpYVBXMGZRNmJnTVZFaVltb211dWVwenVJZ3I2a2EyRnZPOFlzMElpNVBfc3ZraDJWRkQ0ZzVkZUFQSmdhWFBlRmxxbjRRaUJGNUg5SUxiLWxfa2xHb0RVc1o4b1RlZ2RNOFJqS19IcmlJRTZKbGhSV3RlcVB0NXQzRk9DbTRBTU0?oc=5",
-     "date": "2026-12-12T05:20:46.000Z",
-     "publisher": "Profit by Pakistan Today",
-     "lang": "en"
-    },
-    {
-     "title": "How Much Has Pakistan Lost Due to Pak-Afghan Border Closure? Ministry of Commerce Reveals Figures - Tribal News Network",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZXE2aVpLdjk3WFA0S3hCd2VSWThxVndkNmFrN0tJQUZIckswSkhkLVBlV3NHb1lxQ2stWjk5OXJ1VU9SdXpUY1E2SkJIUTM0QS1iY1V3U1VhNmJaVFR0SFVuREFzQjVyU1ZKcWstS0w2NEEzY2lXQ2Ytd1RNRUxiX0Q0b014Y09PNVM5d1czZEhIa3BkU19EZDBHQ1IxYUtleFhvS3AteGVtNUQ4R0FVWXpleXRoWGtyeHZJ?oc=5",
-     "date": "2026-12-12T05:17:09.000Z",
-     "publisher": "Tribal News Network",
-     "lang": "en"
-    },
-    {
-     "title": "Why Pakistan Keeps Afghan Border Crossings Shut Until Securi - ИФЗ РАН",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSV9Zd2oxTHhTWUNuekdFY0xWTnFpd3lHZ1ZZc096UThTbmEyTEpCeVFKa1kzZXJ5dS1iNGRWSFQ2aEdLYTFXOTY1ZTMzQlQ3RnNuNUl6SURYLUxubU5fME80ZE1pNHFDMElwSjZPZVRkU3NCOHQ5SEU4OG1pSEJoSXNXTkxfQ1F2MTE4NWdsTQ?oc=5",
-     "date": "2026-12-11T18:16:52.000Z",
-     "publisher": "ИФЗ РАН",
-     "lang": "en"
-    },
-    {
-     "title": "Tariq Fazal Chaudhry Says Border Closure Hurts Afghanistan Trade - Times of Islamabad",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR2FfSmlteUoyQVliRlVURER4MVBuWlU1aHJkVDJhQ2YzOEM1QzF3dEp5SDNwUWVCTWx4RnZYaTFOMm9wX3hRY3h5cGh3bGl6cWVlWnh3azlwLU0zTVJCS1JmQmdKVjJLd1dIVFNoVVptYnVuOHJPQkpjTnpXVHZOd0JMVjNCcllQdjlmQzh4RDRuQWplZks3R2hCdDRMRDg0S2VESVRaY3A?oc=5",
-     "date": "2026-12-11T14:26:08.000Z",
-     "publisher": "Times of Islamabad",
-     "lang": "en"
-    },
-    {
-     "title": "Minister says Islamabad in touch with Kabul over border closure as Pakistan's exports plunge by $1.3bn - HUM News English",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1VLVl1RGtnMWxWMHhUd3Vjdm5POGRDTEEwZDYzRGkxS1Q4S25OazMwZEVKZWUzdWc0TnM0SW1Nd0VUOUlUQWs0VU1SV1ZBQ3Vu?oc=5",
-     "date": "2026-12-11T12:40:44.000Z",
-     "publisher": "HUM News English",
-     "lang": "en"
-    }
-   ]
-  },
-  {
-   "level": "medium",
+   "level": "high",
    "items": [
     "all"
    ],
-   "title_ur": "مہنگائی کی نئی لہر سے سبزیوں کے داموں میں اضافہ",
-   "title_en": "Fresh Inflation Wave Pushing Up Vegetable Prices",
-   "summary_ur": "ملک میں مہنگائی کی تازہ لہر کی وجہ سے روزمرہ استعمال کی بنیادی سبزیوں کی قیمتوں میں تیزی ریکارڈ کی جا رہی ہے۔",
-   "summary_en": "A new inflationary wave across Pakistan has led to sharp increases in the prices of key kitchen vegetables.",
+   "title_ur": "مہنگائی میں اضافہ، سبزیاں مہنگی",
+   "title_en": "New Inflation Wave Makes Vegetables Expensive",
+   "summary_ur": "مہنگائی کی نئی لہر کی وجہ سے سبزیوں کی قیمتیں مزید بڑھ گئی ہیں۔",
+   "summary_en": "A new inflation wave has made vegetables unaffordable for buyers.",
    "source_indexes": [
     6
    ],
-   "expected_effect_en": "Retail buyers and mandi traders should expect continued price pressure across major vegetables in the coming days.",
-   "expected_effect_ur": "آنے والے دنوں میں کراچی کی منڈیوں اور دکانوں پر سبزیوں کی قیمتیں مزید سخت رہ سکتی ہیں۔",
+   "expected_effect_en": "Vegetable prices in Karachi may remain high.",
+   "expected_effect_ur": "کراچی میں سبزیوں کے دام زیادہ رہ سکتے ہیں۔",
    "sources": [
     {
      "title": "New Inflation Wave Makes Flour, Vegetables and Gas Unaffordable - Aaj News - Aaj English TV",
@@ -98,23 +23,33 @@
      "lang": "en"
     }
    ]
+  },
+  {
+   "level": "medium",
+   "items": [
+    "potato"
+   ],
+   "title_ur": "بارش کی وجہ سے آلو کی کاشت میں تاخیر",
+   "title_en": "Rain Delays Potato Sowing",
+   "summary_ur": "بارش کی وجہ سے آلو کی فصل کی بوائی میں تاخیر ہوئی ہے۔",
+   "summary_en": "Rain has delayed potato sowing, affecting future supplies.",
+   "source_indexes": [
+    22
+   ],
+   "expected_effect_en": "Potato supplies might face slight pressure later.",
+   "expected_effect_ur": "آنے والے دنوں میں آلو کی رسد متاثر ہو سکتی ہے۔",
+   "sources": [
+    {
+     "title": "Rain delays potato sowing, govt seeks storage rent relief - The Times of India",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdk13RU5BRjBJc1FuajFNSHltLUtvQ3BCeTlqR09jUE9Vcklnc2dLaGdwQ2pQMzZHODFxS0tXUkxyYzFkV0J5RDVCLUhxQU5mVkhKQ0cyMGdnR2JmVDBMVm1tcUw0SEtmTzdrOVdQNzRhbHBRTS1FYk1GYVFjZnlUTDRRZktKNDRsWldtcmlwSEFZQkMzMi1HemcyMGRuUTVISjd5bS0wUFlzd2pBeXpPN3I2UzBOLVRwak94a0tWd1lzRmkxa2NOX3VzV2t4ZTg30gHQAUFVX3lxTE92TXdFTkFGMElzUW5qMU1IeW0tS29DcEJ5OWpHT2NQT1VySWdzZ0toZ3BDalAzNkc4MXFLS1dSTHJjMWRXQnlENUItSHFBTmZWSEpDRzIwZ2dHYmZUMExWbW1xTDRIS2ZPN2s5V1A3NGFscFFNLUViTUZhUWNmeVRMNFFmS0o0NGxaV21yaXBIQVlCQzMyLUd6ZzIwZG5RNUhKN3ltLTBQWXN3akF5ek83cjZTME4tVHBqT3hrS1Z3WXNGaTFrY05fdXNXa3hlODc?oc=5",
+     "date": "2026-12-11T14:25:00.000Z",
+     "publisher": "The Times of India",
+     "lang": "en"
+    }
+   ]
   }
  ],
  "articles": [
-  {
-   "title": "Onion prices crash by 55% in a month; Bhujbal seeks Centre’s intervention - The Hindu",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNeUNHOG15RVE1STZhcGdlN3RrSjljVU5kaW01SU5jLXA3Tlh5ek1PZV9GZUtFNGRfYWNjZWtIRWVpYllXSFRBMzRmd3VxaWh0aGg3bkJ3ekVod0lWaDd3UEZEX0pjMW10c3EtS3RLU29NQmNtLVdqMGc2S2RMU3draTAzdXZOczNoV0RfRlRiaWg2bTFJZmZ6OFZiMy1zb2FzOTlxUGlJQ0NwMTlFaWxzbVdrMkNnS25aR1pBRGY2TGVlZDduVW4yNjh2ejJ1QXVBSll0Z2psRzfSAd8BQVVfeXFMTUppcm9rNExQMHRmVEVhaGg1cDl4UnVualNsVUJ1OEN1VXc1M2RERlVqM293MWRJNHg5dW44dmEzODF3M2pya2NCZDd5dEVVaDB2akpCeW1POHlLQlR6cm9Rcnl3RDN2Sk9zS3M5bHFlSDRVN0ZWMlUwcjZoQjEyWmRiaHBxU00xeWNLS3lna3R4Sm1mVUctY2QyRTlSRFVydm1udjNocXVrX095WHNXd2NSTWlYOHpoOE1nSnZaN2lFS0dnbndUNHBETGRQWEFuTFFUOURzWko2YlZFblhoSQ?oc=5",
-   "date": "2026-12-13T15:53:21.000Z",
-   "publisher": "The Hindu",
-   "lang": "en"
-  },
-  {
-   "title": "Farmers announce to protest outside Punjab Assembly on Dec 24 - 24 News HD",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSUhldktEQ2daeUIzZ3dpQWwtYVJEYzdCdkFlWHkyTXRzMUQ5NXZZdTFQRnRQaHNHR0lrWWd0ZGhORllEYXhVODNOU0VhWXlKaXA0QWZjZzJldy1weXFva2hxbzdQbjRJckE1SnJRVjBDR3M2NkJrZ21OdVpNU0JZMDNENU82WEYyYUJUZDdjWkJPZHk0OUE?oc=5",
-   "date": "2026-12-13T14:08:00.000Z",
-   "publisher": "24 News HD",
-   "lang": "en"
-  },
   {
    "title": "New Inflation Wave Makes Flour, Vegetables and Gas Unaffordable - Aaj News - Aaj English TV",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOVZNY1pDWWUwNG4ydXlwQ1RRbUh6c3V0UlhYTENkbmF0VjFUZldLTi1nb2tkRTBnVW5ER0p1azRmaXhPQjcxQ29DNGxDTjhHODc2MkxYY3ZyRVpwQzEwaEJpUG1GeF81eTF0SEdzT1V4Q19Mc0JZZ2piNGpSSFlTeS04UEJTV003STlNWE1EQjRoNzdmODdHSFRLSEV2b2NmblNBdDlMMWJyMDJMeUHSAVNBVV95cUxNalJYWVNwSGZja05VNEdPZW1qQzV1R2ZKc1k0N0huQlVPX0d5SVpySUxSRjdZUGFtMlhkYjJlX3NCTUoySVJsWURJbjlFS29CbTVmSQ?oc=5",
@@ -123,52 +58,10 @@
    "lang": "en"
   },
   {
-   "title": "Organic Produce Offers New Livelihoods for Khyber Pakhtunkhwa Farmers and Sellers - UrduPoint",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQlpmRnl4UHBNQzdRRGFjandvQzQ3c0Fnem96T2VWUWpod0JxY1Y4MVMtaF9EYTBxd1ROMkg0ZlZ3RW5ReUdKMTdDSlZwUVJ2S09sUkw2d3JKRDk1ZUhDZ3VaUzFCRTQzUi1Wb0hVcEZsQm1Ua2tpazNuWVQ1dFI1OHVTaHVWeXBvbl9ieXVKZG56bnBVbHRUbmVFeUlrblU?oc=5",
-   "date": "2026-12-13T07:25:16.000Z",
-   "publisher": "UrduPoint",
-   "lang": "en"
-  },
-  {
-   "title": "Pakistan’s Exports to Afghanistan Decline by $1.3 Billion - TechJuice",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeWtyN3lhOTVGSVJwQ2ZTNnJKaFhqa1p5UTRiSThYR05NakVJbkFTZ2xsV0hzdjNPbVJ3QVVvQm5TaGp3WlVMVWh5YWR1MktzLWhyMGRhNnB4Z3l2Zmw1Z2xzZnV4TWNuYWJLZENHcU5wM0NXbHdkZmtTOC1RanlFQ1VRQ082UUc4?oc=5",
-   "date": "2026-12-12T21:07:23.000Z",
-   "publisher": "TechJuice",
-   "lang": "en"
-  },
-  {
-   "title": "Pakistan’s Exports to Afghanistan Fall by $1.3 Billion - Bloom Pakistan",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMG9OOU9MWDFIMEUxSWxJWmwyT0hPN2M0cmg2bm9WY2ZDZmVOcGdnNWtNT1VrSVlpTE13dGw0RTNyWUFQQnM0ZGxpeUo1S1RFQngwMGRrRWZvMWZxYVA1blJ2TVZ3d050UW9JQWpoN3hqMEhFZy04RnRaVXZUZk13QXl2SG1NQQ?oc=5",
-   "date": "2026-12-12T08:19:45.000Z",
-   "publisher": "Bloom Pakistan",
-   "lang": "en"
-  },
-  {
-   "title": "Pakistan-Afghanistan trade remains suspended in FY27 - Profit by Pakistan Today",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRVJ1dEJPVDI4T1dkdlpVTldhbE1rZ3JCMEZKMjZWSVVrS3VDLUZsWjVZMXdoYWZVOXlrUVU4dWFEaHV2YWwzamFMUld5RXFpYVBXMGZRNmJnTVZFaVltb211dWVwenVJZ3I2a2EyRnZPOFlzMElpNVBfc3ZraDJWRkQ0ZzVkZUFQSmdhWFBlRmxxbjRRaUJGNUg5SUxiLWxfa2xHb0RVc1o4b1RlZ2RNOFJqS19IcmlJRTZKbGhSV3RlcVB0NXQzRk9DbTRBTU0?oc=5",
-   "date": "2026-12-12T05:20:46.000Z",
-   "publisher": "Profit by Pakistan Today",
-   "lang": "en"
-  },
-  {
-   "title": "How Much Has Pakistan Lost Due to Pak-Afghan Border Closure? Ministry of Commerce Reveals Figures - Tribal News Network",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZXE2aVpLdjk3WFA0S3hCd2VSWThxVndkNmFrN0tJQUZIckswSkhkLVBlV3NHb1lxQ2stWjk5OXJ1VU9SdXpUY1E2SkJIUTM0QS1iY1V3U1VhNmJaVFR0SFVuREFzQjVyU1ZKcWstS0w2NEEzY2lXQ2Ytd1RNRUxiX0Q0b014Y09PNVM5d1czZEhIa3BkU19EZDBHQ1IxYUtleFhvS3AteGVtNUQ4R0FVWXpleXRoWGtyeHZJ?oc=5",
-   "date": "2026-12-12T05:17:09.000Z",
-   "publisher": "Tribal News Network",
-   "lang": "en"
-  },
-  {
-   "title": "Why Pakistan Keeps Afghan Border Crossings Shut Until Securi - ИФЗ РАН",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSV9Zd2oxTHhTWUNuekdFY0xWTnFpd3lHZ1ZZc096UThTbmEyTEpCeVFKa1kzZXJ5dS1iNGRWSFQ2aEdLYTFXOTY1ZTMzQlQ3RnNuNUl6SURYLUxubU5fME80ZE1pNHFDMElwSjZPZVRkU3NCOHQ5SEU4OG1pSEJoSXNXTkxfQ1F2MTE4NWdsTQ?oc=5",
-   "date": "2026-12-11T18:16:52.000Z",
-   "publisher": "ИФЗ РАН",
-   "lang": "en"
-  },
-  {
-   "title": "Tariq Fazal Chaudhry Says Border Closure Hurts Afghanistan Trade - Times of Islamabad",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR2FfSmlteUoyQVliRlVURER4MVBuWlU1aHJkVDJhQ2YzOEM1QzF3dEp5SDNwUWVCTWx4RnZYaTFOMm9wX3hRY3h5cGh3bGl6cWVlWnh3azlwLU0zTVJCS1JmQmdKVjJLd1dIVFNoVVptYnVuOHJPQkpjTnpXVHZOd0JMVjNCcllQdjlmQzh4RDRuQWplZks3R2hCdDRMRDg0S2VESVRaY3A?oc=5",
-   "date": "2026-12-11T14:26:08.000Z",
-   "publisher": "Times of Islamabad",
+   "title": "Patchy rainfall, low reservoirs threaten rabi output - The Economic Times",
+   "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNS1MwVEU1X3dMU1pzTGdjM1AzU2N3NmM5aVg2UFNOZUZNNEJwaTYwMTRHZjg5QXlXOTVNU0Zqdi0xZ0FwOFFBSEFzbXFsZ1hsSEhvcGY5S1RZMm1UV0lxWFdDMWUtbjVpZmd3ZHBwQmRkcnk1R1lzY0ExRHkzM3lZNWh3NURjRks3TS1NcndoLURPZW1Odmx4ai1WSUkxenAwMk9wZUhQZjc4STluN0ZodHJPWXpzQVlqQjlBUzh5eTZ1NHFlUXV5N0U4Vlh0LXQyeXNLUVpRNktpTDBaOWVWdEw5a1NhYjJzQ0kyaEt2T0NwbG1aWUwzcDkwUldKYTlIMWRpZ2xZX0w3eG4xakNTNDhyZWt1UVliVG56bHZmanhFY1g4d3hj0gHPAUFVX3lxTE8yeWZGUGpFNlZQSkNVR1d4SjBVQ2R3ei0tSGkzQVRNQ2dNaXp2OFdEY293RUE5MlcwN0g5VEVxRFJUM3NBSUI5c044NHFCWWdiQVIzVHhXV1hBdFlQTGVzTlQtUldHMmlUYXNVN2lrNFFKbmdhU25DUG5YTnMxeFBPMFBMcEF1NTN4QTF4VzJqNk1pZWVjSEo4RTRmWEVMeU9wN1VIQy0tM0FudFBGZ2piRVdEYVRVRE5nYnN5WWgxbEs3VXFEcUpjelYtellVOA?oc=5",
+   "date": "2026-12-11T18:49:59.000Z",
+   "publisher": "The Economic Times",
    "lang": "en"
   },
   {
@@ -176,20 +69,6 @@
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdk13RU5BRjBJc1FuajFNSHltLUtvQ3BCeTlqR09jUE9Vcklnc2dLaGdwQ2pQMzZHODFxS0tXUkxyYzFkV0J5RDVCLUhxQU5mVkhKQ0cyMGdnR2JmVDBMVm1tcUw0SEtmTzdrOVdQNzRhbHBRTS1FYk1GYVFjZnlUTDRRZktKNDRsWldtcmlwSEFZQkMzMi1HemcyMGRuUTVISjd5bS0wUFlzd2pBeXpPN3I2UzBOLVRwak94a0tWd1lzRmkxa2NOX3VzV2t4ZTg30gHQAUFVX3lxTE92TXdFTkFGMElzUW5qMU1IeW0tS29DcEJ5OWpHT2NQT1VySWdzZ0toZ3BDalAzNkc4MXFLS1dSTHJjMWRXQnlENUItSHFBTmZWSEpDRzIwZ2dHYmZUMExWbW1xTDRIS2ZPN2s5V1A3NGFscFFNLUViTUZhUWNmeVRMNFFmS0o0NGxaV21yaXBIQVlCQzMyLUd6ZzIwZG5RNUhKN3ltLTBQWXN3akF5ek83cjZTME4tVHBqT3hrS1Z3WXNGaTFrY05fdXNXa3hlODc?oc=5",
    "date": "2026-12-11T14:25:00.000Z",
    "publisher": "The Times of India",
-   "lang": "en"
-  },
-  {
-   "title": "Minister says Islamabad in touch with Kabul over border closure as Pakistan's exports plunge by $1.3bn - HUM News English",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1VLVl1RGtnMWxWMHhUd3Vjdm5POGRDTEEwZDYzRGkxS1Q4S25OazMwZEVKZWUzdWc0TnM0SW1Nd0VUOUlUQWs0VU1SV1ZBQ3Vu?oc=5",
-   "date": "2026-12-11T12:40:44.000Z",
-   "publisher": "HUM News English",
-   "lang": "en"
-  },
-  {
-   "title": "What India Can Learn from Egypt to Strengthen Fresh Potato Exports - PotatoPro",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPajdSMW02OVhXSVQydUhLQlNVVzEwRUhRcVlXRUZGdnVzRF9mQVpHT1o5UVJhZElzUW9RaUljWmhMb21ISTJPdGFNWmhaMUFRb2VtV1gwNEhMR0JfeVlqaENEcUtSTmtFZDNnZk1xd0NXUi1xa3NTVVpldU1yNjI3VWpLaHJwTGlpVTJUTnZqZU9yd3BSekplVmVR?oc=5",
-   "date": "2026-12-11T10:22:49.000Z",
-   "publisher": "PotatoPro",
    "lang": "en"
   },
   {
@@ -205,14 +84,7 @@
    "date": "2026-12-11T08:00:00.000Z",
    "publisher": "Tridge",
    "lang": "en"
-  },
-  {
-   "title": "Onion prices plunge 48% at Lasalgaon APMC over three weeks as arrivals surge & demand weakens - The Times of India",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQNDA0Ry1CRFdmbUI5Z29ramZNV19sNG1hLVJKZG9UM1F0NExMZDRoUVp2d21sdWN0UnVxbE1vbGlDR3R0NnJOZ2FIXy1KYzVNSXkwM05ySm1UaVZUV3JfUmNZRXVaMWYtdTctZk5KWlBlY0lJczdoTXluRVNMQ25ESjI5T3M1b0x3b1ZRZGZGa1hYcTRic09HNTZNdDRyeWI0RHNfQV9iME01Q29jWThFWExjTGRlSUNhaDAyNk84cnloZTRVSUFUZ25zQ3hiMTBoZnFhYV9QZzlwVW5NTlhZUzhzdmx3UURYaHlON1JDT2pSQWlDVmFJ0gH8AUFVX3lxTFBLNWNzNC03WjJRT05Zdms0eHd4bGFNcVRpeW1yMDRkVnZVbTBQSzlpT2ZYWXJKZnN1QmJxR3pRVlg5STBvZG9zOEFXbWQ3RFZidGtaekZTOGlLdzdTSllJWFkybEJLZjJjekhYTnZUM0VrRi1yRWRqOVFncUFrRXhZWVFrSWNrRFRhNUpOc2Q5MnpTdnRyWHBzQjFWYzhZeVlzVUxNVlVNM1EyU1pUdEgyRnM1dXZrWmVHMmRBUGpWdklxQTlBeVlRVUhHMUpvcW1EYW5CWWJZektMdEVDV2ZqTW5oQjdkaUN1cHJ5cnhTdzBEdDRVelQyUlB1Vw?oc=5",
-   "date": "2026-12-10T18:13:00.000Z",
-   "publisher": "The Times of India",
-   "lang": "en"
   }
  ],
- "updatedAt": "2026-12-14T05:39:41.542Z"
+ "updatedAt": "2026-12-14T09:48:46.712Z"
 }
