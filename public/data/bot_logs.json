@@ -5478,16 +5478,16 @@
     },
     "2026-12-15": {
       "date": "2026-12-15",
-      "run_at": "2026-12-15T03:59:56.929Z",
-      "run_at_pkt": "15 Dec, 8:59 am PKT",
-      "total_duration_ms": 73153,
+      "run_at": "2026-12-15T07:12:17.367Z",
+      "run_at_pkt": "15 Dec, 12:12 pm PKT",
+      "total_duration_ms": 70505,
       "summary": {
         "total_bots": 12,
         "working": 2,
         "partial": 0,
         "failed": 10,
-        "total_items": 107,
-        "total_price_changes": 10
+        "total_items": 104,
+        "total_price_changes": 7
       },
       "bots": [
         {
@@ -5503,7 +5503,7 @@
           "items_checked": 0,
           "yesterday_items": null,
           "price_changes": 0,
-          "duration_ms": 297,
+          "duration_ms": 408,
           "used_cache": false,
           "last_checked_date": "2026-11-23",
           "price_last_changed_date": null,
@@ -5520,7 +5520,7 @@
               "title": "Open Website",
               "detail": "Failed to open https://www.carrefour.pk: page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.carrefour.pk/mafpak/en/c/FPAK1660000\nCall log:\n  - navigating to \"https://www.carrefour.pk/mafpak/en/c/FPAK1660000\", waiting until \"domcontentloaded\"\n",
               "status": "failed",
-              "duration_ms": 297,
+              "duration_ms": 407,
               "error_reason": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.carrefour.pk/mafpak/en/c/FPAK1660000\nCall log:\n  - navigating to \"https://www.carrefour.pk/mafpak/en/c/FPAK1660000\", waiting until \"domcontentloaded\"\n"
             },
             {
@@ -5578,7 +5578,7 @@
           "items_checked": 18,
           "yesterday_items": 18,
           "price_changes": 0,
-          "duration_ms": 20021,
+          "duration_ms": 20013,
           "used_cache": true,
           "last_checked_date": "2026-12-09",
           "price_last_changed_date": "2026-12-09",
@@ -5595,7 +5595,7 @@
               "title": "Open Website",
               "detail": "Failed to open https://www.metro-online.pk: JSON fetch timeout (20s)",
               "status": "failed",
-              "duration_ms": 20021,
+              "duration_ms": 20013,
               "error_reason": "JSON fetch timeout (20s)"
             },
             {
@@ -5650,10 +5650,10 @@
             "Fresh Fruits"
           ],
           "status": "success",
-          "items_checked": 57,
-          "yesterday_items": 50,
-          "price_changes": 10,
-          "duration_ms": 586,
+          "items_checked": 54,
+          "yesterday_items": 57,
+          "price_changes": 7,
+          "duration_ms": 1030,
           "used_cache": false,
           "last_checked_date": "2026-12-15",
           "price_last_changed_date": "2026-12-15",
@@ -5664,9 +5664,9 @@
             {
               "step_number": 1,
               "title": "Open Website",
-              "detail": "Fetched 3 JSON endpoint(s) at https://freshbasket.com.pk (366 raw entries).",
+              "detail": "Fetched 3 JSON endpoint(s) at https://freshbasket.com.pk (357 raw entries).",
               "status": "passed",
-              "duration_ms": 481,
+              "duration_ms": 964,
               "error_reason": null
             },
             {
@@ -5688,15 +5688,15 @@
             {
               "step_number": 4,
               "title": "Extract & Standardize Rates",
-              "detail": "Found 366 raw entries; matched & standardized 57 unique vegetables/fruits.",
+              "detail": "Found 357 raw entries; matched & standardized 54 unique vegetables/fruits.",
               "status": "passed",
-              "duration_ms": 105,
+              "duration_ms": 65,
               "error_reason": null
             },
             {
               "step_number": 5,
               "title": "Compare Against Previous Run",
-              "detail": "10 price(s) changed, 47 unchanged vs previous run.",
+              "detail": "7 price(s) changed, 47 unchanged vs previous run.",
               "status": "passed",
               "duration_ms": 1,
               "error_reason": null
@@ -5704,7 +5704,7 @@
             {
               "step_number": 6,
               "title": "Save Results",
-              "detail": "Saved 57 standardized rates for Fresh Basket.",
+              "detail": "Saved 54 standardized rates for Fresh Basket.",
               "status": "passed",
               "duration_ms": 1,
               "error_reason": null
@@ -5724,7 +5724,7 @@
           "items_checked": 0,
           "yesterday_items": null,
           "price_changes": 0,
-          "duration_ms": 22470,
+          "duration_ms": 18319,
           "used_cache": false,
           "last_checked_date": "2026-11-23",
           "price_last_changed_date": null,
@@ -5741,7 +5741,7 @@
               "title": "Open Website",
               "detail": "Opened https://www.dsmonline.pk/collections/vegetables in stealth Chromium.",
               "status": "passed",
-              "duration_ms": 15396,
+              "duration_ms": 11287,
               "error_reason": null
             },
             {
@@ -5749,7 +5749,7 @@
               "title": "Select Location / Options",
               "detail": "Selected \"Karachi\" in city selector.",
               "status": "passed",
-              "duration_ms": 1252,
+              "duration_ms": 1224,
               "error_reason": null
             },
             {
@@ -5757,7 +5757,7 @@
               "title": "Navigate Categories",
               "detail": "Checked 2 category page(s): Fresh Vegetables, Fresh Fruits.",
               "status": "passed",
-              "duration_ms": 5818,
+              "duration_ms": 5804,
               "error_reason": null
             },
             {
@@ -5799,7 +5799,7 @@
           "items_checked": 0,
           "yesterday_items": null,
           "price_changes": 0,
-          "duration_ms": 8870,
+          "duration_ms": 7913,
           "used_cache": false,
           "last_checked_date": "2026-11-23",
           "price_last_changed_date": null,
@@ -5816,7 +5816,7 @@
               "title": "Open Website",
               "detail": "Opened https://www.hydrisupermarket.com.pk/product-category/fruits-vegetables/ in stealth Chromium.",
               "status": "passed",
-              "duration_ms": 5372,
+              "duration_ms": 4438,
               "error_reason": null
             },
             {
@@ -5824,7 +5824,7 @@
               "title": "Select Location / Options",
               "detail": "Selected \"Karachi\" in city selector.",
               "status": "passed",
-              "duration_ms": 1171,
+              "duration_ms": 1154,
               "error_reason": null
             },
             {
@@ -5832,7 +5832,7 @@
               "title": "Navigate Categories",
               "detail": "Checked 1 category page(s): Fresh Vegetables, Fresh Fruits.",
               "status": "passed",
-              "duration_ms": 2311,
+              "duration_ms": 2309,
               "error_reason": null
             },
             {
@@ -5875,7 +5875,7 @@
           "items_checked": 0,
           "yesterday_items": null,
           "price_changes": 0,
-          "duration_ms": 11600,
+          "duration_ms": 11558,
           "used_cache": false,
           "last_checked_date": "2026-11-23",
           "price_last_changed_date": null,
@@ -5892,7 +5892,7 @@
               "title": "Open Website",
               "detail": "Opened https://www.cartpk.com/collections/vegetables in stealth Chromium.",
               "status": "passed",
-              "duration_ms": 8307,
+              "duration_ms": 8274,
               "error_reason": null
             },
             {
@@ -5908,7 +5908,7 @@
               "title": "Navigate Categories",
               "detail": "Checked 2 category page(s): Vegetables, Fruits, Herbs.",
               "status": "passed",
-              "duration_ms": 3259,
+              "duration_ms": 3246,
               "error_reason": null
             },
             {
@@ -5951,7 +5951,7 @@
           "items_checked": 0,
           "yesterday_items": null,
           "price_changes": 0,
-          "duration_ms": 15007,
+          "duration_ms": 13816,
           "used_cache": false,
           "last_checked_date": "2026-11-23",
           "price_last_changed_date": null,
@@ -5968,7 +5968,7 @@
               "title": "Open Website",
               "detail": "Opened https://fruitsabzi.pk in stealth Chromium.",
               "status": "passed",
-              "duration_ms": 10439,
+              "duration_ms": 9268,
               "error_reason": null
             },
             {
@@ -5976,7 +5976,7 @@
               "title": "Select Location / Options",
               "detail": "Default Karachi / nationwide store view active (no city popup).",
               "status": "passed",
-              "duration_ms": 21,
+              "duration_ms": 18,
               "error_reason": null
             },
             {
@@ -5984,13 +5984,13 @@
               "title": "Navigate Categories",
               "detail": "Checked 2 category page(s): Vegetables, Fruits, Herbs.",
               "status": "passed",
-              "duration_ms": 4535,
+              "duration_ms": 4516,
               "error_reason": null
             },
             {
               "step_number": 4,
               "title": "Extract & Standardize Rates",
-              "detail": "Loaded 0 raw entries but 0 matched master vegetable/fruit items.",
+              "detail": "Loaded 1 raw entries but 0 matched master vegetable/fruit items.",
               "status": "warning",
               "duration_ms": 1,
               "error_reason": "No matching produce items extracted"
@@ -6027,7 +6027,7 @@
           "items_checked": 0,
           "yesterday_items": null,
           "price_changes": 0,
-          "duration_ms": 12632,
+          "duration_ms": 12389,
           "used_cache": false,
           "last_checked_date": "2026-11-23",
           "price_last_changed_date": null,
@@ -6044,7 +6044,7 @@
               "title": "Open Website",
               "detail": "Opened https://vegevista.pk in stealth Chromium.",
               "status": "passed",
-              "duration_ms": 6412,
+              "duration_ms": 6375,
               "error_reason": null
             },
             {
@@ -6052,7 +6052,7 @@
               "title": "Select Location / Options",
               "detail": "Selected \"Karachi\" in city selector.",
               "status": "passed",
-              "duration_ms": 900,
+              "duration_ms": 877,
               "error_reason": null
             },
             {
@@ -6060,7 +6060,7 @@
               "title": "Navigate Categories",
               "detail": "Checked 2 category page(s): Fresh Vegetables, Fresh Fruits, Herbs.",
               "status": "passed",
-              "duration_ms": 5291,
+              "duration_ms": 5124,
               "error_reason": null
             },
             {
@@ -6100,9 +6100,9 @@
           ],
           "status": "success",
           "items_checked": 32,
-          "yesterday_items": 34,
+          "yesterday_items": 32,
           "price_changes": 0,
-          "duration_ms": 680,
+          "duration_ms": 741,
           "used_cache": false,
           "last_checked_date": "2026-12-15",
           "price_last_changed_date": "2026-12-14",
@@ -6115,7 +6115,7 @@
               "title": "Open Website",
               "detail": "Fetched 2 JSON endpoint(s) at https://royalbasket.pk (277 raw entries).",
               "status": "passed",
-              "duration_ms": 585,
+              "duration_ms": 680,
               "error_reason": null
             },
             {
@@ -6139,7 +6139,7 @@
               "title": "Extract & Standardize Rates",
               "detail": "Found 277 raw entries; matched & standardized 32 unique vegetables/fruits.",
               "status": "passed",
-              "duration_ms": 95,
+              "duration_ms": 61,
               "error_reason": null
             },
             {
@@ -6173,7 +6173,7 @@
           "items_checked": 0,
           "yesterday_items": null,
           "price_changes": 0,
-          "duration_ms": 12712,
+          "duration_ms": 12635,
           "used_cache": false,
           "last_checked_date": "2026-11-23",
           "price_last_changed_date": null,
@@ -6190,7 +6190,7 @@
               "title": "Open Website",
               "detail": "Opened https://arysahulatbazar.pk in stealth Chromium.",
               "status": "passed",
-              "duration_ms": 8191,
+              "duration_ms": 8147,
               "error_reason": null
             },
             {
@@ -6198,7 +6198,7 @@
               "title": "Select Location / Options",
               "detail": "Default Karachi / nationwide store view active (no city popup).",
               "status": "passed",
-              "duration_ms": 21,
+              "duration_ms": 16,
               "error_reason": null
             },
             {
@@ -6206,7 +6206,7 @@
               "title": "Navigate Categories",
               "detail": "Checked 2 category page(s): Vegetables, Fruits.",
               "status": "passed",
-              "duration_ms": 4492,
+              "duration_ms": 4463,
               "error_reason": null
             },
             {
@@ -6248,7 +6248,7 @@
           "items_checked": 0,
           "yesterday_items": null,
           "price_changes": 0,
-          "duration_ms": 15264,
+          "duration_ms": 15068,
           "used_cache": false,
           "last_checked_date": "2026-11-23",
           "price_last_changed_date": null,
@@ -6265,7 +6265,7 @@
               "title": "Open Website",
               "detail": "Opened https://kravemart.com in stealth Chromium.",
               "status": "passed",
-              "duration_ms": 9487,
+              "duration_ms": 9405,
               "error_reason": null
             },
             {
@@ -6273,7 +6273,7 @@
               "title": "Select Location / Options",
               "detail": "Selected \"Karachi\" in city selector.",
               "status": "passed",
-              "duration_ms": 897,
+              "duration_ms": 856,
               "error_reason": null
             },
             {
@@ -6281,7 +6281,7 @@
               "title": "Navigate Categories",
               "detail": "Checked 2 category page(s): Fresh Vegetables, Fresh Fruits.",
               "status": "passed",
-              "duration_ms": 4873,
+              "duration_ms": 4802,
               "error_reason": null
             },
             {
@@ -6323,7 +6323,7 @@
           "items_checked": 0,
           "yesterday_items": null,
           "price_changes": 0,
-          "duration_ms": 596,
+          "duration_ms": 731,
           "used_cache": false,
           "last_checked_date": "2026-11-23",
           "price_last_changed_date": null,
@@ -6340,7 +6340,7 @@
               "title": "Open Website",
               "detail": "Failed to open https://www.narkh.pk/en/karachi: HTTP 503 for https://www.narkh.pk/en/karachi",
               "status": "failed",
-              "duration_ms": 596,
+              "duration_ms": 731,
               "error_reason": "HTTP 503 for https://www.narkh.pk/en/karachi"
             },
             {
