@@ -6,14 +6,15 @@
     "onion",
     "onion_small"
    ],
-   "title_ur": "پیاز کی قیمتوں میں ہوشربا اضافہ",
-   "title_en": "Surge in Onion Prices",
-   "summary_ur": "پورے پاکستان میں پیاز کی قیمتیں تیزی سے بڑھ رہی ہیں جس سے مارکیٹ میں دباؤ ہے۔",
-   "summary_en": "Onion prices are soaring across Pakistan, creating market pressure.",
+   "title_ur": "پاکستان میں پیاز کی قیمتوں میں تیز اضافہ",
+   "title_en": "Onion Prices Soar Across Pakistan",
+   "summary_ur": "ملک بھر میں پیاز کی قیمتیں تیزی سے بڑھ رہی ہیں جس سے عام خریداری متاثر ہو رہی ہے۔",
+   "summary_en": "Onion prices have reported a steep surge across Pakistan due to tight supply.",
    "source_indexes": [
-    20
+    22
    ],
-   "expected_effect_ur": "پیاز مہنگی ملے گی اور خرید و فروخت میں کمی ہو سکتی ہے۔ السوق میں مال کی کمی کا خدشہ ہے۔ پھل اور سبزی مہنگی بک سکتی ہے۔ آرڈر کم دیں۔0ککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککer_ening_enplesexpected_effect_en料: ",
+   "expected_effect_en": "Retail onion prices in Karachi are likely to remain elevated in the coming days.",
+   "expected_effect_ur": "کراچی کی منڈیوں میں پیاز کی قیمتیں انے والے دنوں میں تیز رہنے کا امکان ہے۔",
    "sources": [
     {
      "title": "Onion prices soar across Pakistan - Bol News",
@@ -27,161 +28,71 @@
   {
    "level": "medium",
    "items": [
-    "potato",
-    "potato_g2",
-    "potato_red",
-    "onion",
-    "onion_small",
-    "tomato",
-    "tomato_g2",
-    "cabbage",
-    "cabbage_g2",
-    "cauliflower",
-    "cauliflower_g2",
-    "cabbage_g2",
-    "bottle_gourd_round",
-    "bottle_gourd",
-    "ridge_gourd",
-    "ridge_gourd_g2",
-    "brinjal",
-    "brinjal_long",
-    "okra",
-    "okra_g2",
-    "bitter_gourd",
-    "bitter_gourd_g2",
-    "cucumber",
-    "cucumber_g2",
-    "round_gourd",
-    "round_gourd_china",
-    "carrot",
-    "garlic_local",
-    "garlic_local_g2",
-    "garlic_china_pk",
-    "ginger_china",
-    "ginger_thai",
-    "capsicum",
-    "capsicum_g2",
-    "green_chilli",
-    "chilli_shehzadi",
-    "lemon",
-    "lemon_g2",
-    "turnip",
-    "beetroot",
-    "green_onion",
-    "spinach",
-    "coriander",
-    "mint",
-    "peas",
-    "jameri",
-    "radish",
-    "banana",
-    "banana_g2",
-    "papaya",
-    "papaya_g2",
-    "apple_kala_kulu",
-    "apple_kala_kulu_g2",
-    "apple_golden",
-    "apple_golden_g2",
-    "grapefruit",
-    "grapefruit_g2",
-    "melon",
-    "melon_g2",
-    "watermelon",
-    "watermelon_long",
-    "mosambi",
-    "mosambi_g2",
-    "chikoo",
-    "chikoo_g2",
-    "dates_muzafati",
-    "dates_muzafati_g2",
-    "dates_zahidi",
-    "dates_zahidi_g2",
-    "garma",
-    "amlok",
-    "guava",
-    "pomegranate_irani",
-    "grapes_sundarkhani",
-    "grapes_round",
-    "guava_larkana",
-    "pear",
-    "apple_gala",
-    "apple_gala_g2",
-    "mango_dussehri",
-    "mango_dussehri_g2",
-    "peas_classic",
-    "apricot",
-    "apricot_g2",
-    "peach",
-    "peach_g2",
-    "golarchi",
-    "mango_sindhri",
-    "mango_langra",
-    "falsa",
-    "jaman",
-    "pomegranate_kandhari_g2",
-    "mango_anwar_ratol",
-    "mango_chaunsa",
-    "mango_chaunsa_kala",
-    "plum",
-    "mustard_greens",
-    "potato_new",
-    "kinnow",
-    "kinnow_g2"
+    "all"
    ],
-   "title_ur": "مہنگائی اور غذائی قلت کا خدشہ",
-   "title_en": "Risk of Inflation and Food Shortage",
-   "summary_ur": "مہنگائی اور غذائی مسائل کی وجہ سے سبزیوں اور پھلوں کی قیمتوں میں اتار چڑھاؤ آسکتا ہے۔",
-   "summary_en": "Inflation and agricultural challenges may cause price fluctuations in fruits and vegetables.",
+   "title_ur": "پاک افغان سرحد کی بندش سے تجارت متاثر",
+   "title_en": "Pak-Afghan Border Closure Impacts Fresh Produce Trade",
+   "summary_ur": "سرحد بند ہونے سے پاکستان اور افغانستان کے درمیان پھلوں اور سبزیوں کی تجارت معطل ہے۔",
+   "summary_en": "Continued closure of border trade between Pakistan and Afghanistan is disrupting cross-border supplies of fresh fruits and vegetables.",
    "source_indexes": [
-    0,
-    1,
-    4,
-    10,
+    20,
+    21,
     23,
-    24
+    24,
+    29,
+    31,
+    34
    ],
-   "expected_effect_ur": "سبزیوں اور پھلوں کے نرخ بڑھ سکتے ہیں، دکاندار ہوشیار رہیں۔0ککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککککک0sccom/english/script.svgplt-fremontileticellulasecorticities/g' | xargs -cat)asdf_flicker/g') })() {A0} }, {",
+   "expected_effect_en": "Supply shortages and price increases for border-traded fruits and vegetables may occur.",
+   "expected_effect_ur": "سرحد کے ذریعے آنے جانے والے پھلوں اور سبزیوں کی کم یابی اور قیمتوں میں اضافہ ہو سکتا ہے۔",
    "sources": [
     {
-     "title": "Subsidised markets' abolition fuels inflation - The Express Tribune",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbi1aZUFtNFRNS0VOaU0yUzNCZzFmbGVLQThFRHlqWGg0LTVmc0UxaVhlSy0weXJVVUJQc1RqQ2lGWkZVVS0zZjR0dC1FM1JQUUYzS1FEZ2F5VU5qNlBIbHpQa3B6eERPZHVrMzh3YndRMUdWd0V6akl6ZHpvc0k4bjRoSHhwb2R00gGQAUFVX3lxTE9RR09BbGpkYkZhYnh5OWxVTzF0amtDbXB2Ung0c1VfOURLYmFmVGxPcDNmanNVUk1CSTBMcHVWZXAyc2UzeHpyRXI0Qmt3SlF2a1FXcHp5NHJnMWN4RzY1ZWFJUGpwUU9Da1hTUjc3c2ZzSDJTTy02UHFVWEZWMFRpSzVQcnVZOHhRVDJSazYzZw?oc=5",
-     "date": "2026-12-15T01:32:27.000Z",
-     "publisher": "The Express Tribune",
+     "title": "Pakistan’s Exports to Afghanistan Decline by $1.3 Billion - TechJuice",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeWtyN3lhOTVGSVJwQ2ZTNnJKaFhqa1p5UTRiSThYR05NakVJbkFTZ2xsV0hzdjNPbVJ3QVVvQm5TaGp3WlVMVWh5YWR1MktzLWhyMGRhNnB4Z3l2Zmw1Z2xzZnV4TWNuYWJLZENHcU5wM0NXbHdkZmtTOC1RanlFQ1VRQ082UUc4?oc=5",
+     "date": "2026-12-12T21:07:23.000Z",
+     "publisher": "TechJuice",
      "lang": "en"
     },
     {
-     "title": "Govt criticised in Senate over rising poverty, declining purchasing power - The News Pakistan",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNU2o4YnY0Nm13aVE4eUU1cVh1Sk1DNXJXWEJUUFAxeW5qbERmalRDTVBjYTZmVVJ4eHIteXZPRC1kdFlhcWJtM2V5Q0JCaEstX2RfdGt5WlhSMVRFQ1BLWUNraGxLdnVVc3Bxai1hSnk0QkxVQzdLRkhrUmt3cDdjbS1PMDFXb29Iay1PbUpDWFdub2VhMGw3TFFWQkVwc0tRM18yd3BUMEFrekpaM1E?oc=5",
-     "date": "2026-12-14T19:00:00.000Z",
-     "publisher": "The News Pakistan",
+     "title": "Pakistan’s Exports to Afghanistan Fall by $1.3 Billion - Bloom Pakistan",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMG9OOU9MWDFIMEUxSWxJWmwyT0hPN2M0cmg2bm9WY2ZDZmVOcGdnNWtNT1VrSVlpTE13dGw0RTNyWUFQQnM0ZGxpeUo1S1RFQngwMGRrRWZvMWZxYVA1blJ2TVZ3d050UW9JQWpoN3hqMEhFZy04RnRaVXZUZk13QXl2SG1NQQ?oc=5",
+     "date": "2026-12-12T08:19:45.000Z",
+     "publisher": "Bloom Pakistan",
      "lang": "en"
     },
     {
-     "title": "Pakistan Flour Prices | Ferozewala and Larkana Inflation | Vegetable Rates - Aaj News - Aaj English TV",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY3UzRGtoWjlIUHZqZnl2SXJRR0l1VlNldE1XSG80R2ZSa3MwUjRQSTlybTVrTjZJdGVDRVlLZ3lQa3k5aW90OUpDMzhVQTY1X05RTFM3d1gxYkN3NDB0RFBCaDE5X0pCZHhyX04zaUNyNXROc1BuWWlMcmpYa2ZwUFA3NUZqZk5hS0ttYVU3V0JsUHR0S2w3ZFl6MllaSmN5T3J2T1JqUm9ucjZ4QUE2ZUJJb21mN1di0gFTQVVfeXFMT1N1Y0w2UnlMQWhHYU5RdmxCSjI2LTZpcDNSanJ4QVAydVpJaUZaNVQtYXZkQnRVTWNMd0hQNkUtZC1TXzQ5Mkg2Z0lSV01qNHVTd1U?oc=5",
-     "date": "2026-12-14T13:32:07.000Z",
-     "publisher": "Aaj English TV",
-     "lang": "en"
-    },
-    {
-     "title": "India retail inflation at 6.17% in November, up from 6.09% in October - The Economic Times",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUHE0X0Rsa3g3WWFjRW5iZExNRGxwQkwxWlViUGxBYnd1cjdSeHJZY0hXaUwzVUhYTUpzUGlMVThqWGRGUTdRdDVMXzgzZ3NDLVdfMFZOc0NrZmstbFY3MmF5TS13aHd2UnFoNm1sYjQzOG5xaEQzSXJkeDZDTzUwek9ISXRPQVdWZmFXdk1vSXZhTkFVbTRhdlA4MUw5WEptYUpFWE93LVBhQXJqaGJzTU0tYjRZdTc3X0lNaklrWFpMejA0cTV4MXZWc0RDaFdYdnpYODB0dEJocWM30gHiAUFVX3lxTE0yX1ZJSUhnUjRjdEh4R2pfOWpTS0ZfOXpEd2lKSUZ2Z3J0VUFIVjhhRXR0X0RMbDRQSmlCRExMOTZhSTRPUHRCLTBDcWxDbjRMcmtpVERhQmkzZ0RJa0gxLWJSN0I3TjcycWtmYWFqWWJMYVd6ZnU3Tl9mOF90bC1BQ1FmbkZwZzBYN3prdzhqZU1ZWlo0R29jOHFwUGc2YmlkRFhEYVY0STYyZ2pLUXNIRG1lVlpocFRCNEJPNHlSUkNUSUx4R2xpeTlWbXd2NkctakVrdi1MVHFiUVgzWXExU1E?oc=5",
-     "date": "2026-12-14T10:37:32.000Z",
-     "publisher": "The Economic Times",
-     "lang": "en"
-    },
-    {
-     "title": "Pakistan weekly inflation falls 0.15%, annual SPI at 9.78% - Profit by Pakistan Today",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUC0yZWZfdnpINUtablpYMGpCUEowMDRQRHNIYmZ4elg1QTRLdTMwQlU3ZmJEVzZYT1k0ODItR2FZOHVWUjQ0OHl2SGRWaTVHTExhNENBRzZ4OUFaeGhpOFVQNjI5eVNjcDgtVU5zck10U0FiOGpBVGdOUndhOXdGZUFMNVM3UlJCZDQ4eTdpT2ZZeGt4WC1RT2FXU050N0JGZUV5MWxsMmgxWVdrdmtzVFNUd1g0cDl2T2syR0Nlb3hEVjNCaV9v?oc=5",
-     "date": "2026-12-12T04:10:35.000Z",
+     "title": "Pakistan-Afghanistan trade remains suspended in FY27 - Profit by Pakistan Today",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRVJ1dEJPVDI4T1dkdlpVTldhbE1rZ3JCMEZKMjZWSVVrS3VDLUZsWjVZMXdoYWZVOXlrUVU4dWFEaHV2YWwzamFMUld5RXFpYVBXMGZRNmJnTVZFaVltb211dWVwenVJZ3I2a2EyRnZPOFlzMElpNVBfc3ZraDJWRkQ0ZzVkZUFQSmdhWFBlRmxxbjRRaUJGNUg5SUxiLWxfa2xHb0RVc1o4b1RlZ2RNOFJqS19IcmlJRTZKbGhSV3RlcVB0NXQzRk9DbTRBTU0?oc=5",
+     "date": "2026-12-12T05:20:46.000Z",
      "publisher": "Profit by Pakistan Today",
      "lang": "en"
     },
     {
-     "title": "Food, energy keep short-term inflation high - Dawn",
-     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9ZbERrWEJ1Wl83V3FfQ2haRGFlRzlDTk1pXzJhaUw0UC1kSE54cDliMkNZbHg1aGowT21oRm5aTEpRd1pQY1pwQg?oc=5",
-     "date": "2026-12-12T02:21:18.000Z",
-     "publisher": "Dawn",
+     "title": "How Much Has Pakistan Lost Due to Pak-Afghan Border Closure? Ministry of Commerce Reveals Figures - Tribal News Network",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZXE2aVpLdjk3WFA0S3hCd2VSWThxVndkNmFrN0tJQUZIckswSkhkLVBlV3NHb1lxQ2stWjk5OXJ1VU9SdXpUY1E2SkJIUTM0QS1iY1V3U1VhNmJaVFR0SFVuREFzQjVyU1ZKcWstS0w2NEEzY2lXQ2Ytd1RNRUxiX0Q0b014Y09PNVM5d1czZEhIa3BkU19EZDBHQ1IxYUtleFhvS3AteGVtNUQ4R0FVWXpleXRoWGtyeHZJ?oc=5",
+     "date": "2026-12-12T05:17:09.000Z",
+     "publisher": "Tribal News Network",
+     "lang": "en"
+    },
+    {
+     "title": "Why Pakistan Keeps Afghan Border Crossings Shut Until Securi - ИФЗ РАН",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSV9Zd2oxTHhTWUNuekdFY0xWTnFpd3lHZ1ZZc096UThTbmEyTEpCeVFKa1kzZXJ5dS1iNGRWSFQ2aEdLYTFXOTY1ZTMzQlQ3RnNuNUl6SURYLUxubU5fME80ZE1pNHFDMElwSjZPZVRkU3NCOHQ5SEU4OG1pSEJoSXNXTkxfQ1F2MTE4NWdsTQ?oc=5",
+     "date": "2026-12-11T18:16:52.000Z",
+     "publisher": "ИФЗ РАН",
+     "lang": "en"
+    },
+    {
+     "title": "Tariq Fazal Chaudhry Says Border Closure Hurts Afghanistan Trade - Times of Islamabad",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR2FfSmlteUoyQVliRlVURER4MVBuWlU1aHJkVDJhQ2YzOEM1QzF3dEp5SDNwUWVCTWx4RnZYaTFOMm9wX3hRY3h5cGh3bGl6cWVlWnh3azlwLU0zTVJCS1JmQmdKVjJLd1dIVFNoVVptYnVuOHJPQkpjTnpXVHZOd0JMVjNCcllQdjlmQzh4RDRuQWplZks3R2hCdDRMRDg0S2VESVRaY3A?oc=5",
+     "date": "2026-12-11T14:26:08.000Z",
+     "publisher": "Times of Islamabad",
+     "lang": "en"
+    },
+    {
+     "title": "Minister says Islamabad in touch with Kabul over border closure as Pakistan's exports plunge by $1.3bn - HUM News English",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1VLVl1RGtnMWxWMHhUd3Vjdm5POGRDTEEwZDYzRGkxS1Q4S25OazMwZEVKZWUzdWc0TnM0SW1Nd0VUOUlUQWs0VU1SV1ZBQ3Vu?oc=5",
+     "date": "2026-12-11T12:40:44.000Z",
+     "publisher": "HUM News English",
      "lang": "en"
     }
    ]
@@ -189,31 +100,10 @@
  ],
  "articles": [
   {
-   "title": "Subsidised markets' abolition fuels inflation - The Express Tribune",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbi1aZUFtNFRNS0VOaU0yUzNCZzFmbGVLQThFRHlqWGg0LTVmc0UxaVhlSy0weXJVVUJQc1RqQ2lGWkZVVS0zZjR0dC1FM1JQUUYzS1FEZ2F5VU5qNlBIbHpQa3B6eERPZHVrMzh3YndRMUdWd0V6akl6ZHpvc0k4bjRoSHhwb2R00gGQAUFVX3lxTE9RR09BbGpkYkZhYnh5OWxVTzF0amtDbXB2Ung0c1VfOURLYmFmVGxPcDNmanNVUk1CSTBMcHVWZXAyc2UzeHpyRXI0Qmt3SlF2a1FXcHp5NHJnMWN4RzY1ZWFJUGpwUU9Da1hTUjc3c2ZzSDJTTy02UHFVWEZWMFRpSzVQcnVZOHhRVDJSazYzZw?oc=5",
-   "date": "2026-12-15T01:32:27.000Z",
-   "publisher": "The Express Tribune",
-   "lang": "en"
-  },
-  {
    "title": "Pakistan Flour Prices | Ferozewala and Larkana Inflation | Vegetable Rates - Aaj News - Aaj English TV",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY3UzRGtoWjlIUHZqZnl2SXJRR0l1VlNldE1XSG80R2ZSa3MwUjRQSTlybTVrTjZJdGVDRVlLZ3lQa3k5aW90OUpDMzhVQTY1X05RTFM3d1gxYkN3NDB0RFBCaDE5X0pCZHhyX04zaUNyNXROc1BuWWlMcmpYa2ZwUFA3NUZqZk5hS0ttYVU3V0JsUHR0S2w3ZFl6MllaSmN5T3J2T1JqUm9ucjZ4QUE2ZUJJb21mN1di0gFTQVVfeXFMT1N1Y0w2UnlMQWhHYU5RdmxCSjI2LTZpcDNSanJ4QVAydVpJaUZaNVQtYXZkQnRVTWNMd0hQNkUtZC1TXzQ5Mkg2Z0lSV01qNHVTd1U?oc=5",
    "date": "2026-12-14T13:32:07.000Z",
    "publisher": "Aaj English TV",
-   "lang": "en"
-  },
-  {
-   "title": "India retail inflation at 6.17% in November, up from 6.09% in October - The Economic Times",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUHE0X0Rsa3g3WWFjRW5iZExNRGxwQkwxWlViUGxBYnd1cjdSeHJZY0hXaUwzVUhYTUpzUGlMVThqWGRGUTdRdDVMXzgzZ3NDLVdfMFZOc0NrZmstbFY3MmF5TS13aHd2UnFoNm1sYjQzOG5xaEQzSXJkeDZDTzUwek9ISXRPQVdWZmFXdk1vSXZhTkFVbTRhdlA4MUw5WEptYUpFWE93LVBhQXJqaGJzTU0tYjRZdTc3X0lNaklrWFpMejA0cTV4MXZWc0RDaFdYdnpYODB0dEJocWM30gHiAUFVX3lxTE0yX1ZJSUhnUjRjdEh4R2pfOWpTS0ZfOXpEd2lKSUZ2Z3J0VUFIVjhhRXR0X0RMbDRQSmlCRExMOTZhSTRPUHRCLTBDcWxDbjRMcmtpVERhQmkzZ0RJa0gxLWJSN0I3TjcycWtmYWFqWWJMYVd6ZnU3Tl9mOF90bC1BQ1FmbkZwZzBYN3prdzhqZU1ZWlo0R29jOHFwUGc2YmlkRFhEYVY0STYyZ2pLUXNIRG1lVlpocFRCNEJPNHlSUkNUSUx4R2xpeTlWbXd2NkctakVrdi1MVHFiUVgzWXExU1E?oc=5",
-   "date": "2026-12-14T10:37:32.000Z",
-   "publisher": "The Economic Times",
-   "lang": "en"
-  },
-  {
-   "title": "Who will buy when the farmer cannot? - Profit by Pakistan Today",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSDFNU2x6b3ZnSjZFWmsyaW0yU09UbjNWUnpNMEt0UFJBTnl0TWVpbE5aOGprbC10SUN6dWwwaFJHWW5YQWdtZmxVZUN6Q3JXNm03LVZ0MHE1ZFNBVE5tTHdib09VYUpWVDBvRGJyN25CekJZODBSd0hEY1BZa19JYUEzNFZKZlBfTWc?oc=5",
-   "date": "2026-12-14T03:01:29.000Z",
-   "publisher": "Profit by Pakistan Today",
    "lang": "en"
   },
   {
@@ -224,19 +114,61 @@
    "lang": "en"
   },
   {
-   "title": "Pakistan weekly inflation falls 0.15%, annual SPI at 9.78% - Profit by Pakistan Today",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUC0yZWZfdnpINUtablpYMGpCUEowMDRQRHNIYmZ4elg1QTRLdTMwQlU3ZmJEVzZYT1k0ODItR2FZOHVWUjQ0OHl2SGRWaTVHTExhNENBRzZ4OUFaeGhpOFVQNjI5eVNjcDgtVU5zck10U0FiOGpBVGdOUndhOXdGZUFMNVM3UlJCZDQ4eTdpT2ZZeGt4WC1RT2FXU050N0JGZUV5MWxsMmgxWVdrdmtzVFNUd1g0cDl2T2syR0Nlb3hEVjNCaV9v?oc=5",
-   "date": "2026-12-12T04:10:35.000Z",
+   "title": "Pakistan’s Exports to Afghanistan Decline by $1.3 Billion - TechJuice",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeWtyN3lhOTVGSVJwQ2ZTNnJKaFhqa1p5UTRiSThYR05NakVJbkFTZ2xsV0hzdjNPbVJ3QVVvQm5TaGp3WlVMVWh5YWR1MktzLWhyMGRhNnB4Z3l2Zmw1Z2xzZnV4TWNuYWJLZENHcU5wM0NXbHdkZmtTOC1RanlFQ1VRQ082UUc4?oc=5",
+   "date": "2026-12-12T21:07:23.000Z",
+   "publisher": "TechJuice",
+   "lang": "en"
+  },
+  {
+   "title": "Pakistan’s Exports to Afghanistan Fall by $1.3 Billion - Bloom Pakistan",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMG9OOU9MWDFIMEUxSWxJWmwyT0hPN2M0cmg2bm9WY2ZDZmVOcGdnNWtNT1VrSVlpTE13dGw0RTNyWUFQQnM0ZGxpeUo1S1RFQngwMGRrRWZvMWZxYVA1blJ2TVZ3d050UW9JQWpoN3hqMEhFZy04RnRaVXZUZk13QXl2SG1NQQ?oc=5",
+   "date": "2026-12-12T08:19:45.000Z",
+   "publisher": "Bloom Pakistan",
+   "lang": "en"
+  },
+  {
+   "title": "Onion prices soar across Pakistan - Bol News",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15UzF1NVVVOFJiWkhUY3RmRy1tY3BORjQ3ZjJqNG5RYkZJSEJCajdJOGFJTm43RzJ0YVVlOTczX3pKS0Q3cG5rdmRhTmwtak1HYnpadml3c09hX3E4a29hNklwbUY0M2ZyZkxuSUlUbDZnZ21a?oc=5",
+   "date": "2026-12-12T08:00:00.000Z",
+   "publisher": "Bol News",
+   "lang": "en"
+  },
+  {
+   "title": "Pakistan-Afghanistan trade remains suspended in FY27 - Profit by Pakistan Today",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRVJ1dEJPVDI4T1dkdlpVTldhbE1rZ3JCMEZKMjZWSVVrS3VDLUZsWjVZMXdoYWZVOXlrUVU4dWFEaHV2YWwzamFMUld5RXFpYVBXMGZRNmJnTVZFaVltb211dWVwenVJZ3I2a2EyRnZPOFlzMElpNVBfc3ZraDJWRkQ0ZzVkZUFQSmdhWFBlRmxxbjRRaUJGNUg5SUxiLWxfa2xHb0RVc1o4b1RlZ2RNOFJqS19IcmlJRTZKbGhSV3RlcVB0NXQzRk9DbTRBTU0?oc=5",
+   "date": "2026-12-12T05:20:46.000Z",
    "publisher": "Profit by Pakistan Today",
    "lang": "en"
   },
   {
-   "title": "Food, energy keep short-term inflation high - Dawn",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9ZbERrWEJ1Wl83V3FfQ2haRGFlRzlDTk1pXzJhaUw0UC1kSE54cDliMkNZbHg1aGowT21oRm5aTEpRd1pQY1pwQg?oc=5",
-   "date": "2026-12-12T02:21:18.000Z",
-   "publisher": "Dawn",
+   "title": "How Much Has Pakistan Lost Due to Pak-Afghan Border Closure? Ministry of Commerce Reveals Figures - Tribal News Network",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZXE2aVpLdjk3WFA0S3hCd2VSWThxVndkNmFrN0tJQUZIckswSkhkLVBlV3NHb1lxQ2stWjk5OXJ1VU9SdXpUY1E2SkJIUTM0QS1iY1V3U1VhNmJaVFR0SFVuREFzQjVyU1ZKcWstS0w2NEEzY2lXQ2Ytd1RNRUxiX0Q0b014Y09PNVM5d1czZEhIa3BkU19EZDBHQ1IxYUtleFhvS3AteGVtNUQ4R0FVWXpleXRoWGtyeHZJ?oc=5",
+   "date": "2026-12-12T05:17:09.000Z",
+   "publisher": "Tribal News Network",
+   "lang": "en"
+  },
+  {
+   "title": "Why Pakistan Keeps Afghan Border Crossings Shut Until Securi - ИФЗ РАН",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSV9Zd2oxTHhTWUNuekdFY0xWTnFpd3lHZ1ZZc096UThTbmEyTEpCeVFKa1kzZXJ5dS1iNGRWSFQ2aEdLYTFXOTY1ZTMzQlQ3RnNuNUl6SURYLUxubU5fME80ZE1pNHFDMElwSjZPZVRkU3NCOHQ5SEU4OG1pSEJoSXNXTkxfQ1F2MTE4NWdsTQ?oc=5",
+   "date": "2026-12-11T18:16:52.000Z",
+   "publisher": "ИФЗ РАН",
+   "lang": "en"
+  },
+  {
+   "title": "Tariq Fazal Chaudhry Says Border Closure Hurts Afghanistan Trade - Times of Islamabad",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR2FfSmlteUoyQVliRlVURER4MVBuWlU1aHJkVDJhQ2YzOEM1QzF3dEp5SDNwUWVCTWx4RnZYaTFOMm9wX3hRY3h5cGh3bGl6cWVlWnh3azlwLU0zTVJCS1JmQmdKVjJLd1dIVFNoVVptYnVuOHJPQkpjTnpXVHZOd0JMVjNCcllQdjlmQzh4RDRuQWplZks3R2hCdDRMRDg0S2VESVRaY3A?oc=5",
+   "date": "2026-12-11T14:26:08.000Z",
+   "publisher": "Times of Islamabad",
+   "lang": "en"
+  },
+  {
+   "title": "Minister says Islamabad in touch with Kabul over border closure as Pakistan's exports plunge by $1.3bn - HUM News English",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1VLVl1RGtnMWxWMHhUd3Vjdm5POGRDTEEwZDYzRGkxS1Q4S25OazMwZEVKZWUzdWc0TnM0SW1Nd0VUOUlUQWs0VU1SV1ZBQ3Vu?oc=5",
+   "date": "2026-12-11T12:40:44.000Z",
+   "publisher": "HUM News English",
    "lang": "en"
   }
  ],
- "updatedAt": "2026-12-15T05:37:21.879Z"
+ "updatedAt": "2026-12-15T09:12:10.692Z"
 }
