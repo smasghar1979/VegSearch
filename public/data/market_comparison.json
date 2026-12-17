@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T03:07:09.117Z",
+  "generated_at": "2026-12-17T06:10:58.389Z",
   "date_pkt": "2026-12-17",
-  "run_at_pkt": "17 Dec, 8:07 am PKT",
+  "run_at_pkt": "17 Dec, 11:10 am PKT",
   "store_order": [
     "carrefour",
     "metro",
@@ -742,19 +742,6 @@
           "price_last_changed_date": "2026-12-05",
           "status": "unchanged"
         },
-        "grapes": {
-          "id": "grapes",
-          "raw_name": "Grape Fruit - (1PCs)",
-          "price": 65,
-          "unit": "kg",
-          "raw_price": 65,
-          "pack_unit": "1 pc",
-          "original_pack_label": "Rs. 65 / 1 pc",
-          "last_checked_date": "2026-12-17",
-          "site_reported_date": null,
-          "price_last_changed_date": "2026-12-07",
-          "status": "unchanged"
-        },
         "papaya": {
           "id": "papaya",
           "raw_name": "Papaya - (PC)",
@@ -779,7 +766,7 @@
           "last_checked_date": "2026-12-17",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-17",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "melon": {
           "id": "melon",
@@ -818,7 +805,7 @@
           "last_checked_date": "2026-12-17",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-17",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "mosambi": {
           "id": "mosambi",
@@ -844,6 +831,19 @@
           "last_checked_date": "2026-12-17",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-02",
+          "status": "unchanged"
+        },
+        "grapes": {
+          "id": "grapes",
+          "raw_name": "Grape Fruit - (1PCs)",
+          "price": 65,
+          "unit": "kg",
+          "raw_price": 65,
+          "pack_unit": "1 pc",
+          "original_pack_label": "Rs. 65 / 1 pc",
+          "last_checked_date": "2026-12-17",
+          "site_reported_date": null,
+          "price_last_changed_date": "2026-12-07",
           "status": "unchanged"
         },
         "pomegranate_irani": {
@@ -935,7 +935,7 @@
           "last_checked_date": "2026-12-17",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-17",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "lychee": {
           "id": "lychee",
@@ -1164,7 +1164,7 @@
           "last_checked_date": "2026-12-17",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-17",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "apple": {
           "id": "apple",
@@ -1216,7 +1216,7 @@
           "last_checked_date": "2026-12-17",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-17",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "mosambi": {
           "id": "mosambi",
@@ -1255,7 +1255,7 @@
           "last_checked_date": "2026-12-17",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-17",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "apple_kala_kulu": {
           "id": "apple_kala_kulu",
@@ -1320,7 +1320,7 @@
           "last_checked_date": "2026-12-17",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-17",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "dates": {
           "id": "dates",
@@ -1359,7 +1359,7 @@
           "last_checked_date": "2026-12-17",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-17",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "ginger": {
           "id": "ginger",
