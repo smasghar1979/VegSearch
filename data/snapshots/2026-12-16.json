@@ -1,9 +1,9 @@
 {
  "date": "2026-12-16",
  "prevDate": "2026-12-15",
- "today": "2026-12-16",
- "stale": false,
- "generatedAt": "2026-12-16T07:57:41.627Z",
+ "today": "2026-12-17",
+ "stale": true,
+ "generatedAt": "2026-12-17T04:36:47.515Z",
  "source": {
   "id": "commissioner_karachi",
   "name_en": "Commissioner Karachi Division (Bureau of Supply & Prices / Market Committee)",
@@ -9217,33 +9217,34 @@
  ],
  "alerts": [
   {
-   "level": "high",
+   "level": "medium",
    "items": [
+    "potato",
     "onion"
    ],
-   "title_ur": "پاکستان بھر میں پیاز کی قیمتوں میں شدید اضافہ",
-   "title_en": "Onion prices surging across Pakistan",
-   "summary_ur": "ملک بھر میں پیاز کی قیمتوں میں تیز اضافہ دیکھا جا رہا ہے۔",
-   "summary_en": "Onion prices are rising rapidly across markets in Pakistan, impacting wholesale and retail rates.",
+   "title_ur": "پاکستان اور بنگلہ دیش تجارتی معاہدہ، آلو اور پیاز کی برآمدات بڑھنے کا امکان",
+   "title_en": "Pakistan-Bangladesh Trade Deal May Boost Potato and Onion Exports",
+   "summary_ur": "بنگلہ دیش کے ساتھ تجارتی معاہدے سے پاکستان سے آلو اور پیاز کی برآمدات بڑھنے کی توقع ہے، جس سے مقامی منڈیوں پر اثر پڑ سکتا ہے۔",
+   "summary_en": "A new trade arrangement between Pakistan and Bangladesh is opening opportunities to export Pakistani potatoes and onions.",
    "source_indexes": [
-    22,
-    32
+    2,
+    14
    ],
-   "expected_effect_en": "Karachi retail markets will likely see higher prices for onions in the coming days.",
-   "expected_effect_ur": "آنے والے دنوں میں کراچی کی منڈیوں میں پیاز کی قیمت مزید بڑھ سکتی ہے۔",
+   "expected_effect_en": "Higher export demand could divert domestic supplies, leading to price pressure on potatoes and onions in wholesale markets.",
+   "expected_effect_ur": "باہر مال جانے سے مقامی منڈی میں سپلائی کم ہو سکتی ہے جس سے آلو اور پیاز کے دام بڑھنے کا خدشہ ہے۔",
    "sources": [
     {
-     "title": "Fresh Onion Price in Pakistan 2026: Weekly Prices - Tridge",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBWZW5kYTAzZXBSV0h6OVhSZXYxWDFWWm5xUldjNVJfdlhTQ1B2V1BRcFBXMGU3bzZsb0wyNk1xc3VldDRIcldpOU9EWVZSX1ZxNHMzcVNaaHhxaVAyQ09RSXJtSQ?oc=5",
-     "date": "2026-12-13T08:00:00.000Z",
-     "publisher": "Tridge",
+     "title": "Pakistan-Bangladesh trade deal threatens Indian potato and onion exports - FreshPlaza",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNUlIbHBseFE3dzFjZWRyMi1EZzV5VGFwNVJZbWFaV1RReFZJOXRFeEZXQk9wdEQzb05aT1JJQXJPWGRzWDc1VWlseWVaQVJRaUtrUlplc3dNdVZFeEcwd3R3ZC1ZUk9FanlmbzRyZXBWTWF3UzhuM3RnNkN1SldUbDJlZXI3MG1NQmdkZ2E0LVoyRTVla0IySDA4aVZxdllsUkZsdlVwajV3QnpZeGp0ZkFMSEMxcWQtR3N4UHF3?oc=5",
+     "date": "2026-12-16T13:32:08.000Z",
+     "publisher": "FreshPlaza",
      "lang": "en"
     },
     {
-     "title": "Onion prices soar across Pakistan - Bol News",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15UzF1NVVVOFJiWkhUY3RmRy1tY3BORjQ3ZjJqNG5RYkZJSEJCajdJOGFJTm43RzJ0YVVlOTczX3pKS0Q3cG5rdmRhTmwtak1HYnpadml3c09hX3E4a29hNklwbUY0M2ZyZkxuSUlUbDZnZ21a?oc=5",
-     "date": "2026-12-12T08:00:00.000Z",
-     "publisher": "Bol News",
+     "title": "Pakistan-Bangladesh trade deal poses fresh risks to India's farm exports - Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVC1BVnNUUHFFN3Ffa0o0V1ozXzhiQ3JuSHpmRVF0YlQ1S2V0bUpKYUlaaFBKN01tQ1ZBUXl3R2tncTBXX3RhR1lCLTRGYnZDQ3B2V0JKYi00Uk1mYnFWTWVfQi1xX2d4NUNobGtKSmxaaTJLWkZvRmx3V25idVhxN3FwX0VtX3V5aEJQZktuaWdRdkJKd3VRNThMd1RZS0p6TXlib21DbDNGdmF1MW5BYmFqVGpvZm9QU082bnV4cjU5Q2F5UG5CdnVVVGE3YmZLQVF1Sy1pWFctTHZSZ2I0OHhHMDR1RDkwNXfSAe8BQVVfeXFMUDBGcFZqQXZXUXhkVDRNQzNLQnVHaXZTdlVjMTZ6aTFUTnkxYXJNWElLM1dva1BpbzR5QWVPazBkWGg1RDJ3SUd3aDBlb3VxUzI2TzZxMUFCeC1wRW8tRGEya0NuQmFwbFRUdEF4dW9FM2N3NGU4MjltRGF2cDhlMFQzOXJjUzhDcUhxemc3MXJfLUI0eGxyY21Hb1ZBSG1udFJDWFI2TFdWeGlDLTNyT3l1NDdfLWJHdHRxanJnR2lIbXZJMGllbjhETlE4QXZYUWJGay0xbVRWcW8zcjJTQVJZUzNIMUxPN3VHR25mbnc?oc=5",
+     "date": "2026-12-15T16:25:27.000Z",
+     "publisher": "Business Standard",
      "lang": "en"
     }
    ]
@@ -9251,22 +9252,20 @@
   {
    "level": "medium",
    "items": [
-    "onion",
-    "tomato",
     "apple_kala_kulu",
-    "pomegranate_irani"
+    "grapes_sundarkhani",
+    "tomato",
+    "onion"
    ],
-   "title_ur": "پاک افغان سرحد کی بندش سے تجارت پر اثر",
-   "title_en": "Pak-Afghan border closure impacts agricultural trade",
-   "summary_ur": "پاک افغان سرحد کی بندش کی وجہ سے باہمی تجارت میں شدید کمی آئی ہے۔",
-   "summary_en": "Border closure and trade disruptions between Pakistan and Afghanistan are affecting cross-border produce flow.",
+   "title_ur": "پاک افغان بارڈر کی بندش سے پھلوں اور سبزیوں کی ترسیل متاثر",
+   "title_en": "Pak-Afghan Border Disruptions Impact Cross-Border Produce Trade",
+   "summary_ur": "پاک افغان سرحد پر رکاوٹوں اور بندش کی وجہ سے دونوں ملکوں کے درمیان پھلوں اور سبزیوں کی ترسیل کو شدید نقصان پہنچا ہے۔",
+   "summary_en": "Repeated closures and disruptions at the Pakistan-Afghanistan border have led to substantial losses in bilateral trade of fresh produce.",
    "source_indexes": [
-    5,
-    30,
-    31
+    15
    ],
-   "expected_effect_en": "Supply of imported fruits and dry goods from Afghanistan to Karachi could be restricted.",
-   "expected_effect_ur": "افغانستان سے آنے والے پھلوں اور سبزیوں کی آمد کم ہو سکتی ہے۔",
+   "expected_effect_en": "Interrupted cross-border movement may limit supplies of Afghan fruits and border-traded vegetables, lifting wholesale prices.",
+   "expected_effect_ur": "سرحد بند ہونے سے افغان پھلوں اور مال کی آمد رک سکتی ہے جس سے قیمتیں چڑھ سکتی ہیں۔",
    "sources": [
     {
      "title": "How Much Has Pakistan Lost Due to Pak-Afghan Border Closure? Ministry of Commerce Reveals Figures - Tribal News Network",
@@ -9274,43 +9273,31 @@
      "date": "2026-12-15T11:10:36.000Z",
      "publisher": "Tribal News Network",
      "lang": "en"
-    },
-    {
-     "title": "Pakistan’s Exports to Afghanistan Decline by $1.3 Billion - TechJuice",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeWtyN3lhOTVGSVJwQ2ZTNnJKaFhqa1p5UTRiSThYR05NakVJbkFTZ2xsV0hzdjNPbVJ3QVVvQm5TaGp3WlVMVWh5YWR1MktzLWhyMGRhNnB4Z3l2Zmw1Z2xzZnV4TWNuYWJLZENHcU5wM0NXbHdkZmtTOC1RanlFQ1VRQ082UUc4?oc=5",
-     "date": "2026-12-12T21:07:23.000Z",
-     "publisher": "TechJuice",
-     "lang": "en"
-    },
-    {
-     "title": "Pakistan’s Exports to Afghanistan Fall by $1.3 Billion - Bloom Pakistan",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMG9OOU9MWDFIMEUxSWxJWmwyT0hPN2M0cmg2bm9WY2ZDZmVOcGdnNWtNT1VrSVlpTE13dGw0RTNyWUFQQnM0ZGxpeUo1S1RFQngwMGRrRWZvMWZxYVA1blJ2TVZ3d050UW9JQWpoN3hqMEhFZy04RnRaVXZUZk13QXl2SG1NQQ?oc=5",
-     "date": "2026-12-12T08:19:45.000Z",
-     "publisher": "Bloom Pakistan",
-     "lang": "en"
     }
    ]
   },
   {
-   "level": "medium",
+   "level": "low",
    "items": [
-    "all"
+    "tomato",
+    "cauliflower",
+    "onion"
    ],
-   "title_ur": "پنجاب میں کسانوں کا احتجاج کا اعلان",
-   "title_en": "Farmers announce protest outside Punjab Assembly",
-   "summary_ur": "کسانوں نے 24 دسمبر کو پنجاب اسمبلی کے باہر احتجاج کا اعلان کیا ہے۔",
-   "summary_en": "Farmers have announced a protest outside the Punjab Assembly on December 24 over agricultural issues.",
+   "title_ur": "پنجاب میں ٹماٹر، گوبھی اور پیاز سستے، نئی فصل کی سپلائی میں بہتری",
+   "title_en": "Tomato, Cauliflower, and Onion Prices Fall Due to Good Supplies",
+   "summary_ur": "پنجاب کی منڈیوں میں ٹماٹر، گوبھی اور پیاز کی قیمتوں میں کمی دیکھی گئی ہے کیونکہ سردیوں کی فصل کی ترسیل جاری ہے۔",
+   "summary_en": "Prices of tomato, cauliflower, and onion have declined in Punjab markets due to steady arrivals of the fresh seasonal harvest.",
    "source_indexes": [
-    19
+    7
    ],
-   "expected_effect_en": "Potential supply disruptions or transport delays for vegetables coming from Punjab to Karachi.",
-   "expected_effect_ur": "پنجاب سے کراچی سبزیوں کی منتقلی میں تاخیر یا رکاوٹ آسکتی ہے۔",
+   "expected_effect_en": "Improved supply from production centers is expected to keep prices stable or soft in major terminal markets.",
+   "expected_effect_ur": "منڈیوں میں مال کی مسلسل آمد سے ان سبزیوں کے ریٹ قابو میں رہیں گے۔",
    "sources": [
     {
-     "title": "Farmers announce to protest outside Punjab Assembly on Dec 24 - 24 News HD",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSUhldktEQ2daeUIzZ3dpQWwtYVJEYzdCdkFlWHkyTXRzMUQ5NXZZdTFQRnRQaHNHR0lrWWd0ZGhORllEYXhVODNOU0VhWXlKaXA0QWZjZzJldy1weXFva2hxbzdQbjRJckE1SnJRVjBDR3M2NkJrZ21OdVpNU0JZMDNENU82WEYyYUJUZDdjWkJPZHk0OUE?oc=5",
-     "date": "2026-12-13T14:08:00.000Z",
-     "publisher": "24 News HD",
+     "title": "Tomato, Cauliflower and Onion Prices Fall in Punjab; Some Fruits Cost More - UrduPoint",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOWFwUHNVOTVZNERrOVdDd09YZWxzN2prTEhrZEQ3NXNLOWR5b20xS1JwbHRoN2FLcXNqSl9DZ2FmRXJDeHNBV1VyWjlrQVlISHAwZzlINGd0OW5mRmJmMUdFNUJJZExlM2w5QkViWElTRHE0czNCbEhXVFZVR0o2Sk1ZdEI2Y0ZrZnAwRy1oQVZLNGMzbnNrYzlVQnM3U05r?oc=5",
+     "date": "2026-12-16T10:45:15.000Z",
+     "publisher": "UrduPoint",
      "lang": "en"
     }
    ]
@@ -9318,24 +9305,59 @@
  ],
  "news": [
   {
-   "title": "U.N.: El Nino, high prices leading to food insecurity in Pakistan - NewsBreak: Local News & Alerts",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcFZwaHo2aDRVQkFBbU0yeElIcmJVZ2hSZldtWXlKSEVUcHJPU1RBc2M0TmUtS0hmQzNBNlZnTWt4NGNGaEM3eUotbjJ0UkFQemtFNWdhdVFCWTNQSThWMC15MTJYT0FpTkRwQm4tN2VLWjRQT0NsZnRTOHFPem1wTGtJVzhDcTZJZll2NzZGN2VraWxTQ1Vnd2FIX29vYUhMZE5lcktSaTRhTk5KbDlLZVNOWk5DWC1xbmc?oc=5",
-   "date": "2026-12-15T20:28:01.000Z",
-   "publisher": "NewsBreak: Local News & Alerts",
-   "lang": "en"
-  },
-  {
-   "title": "Balochistan Worst Hit as 14.7 Million Pakistanis Face Food Insecurity - https://quettavoice.com/",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQndzZFhYcUtaMUhmUFdhcm5ya2VJemhqZmY4cEJZcnFQWjg1RHZvRWZIeEdFUHExUlNSQ09wd1RBYnh2eklnTFBLZHVPcjh4YjdERno2ZXpKT2N6UkE1RC11dGN3RV9raEE5SjZjU3lJd25VTTgxODcwVk5HTTFFSWlpQy13VllFN3VaTlhoOENKQ2pNOWZ6MHczUkNYQjE1NnZ6X09rTk4?oc=5",
-   "date": "2026-12-15T18:55:49.000Z",
-   "publisher": "https://quettavoice.com/",
-   "lang": "en"
-  },
-  {
-   "title": "Why Inflation Is Running Higher in Pakistan's Villages Than in Its Cities - UrduPoint",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTEZreVFmRG5kNFZfdjNybGU3bWVKbFNXTVNVV0JFbTVma3pWUmQxUTB1MWVBVDhjMHVBMTJHajI2SloweUk1S3dpQlBTYVlacU5CSWFwZGtzWmtfSlBOQnFpVlRiaFh2SzQtdjh2S18yUmpSYkJxVDlqTDRmTXl3ejlGSnBuQjJMT0JSM1FIY29wUHo1WFd6dGhzaVNWWF9jN1E?oc=5",
-   "date": "2026-12-15T12:16:12.000Z",
+   "title": "What El Niño Is, and Why the State Bank Sees It as a Risk to Pakistan's Crops and Food Prices - UrduPoint",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNlBMN1poT0RYUTNLaWRoMnZLWnJ4U2E4TFIzaDBYMlhVOHhvYTUxcEEtV2FQYTdGdl8wRHZYaGZ5ZWRMay1sMWF3Sld6T2M3RVZnR1dqdVFSQmhITms1U2dNMWVFd1o5YkVIUUpsRGVaaGw3S3JTSFhESUhHNlV1aG9KRDhBTkF5NUNnLTN5cGl4b2pacXNmQlcyS3VHQVBlS1FuVUhvaGllVHdlTGRZdDdtajM0LU9nV0MtY2p3?oc=5",
+   "date": "2026-12-17T02:04:54.000Z",
    "publisher": "UrduPoint",
+   "lang": "en"
+  },
+  {
+   "title": "Pakistan-Bangladesh trade deal threatens Indian potato and onion exports - FreshPlaza",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNUlIbHBseFE3dzFjZWRyMi1EZzV5VGFwNVJZbWFaV1RReFZJOXRFeEZXQk9wdEQzb05aT1JJQXJPWGRzWDc1VWlseWVaQVJRaUtrUlplc3dNdVZFeEcwd3R3ZC1ZUk9FanlmbzRyZXBWTWF3UzhuM3RnNkN1SldUbDJlZXI3MG1NQmdkZ2E0LVoyRTVla0IySDA4aVZxdllsUkZsdlVwajV3QnpZeGp0ZkFMSEMxcWQtR3N4UHF3?oc=5",
+   "date": "2026-12-16T13:32:08.000Z",
+   "publisher": "FreshPlaza",
+   "lang": "en"
+  },
+  {
+   "title": "Uralchem Unveils Potato Growing Efficiency Solutions at Global Potato Summit in India - The Tribune",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPampKTjBDYjdQQUo2VjkzUUdwamlDWmdBdl9peU9EeDQ1Si1rMDZzbFJkb2RlSHloMDRDM01rZTdCSVgwdlZtOHE4XzUwY2hCYlpjLUtEdHdYdzR6RG1PcXNZNmFBRkVMS1lKTWlMb3pVeklKQkFLTkJ5TktLT2FjWU51clVrNEdScmc5Z0hoVjFFVFdublFVTE1WVW9kMEZLUXU2MFpoMVFhamgxMFU1NFh3SnRLVDNjM01FU3RCSWE5REozWWRYU9IBzAFBVV95cUxPR001NjhaV1Jqb2ZyZEZpNTJOT1VsVDdiQlR5MmFsak8xcGdXTXVSMWpsZHJkdHhjLS11VTRfSnRyQlRXRFJWOTl4Uld0SGlYTXdEMkVPTkQxM3lHRDgtcmNabmFrTWhXbzh2UWNBT1k1QXFJYUwtM25QVVBHMDR0c3MwemJZUGNWdm5yN2pvWW9qVGJuTHRrcXNjdEZkbHE1b24zdDAtTzlJb0xBLVNIMm91ZVBKbG1HWXo1Wk1NZnl5WFZ2QlJ1NW1LNlg?oc=5",
+   "date": "2026-12-16T10:53:07.000Z",
+   "publisher": "The Tribune",
+   "lang": "en"
+  },
+  {
+   "title": "Tomato, Cauliflower and Onion Prices Fall in Punjab; Some Fruits Cost More - UrduPoint",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOWFwUHNVOTVZNERrOVdDd09YZWxzN2prTEhrZEQ3NXNLOWR5b20xS1JwbHRoN2FLcXNqSl9DZ2FmRXJDeHNBV1VyWjlrQVlISHAwZzlINGd0OW5mRmJmMUdFNUJJZExlM2w5QkViWElTRHE0czNCbEhXVFZVR0o2Sk1ZdEI2Y0ZrZnAwRy1oQVZLNGMzbnNrYzlVQnM3U05r?oc=5",
+   "date": "2026-12-16T10:45:15.000Z",
+   "publisher": "UrduPoint",
+   "lang": "en"
+  },
+  {
+   "title": "Kurnool Onion Prices Fall To Rs. 1,200 Per Quintal - INDToday",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBVRjBzbWJvOTU3LUdmRUU0Qng4YWdMWXYtRW50MG9zWHNURkd4YjhMd0Q0TjRmV3hyWkxYT1ZjeExuVGx4UmRkMHZaSWdjTjJseGdrbTMzcGRpcmZFY014OVJ0X1JxbVRIVWdjZ0RtcmpEVmpsalJnMnpR?oc=5",
+   "date": "2026-12-16T08:39:42.000Z",
+   "publisher": "INDToday",
+   "lang": "en"
+  },
+  {
+   "title": "Global potato industry faces rising costs and risks of acreage reductions - УкрАгроКонсалт",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWmkxQ29xek9pYnNDaG8wVlowa0RpcjNKbEFRYUg0U0h1ZXlvSXMyZ0NTUWp1bWoycXViUlhGRmpsclRXdDdyRktUbThUdk1rZ3RZTUtTdXVfTzRYQVI4TnVCcld5YjRSMzBnZmJldFRvYzVoSm9nM0JnYnRrREM1Q3RSa00zYUpVXy1MaEFCelZyU3NrMkVCYTFSblRrczhvNkZ5MUFjazFNVjVld2c?oc=5",
+   "date": "2026-12-16T07:22:41.000Z",
+   "publisher": "УкрАгроКонсалт",
+   "lang": "en"
+  },
+  {
+   "title": "Philadelphia Terminal Market Onion and Potato Prices | Dec. 15 - News and Statistics - IndexBox",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWDlxOFE2MTg2UTY3MEZWdTNNTzhKLWhPekt4bWstZ29UWXdkMzdhalVWX1d5cnpPdEZLelQ4eEQtUWQzS2FpNDNGZzUxakw0dUxlcmVqeHJCY2xHYlRnODd4VTY0bVdDX1ItTmUzMDBCRHhSVXpBdU1SZFRvMkhpYjdEa1RxYVBT?oc=5",
+   "date": "2026-12-15T17:42:10.000Z",
+   "publisher": "IndexBox",
+   "lang": "en"
+  },
+  {
+   "title": "Pakistan-Bangladesh trade deal poses fresh risks to India's farm exports - Business Standard",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVC1BVnNUUHFFN3Ffa0o0V1ozXzhiQ3JuSHpmRVF0YlQ1S2V0bUpKYUlaaFBKN01tQ1ZBUXl3R2tncTBXX3RhR1lCLTRGYnZDQ3B2V0JKYi00Uk1mYnFWTWVfQi1xX2d4NUNobGtKSmxaaTJLWkZvRmx3V25idVhxN3FwX0VtX3V5aEJQZktuaWdRdkJKd3VRNThMd1RZS0p6TXlib21DbDNGdmF1MW5BYmFqVGpvZm9QU082bnV4cjU5Q2F5UG5CdnVVVGE3YmZLQVF1Sy1pWFctTHZSZ2I0OHhHMDR1RDkwNXfSAe8BQVVfeXFMUDBGcFZqQXZXUXhkVDRNQzNLQnVHaXZTdlVjMTZ6aTFUTnkxYXJNWElLM1dva1BpbzR5QWVPazBkWGg1RDJ3SUd3aDBlb3VxUzI2TzZxMUFCeC1wRW8tRGEya0NuQmFwbFRUdEF4dW9FM2N3NGU4MjltRGF2cDhlMFQzOXJjUzhDcUhxemc3MXJfLUI0eGxyY21Hb1ZBSG1udFJDWFI2TFdWeGlDLTNyT3l1NDdfLWJHdHRxanJnR2lIbXZJMGllbjhETlE4QXZYUWJGay0xbVRWcW8zcjJTQVJZUzNIMUxPN3VHR25mbnc?oc=5",
+   "date": "2026-12-15T16:25:27.000Z",
+   "publisher": "Business Standard",
    "lang": "en"
   },
   {
@@ -9346,24 +9368,31 @@
    "lang": "en"
   },
   {
-   "title": "Subsidised markets' abolition fuels inflation - The Express Tribune",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbi1aZUFtNFRNS0VOaU0yUzNCZzFmbGVLQThFRHlqWGg0LTVmc0UxaVhlSy0weXJVVUJQc1RqQ2lGWkZVVS0zZjR0dC1FM1JQUUYzS1FEZ2F5VU5qNlBIbHpQa3B6eERPZHVrMzh3YndRMUdWd0V6akl6ZHpvc0k4bjRoSHhwb2R00gGQAUFVX3lxTE9RR09BbGpkYkZhYnh5OWxVTzF0amtDbXB2Ung0c1VfOURLYmFmVGxPcDNmanNVUk1CSTBMcHVWZXAyc2UzeHpyRXI0Qmt3SlF2a1FXcHp5NHJnMWN4RzY1ZWFJUGpwUU9Da1hTUjc3c2ZzSDJTTy02UHFVWEZWMFRpSzVQcnVZOHhRVDJSazYzZw?oc=5",
-   "date": "2026-12-15T01:32:27.000Z",
-   "publisher": "The Express Tribune",
+   "title": "France records its lowest ware potato yields in 30 years - FreshPlaza",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOakhuZjJ6eVZ4ZDBnSU1LUmJ3UGtSUnFWcEJUbEx2OEktdXRUWjg2UGJLX280dThaRVdTeGdkNU1iQS1kOHZMcE1iUnZCV0M2aElaam5xQ285Q19CdFVWQ2FiLVQ3THNvNTZweV90NVdNM2IycmxzUkNBMnV6SzlrOFQxOWlJOEJyTDJPT3ljenhId2hEbGVWV1VSaTUySFhPb0VUd0trVXNGWnc?oc=5",
+   "date": "2026-12-14T16:58:54.000Z",
+   "publisher": "FreshPlaza",
    "lang": "en"
   },
   {
-   "title": "Who will buy when the farmer cannot? - Profit by Pakistan Today",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSDFNU2x6b3ZnSjZFWmsyaW0yU09UbjNWUnpNMEt0UFJBTnl0TWVpbE5aOGprbC10SUN6dWwwaFJHWW5YQWdtZmxVZUN6Q3JXNm03LVZ0MHE1ZFNBVE5tTHdib09VYUpWVDBvRGJyN25CekJZODBSd0hEY1BZa19JYUEzNFZKZlBfTWc?oc=5",
-   "date": "2026-12-14T03:01:29.000Z",
-   "publisher": "Profit by Pakistan Today",
+   "title": "Pakistan Flour Prices | Ferozewala and Larkana Inflation | Vegetable Rates - Aaj News - Aaj English TV",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9TdWNMNlJ5TEFoR2FOUXZsQkoyNi02aXAzUmpyeEFQMnVaSWlGWjVULWF2ZEJ0VU1jTHdIUDZFLWQtU180OTJINmdJUldNajR1U3dV0gFTQVVfeXFMT1N1Y0w2UnlMQWhHYU5RdmxCSjI2LTZpcDNSanJ4QVAydVpJaUZaNVQtYXZkQnRVTWNMd0hQNkUtZC1TXzQ5Mkg2Z0lSV01qNHVTd1U?oc=5",
+   "date": "2026-12-14T13:32:07.000Z",
+   "publisher": "Aaj English TV",
    "lang": "en"
   },
   {
-   "title": "Farmers announce to protest outside Punjab Assembly on Dec 24 - 24 News HD",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSUhldktEQ2daeUIzZ3dpQWwtYVJEYzdCdkFlWHkyTXRzMUQ5NXZZdTFQRnRQaHNHR0lrWWd0ZGhORllEYXhVODNOU0VhWXlKaXA0QWZjZzJldy1weXFva2hxbzdQbjRJckE1SnJRVjBDR3M2NkJrZ21OdVpNU0JZMDNENU82WEYyYUJUZDdjWkJPZHk0OUE?oc=5",
-   "date": "2026-12-13T14:08:00.000Z",
-   "publisher": "24 News HD",
+   "title": "Retail inflation hits 25-month high of 6.17% in November, onion prices jump 118% - Business Today",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPS1d2QURyU2Z2dEcwcExWOEduZUh5VGR4OHAxTTlSbjVwWGwxNTEzLXpaaV9BY2pyYkVhb1N2UDFJNm9PZEtaOHNFUnhFcjBnRkhlUjRHcGgtajZCT2hjcFZtZ2JZNm1USVhkT0xtclFnVG9KeWtEQkZpaFd1UTZBSFE1NVkxbHI3OVYxTGo4QnJ0YkNsbWJBNExVeFFCV0ZRLXJRTU51Rm5nMF96RkhTOE1xMVlzREN6QXhlRUxKR3hWeUFuUzcwWlpOZkgzZ3F2UWdjWS1RR0htbFIzd1HSAeMBQVVfeXFMT3Rpc0t0OUtRaUdVeTVEdXBPeVMtNFYtMW9zQkg0LXkzaUZ1MzhQQmxfSVlnb2s1TDZjN3RWYmdKOTNabW9USDNxbGVyNEFqdG0teUVoUGxIUVQ1NTBsdXRPUXVsM0tDWkpzOUVkRTRBd0N1SUNKY1Q4Q2E1eUZyX21GN0xiOGlOLXFFakNvNkE3dGVScHNFZFhtWlUwQ2k3aG9SRGRKdGNCTThQZmlXN2p4bnNfaEFxM1d3MUxvR2RJeUhOaU92ZlVLc085WjNJbzhjS2tZeG41X2cwbExUa0l1eFk?oc=5",
+   "date": "2026-12-14T11:46:43.000Z",
+   "publisher": "Business Today",
+   "lang": "en"
+  },
+  {
+   "title": "Onion prices crash by 55% in a month; Bhujbal seeks Centre’s intervention - The Hindu",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNeUNHOG15RVE1STZhcGdlN3RrSjljVU5kaW01SU5jLXA3Tlh5ek1PZV9GZUtFNGRfYWNjZWtIRWVpYllXSFRBMzRmd3VxaWh0aGg3bkJ3ekVod0lWaDd3UEZEX0pjMW10c3EtS3RLU29NQmNtLVdqMGc2S2RMU3draTAzdXZOczNoV0RfRlRiaWg2bTFJZmZ6OFZiMy1zb2FzOTlxUGlJQ0NwMTlFaWxzbVdrMkNnS25aR1pBRGY2TGVlZDduVW4yNjh2ejJ1QXVBSll0Z2psRzfSAd8BQVVfeXFMTUppcm9rNExQMHRmVEVhaGg1cDl4UnVualNsVUJ1OEN1VXc1M2RERlVqM293MWRJNHg5dW44dmEzODF3M2pya2NCZDd5dEVVaDB2akpCeW1POHlLQlR6cm9Rcnl3RDN2Sk9zS3M5bHFlSDRVN0ZWMlUwcjZoQjEyWmRiaHBxU00xeWNLS3lna3R4Sm1mVUctY2QyRTlSRFVydm1udjNocXVrX095WHNXd2NSTWlYOHpoOE1nSnZaN2lFS0dnbndUNHBETGRQWEFuTFFUOURzWko2YlZFblhoSQ?oc=5",
+   "date": "2026-12-13T15:53:21.000Z",
+   "publisher": "The Hindu",
    "lang": "en"
   },
   {
@@ -9381,43 +9410,92 @@
    "lang": "en"
   },
   {
-   "title": "Pakistan’s Exports to Afghanistan Decline by $1.3 Billion - TechJuice",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeWtyN3lhOTVGSVJwQ2ZTNnJKaFhqa1p5UTRiSThYR05NakVJbkFTZ2xsV0hzdjNPbVJ3QVVvQm5TaGp3WlVMVWh5YWR1MktzLWhyMGRhNnB4Z3l2Zmw1Z2xzZnV4TWNuYWJLZENHcU5wM0NXbHdkZmtTOC1RanlFQ1VRQ082UUc4?oc=5",
-   "date": "2026-12-12T21:07:23.000Z",
-   "publisher": "TechJuice",
+   "title": "Fresh Onion Suppliers & Prices in United States — Market Overview 2026 - Tridge",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBmTzI1SDZOOVNSNUZTNnc5aVZ5NzlhdGY1enFKYTg5QnJPUTJQYThYNTZxblZfYndZVGY5aGdaUHNLT3ZPNGt4UHBMenpxNnVvYm9FMDk1emswZnlCanliNmNMVQ?oc=5",
+   "date": "2026-12-13T08:00:00.000Z",
+   "publisher": "Tridge",
    "lang": "en"
   },
   {
-   "title": "Pakistan’s Exports to Afghanistan Fall by $1.3 Billion - Bloom Pakistan",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMG9OOU9MWDFIMEUxSWxJWmwyT0hPN2M0cmg2bm9WY2ZDZmVOcGdnNWtNT1VrSVlpTE13dGw0RTNyWUFQQnM0ZGxpeUo1S1RFQngwMGRrRWZvMWZxYVA1blJ2TVZ3d050UW9JQWpoN3hqMEhFZy04RnRaVXZUZk13QXl2SG1NQQ?oc=5",
-   "date": "2026-12-12T08:19:45.000Z",
-   "publisher": "Bloom Pakistan",
+   "title": "Dried Onion Flakes Suppliers, Trade & Prices — Market Overview 2026 - Tridge",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYSHNJZlJtQjNQa0dkQktCcHN1YWNTRFpQenlWYmFFbktQOExBTkRucnFuWTBkenFKc19oWWFmOTFWZk5RRXF6M0pqZDY5RzdDbm44Q3o2ZmJRSFRPQk02a2k2SmlGNEIx?oc=5",
+   "date": "2026-12-13T08:00:00.000Z",
+   "publisher": "Tridge",
    "lang": "en"
   },
   {
-   "title": "Onion prices soar across Pakistan - Bol News",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15UzF1NVVVOFJiWkhUY3RmRy1tY3BORjQ3ZjJqNG5RYkZJSEJCajdJOGFJTm43RzJ0YVVlOTczX3pKS0Q3cG5rdmRhTmwtak1HYnpadml3c09hX3E4a29hNklwbUY0M2ZyZkxuSUlUbDZnZ21a?oc=5",
-   "date": "2026-12-12T08:00:00.000Z",
-   "publisher": "Bol News",
+   "title": "Dehydrated White Onion Flakes Suppliers, Trade & Prices — Market Overview 2026 - Tridge",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBWVFNKMUxEdmJWcGJQQ2hIZ0cyVERxNE1wYWxwUzMzTlY0VVNkSXJVaG92eGdwSUx5NU43Ul9HX2FXMzJfQ09RcnMwbHdQWGMyd1BVcnF1aGVuQWtxNHk4Rl9NRmljc044TWU0c0dpaTdERG94bmVJ?oc=5",
+   "date": "2026-12-13T08:00:00.000Z",
+   "publisher": "Tridge",
+   "lang": "en"
+  },
+  {
+   "title": "Fresh Chinese Onion Prices & Trade in Chile — Market Overview 2026 - Tridge",
+   "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxNcVQ1YU9HQXEtdGd5LVMtczA4cVktVTNzSjk5aHBzS21sYW8xYmtpMmVjZHRMTDhXVmNiYTVGcmJSVlprNXNxMnBNUFVMd0h4aUg4V1BnTzR2RWhlbDBNMlFCVnZlekpibkY2akdpS0tZT01uTTlTRldrUEpWWGVLeFZWeXZlOGJkc2NMLWFLa3hiMlliZjdPakxTd0JFaVV1Yks1S1d0c0EyY01sVmd1QnltandQUFpVa3BmSlRVWWtJcjRfalVkZWVlclpNS2NUZWVXUWFUZHJBUFd2WVdyTjF0aUlJV1doSXFyZnV1dUNxTTVlWFdzUklMcE10SFVqaEFVdGV0azFYTWNfZHJiNmpUUW9vNDM2eGZoX0xmTXItdDREWFhIVzNjc0NfX2ptM0k4YlpDWFAyNENfRzFiX0VVWXdWTnBwTlQzRTJPWkRzZVlBQ2tDU2VoeThpbDBjYjYyRQ?oc=5",
+   "date": "2026-12-13T08:00:00.000Z",
+   "publisher": "Tridge",
+   "lang": "en"
+  },
+  {
+   "title": "Medium Bulb Fresh Green Onion Prices & Trade in Cyprus — Market Overview 2026 - Tridge",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5DM0dSajdkS1c0SHV2dDE5RmtMcXVjQ1FhU2hiZDY1VTNnZzhSUXhUeW1GVlBJaFhtcDhSeHhzelZjWkNSVzRNaU1za1hiVS1jdnJxNVA1N3d1ZnJLUHlrNHViWV9XTWFQYW1tcVpuRzM5UVlqTlMwc1lNUQ?oc=5",
+   "date": "2026-12-13T08:00:00.000Z",
+   "publisher": "Tridge",
+   "lang": "en"
+  },
+  {
+   "title": "Medium Bulb Fresh Green Onion Prices & Trade in Zimbabwe — Market Overview 2026 - Tridge",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBneVlpZUl4czVjZlgwTVQtenYwT1BvMW1ILTdsLW1pcW9TVE90dkR3TUVLZFYwODdoLURveHlFblBRWEtTeUN6eUtzNU5DTlFXUkg1QWNYN2tiNmcxdnhnNjI1VkxqbmVnOXFJRDhtWEtlMW94YjVka0FUTQ?oc=5",
+   "date": "2026-12-13T08:00:00.000Z",
+   "publisher": "Tridge",
+   "lang": "en"
+  },
+  {
+   "title": "Dried Potato Flakes Price: 13.16 USD/kg (Dec 2026) - Tridge",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4MGwxcy10LWRROVUzNnltQlNmSXFNLWxMazl3RlhvemhaV1B6bFRDUXFsRmdISnJKdVZnXzlJaDZuclpyZTkzUGZTV29TdjJPVFREd0owaWxXeXA4TjkzMENfQnEyTlpsMHc?oc=5",
+   "date": "2026-12-13T08:00:00.000Z",
+   "publisher": "Tridge",
+   "lang": "en"
+  },
+  {
+   "title": "Frozen Potato Market 2026: Top Suppliers & Trends - Tridge",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE44dlZCaXVKQmNJUzJsVzBfSG0tcVRKZ3NwRnBtQ3ZUZFFfY3ZWelZhRHh6YUEyMjl0cE4tVzZEbllCUmNVRF8xRjhwb29lQnhlZGJ3QW1KRlBUUk9FaFVKRGhB?oc=5",
+   "date": "2026-12-13T08:00:00.000Z",
+   "publisher": "Tridge",
+   "lang": "en"
+  },
+  {
+   "title": "Fresh Sweet Potato Suppliers & Prices in Italy — Market Overview 2026 - Tridge",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05UW02VG50RHZjTUFfUlVGbTFIbDZ6WEpGZ09rZ0o1S3dyLXNVUnNZVE5iWTktSHFCbjdlU0lRV0U3cUUtbHZZd1Nqc3F2S0Y3YkFjM19NU04zMXE2S09MWVJ1REM1bTJHUVQzeg?oc=5",
+   "date": "2026-12-13T08:00:00.000Z",
+   "publisher": "Tridge",
+   "lang": "en"
+  },
+  {
+   "title": "Potato Flour Market 2026: Top Suppliers & Trends - Tridge",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE01VXBnOTkzUnVSX29JV0diS3JiYzNGSUZRWFRLemZaX2gwY29wWHB6c0hTdWRzU0M3WFdfNTJPb0NqRTloR25scGY0enMtelZHY2hmNWR3U0M4enU5OWZyVg?oc=5",
+   "date": "2026-12-13T08:00:00.000Z",
+   "publisher": "Tridge",
    "lang": "en"
   }
  ],
  "report": {
-  "summary_ur": "آج کراچی سبزی منڈی میں ٹماٹر اور املوک کے ریٹ میں نمایاں کمی آئی ہے، جبکہ آم (انور رٹول) اور گاجر کی قیمتیں بڑھ گئی ہیں۔ لیموں اور مٹر کے ریٹ پچھلے ایک ہفتے سے مسلسل تیز ہیں۔ بارڈر کی بندش اور کسانوں کے احتجاج کی وجہ سے آنے والے دنوں میں سپلائی متاثر ہو سکتی ہے۔",
-  "summary_en": "Today in Karachi Sabzi Mandi, prices for tomatoes and amlok dropped significantly, while mango (Anwar Ratol) and carrots saw price hikes. Lemons and green peas continue their strong weekly upward trend. Border closures and farmer protests may cause supply delays soon.",
+  "summary_ur": "آج منڈی میں ٹماٹر کی قیمت میں بڑی کمی دیکھنے میں آئی ہے اور یہ 52 روپے کلو پر آگیا۔ دوسری طرف لیموں اور گاجر کے دام مزید بڑھے ہیں۔ آلو اور پیاز کی قیمتیں فی الحال مستحکم ہیں مگر نئی تجارتی خبروں پر نظر رکھنا ضروری ہے۔",
+  "summary_en": "Tomato prices dropped sharply today to 52 PKR/kg, while lemon and carrot recorded fresh price gains. Potatoes and onions remain largely steady, though cross-border and export developments could impact upcoming supplies.",
   "points_ur": [
-   "ٹماٹر کی قیمت 18 روپے کمی کے ساتھ 52 روپے فی کلو ہو گئی اور املوک 207 روپے سستا ہو کر 253 روپے فی کلو پر آ گیا۔",
-   "آم (انور رٹول) 105 فیصد اضافے کے ساتھ 283 روپے فی کلو اور گاجر 69 روپے فی کلو تک پہنچ گئی۔",
-   "پچھلے 7 دنوں کے دوران لیموں کی قیمت میں 321 فیصد اضافہ دیکھا گیا ہے اور یہ 253 روپے فی کلو پر فروخت ہو رہا ہے۔",
-   "بارڈر کی بندش اور پنجاب میں کسانوں کے احتجاج سے پیاز اور دیگر سبزیوں کی سپلائی پر اثر پڑ سکتا ہے۔"
+   "ٹماٹر کی قیمت 18 روپے کمی کے بعد 52 روپے فی کلو پر آ گئی۔",
+   "لیموں میں تیزی برقرار رہی اور 20 روپے اضافے سے قیمت 253 روپے کلو ہو گئی۔",
+   "شملہ مرچ 13 روپے کمی سے 69 روپے جبکہ ٹینڈے 26 روپے سستے ہو کر 184 روپے پر آگئے۔",
+   "بنگلہ دیش برآمدات اور پاک افغان بارڈر کی خبروں کی وجہ سے پیاز اور آلو کی قیمتوں میں تیزی کا خطرہ موجود ہے۔"
   ],
   "points_en": [
-   "Tomato fell by PKR 18 to PKR 52/kg, and Amlok dropped by PKR 207 to PKR 253/kg.",
-   "Mango (Anwar Ratol) jumped 105% to PKR 283/kg, while Carrot rose to PKR 69/kg.",
-   "Over the last 7 days, Lemon prices have surged over 321%, reaching PKR 253/kg.",
-   "Border closures and Punjab farmer protests may cause supply delays for onions and imported fruits."
+   "Tomato fell sharply by 18 PKR to 52 PKR/kg amid improved market supply.",
+   "Lemon continued its strong upward trend, rising 20 PKR to 253 PKR/kg.",
+   "Capsicum dropped by 13 PKR to 69 PKR/kg, and round gourd (tinda) fell 26 PKR to 184 PKR/kg.",
+   "Potato and onion export deals and Afghan border disruptions may build upward price pressure in coming days."
   ],
-  "advice_ur": "ٹماٹر کے سستے ریٹ کا فائدہ اٹھائیں لیکن لیموں اور پیاز کی خریداری میں سپلائی کے خدشات کو مدنظر رکھتے ہوئے احتیاط برتیں۔",
+  "advice_ur": "ٹماٹر اور موسمی سبزیوں کی خریداری روزمرہ ضروریات کے مطابق رکھیں، جبکہ پیاز اور آلو کے رجحان پر محتاط نظر رکھیں۔消除一切多余备货风险۔-2026-12-16-karachi-mandi-report-khi-urdu-simple-trade-alert-b2b-daily-morning-update-karachi-pakistan-retail-wholesale-guide-v1.0",
   "advice_en": ""
  },
  "snapshots": [
