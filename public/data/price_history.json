@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T03:10:28.541Z",
+  "updated_at": "2026-12-18T06:08:14.420Z",
   "date_pkt": "2026-12-18",
   "stores": {
     "carrefour": {},
@@ -2911,10 +2911,10 @@
         ]
       },
       "capsicum": {
-        "price": 32.5,
+        "price": 25,
         "last_checked_date": "2026-12-18",
         "site_reported_date": null,
-        "price_last_changed_date": "2026-12-15",
+        "price_last_changed_date": "2026-12-18",
         "log": [
           {
             "d": "2026-11-23",
@@ -3018,7 +3018,7 @@
           },
           {
             "d": "2026-12-18",
-            "p": 32.5
+            "p": 25
           }
         ]
       },
@@ -3583,10 +3583,10 @@
         ]
       },
       "cauliflower": {
-        "price": 240,
+        "price": 250,
         "last_checked_date": "2026-12-18",
         "site_reported_date": null,
-        "price_last_changed_date": "2026-12-15",
+        "price_last_changed_date": "2026-12-18",
         "log": [
           {
             "d": "2026-11-23",
@@ -3690,15 +3690,15 @@
           },
           {
             "d": "2026-12-18",
-            "p": 240
+            "p": 250
           }
         ]
       },
       "bottle_gourd": {
-        "price": 236,
+        "price": 250,
         "last_checked_date": "2026-12-18",
         "site_reported_date": null,
-        "price_last_changed_date": "2026-12-15",
+        "price_last_changed_date": "2026-12-18",
         "log": [
           {
             "d": "2026-11-23",
@@ -3798,7 +3798,7 @@
           },
           {
             "d": "2026-12-18",
-            "p": 236
+            "p": 250
           }
         ]
       },
@@ -4139,10 +4139,10 @@
         ]
       },
       "cabbage": {
-        "price": 120,
+        "price": 140,
         "last_checked_date": "2026-12-18",
         "site_reported_date": null,
-        "price_last_changed_date": "2026-12-10",
+        "price_last_changed_date": "2026-12-18",
         "log": [
           {
             "d": "2026-11-23",
@@ -4246,7 +4246,7 @@
           },
           {
             "d": "2026-12-18",
-            "p": 120
+            "p": 140
           }
         ]
       },
@@ -4363,7 +4363,7 @@
         ]
       },
       "mushroom": {
-        "price": 395,
+        "price": 2380,
         "last_checked_date": "2026-12-18",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-18",
@@ -4470,7 +4470,7 @@
           },
           {
             "d": "2026-12-18",
-            "p": 395
+            "p": 2380
           }
         ]
       },
@@ -4923,10 +4923,10 @@
         ]
       },
       "brinjal_long": {
-        "price": 130,
-        "last_checked_date": "2026-12-17",
+        "price": 120,
+        "last_checked_date": "2026-12-18",
         "site_reported_date": null,
-        "price_last_changed_date": "2026-12-10",
+        "price_last_changed_date": "2026-12-18",
         "log": [
           {
             "d": "2026-11-23",
@@ -5023,6 +5023,10 @@
           {
             "d": "2026-12-17",
             "p": 130
+          },
+          {
+            "d": "2026-12-18",
+            "p": 120
           }
         ]
       },
@@ -5123,10 +5127,10 @@
         ]
       },
       "bitter_gourd": {
-        "price": 196,
+        "price": 180,
         "last_checked_date": "2026-12-18",
         "site_reported_date": null,
-        "price_last_changed_date": "2026-12-15",
+        "price_last_changed_date": "2026-12-18",
         "log": [
           {
             "d": "2026-11-23",
@@ -5226,7 +5230,7 @@
           },
           {
             "d": "2026-12-18",
-            "p": 196
+            "p": 180
           }
         ]
       },
@@ -6435,10 +6439,10 @@
         ]
       },
       "guava": {
-        "price": 320,
+        "price": 410,
         "last_checked_date": "2026-12-18",
         "site_reported_date": null,
-        "price_last_changed_date": "2026-12-17",
+        "price_last_changed_date": "2026-12-18",
         "log": [
           {
             "d": "2026-11-23",
@@ -6542,7 +6546,7 @@
           },
           {
             "d": "2026-12-18",
-            "p": 320
+            "p": 410
           }
         ]
       },
