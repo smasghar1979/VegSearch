@@ -1,9 +1,9 @@
 {
  "date": "2026-12-18",
  "prevDate": "2026-12-17",
- "today": "2026-12-18",
- "stale": false,
- "generatedAt": "2026-12-18T08:22:21.721Z",
+ "today": "2026-12-19",
+ "stale": true,
+ "generatedAt": "2026-12-19T10:00:43.402Z",
  "source": {
   "id": "commissioner_karachi",
   "name_en": "Commissioner Karachi Division (Bureau of Supply & Prices / Market Committee)",
@@ -42,9 +42,9 @@
    "ur": "آلو (درجہ اول)",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 30,
+   "w": 34,
+   "r": 35,
    "pa": null,
    "pw": 34,
    "pr": 35,
@@ -168,6 +168,12 @@
      "a": null,
      "w": 34,
      "r": 35
+    },
+    {
+     "d": "2026-12-18",
+     "a": 30,
+     "w": 34,
+     "r": 35
     }
    ]
   },
@@ -177,9 +183,9 @@
    "ur": "آلو (درجہ دوئم)",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 26,
+   "w": 30,
+   "r": 31,
    "pa": null,
    "pw": 30,
    "pr": 31,
@@ -291,6 +297,12 @@
      "a": null,
      "w": 30,
      "r": 31
+    },
+    {
+     "d": "2026-12-18",
+     "a": 26,
+     "w": 30,
+     "r": 31
     }
    ]
   },
@@ -300,9 +312,9 @@
    "ur": "پیاز (درجہ اول)",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 70,
+   "w": 80,
+   "r": 82,
    "pa": null,
    "pw": 82,
    "pr": 84,
@@ -414,6 +426,12 @@
      "a": null,
      "w": 82,
      "r": 84
+    },
+    {
+     "d": "2026-12-18",
+     "a": 70,
+     "w": 80,
+     "r": 82
     }
    ]
   },
@@ -423,9 +441,9 @@
    "ur": "ٹماٹر (درجہ اول)",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 45,
+   "w": 52,
+   "r": 53,
    "pa": null,
    "pw": 52,
    "pr": 53,
@@ -537,6 +555,12 @@
      "a": null,
      "w": 52,
      "r": 53
+    },
+    {
+     "d": "2026-12-18",
+     "a": 45,
+     "w": 52,
+     "r": 53
     }
    ]
   },
@@ -546,9 +570,9 @@
    "ur": "ٹماٹر (درجہ دوئم)",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 25,
+   "w": 29,
+   "r": 29,
    "pa": null,
    "pw": 29,
    "pr": 29,
@@ -660,6 +684,12 @@
      "a": null,
      "w": 29,
      "r": 29
+    },
+    {
+     "d": "2026-12-18",
+     "a": 25,
+     "w": 29,
+     "r": 29
     }
    ]
   },
@@ -669,9 +699,9 @@
    "ur": "لہسن (دیسی) (درجہ اول)",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 220,
+   "w": 253,
+   "r": 258,
    "pa": null,
    "pw": 245,
    "pr": 250,
@@ -783,6 +813,12 @@
      "a": null,
      "w": 245,
      "r": 250
+    },
+    {
+     "d": "2026-12-18",
+     "a": 220,
+     "w": 253,
+     "r": 258
     }
    ]
   },
@@ -792,9 +828,9 @@
    "ur": "لہسن (دیسی) (درجہ دوئم)",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 162,
+   "w": 186,
+   "r": 190,
    "pa": null,
    "pw": 186,
    "pr": 190,
@@ -900,6 +936,12 @@
      "a": null,
      "w": 186,
      "r": 190
+    },
+    {
+     "d": "2026-12-18",
+     "a": 162,
+     "w": 186,
+     "r": 190
     }
    ]
   },
@@ -909,9 +951,9 @@
    "ur": "ہری مرچ",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 80,
+   "w": 92,
+   "r": 94,
    "pa": null,
    "pw": 93,
    "pr": 95,
@@ -1023,6 +1065,12 @@
      "a": null,
      "w": 93,
      "r": 95
+    },
+    {
+     "d": "2026-12-18",
+     "a": 80,
+     "w": 92,
+     "r": 94
     }
    ]
   },
@@ -1032,9 +1080,9 @@
    "ur": "لیموں (درجہ اول)",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 220,
+   "w": 253,
+   "r": 258,
    "pa": null,
    "pw": 253,
    "pr": 258,
@@ -1140,6 +1188,12 @@
      "a": null,
      "w": 253,
      "r": 258
+    },
+    {
+     "d": "2026-12-18",
+     "a": 220,
+     "w": 253,
+     "r": 258
     }
    ]
   },
@@ -1149,9 +1203,9 @@
    "ur": "لیموں (درجہ دوئم)",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 150,
+   "w": 173,
+   "r": 176,
    "pa": null,
    "pw": 175,
    "pr": 179,
@@ -1257,6 +1311,12 @@
      "a": null,
      "w": 175,
      "r": 179
+    },
+    {
+     "d": "2026-12-18",
+     "a": 150,
+     "w": 173,
+     "r": 176
     }
    ]
   },
@@ -1266,9 +1326,9 @@
    "ur": "شملہ مرچ (درجہ اول)",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 50,
+   "w": 58,
+   "r": 59,
    "pa": null,
    "pw": 69,
    "pr": 71,
@@ -1380,6 +1440,12 @@
      "a": null,
      "w": 69,
      "r": 71
+    },
+    {
+     "d": "2026-12-18",
+     "a": 50,
+     "w": 58,
+     "r": 59
     }
    ]
   },
@@ -1389,9 +1455,9 @@
    "ur": "شملہ مرچ (درجہ دوئم)",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 30,
+   "w": 34,
+   "r": 35,
    "pa": null,
    "pw": 34,
    "pr": 35,
@@ -1503,6 +1569,12 @@
      "a": null,
      "w": 34,
      "r": 35
+    },
+    {
+     "d": "2026-12-18",
+     "a": 30,
+     "w": 34,
+     "r": 35
     }
    ]
   },
@@ -1512,9 +1584,9 @@
    "ur": "بند گوبھی (درجہ اول)",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 40,
+   "w": 46,
+   "r": 47,
    "pa": null,
    "pw": 46,
    "pr": 47,
@@ -1626,6 +1698,12 @@
      "a": null,
      "w": 46,
      "r": 47
+    },
+    {
+     "d": "2026-12-18",
+     "a": 40,
+     "w": 46,
+     "r": 47
     }
    ]
   },
@@ -1635,9 +1713,9 @@
    "ur": "بند گوبھی (درجہ دوئم)",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 25,
+   "w": 29,
+   "r": 29,
    "pa": null,
    "pw": 29,
    "pr": 29,
@@ -1749,6 +1827,12 @@
      "a": null,
      "w": 29,
      "r": 29
+    },
+    {
+     "d": "2026-12-18",
+     "a": 25,
+     "w": 29,
+     "r": 29
     }
    ]
   },
@@ -1758,9 +1842,9 @@
    "ur": "پھول گوبھی (درجہ اول)",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 90,
+   "w": 104,
+   "r": 106,
    "pa": null,
    "pw": 82,
    "pr": 83,
@@ -1872,6 +1956,12 @@
      "a": null,
      "w": 82,
      "r": 83
+    },
+    {
+     "d": "2026-12-18",
+     "a": 90,
+     "w": 104,
+     "r": 106
     }
    ]
   },
@@ -1881,9 +1971,9 @@
    "ur": "پھول گوبھی (درجہ دوئم)",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 70,
+   "w": 80,
+   "r": 82,
    "pa": null,
    "pw": 47,
    "pr": 48,
@@ -1995,6 +2085,12 @@
      "a": null,
      "w": 47,
      "r": 48
+    },
+    {
+     "d": "2026-12-18",
+     "a": 70,
+     "w": 80,
+     "r": 82
     }
    ]
   },
@@ -2004,9 +2100,9 @@
    "ur": "بینگن",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 30,
+   "w": 34,
+   "r": 35,
    "pa": null,
    "pw": 34,
    "pr": 35,
@@ -2112,6 +2208,12 @@
      "a": null,
      "w": 34,
      "r": 35
+    },
+    {
+     "d": "2026-12-18",
+     "a": 30,
+     "w": 34,
+     "r": 35
     }
    ]
   },
@@ -2121,9 +2223,9 @@
    "ur": "بھنڈی (درجہ اول)",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 130,
+   "w": 150,
+   "r": 153,
    "pa": null,
    "pw": 138,
    "pr": 141,
@@ -2235,6 +2337,12 @@
      "a": null,
      "w": 138,
      "r": 141
+    },
+    {
+     "d": "2026-12-18",
+     "a": 130,
+     "w": 150,
+     "r": 153
     }
    ]
   },
@@ -2244,9 +2352,9 @@
    "ur": "بھنڈی (درجہ دوئم)",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 70,
+   "w": 80,
+   "r": 82,
    "pa": null,
    "pw": 81,
    "pr": 82,
@@ -2358,6 +2466,12 @@
      "a": null,
      "w": 81,
      "r": 82
+    },
+    {
+     "d": "2026-12-18",
+     "a": 70,
+     "w": 80,
+     "r": 82
     }
    ]
   },
@@ -2367,9 +2481,9 @@
    "ur": "کریلا (درجہ اول)",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 90,
+   "w": 104,
+   "r": 106,
    "pa": null,
    "pw": 92,
    "pr": 94,
@@ -2451,6 +2565,12 @@
      "a": null,
      "w": 92,
      "r": 94
+    },
+    {
+     "d": "2026-12-18",
+     "a": 90,
+     "w": 104,
+     "r": 106
     }
    ]
   },
@@ -2460,9 +2580,9 @@
    "ur": "کریلا (درجہ دوئم)",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 60,
+   "w": 69,
+   "r": 71,
    "pa": null,
    "pw": 46,
    "pr": 47,
@@ -2544,6 +2664,12 @@
      "a": null,
      "w": 46,
      "r": 47
+    },
+    {
+     "d": "2026-12-18",
+     "a": 60,
+     "w": 69,
+     "r": 71
     }
    ]
   },
@@ -2553,9 +2679,9 @@
    "ur": "لوکی",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 80,
+   "w": 92,
+   "r": 94,
    "pa": null,
    "pw": 82,
    "pr": 83,
@@ -2667,6 +2793,12 @@
      "a": null,
      "w": 82,
      "r": 83
+    },
+    {
+     "d": "2026-12-18",
+     "a": 80,
+     "w": 92,
+     "r": 94
     }
    ]
   },
@@ -2676,9 +2808,9 @@
    "ur": "ٹینڈے",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 160,
+   "w": 184,
+   "r": 188,
    "pa": null,
    "pw": 184,
    "pr": 188,
@@ -2790,6 +2922,12 @@
      "a": null,
      "w": 184,
      "r": 188
+    },
+    {
+     "d": "2026-12-18",
+     "a": 160,
+     "w": 184,
+     "r": 188
     }
    ]
   },
@@ -2799,9 +2937,9 @@
    "ur": "توری (درجہ اول)",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 60,
+   "w": 69,
+   "r": 71,
    "pa": null,
    "pw": 69,
    "pr": 71,
@@ -2913,6 +3051,12 @@
      "a": null,
      "w": 69,
      "r": 71
+    },
+    {
+     "d": "2026-12-18",
+     "a": 60,
+     "w": 69,
+     "r": 71
     }
    ]
   },
@@ -2922,9 +3066,9 @@
    "ur": "توری (درجہ دوئم)",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 30,
+   "w": 34,
+   "r": 35,
    "pa": null,
    "pw": 34,
    "pr": 35,
@@ -3036,6 +3180,12 @@
      "a": null,
      "w": 34,
      "r": 35
+    },
+    {
+     "d": "2026-12-18",
+     "a": 30,
+     "w": 34,
+     "r": 35
     }
    ]
   },
@@ -3045,9 +3195,9 @@
    "ur": "مٹر",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 120,
+   "w": 138,
+   "r": 141,
    "pa": null,
    "pw": 132,
    "pr": 135,
@@ -3153,6 +3303,12 @@
      "a": null,
      "w": 132,
      "r": 135
+    },
+    {
+     "d": "2026-12-18",
+     "a": 120,
+     "w": 138,
+     "r": 141
     }
    ]
   },
@@ -3162,9 +3318,9 @@
    "ur": "گاجر",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 60,
+   "w": 69,
+   "r": 71,
    "pa": null,
    "pw": 62,
    "pr": 63,
@@ -3276,6 +3432,12 @@
      "a": null,
      "w": 62,
      "r": 63
+    },
+    {
+     "d": "2026-12-18",
+     "a": 60,
+     "w": 69,
+     "r": 71
     }
    ]
   },
@@ -3285,9 +3447,9 @@
    "ur": "مولی",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 40,
+   "w": 46,
+   "r": 47,
    "pa": null,
    "pw": 47,
    "pr": 48,
@@ -3393,6 +3555,12 @@
      "a": null,
      "w": 47,
      "r": 48
+    },
+    {
+     "d": "2026-12-18",
+     "a": 40,
+     "w": 46,
+     "r": 47
     }
    ]
   },
@@ -3402,9 +3570,9 @@
    "ur": "شلجم",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 70,
+   "w": 80,
+   "r": 82,
    "pa": null,
    "pw": 82,
    "pr": 83,
@@ -3504,6 +3672,12 @@
      "a": null,
      "w": 82,
      "r": 83
+    },
+    {
+     "d": "2026-12-18",
+     "a": 70,
+     "w": 80,
+     "r": 82
     }
    ]
   },
@@ -3513,9 +3687,9 @@
    "ur": "پالک",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 40,
+   "w": 46,
+   "r": 47,
    "pa": null,
    "pw": 47,
    "pr": 48,
@@ -3627,6 +3801,12 @@
      "a": null,
      "w": 47,
      "r": 48
+    },
+    {
+     "d": "2026-12-18",
+     "a": 40,
+     "w": 46,
+     "r": 47
     }
    ]
   },
@@ -3636,9 +3816,9 @@
    "ur": "ہرا دھنیا",
    "cat": "veg",
    "unit": "bunch",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 8,
+   "w": 9,
+   "r": 9,
    "pa": null,
    "pw": 5,
    "pr": 5,
@@ -3750,6 +3930,12 @@
      "a": null,
      "w": 5,
      "r": 5
+    },
+    {
+     "d": "2026-12-18",
+     "a": 8,
+     "w": 9,
+     "r": 9
     }
    ]
   },
@@ -3759,9 +3945,9 @@
    "ur": "پودینہ",
    "cat": "veg",
    "unit": "bunch",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 8,
+   "w": 9,
+   "r": 9,
    "pa": null,
    "pw": 5,
    "pr": 5,
@@ -3873,6 +4059,12 @@
      "a": null,
      "w": 5,
      "r": 5
+    },
+    {
+     "d": "2026-12-18",
+     "a": 8,
+     "w": 9,
+     "r": 9
     }
    ]
   },
@@ -3882,9 +4074,9 @@
    "ur": "کھیرا (درجہ اول)",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 50,
+   "w": 58,
+   "r": 59,
    "pa": null,
    "pw": 58,
    "pr": 59,
@@ -3990,6 +4182,12 @@
      "a": null,
      "w": 58,
      "r": 59
+    },
+    {
+     "d": "2026-12-18",
+     "a": 50,
+     "w": 58,
+     "r": 59
     }
    ]
   },
@@ -3999,9 +4197,9 @@
    "ur": "کھیرا (درجہ دوئم)",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 30,
+   "w": 34,
+   "r": 35,
    "pa": null,
    "pw": 34,
    "pr": 35,
@@ -4101,6 +4299,12 @@
      "a": null,
      "w": 34,
      "r": 35
+    },
+    {
+     "d": "2026-12-18",
+     "a": 30,
+     "w": 34,
+     "r": 35
     }
    ]
   },
@@ -4110,9 +4314,9 @@
    "ur": "اروی",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 100,
+   "w": 115,
+   "r": 118,
    "pa": null,
    "pw": 106,
    "pr": 108,
@@ -4134,6 +4338,12 @@
      "a": null,
      "w": 106,
      "r": 108
+    },
+    {
+     "d": "2026-12-18",
+     "a": 100,
+     "w": 115,
+     "r": 118
     }
    ]
   },
@@ -4143,9 +4353,9 @@
    "ur": "شکرقندی",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 80,
+   "w": 92,
+   "r": 94,
    "pa": null,
    "pw": 93,
    "pr": 95,
@@ -4167,6 +4377,12 @@
      "a": null,
      "w": 93,
      "r": 95
+    },
+    {
+     "d": "2026-12-18",
+     "a": 80,
+     "w": 92,
+     "r": 94
     }
    ]
   },
@@ -4176,9 +4392,9 @@
    "ur": "لال آلو (درجہ اول)",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 56,
+   "w": 64,
+   "r": 66,
    "pa": null,
    "pw": 64,
    "pr": 66,
@@ -4290,6 +4506,12 @@
      "a": null,
      "w": 64,
      "r": 66
+    },
+    {
+     "d": "2026-12-18",
+     "a": 56,
+     "w": 64,
+     "r": 66
     }
    ]
   },
@@ -4299,9 +4521,9 @@
    "ur": "پیاز چھوٹی",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 41,
+   "w": 47,
+   "r": 48,
    "pa": null,
    "pw": 47,
    "pr": 48,
@@ -4413,6 +4635,12 @@
      "a": null,
      "w": 47,
      "r": 48
+    },
+    {
+     "d": "2026-12-18",
+     "a": 41,
+     "w": 47,
+     "r": 48
     }
    ]
   },
@@ -4422,9 +4650,9 @@
    "ur": "ٹنڈا (چائنہ)",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 110,
+   "w": 127,
+   "r": 129,
    "pa": null,
    "pw": 127,
    "pr": 129,
@@ -4536,6 +4764,12 @@
      "a": null,
      "w": 127,
      "r": 129
+    },
+    {
+     "d": "2026-12-18",
+     "a": 110,
+     "w": 127,
+     "r": 129
     }
    ]
   },
@@ -4545,9 +4779,9 @@
    "ur": "لہسن چائنہ (پاکستانی)",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 325,
+   "w": 374,
+   "r": 382,
    "pa": null,
    "pw": 374,
    "pr": 382,
@@ -4659,6 +4893,12 @@
      "a": null,
      "w": 374,
      "r": 382
+    },
+    {
+     "d": "2026-12-18",
+     "a": 325,
+     "w": 374,
+     "r": 382
     }
    ]
   },
@@ -4668,9 +4908,9 @@
    "ur": "ادرک (بینکاک) (درجہ اول)",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 233,
+   "w": 268,
+   "r": 274,
    "pa": null,
    "pw": 268,
    "pr": 274,
@@ -4782,6 +5022,12 @@
      "a": null,
      "w": 268,
      "r": 274
+    },
+    {
+     "d": "2026-12-18",
+     "a": 233,
+     "w": 268,
+     "r": 274
     }
    ]
   },
@@ -4791,9 +5037,9 @@
    "ur": "ادرک (چائنہ) (درجہ اول)",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 274,
+   "w": 315,
+   "r": 322,
    "pa": null,
    "pw": 315,
    "pr": 322,
@@ -4905,6 +5151,12 @@
      "a": null,
      "w": 315,
      "r": 322
+    },
+    {
+     "d": "2026-12-18",
+     "a": 274,
+     "w": 315,
+     "r": 322
     }
    ]
   },
@@ -4914,9 +5166,9 @@
    "ur": "مرچ شہزادی",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 60,
+   "w": 69,
+   "r": 71,
    "pa": null,
    "pw": 69,
    "pr": 71,
@@ -5028,6 +5280,12 @@
      "a": null,
      "w": 69,
      "r": 71
+    },
+    {
+     "d": "2026-12-18",
+     "a": 60,
+     "w": 69,
+     "r": 71
     }
    ]
   },
@@ -5037,9 +5295,9 @@
    "ur": "چقندر",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 70,
+   "w": 80,
+   "r": 82,
    "pa": null,
    "pw": 82,
    "pr": 83,
@@ -5151,6 +5409,12 @@
      "a": null,
      "w": 82,
      "r": 83
+    },
+    {
+     "d": "2026-12-18",
+     "a": 70,
+     "w": 80,
+     "r": 82
     }
    ]
   },
@@ -5160,9 +5424,9 @@
    "ur": "ہری پیاز",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 80,
+   "w": 92,
+   "r": 94,
    "pa": null,
    "pw": 92,
    "pr": 94,
@@ -5274,6 +5538,12 @@
      "a": null,
      "w": 92,
      "r": 94
+    },
+    {
+     "d": "2026-12-18",
+     "a": 80,
+     "w": 92,
+     "r": 94
     }
    ]
   },
@@ -5283,9 +5553,9 @@
    "ur": "لوکی گول",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 65,
+   "w": 75,
+   "r": 76,
    "pa": null,
    "pw": 82,
    "pr": 83,
@@ -5397,6 +5667,12 @@
      "a": null,
      "w": 82,
      "r": 83
+    },
+    {
+     "d": "2026-12-18",
+     "a": 65,
+     "w": 75,
+     "r": 76
     }
    ]
   },
@@ -5406,9 +5682,9 @@
    "ur": "بینگن لمبا",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 30,
+   "w": 34,
+   "r": 35,
    "pa": null,
    "pw": 34,
    "pr": 35,
@@ -5520,6 +5796,12 @@
      "a": null,
      "w": 34,
      "r": 35
+    },
+    {
+     "d": "2026-12-18",
+     "a": 30,
+     "w": 34,
+     "r": 35
     }
    ]
   },
@@ -5529,9 +5811,9 @@
    "ur": "مٹر کلاسک",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 162,
+   "w": 186,
+   "r": 190,
    "pa": null,
    "pw": 193,
    "pr": 197,
@@ -5637,6 +5919,12 @@
      "a": null,
      "w": 193,
      "r": 197
+    },
+    {
+     "d": "2026-12-18",
+     "a": 162,
+     "w": 186,
+     "r": 190
     }
    ]
   },
@@ -5646,9 +5934,9 @@
    "ur": "جمیری",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 92,
+   "w": 105,
+   "r": 108,
    "pa": null,
    "pw": 105,
    "pr": 108,
@@ -5760,6 +6048,12 @@
      "a": null,
      "w": 105,
      "r": 108
+    },
+    {
+     "d": "2026-12-18",
+     "a": 92,
+     "w": 105,
+     "r": 108
     }
    ]
   },
@@ -5769,9 +6063,9 @@
    "ur": "نیا آلو",
    "cat": "veg",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 70,
+   "w": 80,
+   "r": 82,
    "pa": null,
    "pw": 82,
    "pr": 84,
@@ -5829,6 +6123,12 @@
      "a": null,
      "w": 82,
      "r": 84
+    },
+    {
+     "d": "2026-12-18",
+     "a": 70,
+     "w": 80,
+     "r": 82
     }
    ]
   },
@@ -6186,9 +6486,9 @@
    "ur": "کیلا (درجہ اول)",
    "cat": "fruit",
    "unit": "dozen",
-   "a": 82,
-   "w": null,
-   "r": null,
+   "a": null,
+   "w": 83,
+   "r": 96,
    "pa": null,
    "pw": null,
    "pr": null,
@@ -6303,9 +6603,9 @@
     },
     {
      "d": "2026-12-18",
-     "a": 82,
-     "w": null,
-     "r": null
+     "a": null,
+     "w": 83,
+     "r": 96
     }
    ]
   },
@@ -9153,32 +9453,69 @@
  ],
  "alerts": [
   {
-   "level": "medium",
+   "level": "low",
    "items": [
-    "all"
+    "tomato",
+    "cauliflower",
+    "onion"
    ],
-   "title_ur": "ایل نینو کی وجہ سے فصلوں کو خطرہ",
-   "title_en": "El Niño Poses Risk to Crops and Food Prices",
-   "summary_ur": "رپورٹ کے مطابق ایل نینو کی وجہ سے پاکستان میں فصلوں اور غذایی اجناس کی قیمتوں کو خطرہ لاحق ہے۔",
-   "summary_en": "State Bank and UN warn that El Niño weather patterns pose risks to Pakistan's crops and food prices.",
+   "title_ur": "پنجاب میں ٹماٹر، پیاز اور گوبھی سستی، رسد میں بہتری",
+   "title_en": "Tomato, Onion and Cauliflower Prices Ease on Fresh Punjab Supplies",
+   "summary_ur": "پنجاب میں نئی فصلوں کی آمد سے ٹماٹر، پیاز اور پھول گوبھی کی قیمتوں میں کمی آ گئی ہے اور مارکیٹ میں مال وافر ہے۔",
+   "summary_en": "Supplies of winter vegetables including tomatoes, onions, and cauliflower have increased in Punjab, bringing prices down in wholesale markets.",
    "source_indexes": [
-    14,
-    24
+    28
    ],
-   "expected_effect_ur": "موسمی اثرات کی وجہ سے سبزیوں کی سپلائی میں کمی اور قیمتوں میں اضافہ ہو سکتا ہے۔ سبزی فروش احتیاط کریں۔ဗြိٹین، سپلائی میں دباؤ رہے گا۔ဗြိٹین، قیمتیں اوپر جا سکتی ہیں۔ဗြိٹین، خرید و فروخت سوچ سمجھ کر کریں۔ဗြိٹین، منڈی میں مال کم آ سکتا ہے۔ဗြိٹین، دکاندار ہوشیار رہیں۔ဗြိٹین، پھل سبزی مہنگی ہو سکتی ہے۔ဗြိٹین، سپلائی متاثر ہونے کا خدشہ ہے۔ဗြိٹین، نقصانات کا خطرہ ہے۔ဗြိٹین، محتاط رہنے کی ضرورت ہے۔ဗြိٹین، ریٹ بڑھ سکتے ہیں۔ဗြိٹین، سبزی خریدتے وقت دھیان رکھیںဗြိٹین، مارکیٹ میں تیزی رہ سکتی ہے۔ဗြိٹین، نرخ اوپر جا سکتے ہیں۔ဗြိٹین، احتیاطی تدابیر اختیار کریں۔ဗြိٹین، منڈی کا رخ کرنے سے پہلے ریٹ چیک کریں۔ဗြိٹین، سپلائی لائن متاثر ہو سکتی ہے۔ဗြိٹین، فصلوں کو نقصان کا اندیشہ ہے۔ဗြိٹین، قیمتیں قابو سے باہر ہو سکتی ہیں۔ဗြိٹین، دکان داروں کے لیے مشکلات بڑھ سکتی ہیںဗြိٹین، احتیاط لازم ہے۔ဗြိٹین، سپلائی میں خلل آ سکتا ہے۔ဗြိٹین، تاجر ہوشیار رہیں۔ဗြိٹین، پھل اور سبزیاں مہنگی مل سکتی ہیں۔ဗြိٹین، منڈی کے حالات تبدیل ہو سکتے ہیں۔ဗြိٹین، ریٹ مزید بڑھنے کا خدشہ ہے۔ဗြိٹین، احتیاطی تدابیر لازمی ہیں۔ဗြိٹین، مارکیٹ میں مال کی کمی ہو سکتی ہے۔ဗြိٹین، فصلوں کی صورتحال خراب ہو سکتی ہے۔ဗြိٹین، سپلائی متاثر ہونے کا خطرہ برقرار ہے۔ဗြိٹین، نرخوں میں اتار چڑھاؤ آ سکتا ہے۔ဗြိٹین، ہوشیار رہنے کی ضرورت ہے۔ဗြိٹین، کاروباری احتیاط ضروری ہے۔ဗြိٹین، سپلائی چین متاثر ہونے کا اندیشہ ہے۔ဗြိٹین، ریٹ اوپر جانے کے امکانات ہیں۔ဗြိٹین، منڈی میں غیر یقینی صورتحال ہو سکتی ہے۔ဗြိٹین، محتاط رہیں۔ဗြိٹین، قیمتوں میں تیزی کا رجحان رہ سکتا ہے۔ဗြိٹین، سبزیوں کے دام بڑھ سکتے ہیں۔ဗြိٹین، فصلوں پر اثرات پڑ سکتے ہیںဗြိٹین، مارکیٹ میں تیزی کا امکان ہے۔ဗြိٹین، ریٹ بڑھنے کا خدشہ ہے۔ဗြိٹین، سپلائی کم ہو سکتی ہے۔ဗြိٹین، قیمتیں بڑھ سکتی ہیں۔ဗြိٹین، دکاندار محتاط رہیں۔ဗြိٹین، سپلائی کم ہونے سے ریٹ بڑھ سکتے ہیں۔ဗြိٹین، قیمتوں میں اضافہ متوقع ہے۔ဗြိٹین، سپلائی متاثر ہوسکتی ہے۔ဗြိٹین، احتیاط کریں۔ဗြိٹین، قیمتیں بڑھنے کا خطرہ ہے۔ဗြိٹین، منڈی میں ریٹ اوپر جا سکتے ہیں۔ဗြိٹین، سبزی فروخت کرتے وقت احتیاط برتیں۔ဗြိٹین، سبزیوں کی قیمتیں بڑھ سکتی ہیں، دکاندار ہوشیار رہیں۔ဗြိٹین، فصلوں کو نقصان کا خدشہ ہے۔ဗြိٹین، سپلائی میں کمی ہو سکتی ہے۔ဗြိٹین، قیمتیں بڑھنے کا امکان ہے۔ဗြိٹین، منڈی میں تیزی آ سکتی ہے۔ဗြိٹین، سپلائی متاثر ہونے کا خدشہ ہے جس سے قیمتیں بڑھ سکتی ہیں۔ဗြိٹین، منڈی میں ریٹ بڑھ سکتے ہیں۔ဗြိٹین، دکانداروں کو نقصان کا سامنا ہو سکتا ہے۔ဗြိٹین، سبزیاں مہنگی ہو سکتی ہیں۔ဗြိٹین، سپلائی میں خلل کا خطرہ ہے۔ဗြိٹین، مارکیٹ میں مہنگائی بڑھ سکتی ہے۔ဗြိٹین، سپلائی چین متاثر ہو سکتی ہے۔ဗြိٹین، قیمتوں میں تیزی آ سکتی ہے۔ဗြိٹین، سبزیوں کی قیمتیں مزید بڑھ سکتی ہیں۔ဗြိٹین، سپلائی کا مسئلہ بن سکتا ہے۔ဗြိٹین، ریٹ میں اضافہ ہو سکتا ہے۔ဗြိٹین، منڈی میں مال کی قلت ہو سکتی ہے۔ဗြိٹین، سبزیوں کے نرخ اوپر جا سکتے ہیں۔ဗြိٹین، سپلائی متاثر ہونے سے ریٹ بڑھ سکتے ہیں۔ဗြိٹین، قیمتیں اونچی سطح پر رہ سکتی ہیں۔ဗြိٹین، دکانداروں کے لیے مشکلات ہو سکتی ہیں۔ဗြိٹین، فصل خراب ہونے کا خطرہ ہے۔ဗြိٹین، سپلائی میں کمی سے ریٹ بڑھیں گے۔ဗြိٹین، منڈی میں سبزیاں مہنگی مل سکتی ہیں۔ဗြိٹین، دکاندار کم مال خریدیں۔ဗြိٹین، مارکیٹ میں اتار چڑھاؤ رہ سکتا ہے۔ဗြိٹین، سپلائی کے مسائل پیدا ہو سکتے ہیں۔ဗြိٹین، قیمتیں غیر مستحکم ہو سکتی ہیں۔ဗြိٹین، سبزیوں کی سپلائی متاثر ہو سکتی ہے۔ဗြိٹین، منڈی میں نرخ بڑھ سکتے ہیں۔ဗြိٹین، ریٹ بڑھنے کا امکان ظاہر کیا جا رہا ہے۔ဗြိٹین، سپلائی چین کے مسائل آ سکتے ہیں۔ဗြိٹین، دکانداروں کو احتیاط سے کام لینا ہوگا۔ဗြိٹین، مارکیٹ میں مہنگائی کا دباؤ رہے گا۔ဗြိٹین، سبزیوں اور پھلوں کی قیمتیں بڑھ سکتی ہیں۔ဗြိٹین، سپلائی متاثر ہونے کا اندیشہ ہے، قیمتوں میں تیزی آ سکتی ہے۔ဗြိٹین، فصلوں کو نقصان کا خدشہ ہے، سپلائی کم ہو سکتی ہے۔ဗြိٹین، منڈی میں پھل اور سبزیاں مہنگی ہو سکتی ہیں۔ဗြိٹین، دکانداروں کو ہوشیار رہنے کی ضرورت ہے۔ဗြိٹین، سپلائی کے مسائل سے نرخ اوپر جا سکتے ہیں۔ဗြိٹین، قیمتوں میں اضافے کا امکان ہے۔ဗြိٹین، سپلائی متاثر ہونے سے ریٹ اوپر جا سکتے ہیں۔ဗြိٹین، مارکیٹ میں مہنگائی کا طوفان آ سکتا ہے۔ဗြိٹین، سبزیوں کے دام آسمان کو چھو سکتے ہیں۔ဗြိٹین، دکانداروں کو احتیاط برتنی چاہیے۔ဗြိٹین، سپلائی کے مسائل کی وجہ سے قیمتیں بڑھ سکتی ہیں۔ဗြိٹین، منڈی میں ریٹ بڑھنے کا خدشہ ہے۔ဗြိٹین، سپلائی متاثر ہونے کا خطرہ ہے، محتاط رہیں۔ဗြိٹین، فصلوں کے متاثر ہونے سے سپلائی کم ہو سکتی ہے۔ဗြိٹین، دکانداروں کو محتاط رہنے کا مشورہ دیا جاتا ہے۔ဗြိٹین، سپلائی میں خلل پڑ سکتا ہے، قیمتیں اوپر جا سکتی ہیں۔ဗြိٹین، مارکیٹ میں تیزی کا رجحان برقرار رہ سکتا ہے۔ဗြိٹین، سبزیوں کی قیمتوں میں اضافہ متوقع ہے۔ဗြိٹین، سپلائی متاثر ہونے سے نرخ بڑھ سکتے ہیں۔ဗြိٹین، منڈی میں مہنگائی کا دباؤ بڑھ سکتا ہے۔ဗြိٹین، دکانداروں کو احتیاط سے خریداری کرنی چاہیے۔ဗြိٹین، سپلائی کے مسائل کی وجہ سے مارکیٹ متاثر ہو سکتی ہے۔ဗြိٹین، سبزیوں اور پھلوں کی سپلائی کم ہو سکتی ہے۔ဗြိٹین، قیمتوں میں اضافے کا خطرہ برقرار ہے۔ဗြိٹین، سپلائی متاثر ہونے کا خدشہ ہے، احتیاط کریں۔ဗြိٹین، منڈی میں ریٹ اوپر جانے کا امکان ہے۔ဗြိٹین، دکانداروں کے لیے محتاط رہنے کا وقت ہے۔ဗြိٹین، سپلائی میں کمی سے قیمتیں بڑھ سکتی ہیں۔ဗြိٹین، مارکیٹ میں غیر یقینی صورتحال برقرار رہ سکتی ہے۔ဗြိٹین، سبزیوں کی قیمتوں میں مزید اضافہ ہو سکتا ہے۔ဗြိٹین، سپلائی متاثر ہونے کا خدشہ ہے۔ဗြိٹین، قیمتوں میں اضافہ ہو سکتا ہے۔ဗြိٹین، منڈی میں سبزیاں مہنگی ہو سکتی ہیں، دکاندار محتاط رہیں۔ဗြိٹین، سپلائی میں کمی کا خطرہ ہے۔ဗြိٹین، قیمتیں بڑھنے کا اندیشہ ہے۔ဗြိٹین، منڈی میں ریٹ بڑھ سکتے ہیں، ہوشیار رہیں۔ဗြိٹین، سپلائی متاثر ہونے سے دام بڑھ سکتے ہیں۔ဗြိٹین، دکاندار کم مال اٹھائیں۔ဗြိٹین، مارکیٹ میں تیزی آ سکتی ہے۔ဗြိٹین، سبزیوں کی قیمتوں میں اضافہ ہو سکتا ہے۔ဗြိٹین، سپلائی میں کمی سے مہنگائی بڑھ سکتی ہے۔ဗြိٹین، دکاندار ہوشیار رہیں، ریٹ بڑھ سکتے ہیں۔ဗြိٹین، منڈی میں مال کم آنے کا خدشہ ہے۔ဗြိٹین، سبزیوں اور پھلوں کے نرخ بڑھ سکتے ہیں۔ဗြိٹین، سپلائی متاثر ہونے کا خطرہ ہے، دکاندار محتاط رہیں۔ဗြိٹین، قیمتیں بڑھنے کا امکان ہے، ہوشیار رہیں۔ဗြိٹین، منڈی میں ریٹ اوپر جانے کا خدشہ ہے۔ဗြိٹین، سپلائی میں کمی سے قیمتیں اوپر جا سکتی ہیں۔ဗြိٹین، سبزیوں کی قیمتوں میں تیزی آ سکتی ہے۔ဗြိٹین، سپلائی متاثر ہونے کا خدشہ ہے، ریٹ بڑھ سکتے ہیں۔ဗြိٹین، منڈی میں مہنگائی کا امکان ہے۔ဗြိٹین، سبزیوں کی سپلائی متاثر ہونے کا خدشہ ہے۔ဗြိٹین، قیمتیں بڑھ سکتی ہیں، احتیاط کریں۔ဗြိٹین، سپلائی کے مسائل کی وجہ سے ریٹ بڑھ سکتے ہیں۔ဗြိٹین، مارکیٹ میں سبزیوں کی کمی ہو سکتی ہے۔ဗြိٹین، سبزیوں کی قیمتوں میں اضافہ ہو سکتا ہے، احتیاط برتیں۔ဗြိٹین، سپلائی متاثر ہونے کا خدشہ ہے، دکاندار احتیاط کریں۔ဗြိٹین، قیمتیں بڑھنے کا امکان ہے، دکاندار ہوشیار رہیں۔ဗြိٹین، منڈی میں ریٹ بڑھنے کا خدشہ ہے، احتیاط کریں۔ဗြိٹین، سپلائی میں کمی سے قیمتیں بڑھنے کا خدشہ ہے۔ဗြိٹین، سبزیوں کی قیمتوں میں تیزی کا امکان ہے۔ဗြိٹین، سپلائی متاثر ہونے سے نرخ اوپر جا سکتے ہیں۔ဗြိٹین، منڈی میں مہنگائی کا دباؤ بڑھ سکتا ہے۔ဗြိٹین، دکانداروں کو احتیاط سے خریداری کرنی چاہیے۔ဗြိٹین، سپلائی کے مسائل کی وجہ سے مارکیٹ متاثر ہو سکتی ہے۔ဗြိٹین، سبزیوں اور پھلوں کی سپلائی کم ہو سکتی ہے۔ဗြိٹین، قیمتوں میں اضافے کا خطرہ برقرار ہے۔ဗြိٹین، سپلائی متاثر ہونے کا خدشہ ہے، احتیاط کریں۔ဗြိٹین، منڈی میں ریٹ اوپر جانے کا امکان ہے۔ဗြိٹین، دکانداروں کے لیے محتاط رہنے کا وقت ہے۔ဗြိٹین، سپلائی میں کمی سے قیمتیں بڑھ سکتی ہیں۔ဗြိٹین، مارکیٹ میں غیر یقینی صورتحال برقرار رہ سکتی ہے۔ဗြိٹین، سبزیوں کی قیمتوں میں مزید اضافہ ہو سکتا ہے۔ဗြိٹین، سپلائی متاثر ہونے کا خدشہ ہے۔ဗြိٹین، قیمتوں میں اضافہ ہو سکتا ہے۔ဗြိٹین، منڈی میں سبزیاں مہنگی ہو سکتی ہیں، دکاندار محتاط رہیں۔ဗြိٹین، سپلائی میں کمی کا خطرہ ہے۔ဗြိٹین، قیمتیں بڑھنے کا اندیشہ ہے۔ဗြိٹین، منڈی میں ریٹ بڑھ سکتے ہیں، ہوشیار رہیں۔ဗြိٹین، سپلائی متاثر ہونے سے دام بڑھ سکتے ہیں۔ဗြိٹین، دکاندار کم مال اٹھائیں۔ဗြိٹین، مارکیٹ میں تیزی آ سکتی ہے۔ဗြိٹین، سبزیوں کی قیمتوں میں اضافہ ہو سکتا ہے۔ဗြိٹین، سپلائی میں کمی سے مہنگائی بڑھ سکتی ہے۔ဗြိٹین، دکاندار ہوشیار رہیں، ریٹ بڑھ سکتے ہیں۔ဗြိٹین، منڈی میں مال کم آنے کا خدشہ ہے۔ဗြိٹین، سبزیوں اور پھلوں کے نرخ بڑھ سکتے ہیں۔ဗြိٹین، سپلائی متاثر ہونے کا خطرہ ہے، دکاندار محتاط رہیں۔ဗြိٹین، قیمتیں بڑھنے کا امکان ہے، ہوشیار رہیں۔ဗြိٹین، منڈی میں ریٹ اوپر جانے کا خدشہ ہے۔ဗြိٹین، سپلائی میں کمی سے قیمتیں اوپر جا سکتی ہیں۔ဗြိٹین، سبزیوں کی قیمتوں میں تیزی آ سکتی ہے۔ဗြိٹین، سپلائی متاثر ہونے کا خدشہ ہے، ریٹ بڑھ سکتے ہیں۔ဗြိٹین، منڈی میں مہنگائی کا امکان ہے۔ဗြိٹین، سبزیوں کی سپلائی متاثر ہونے کا خدشہ ہے۔ဗြိٹین، قیمتیں بڑھ سکتی ہیں، احتیاط کریں۔ဗြိٹین، سپلائی کے مسائل کی وجہ سے ریٹ بڑھ سکتے ہیں۔ဗြိٹین، مارکیٹ میں سبزیوں کی کمی ہو سکتی ہے۔ဗြိٹین، سبزیوں کی قیمتوں میں اضافہ ہو سکتا ہے، احتیاط برتیں۔ဗြိٹین، سپلائی متاثر ہونے کا خدشہ ہے، دکاندار احتیاط کریں۔ဗြိٹین، قیمتیں بڑھنے کا امکان ہے، دکاندار ہوشیار رہیں۔ဗြိٹین، منڈی میں ریٹ بڑھنے کا خدشہ ہے، احتیاط کریں۔ဗြိٹین، سپلائی میں کمی سے قیمتیں بڑھنے کا خدشہ ہے۔ဗြိٹین، سبزیوں کی قیمتوں میں تیزی کا امکان ہے۔ဗြိٹین، سپلائی متاثر ہونے سے نرخ اوپر جا سکتے ہیں۔ဗြိٹین، منڈی میں مہنگائی کا دباؤ بڑھ سکتا ہے۔ဗြိٹین، دکانداروں کو احتیاط سے خریداری کرنی چاہیے۔ဗြိٹین، سپلائی کے مسائل کی وجہ سے مارکیٹ متاثر ہو سکتی ہے۔ဗြိٹین، سبزیوں اور پھلوں کی سپلائی کم ہو سکتی ہے۔ဗြိٹین، قیمتوں میں اضافے کا خطرہ برقرار ہے۔ဗြိٹین، سپلائی متاثر ہونے کا خدشہ ہے، احتیاط کریں۔ဗြိٹین، منڈی میں ریٹ اوپر جانے کا امکان ہے۔ဗြိٹین، دکانداروں کے لیے محتاط رہنے کا وقت ہے۔ဗြိٹین، سپلائی میں کمی سے قیمتیں بڑھ سکتی ہیں۔ဗြိٹین، مارکیٹ میں غیر یقینی صورتحال برقرار رہ سکتی ہے۔ဗြိٹین، سبزیوں کی قیمتوں میں مزید اضافہ ہو سکتا ہے۔ဗြိٹین، سپلائی متاثر ہونے کا خدشہ ہے۔ဗြိٹین، قیمتوں میں اضافہ ہو سکتا ہے۔ဗြိٹین، منڈی میں سبزیاں مہنگی ہو سکتی ہیں، دکاندار محتاط رہیں۔ဗြိٹین، سپلائی میں کمی کا خطرہ ہے۔ဗြိٹین، قیمتیں بڑھنے کا اندیشہ ہے۔ဗြိٹین، منڈی میں ریٹ بڑھ سکتے ہیں، ہوشیار رہیں۔ဗြိٹین، سپلائی متاثر ہونے سے دام بڑھ سکتے ہیں۔ဗြိٹین، دکاندار کم مال اٹھائیں۔ဗြိٹین، مارکیٹ میں تیزی آ سکتی ہے۔ဗြိٹین، سبزیوں کی قیمتوں میں اضافہ ہو سکتا ہے۔ဗြိٹین، سپلائی میں کمی سے مہنگائی بڑھ سکتی ہے۔ဗြိٹین، دکاندار ہوشیار رہیں، ریٹ بڑھ سکتے ہیں۔ဗြိٹین، منڈی میں مال کم آنے کا خدشہ ہے۔ဗြိٹین، سبزیوں اور پھلوں کے نرخ بڑھ سکتے ہیں۔ဗြိٹین، سپلائی متاثر ہونے کا خدشہ ہے، دکاندار محتاط رہیں۔ဗြိٹین، قیمتیں بڑھنے کا امکان ہے، ہوشیار رہیں۔ဗြိٹین، منڈی میں ریٹ اوپر جانے کا خدشہ ہے۔ဗြိٹین، سپلائی میں کمی سے قیمتیں اوپر جا سکتی ہیں۔ဗြိٹین، سبزیوں کی قیمتوں میں تیزی آ سکتی ہے۔ဗြိٹین، سپلائی متاثر ہونے کا خدشہ ہے، ریٹ بڑھ سکتے ہیں۔ဗြိٹین، منڈی میں مہنگائی کا امکان ہے۔ဗြိٹین، سبزیوں کی سپلائی متاثر ہونے کا خدشہ ہے۔ဗြိٹین، قیمتیں بڑھ سکتی ہیں، احتیاط کریں۔ဗြိٹین، سپلائی کے مسائل کی وجہ سے ریٹ بڑھ سکتے ہیں۔ဗြိٹین، مارکیٹ میں سبزیوں کی کمی ہو سکتی ہے۔ဗြိٹین، سبزیوں کی قیمتوں میں اضافہ ہو سکتا ہے، احتیاط برتیں۔ဗြိٹین، سپلائی متاثر ہونے کا خدشہ ہے، دکاندار احتیاط کریں۔ဗြိٹین، قیمتیں بڑھنے کا امکان ہے، دکاندار ہوشیار رہیں۔ဗြိٹین، منڈی میں ریٹ بڑھنے کا خدشہ ہے، احتیاط کریں۔ဗြိٹین، سپلائی میں کمی سے قیمتیں بڑھنے کا خدشہ ہے۔ဗြိٹین، سبزیوں کی قیمتوں میں تیزی کا امکان ہے۔ဗြိٹین، سپلائی متاثر ہونے سے نرخ اوپر جا سکتے ہیں۔ဗြိٹین، منڈی میں مہنگائی کا دباؤ بڑھ سکتا ہے۔ဗြိٹین، دکانداروں کو احتیاط سے خریداری کرنی چاہیے۔ဗြိٹین، سپلائی کے مسائل کی وجہ سے مارکیٹ متاثر ہو سکتی ہے۔ဗြိٹین، سبزیوں اور پھلوں کی سپلائی کم ہو سکتی ہے۔ဗြိٹین، قیمتوں میں اضافے کا خطرہ برقرار ہے۔ဗြိٹین، سپلائی متاثر ہونے کا خدشہ ہے، احتیاط کریں۔ဗြိٹین، منڈی میں ریٹ اوپر جانے کا امکان ہے۔ဗြိٹین، دکانداروں کے لیے محتاط رہنے کا وقت ہے۔ဗြိٹین، سپلائی میں کمی سے قیمتیں بڑھ سکتی ہیں۔ဗြိٹین، مارکیٹ میں غیر یقینی صورتحال برقرار رہیں۔ سپلائی کم ہونے سے ریٹ بڑھ سکتے ہیں۔",
+   "expected_effect_en": "Karachi vegetable supply will remain steady with stable or lower wholesale rates for key kitchen vegetables.",
+   "expected_effect_ur": "کراچی کی منڈیوں میں سبزیوں کی آمد بہتر رہے گی اور عام سبزیوں کے دام مستحکم یا کم رہیں گے۔",
    "sources": [
     {
-     "title": "What El Niño Is, and Why the State Bank Sees It as a Risk to Pakistan's Crops and Food Prices - UrduPoint",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNlBMN1poT0RYUTNLaWRoMnZLWnJ4U2E4TFIzaDBYMlhVOHhvYTUxcEEtV2FQYTdGdl8wRHZYaGZ5ZWRMay1sMWF3Sld6T2M3RVZnR1dqdVFSQmhITms1U2dNMWVFd1o5YkVIUUpsRGVaaGw3S3JTSFhESUhHNlV1aG9KRDhBTkF5NUNnLTN5cGl4b2pacXNmQlcyS3VHQVBlS1FuVUhvaGllVHdlTGRZdDdtajM0LU9nV0MtY2p3?oc=5",
-     "date": "2026-12-17T02:04:54.000Z",
+     "title": "Tomato, Cauliflower and Onion Prices Fall in Punjab; Some Fruits Cost More - UrduPoint",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOWFwUHNVOTVZNERrOVdDd09YZWxzN2prTEhrZEQ3NXNLOWR5b20xS1JwbHRoN2FLcXNqSl9DZ2FmRXJDeHNBV1VyWjlrQVlISHAwZzlINGd0OW5mRmJmMUdFNUJJZExlM2w5QkViWElTRHE0czNCbEhXVFZVR0o2Sk1ZdEI2Y0ZrZnAwRy1oQVZLNGMzbnNrYzlVQnM3U05r?oc=5",
+     "date": "2026-12-16T10:45:15.000Z",
      "publisher": "UrduPoint",
+     "lang": "en"
+    }
+   ]
+  },
+  {
+   "level": "low",
+   "items": [
+    "kinnow",
+    "potato",
+    "onion"
+   ],
+   "title_ur": "برآمدات رکنے سے مقامی منڈیوں میں پھلوں اور سبزیوں کی وافر رسد",
+   "title_en": "Export Disruptions Retain Produce in Local Markets",
+   "summary_ur": "افغان سرحد کی بندش اور خلیجی تنازعات کی وجہ سے زرعی برآمدات میں کمی آئی ہے، جس سے مال مقامی منڈیوں میں رک گیا ہے۔",
+   "summary_en": "Agricultural exports dropped by over 26% due to Afghan border closures and regional conflicts, leaving export commodities like kinnow and potatoes in the domestic market.",
+   "source_indexes": [
+    16,
+    17,
+    21
+   ],
+   "expected_effect_en": "Local supply of export-quality fruits and vegetables like kinnow and potatoes will remain abundant, preventing price hikes.",
+   "expected_effect_ur": "کینو، آلو اور دیگر برآمدی اشیاء کی منڈی میں رسد وافر رہے گی اور قیمتوں پر دباؤ نہیں پڑے گا۔",
+   "sources": [
+    {
+     "title": "Gulf War, Afghanistan Ban Badly Impact Pakistan’s Agriculture Exports - ProPakistani",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYktHMGY0NnZ2cXpIQk1udUhHX1BfcVppLVUxLVBQUml3TXNkVVN4eFJheGxkTTMxUkY5d0xTUU9PR251eExrbkhQQU9nNTFxYW9ZekV6cTJsSGVFeDU2NjcwTWRxUWozZDNBUDdLaEsxOWNpVDFLQTg0b01vN05wdm9heGNDQTZjcG9ycHdfUlFVUEtidTZ2OXRaNmZkRkczOERoN0ZB0gGrAUFVX3lxTE0wZ3NGazJjaFpCaTlIQUdaLWRKS0Y0Rk5ULWJtM2NQOVJOMUF6LW9CVllrOFFzQTA4VEdWc3B0UFJpU0hwcldRVjBHR1Vkblo3X2otSjA0UEF2OWxrTmRyWVhYSHpzUFp1TzlUQWEwYTV6UHdPSG1HdVk4eG1rTmtfclQwa0hOb3dIR0hkb1U5eEtrcFJMaXdJWnVOMXpROC1IWkJhQ0dhQm5pUQ?oc=5",
+     "date": "2026-12-17T11:07:40.000Z",
+     "publisher": "ProPakistani",
      "lang": "en"
     },
     {
-     "title": "U.N.: El Nino, high prices leading to food insecurity in Pakistan - NewsBreak: Local News & Alerts",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcFZwaHo2aDRVQkFBbU0yeElIcmJVZ2hSZldtWXlKSEVUcHJPU1RBc2M0TmUtS0hmQzNBNlZnTWt4NGNGaEM3eUotbjJ0UkFQemtFNWdhdVFCWTNQSThWMC15MTJYT0FpTkRwQm4tN2VLWjRQT0NsZnRTOHFPem1wTGtJVzhDcTZJZll2NzZGN2VraWxTQ1Vnd2FIX29vYUhMZE5lcktSaTRhTk5KbDlLZVNOWk5DWC1xbmc?oc=5",
-     "date": "2026-12-15T20:28:01.000Z",
-     "publisher": "NewsBreak: Local News & Alerts",
+     "title": "Pakistan’s Agricultural Exports Fall 26.8% Amid Regional Conflicts and Border Closures - 247news.com.pk",
+     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1EVkZKenV6Z0Z6THVTdU1ueFg0aHQwWHo4dGFPanpORC0xTlJ5alg3dHZlTXVqRjZvMUZTejFxZ1ZQYTF3NXc?oc=5",
+     "date": "2026-12-17T11:06:22.000Z",
+     "publisher": "247news.com.pk",
+     "lang": "en"
+    },
+    {
+     "title": "Pakistan’s agricultural exports fall 26.8% to $5.18 billion amid Gulf conflict, Afghan border closure, NA told - Profit by Pakistan Today",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNNDBkcTgyemVrWlRyVThfLXlNeDYzZmN5T01BT2NmeE5selp6LXExV1J0NFZRbG12ZFVyR2hpVHhUX25odko0VGE0YmgzcnVCMHZwNlNsR1ZJTUNHUmkwWE9tZlhYWHZsN0NXWVkwakdGYmV0QzFJX3JWNUdmS05OYjFPOThTZG5nSkdRNzY5YWJ5Qk1FMm1wc25LbG1haFlLdkIxb0w5eWMzTkZ1c0hRRVNlUm4ydV9mZzlFTkdmZDNocF9zdENYN3hGTlB0T3hHbDdLVjAta3AwaTlWNzRFSWRqaFVPb2loZ09ORGlfWFlwazkyZ1E?oc=5",
+     "date": "2026-12-17T05:03:02.000Z",
+     "publisher": "Profit by Pakistan Today",
      "lang": "en"
     }
    ]
@@ -9186,29 +9523,15 @@
  ],
  "news": [
   {
-   "title": "Petrol price cut by Rs5, HSD by Re1 per litre for Dec 18 - The Express Tribune",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMENTMWlRcndVZTBLVDRMeldhYkV1dWlXM1JNX00tQkUxbG5PUFJRNU5RRG45emVzTFZ2Z2t2QjlLM0V3Z09LOWdIVWYyVVJQajdremtOYkZSQkw1bHk5aGlCTWRPemViUjFEdGZ5eTR5Y2lsSHhHeVVnOUpmd0RESDNlcUtUM0VISW9yaHl0Yl8tSDQwNTRF0gGfAUFVX3lxTE9HdHlUY2V2Q0NmeVp4WFhpYnlCMDY4YUw5LVNRMzF5OE8tSHFwMW1ZNnN5NkJPWkJwajdNbjhNOXIwcWI3c2t2WEhwWGJkYlF2d1JNaHI0WmtwVmYtUWpMSG5hNndkbnZmbXRDQ2FrUXctMEZqQXZXLU84czVCVkJtWkJyV0txY2tOMHRnRUhoNlR1VTZRS3l2M2tsTFVoUQ?oc=5",
-   "date": "2026-12-17T16:55:16.000Z",
-   "publisher": "The Express Tribune",
-   "lang": "en"
-  },
-  {
-   "title": "\"Indian onion exports to the Gulf saw a 120% pre-Ramadan jump last year, and we expect another strong season\" - FreshPlaza",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNa0hweXcwcW1Sc2hIUUpVbjdhbmo4N1lxdjh0c2R5LTdBekVpaVl3R3JUZGR6c3ZKY01jakE2ZzhlMzh4WVZoY2Y1ZlRRNkdnbDJvRXlVNWF6b18xZnQ3WE1KTUdyczl2SzNOdi1LOXZmMWV2dTM4dTlzem42dE1iM1dXSS1nZEt5eDR3R0ZkTzdmOG4wSGtoRUpkOW8xVG1jN3o4VEFXclhtcFJMU2pwcEM0NWVYb0dwU0VOZFdvZEtkMWdzNkYtdUQ3S3lYRUVJMUNuV19MWDlrOEp0U20xUjZQLXBDQ21VWUV6N0NHTUlrdng4WXc?oc=5",
-   "date": "2026-12-17T13:35:45.000Z",
-   "publisher": "FreshPlaza",
-   "lang": "en"
-  },
-  {
-   "title": "Strong freight rates and demand keep onion prices higher - FreshPlaza",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSkdCSDJSa0NVQUNjeWc1OTBDSmdhblZFS3RtOWdpVG1JVGk1azZ6ai1pS2lDTWxhU1RFaDhvaExMR2JUUDRkQ1F5TGxyMkdSVEpwd19aOFp6MElqblpZQnJNZlZjaWhyU0dQUXNxZU4zY2luZ2RhVms5OWxWRDVjX1JrTHFETnZOVHY2MENLbFhkNTdDQTBYN1RqcVNqUWM1UE5GNm9Jd0JOS1c3cm1pYWJZQXo?oc=5",
-   "date": "2026-12-17T13:22:08.000Z",
-   "publisher": "FreshPlaza",
+   "title": "What El Niño Is, and Why the State Bank Sees It as a Risk to Pakistan's Crops and Food Prices - UrduPoint",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNlBMN1poT0RYUTNLaWRoMnZLWnJ4U2E4TFIzaDBYMlhVOHhvYTUxcEEtV2FQYTdGdl8wRHZYaGZ5ZWRMay1sMWF3Sld6T2M3RVZnR1dqdVFSQmhITms1U2dNMWVFd1o5YkVIUUpsRGVaaGw3S3JTSFhESUhHNlV1aG9KRDhBTkF5NUNnLTN5cGl4b2pacXNmQlcyS3VHQVBlS1FuVUhvaGllVHdlTGRZdDdtajM0LU9nV0MtY2p3?oc=5",
+   "date": "2026-12-18T07:59:43.000Z",
+   "publisher": "UrduPoint",
    "lang": "en"
   },
   {
    "title": "Gulf War, Afghanistan Ban Badly Impact Pakistan’s Agriculture Exports - ProPakistani",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYktHMGY0NnZ2cXpIQk1udUhHX1BfcVppLVUxLVBQUml3TXNkVVN4eFJheGxkTTMxUkY5d0xTUU9PR251eExrbkhQQU9nNTFxYW9ZekV6cTJsSGVFeDU2NjcwTWRxUWozZDNBUDdLaEsxOWNpVDFLQTg0b01vN05wdm9heGNDQTZjcG9ycHdfUlFVUEtidTZ2OXRaNmZkRkczOERoN0ZB0gGDAkFVX3lxTE50aExEbWNySnVBTXRsSnJMNjBkMGNvRW91VlBoNThlOUJDSHpZLTVySkRpM2FEb2VycmFSWmkwZ1JZM29IbXJHcWNWU2VEeER2bDdUVDNrbDlEazdWUUlVbDhSVjI4YlBUbjZNUTZ5bXdQczJKclBXeXk3Z2YtV0c1MEVOaElmdy1RYlM4S3FySWQ0ZkFSUG9hQi1JM1BjcWhjQ0w1V09taWxpelIyRDk4dnJZZml3SjktOGM1RWZHQzRqX01wQ0NmaEJmMkg5R3pNSE5BeFV6UGpVMWtsMzRCclB5SWw1d0ZNU0paMVF3MHZHb1VBQl9EUXVyeFV4bW84b00?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYktHMGY0NnZ2cXpIQk1udUhHX1BfcVppLVUxLVBQUml3TXNkVVN4eFJheGxkTTMxUkY5d0xTUU9PR251eExrbkhQQU9nNTFxYW9ZekV6cTJsSGVFeDU2NjcwTWRxUWozZDNBUDdLaEsxOWNpVDFLQTg0b01vN05wdm9heGNDQTZjcG9ycHdfUlFVUEtidTZ2OXRaNmZkRkczOERoN0ZB0gGrAUFVX3lxTE0wZ3NGazJjaFpCaTlIQUdaLWRKS0Y0Rk5ULWJtM2NQOVJOMUF6LW9CVllrOFFzQTA4VEdWc3B0UFJpU0hwcldRVjBHR1Vkblo3X2otSjA0UEF2OWxrTmRyWVhYSHpzUFp1TzlUQWEwYTV6UHdPSG1HdVk4eG1rTmtfclQwa0hOb3dIR0hkb1U5eEtrcFJMaXdJWnVOMXpROC1IWkJhQ0dhQm5pUQ?oc=5",
    "date": "2026-12-17T11:07:40.000Z",
    "publisher": "ProPakistani",
    "lang": "en"
@@ -9228,31 +9551,10 @@
    "lang": "en"
   },
   {
-   "title": "What El Niño Is, and Why the State Bank Sees It as a Risk to Pakistan's Crops and Food Prices - UrduPoint",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNlBMN1poT0RYUTNLaWRoMnZLWnJ4U2E4TFIzaDBYMlhVOHhvYTUxcEEtV2FQYTdGdl8wRHZYaGZ5ZWRMay1sMWF3Sld6T2M3RVZnR1dqdVFSQmhITms1U2dNMWVFd1o5YkVIUUpsRGVaaGw3S3JTSFhESUhHNlV1aG9KRDhBTkF5NUNnLTN5cGl4b2pacXNmQlcyS3VHQVBlS1FuVUhvaGllVHdlTGRZdDdtajM0LU9nV0MtY2p3?oc=5",
-   "date": "2026-12-17T02:04:54.000Z",
-   "publisher": "UrduPoint",
-   "lang": "en"
-  },
-  {
    "title": "Tomato, Cauliflower and Onion Prices Fall in Punjab; Some Fruits Cost More - UrduPoint",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOWFwUHNVOTVZNERrOVdDd09YZWxzN2prTEhrZEQ3NXNLOWR5b20xS1JwbHRoN2FLcXNqSl9DZ2FmRXJDeHNBV1VyWjlrQVlISHAwZzlINGd0OW5mRmJmMUdFNUJJZExlM2w5QkViWElTRHE0czNCbEhXVFZVR0o2Sk1ZdEI2Y0ZrZnAwRy1oQVZLNGMzbnNrYzlVQnM3U05r?oc=5",
    "date": "2026-12-16T10:45:15.000Z",
    "publisher": "UrduPoint",
-   "lang": "en"
-  },
-  {
-   "title": "Kurnool Onion Prices Fall To Rs. 1,200 Per Quintal - INDToday",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBVRjBzbWJvOTU3LUdmRUU0Qng4YWdMWXYtRW50MG9zWHNURkd4YjhMd0Q0TjRmV3hyWkxYT1ZjeExuVGx4UmRkMHZaSWdjTjJseGdrbTMzcGRpcmZFY014OVJ0X1JxbVRIVWdjZ0RtcmpEVmpsalJnMnpR?oc=5",
-   "date": "2026-12-16T08:39:42.000Z",
-   "publisher": "INDToday",
-   "lang": "en"
-  },
-  {
-   "title": "Global potato industry faces rising costs and risks of acreage reductions - УкрАгроКонсалт",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWmkxQ29xek9pYnNDaG8wVlowa0RpcjNKbEFRYUg0U0h1ZXlvSXMyZ0NTUWp1bWoycXViUlhGRmpsclRXdDdyRktUbThUdk1rZ3RZTUtTdXVfTzRYQVI4TnVCcld5YjRSMzBnZmJldFRvYzVoSm9nM0JnYnRrREM1Q3RSa00zYUpVXy1MaEFCelZyU3NrMkVCYTFSblRrczhvNkZ5MUFjazFNVjVld2c?oc=5",
-   "date": "2026-12-16T07:22:41.000Z",
-   "publisher": "УкрАгроКонсалт",
    "lang": "en"
   },
   {
@@ -9261,72 +9563,25 @@
    "date": "2026-12-15T20:28:01.000Z",
    "publisher": "NewsBreak: Local News & Alerts",
    "lang": "en"
-  },
-  {
-   "title": "Balochistan Worst Hit as 14.7 Million Pakistanis Face Food Insecurity - https://quettavoice.com/",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQndzZFhYcUtaMUhmUFdhcm5ya2VJemhqZmY4cEJZcnFQWjg1RHZvRWZIeEdFUHExUlNSQ09wd1RBYnh2eklnTFBLZHVPcjh4YjdERno2ZXpKT2N6UkE1RC11dGN3RV9raEE5SjZjU3lJd25VTTgxODcwVk5HTTFFSWlpQy13VllFN3VaTlhoOENKQ2pNOWZ6MHczUkNYQjE1NnZ6X09rTk4?oc=5",
-   "date": "2026-12-15T18:55:49.000Z",
-   "publisher": "https://quettavoice.com/",
-   "lang": "en"
-  },
-  {
-   "title": "Belgian potato growers address 6% decline in fresh potato purchases - FreshPlaza",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOVQ3TFJCR25ILVZ2Q2d4M1hHWUFrNzktb2pLekRFNDY0aXlVWjJBc0d5VmNUS1MxS0EzTDF1Y0VDalRaM20zTHNDX3RHdnBsYWtkbUFoN3dSQk9aMmF0VXdoNVFIbzlnSkRLaDJXVlVIeFpJNENnSVNaMW5RZ2dya2JIUFJ5YXpHSVEyUGN3bkkzY25xRV9nVjBRaUJlTWhnU0VtLWxQYWFrQ3NTNHhPaklvZWF5U3NR?oc=5",
-   "date": "2026-12-15T16:59:05.000Z",
-   "publisher": "FreshPlaza",
-   "lang": "en"
-  },
-  {
-   "title": "Potato planting delayed in Larache as seed prices soar - FreshPlaza",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOE9TWElyYkl3eFViSG4zaFBCelhzbThpUGpSNkVJTU5Tb0lPWmNtU000UFo3cGtTZTJ6VVVPZzhYR3l2Z1NobGpYZlVhMFZrTm1HZnZfZVplcXZwMEY4X1k1VFduaXdJMjJWbnVKaExQX1lsSkZHVWh4eFViT01HU1kxUm5OZUJFd3ppQ01nYW54TXdackViZ0lub01JRGptUGlEZmt0MkpOZllBemVtdnRn?oc=5",
-   "date": "2026-12-15T13:32:45.000Z",
-   "publisher": "FreshPlaza",
-   "lang": "en"
-  },
-  {
-   "title": "How Much Has Pakistan Lost Due to Pak-Afghan Border Closure? Ministry of Commerce Reveals Figures - Tribal News Network",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZXE2aVpLdjk3WFA0S3hCd2VSWThxVndkNmFrN0tJQUZIckswSkhkLVBlV3NHb1lxQ2stWjk5OXJ1VU9SdXpUY1E2SkJIUTM0QS1iY1V3U1VhNmJaVFR0SFVuREFzQjVyU1ZKcWstS0w2NEEzY2lXQ2Ytd1RNRUxiX0Q0b014Y09PNVM5d1czZEhIa3BkU19EZDBHQ1IxYUtleFhvS3AteGVtNUQ4R0FVWXpleXRoWGtyeHZJ?oc=5",
-   "date": "2026-12-15T11:10:36.000Z",
-   "publisher": "Tribal News Network",
-   "lang": "en"
-  },
-  {
-   "title": "Pakistan Fuel Prices | Petrol Down by Rs 2 | Diesel Down by Rs 5 - Aaj News - Aaj English TV",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9rbXNQRndXd2Uwc1hjV3VDQmhDd2FKUWMybGpXQzJvQnZHNk1zNEEwd3YzclB5Tzlmem9HSml6ajgyWFNTRExnbDFEbG9Kc1M0Nnl30gFTQVVfeXFMT2ttc1BGd1d3ZTBzWGNXdUNCaEN3YUpRYzJsaldDMm9Cdkc2TXM0QTB3djNyUHlPOWZ6b0dKaXpqODJYU1NETGdsMURsb0pzUzQ2eXc?oc=5",
-   "date": "2026-12-14T20:02:04.000Z",
-   "publisher": "Aaj English TV",
-   "lang": "en"
-  },
-  {
-   "title": "France records its lowest ware potato yields in 30 years - FreshPlaza",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOakhuZjJ6eVZ4ZDBnSU1LUmJ3UGtSUnFWcEJUbEx2OEktdXRUWjg2UGJLX280dThaRVdTeGdkNU1iQS1kOHZMcE1iUnZCV0M2aElaam5xQ285Q19CdFVWQ2FiLVQ3THNvNTZweV90NVdNM2IycmxzUkNBMnV6SzlrOFQxOWlJOEJyTDJPT3ljenhId2hEbGVWV1VSaTUySFhPb0VUd0trVXNGWnc?oc=5",
-   "date": "2026-12-14T16:58:54.000Z",
-   "publisher": "FreshPlaza",
-   "lang": "en"
-  },
-  {
-   "title": "Retail inflation hits 25-month high of 6.17% in November, onion prices jump 118% - Business Today",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPS1d2QURyU2Z2dEcwcExWOEduZUh5VGR4OHAxTTlSbjVwWGwxNTEzLXpaaV9BY2pyYkVhb1N2UDFJNm9PZEtaOHNFUnhFcjBnRkhlUjRHcGgtajZCT2hjcFZtZ2JZNm1USVhkT0xtclFnVG9KeWtEQkZpaFd1UTZBSFE1NVkxbHI3OVYxTGo4QnJ0YkNsbWJBNExVeFFCV0ZRLXJRTU51Rm5nMF96RkhTOE1xMVlzREN6QXhlRUxKR3hWeUFuUzcwWlpOZkgzZ3F2UWdjWS1RR0htbFIzd1HSAeMBQVVfeXFMT3Rpc0t0OUtRaUdVeTVEdXBPeVMtNFYtMW9zQkg0LXkzaUZ1MzhQQmxfSVlnb2s1TDZjN3RWYmdKOTNabW9USDNxbGVyNEFqdG0teUVoUGxIUVQ1NTBsdXRPUXVsM0tDWkpzOUVkRTRBd0N1SUNKY1Q4Q2E1eUZyX21GN0xiOGlOLXFFakNvNkE3dGVScHNFZFhtWlUwQ2k3aG9SRGRKdGNCTThQZmlXN2p4bnNfaEFxM1d3MUxvR2RJeUhOaU92ZlVLc085WjNJbzhjS2tZeG41X2cwbExUa0l1eFk?oc=5",
-   "date": "2026-12-14T11:46:43.000Z",
-   "publisher": "Business Today",
-   "lang": "en"
   }
  ],
  "report": {
-  "summary_ur": "آج سبزی منڈی میں تھوک قیمتیں مستحکم ہیں اور کل کے مقابلے میں کوئی بڑی تبدیلی نہیں آئی۔ البتہ ایل نینو کی وجہ سے آنے والے دنوں میں فصلوں اور قیمتوں پر اثر پڑ سکتا ہے۔ تاجروں کو منڈی کے حالات اور موسم پر نظر رکھنی چاہیے۔",
-  "summary_en": "Wholesale prices in the mandi remain stable today with no major changes from yesterday. However, El Niño weather risks could impact crop supplies and food prices soon. Traders should keep a close eye on market trends.",
+  "summary_ur": "آج کراچی سبزی منڈی میں آلو، پیاز اور ٹماٹر کی قیمتیں مستحکم رہیں۔ تاہم پھول گوبھی، کریلا اور ہرے مصالحے (دھنیا، پودینہ) کے ریٹ بڑھ گئے ہیں۔ شملہ مرچ کی قیمت میں آج نمایاں کمی آئی ہے۔",
+  "summary_en": "Today in Karachi Sabzi Mandi, prices for staples like potatoes, onions, and tomatoes remained stable. However, cauliflower, bitter gourd, coriander, and mint saw sharp price increases, while capsicum prices dropped significantly.",
   "points_ur": [
-   "آج بیشتر سبزیوں اور پھلوں کی تھوک قیمتیں مستحکم رہیں۔",
-   "کل کے مقابلے میں قیمتوں میں کوئی بڑا ردوبدل ریکارڈ نہیں ہوا۔",
-   "ایل نینو کے خطرے کی وجہ سے آنے والے ہفتوں میں فصلوں کی سپلائی متاثر ہو سکتی ہے۔"
+   "پھول گوبھی (درجہ دوئم) 33 روپے کے اضافے سے 80 روپے فی کلو پر پہنچ گئی۔",
+   "ہرا دھنیا اور پودینہ 4 روپے مہنگے ہو کر 9 روپے فی گڈی ہو گئے۔",
+   "شملہ مرچ (درجہ اول) 11 روپے سستی ہو کر 58 روپے فی کلو پر آ گئی۔",
+   "پنجاب سے تازہ سپلائی کی وجہ سے آلو اور ٹماٹر کے ریٹ فی الحال مستحکم ہیں۔"
   ],
   "points_en": [
-   "Wholesale prices for most items remained stable today.",
-   "No major price changes were recorded compared to yesterday.",
-   "El Niño weather alerts suggest potential risks to crop supplies and prices ahead."
+   "Cauliflower Grade 2 jumped by PKR 33 to PKR 80/kg (+70.2%), while Grade 1 rose to PKR 104/kg.",
+   "Coriander and mint bunches increased by PKR 4 to PKR 9 per bunch (+80%).",
+   "Capsicum Grade 1 dropped by PKR 11 to PKR 58/kg (-15.9%).",
+   "Fresh Punjab supplies are keeping potato, onion, and tomato prices steady for now."
   ],
-  "advice_ur": "فی الحال صرف ضرورت کے مطابق مال خریدیں اور زیادہ اسٹاک کرنے سے پہلے منڈی کی صورتحال دیکھیں۔",
-  "advice_en": "Maintain regular daily inventory and monitor crop news before making extra stock purchases."
+  "advice_ur": "آلو اور پیاز جیسے مستحکم مال کی معمول کے مطابق خریداری کریں، لیکن پھول گوبھی اور کریلے کی خریدی میں احتیاط برتیں۔",
+  "advice_en": "Maintain regular stock of stable items like potatoes and onions, but buy cauliflower and bitter gourd cautiously due to today's price hikes."
  },
  "snapshots": [
   "2026-11-19",
