@@ -1,69 +1,56 @@
 {
  "alerts": [
   {
-   "level": "low",
+   "level": "high",
    "items": [
-    "tomato",
-    "cauliflower",
-    "onion"
+    "all"
    ],
-   "title_ur": "پنجاب میں ٹماٹر، پیاز اور گوبھی سستی، رسد میں بہتری",
-   "title_en": "Tomato, Onion and Cauliflower Prices Ease on Fresh Punjab Supplies",
-   "summary_ur": "پنجاب میں نئی فصلوں کی آمد سے ٹماٹر، پیاز اور پھول گوبھی کی قیمتوں میں کمی آ گئی ہے اور مارکیٹ میں مال وافر ہے۔",
-   "summary_en": "Supplies of winter vegetables including tomatoes, onions, and cauliflower have increased in Punjab, bringing prices down in wholesale markets.",
+   "title_ur": "ایل نینو اور موسمیاتی تبدیلیوں سے فصلوں کو خطرہ",
+   "title_en": "El Nino and climate risks threaten crops",
+   "summary_ur": "اسٹیٹ بینک اور اقوام متحدہ نے خبردار کیا ہے کہ ایل نینو کی وجہ سے پاکستان میں فصلوں اور خوراک کی قیمتوں کو شدید خطرات لاحق ہیں۔",
+   "summary_en": "State Bank and UN warn that El Nino poses a major risk to Pakistan's crops and food prices.",
    "source_indexes": [
-    28
+    9,
+    33
    ],
-   "expected_effect_en": "Karachi vegetable supply will remain steady with stable or lower wholesale rates for key kitchen vegetables.",
-   "expected_effect_ur": "کراچی کی منڈیوں میں سبزیوں کی آمد بہتر رہے گی اور عام سبزیوں کے دام مستحکم یا کم رہیں گے۔",
+   "expected_effect_ur": "آنے والے دنوں میں سبزیوں کی فصلیں متاثر ہو سکتی ہیں اور مہنگائی بڑھنے کا خدشہ ہے۔ سبزی فروش ہوشیار رہیں۔امیون۔مال کا ذخیرہ نہ کریں۔', expected_effect_en: 'Crops may be damaged, leading to potential supply shortages and higher prices in the coming weeks.'",
    "sources": [
     {
-     "title": "Tomato, Cauliflower and Onion Prices Fall in Punjab; Some Fruits Cost More - UrduPoint",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOWFwUHNVOTVZNERrOVdDd09YZWxzN2prTEhrZEQ3NXNLOWR5b20xS1JwbHRoN2FLcXNqSl9DZ2FmRXJDeHNBV1VyWjlrQVlISHAwZzlINGd0OW5mRmJmMUdFNUJJZExlM2w5QkViWElTRHE0czNCbEhXVFZVR0o2Sk1ZdEI2Y0ZrZnAwRy1oQVZLNGMzbnNrYzlVQnM3U05r?oc=5",
-     "date": "2026-12-16T10:45:15.000Z",
+     "title": "What El Niño Is, and Why the State Bank Sees It as a Risk to Pakistan's Crops and Food Prices - UrduPoint",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNlBMN1poT0RYUTNLaWRoMnZLWnJ4U2E4TFIzaDBYMlhVOHhvYTUxcEEtV2FQYTdGdl8wRHZYaGZ5ZWRMay1sMWF3Sld6T2M3RVZnR1dqdVFSQmhITms1U2dNMWVFd1o5YkVIUUpsRGVaaGw3S3JTSFhESUhHNlV1aG9KRDhBTkF5NUNnLTN5cGl4b2pacXNmQlcyS3VHQVBlS1FuVUhvaGllVHdlTGRZdDdtajM0LU9nV0MtY2p3?oc=5",
+     "date": "2026-12-18T07:59:43.000Z",
      "publisher": "UrduPoint",
+     "lang": "en"
+    },
+    {
+     "title": "U.N.: El Nino, high prices leading to food insecurity in Pakistan - NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcFZwaHo2aDRVQkFBbU0yeElIcmJVZ2hSZldtWXlKSEVUcHJPU1RBc2M0TmUtS0hmQzNBNlZnTWt4NGNGaEM3eUotbjJ0UkFQemtFNWdhdVFCWTNQSThWMC15MTJYT0FpTkRwQm4tN2VLWjRQT0NsZnRTOHFPem1wTGtJVzhDcTZJZll2NzZGN2VraWxTQ1Vnd2FIX29vYUhMZE5lcktSaTRhTk5KbDlLZVNOWk5DWC1xbmc?oc=5",
+     "date": "2026-12-15T20:28:01.000Z",
+     "publisher": "NewsBreak: Local News & Alerts",
      "lang": "en"
     }
    ]
   },
   {
-   "level": "low",
+   "level": "medium",
    "items": [
-    "kinnow",
-    "potato",
+    "tomato",
     "onion"
    ],
-   "title_ur": "برآمدات رکنے سے مقامی منڈیوں میں پھلوں اور سبزیوں کی وافر رسد",
-   "title_en": "Export Disruptions Retain Produce in Local Markets",
-   "summary_ur": "افغان سرحد کی بندش اور خلیجی تنازعات کی وجہ سے زرعی برآمدات میں کمی آئی ہے، جس سے مال مقامی منڈیوں میں رک گیا ہے۔",
-   "summary_en": "Agricultural exports dropped by over 26% due to Afghan border closures and regional conflicts, leaving export commodities like kinnow and potatoes in the domestic market.",
+   "title_ur": "ٹماٹر اور پیاز کی قیمتوں میں غیر یقینی اتار چڑھاؤ",
+   "title_en": "Uncertain fluctuations in tomato and onion prices",
+   "summary_ur": "ٹماٹر اور پیاز کی قیمتوں میں تیزی سے اتار چڑھاؤ آ رہا ہے جس سے کچن کا بجٹ متاثر ہو رہا ہے۔",
+   "summary_en": "Tomato and onion prices are swinging sharply, affecting kitchen budgets and market stability.",
    "source_indexes": [
-    16,
-    17,
-    21
+    1
    ],
-   "expected_effect_en": "Local supply of export-quality fruits and vegetables like kinnow and potatoes will remain abundant, preventing price hikes.",
-   "expected_effect_ur": "کینو، آلو اور دیگر برآمدی اشیاء کی منڈی میں رسد وافر رہے گی اور قیمتوں پر دباؤ نہیں پڑے گا۔",
+   "expected_effect_ur": "قیمتوں میں مزید اتار چڑھاؤ آ سکتا ہے۔ خرید و فروخت میں احتیاط برتیں۔امین۔تازہ مال کم لائیں۔تیاری رکھیں کہ ریٹ اوپر نیچے ہو سکتے ہیں۔ بازار میں مال دیکھ کر خریدیں۔دھمکی۔گھبراہٹ۔خریداری محتاط رکھیں۔قیمتیں تبدیل ہوتی رہیں گی۔ادھر ادھر ریٹ دیکھیں۔', expected_effect_en: 'Prices may fluctuate unpredictably. Keep stock limited and buy carefully based on daily market rates.',",
    "sources": [
     {
-     "title": "Gulf War, Afghanistan Ban Badly Impact Pakistan’s Agriculture Exports - ProPakistani",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYktHMGY0NnZ2cXpIQk1udUhHX1BfcVppLVUxLVBQUml3TXNkVVN4eFJheGxkTTMxUkY5d0xTUU9PR251eExrbkhQQU9nNTFxYW9ZekV6cTJsSGVFeDU2NjcwTWRxUWozZDNBUDdLaEsxOWNpVDFLQTg0b01vN05wdm9heGNDQTZjcG9ycHdfUlFVUEtidTZ2OXRaNmZkRkczOERoN0ZB0gGrAUFVX3lxTE0wZ3NGazJjaFpCaTlIQUdaLWRKS0Y0Rk5ULWJtM2NQOVJOMUF6LW9CVllrOFFzQTA4VEdWc3B0UFJpU0hwcldRVjBHR1Vkblo3X2otSjA0UEF2OWxrTmRyWVhYSHpzUFp1TzlUQWEwYTV6UHdPSG1HdVk4eG1rTmtfclQwa0hOb3dIR0hkb1U5eEtrcFJMaXdJWnVOMXpROC1IWkJhQ0dhQm5pUQ?oc=5",
-     "date": "2026-12-17T11:07:40.000Z",
-     "publisher": "ProPakistani",
-     "lang": "en"
-    },
-    {
-     "title": "Pakistan’s Agricultural Exports Fall 26.8% Amid Regional Conflicts and Border Closures - 247news.com.pk",
-     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1EVkZKenV6Z0Z6THVTdU1ueFg0aHQwWHo4dGFPanpORC0xTlJ5alg3dHZlTXVqRjZvMUZTejFxZ1ZQYTF3NXc?oc=5",
-     "date": "2026-12-17T11:06:22.000Z",
-     "publisher": "247news.com.pk",
-     "lang": "en"
-    },
-    {
-     "title": "Pakistan’s agricultural exports fall 26.8% to $5.18 billion amid Gulf conflict, Afghan border closure, NA told - Profit by Pakistan Today",
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNNDBkcTgyemVrWlRyVThfLXlNeDYzZmN5T01BT2NmeE5selp6LXExV1J0NFZRbG12ZFVyR2hpVHhUX25odko0VGE0YmgzcnVCMHZwNlNsR1ZJTUNHUmkwWE9tZlhYWHZsN0NXWVkwakdGYmV0QzFJX3JWNUdmS05OYjFPOThTZG5nSkdRNzY5YWJ5Qk1FMm1wc25LbG1haFlLdkIxb0w5eWMzTkZ1c0hRRVNlUm4ydV9mZzlFTkdmZDNocF9zdENYN3hGTlB0T3hHbDdLVjAta3AwaTlWNzRFSWRqaFVPb2loZ09ORGlfWFlwazkyZ1E?oc=5",
-     "date": "2026-12-17T05:03:02.000Z",
-     "publisher": "Profit by Pakistan Today",
+     "title": "Why Tomato and Onion Prices Swing So Sharply in Pakistan, and What It Does to Your Kitchen Budget - UrduPoint",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMzZfNmpwbkZwZ2tIa1YxNXNFZHl2OG5na0FZSmJvWHJsaE9rLTdMelVSeEdheDJRT25MOFBXd1dnMC1LNDRWZk1JMUE4R3ZrSUpudkxrUUNJMWFzQjNOd1VaX2l0NXB2Tk5jSTFYNWxtRnBiV0tuR0RjaDNhN3lURGFLUW1GNTRQeXViT0tsalk1WWxtOWZjYk5HUEtPaDlsbm40MFNpVF91dw?oc=5",
+     "date": "2026-12-19T09:04:52.000Z",
+     "publisher": "UrduPoint",
      "lang": "en"
     }
    ]
@@ -71,37 +58,16 @@
  ],
  "articles": [
   {
-   "title": "What El Niño Is, and Why the State Bank Sees It as a Risk to Pakistan's Crops and Food Prices - UrduPoint",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNlBMN1poT0RYUTNLaWRoMnZLWnJ4U2E4TFIzaDBYMlhVOHhvYTUxcEEtV2FQYTdGdl8wRHZYaGZ5ZWRMay1sMWF3Sld6T2M3RVZnR1dqdVFSQmhITms1U2dNMWVFd1o5YkVIUUpsRGVaaGw3S3JTSFhESUhHNlV1aG9KRDhBTkF5NUNnLTN5cGl4b2pacXNmQlcyS3VHQVBlS1FuVUhvaGllVHdlTGRZdDdtajM0LU9nV0MtY2p3?oc=5",
-   "date": "2026-12-18T07:59:43.000Z",
+   "title": "Why Tomato and Onion Prices Swing So Sharply in Pakistan, and What It Does to Your Kitchen Budget - UrduPoint",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMzZfNmpwbkZwZ2tIa1YxNXNFZHl2OG5na0FZSmJvWHJsaE9rLTdMelVSeEdheDJRT25MOFBXd1dnMC1LNDRWZk1JMUE4R3ZrSUpudkxrUUNJMWFzQjNOd1VaX2l0NXB2Tk5jSTFYNWxtRnBiV0tuR0RjaDNhN3lURGFLUW1GNTRQeXViT0tsalk1WWxtOWZjYk5HUEtPaDlsbm40MFNpVF91dw?oc=5",
+   "date": "2026-12-19T09:04:52.000Z",
    "publisher": "UrduPoint",
    "lang": "en"
   },
   {
-   "title": "Gulf War, Afghanistan Ban Badly Impact Pakistan’s Agriculture Exports - ProPakistani",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYktHMGY0NnZ2cXpIQk1udUhHX1BfcVppLVUxLVBQUml3TXNkVVN4eFJheGxkTTMxUkY5d0xTUU9PR251eExrbkhQQU9nNTFxYW9ZekV6cTJsSGVFeDU2NjcwTWRxUWozZDNBUDdLaEsxOWNpVDFLQTg0b01vN05wdm9heGNDQTZjcG9ycHdfUlFVUEtidTZ2OXRaNmZkRkczOERoN0ZB0gGrAUFVX3lxTE0wZ3NGazJjaFpCaTlIQUdaLWRKS0Y0Rk5ULWJtM2NQOVJOMUF6LW9CVllrOFFzQTA4VEdWc3B0UFJpU0hwcldRVjBHR1Vkblo3X2otSjA0UEF2OWxrTmRyWVhYSHpzUFp1TzlUQWEwYTV6UHdPSG1HdVk4eG1rTmtfclQwa0hOb3dIR0hkb1U5eEtrcFJMaXdJWnVOMXpROC1IWkJhQ0dhQm5pUQ?oc=5",
-   "date": "2026-12-17T11:07:40.000Z",
-   "publisher": "ProPakistani",
-   "lang": "en"
-  },
-  {
-   "title": "Pakistan’s Agricultural Exports Fall 26.8% Amid Regional Conflicts and Border Closures - 247news.com.pk",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1EVkZKenV6Z0Z6THVTdU1ueFg0aHQwWHo4dGFPanpORC0xTlJ5alg3dHZlTXVqRjZvMUZTejFxZ1ZQYTF3NXc?oc=5",
-   "date": "2026-12-17T11:06:22.000Z",
-   "publisher": "247news.com.pk",
-   "lang": "en"
-  },
-  {
-   "title": "Pakistan’s agricultural exports fall 26.8% to $5.18 billion amid Gulf conflict, Afghan border closure, NA told - Profit by Pakistan Today",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNNDBkcTgyemVrWlRyVThfLXlNeDYzZmN5T01BT2NmeE5selp6LXExV1J0NFZRbG12ZFVyR2hpVHhUX25odko0VGE0YmgzcnVCMHZwNlNsR1ZJTUNHUmkwWE9tZlhYWHZsN0NXWVkwakdGYmV0QzFJX3JWNUdmS05OYjFPOThTZG5nSkdRNzY5YWJ5Qk1FMm1wc25LbG1haFlLdkIxb0w5eWMzTkZ1c0hRRVNlUm4ydV9mZzlFTkdmZDNocF9zdENYN3hGTlB0T3hHbDdLVjAta3AwaTlWNzRFSWRqaFVPb2loZ09ORGlfWFlwazkyZ1E?oc=5",
-   "date": "2026-12-17T05:03:02.000Z",
-   "publisher": "Profit by Pakistan Today",
-   "lang": "en"
-  },
-  {
-   "title": "Tomato, Cauliflower and Onion Prices Fall in Punjab; Some Fruits Cost More - UrduPoint",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOWFwUHNVOTVZNERrOVdDd09YZWxzN2prTEhrZEQ3NXNLOWR5b20xS1JwbHRoN2FLcXNqSl9DZ2FmRXJDeHNBV1VyWjlrQVlISHAwZzlINGd0OW5mRmJmMUdFNUJJZExlM2w5QkViWElTRHE0czNCbEhXVFZVR0o2Sk1ZdEI2Y0ZrZnAwRy1oQVZLNGMzbnNrYzlVQnM3U05r?oc=5",
-   "date": "2026-12-16T10:45:15.000Z",
+   "title": "What El Niño Is, and Why the State Bank Sees It as a Risk to Pakistan's Crops and Food Prices - UrduPoint",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNlBMN1poT0RYUTNLaWRoMnZLWnJ4U2E4TFIzaDBYMlhVOHhvYTUxcEEtV2FQYTdGdl8wRHZYaGZ5ZWRMay1sMWF3Sld6T2M3RVZnR1dqdVFSQmhITms1U2dNMWVFd1o5YkVIUUpsRGVaaGw3S3JTSFhESUhHNlV1aG9KRDhBTkF5NUNnLTN5cGl4b2pacXNmQlcyS3VHQVBlS1FuVUhvaGllVHdlTGRZdDdtajM0LU9nV0MtY2p3?oc=5",
+   "date": "2026-12-18T07:59:43.000Z",
    "publisher": "UrduPoint",
    "lang": "en"
   },
@@ -113,5 +79,5 @@
    "lang": "en"
   }
  ],
- "updatedAt": "2026-12-19T10:00:43.397Z"
+ "updatedAt": "2026-12-19T13:10:17.335Z"
 }
