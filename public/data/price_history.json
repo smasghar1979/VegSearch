@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T08:14:19.172Z",
+  "updated_at": "2026-12-19T10:56:43.981Z",
   "date_pkt": "2026-12-19",
   "stores": {
     "carrefour": {},
@@ -4519,7 +4519,7 @@
         ]
       },
       "mushroom": {
-        "price": 395,
+        "price": 2380,
         "last_checked_date": "2026-12-19",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-19",
@@ -4630,7 +4630,7 @@
           },
           {
             "d": "2026-12-19",
-            "p": 395
+            "p": 2380
           }
         ]
       },
@@ -6667,7 +6667,7 @@
         ]
       },
       "guava": {
-        "price": 320,
+        "price": 350,
         "last_checked_date": "2026-12-19",
         "site_reported_date": null,
         "price_last_changed_date": "2026-12-19",
@@ -6778,7 +6778,7 @@
           },
           {
             "d": "2026-12-19",
-            "p": 320
+            "p": 350
           }
         ]
       },
@@ -7395,10 +7395,10 @@
         ]
       },
       "pear": {
-        "price": 820,
+        "price": 850,
         "last_checked_date": "2026-12-19",
         "site_reported_date": null,
-        "price_last_changed_date": "2026-12-15",
+        "price_last_changed_date": "2026-12-19",
         "log": [
           {
             "d": "2026-11-23",
@@ -7506,7 +7506,7 @@
           },
           {
             "d": "2026-12-19",
-            "p": 820
+            "p": 850
           }
         ]
       },

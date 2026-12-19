@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T08:14:19.172Z",
+  "generated_at": "2026-12-19T10:56:43.981Z",
   "date_pkt": "2026-12-19",
-  "run_at_pkt": "19 Dec, 1:14 pm PKT",
+  "run_at_pkt": "19 Dec, 3:56 pm PKT",
   "store_order": [
     "carrefour",
     "metro",
@@ -363,7 +363,7 @@
           "last_checked_date": "2026-12-19",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-19",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "mint": {
           "id": "mint",
@@ -562,12 +562,12 @@
         },
         "mushroom": {
           "id": "mushroom",
-          "raw_name": "Clean Greens - Baby Button White Mushroom",
-          "price": 395,
+          "raw_name": "Clean Greens - White Button Mushroom Local (250g)",
+          "price": 2380,
           "unit": "kg",
-          "raw_price": 395,
-          "pack_unit": "1kg",
-          "original_pack_label": "Rs. 395 / 1kg",
+          "raw_price": 595,
+          "pack_unit": "250g",
+          "original_pack_label": "Rs. 595 / 250g",
           "last_checked_date": "2026-12-19",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-19",
@@ -727,7 +727,7 @@
           "last_checked_date": "2026-12-19",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-19",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "papaya": {
           "id": "papaya",
@@ -792,16 +792,16 @@
           "last_checked_date": "2026-12-19",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-19",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "guava": {
           "id": "guava",
           "raw_name": "Guava/Amrood ( 1-Kg )",
-          "price": 320,
+          "price": 350,
           "unit": "kg",
-          "raw_price": 320,
+          "raw_price": 350,
           "pack_unit": "1kg",
-          "original_pack_label": "Rs. 320 / 1kg",
+          "original_pack_label": "Rs. 350 / 1kg",
           "last_checked_date": "2026-12-19",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-19",
@@ -818,7 +818,7 @@
           "last_checked_date": "2026-12-19",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-19",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "coconut": {
           "id": "coconut",
@@ -862,15 +862,15 @@
         "pear": {
           "id": "pear",
           "raw_name": "Pear  China (1Kg)",
-          "price": 820,
+          "price": 850,
           "unit": "kg",
-          "raw_price": 820,
+          "raw_price": 850,
           "pack_unit": "1kg",
-          "original_pack_label": "Rs. 820 / 1kg",
+          "original_pack_label": "Rs. 850 / 1kg",
           "last_checked_date": "2026-12-19",
           "site_reported_date": null,
-          "price_last_changed_date": "2026-12-15",
-          "status": "unchanged"
+          "price_last_changed_date": "2026-12-19",
+          "status": "updated_today"
         },
         "pineapple": {
           "id": "pineapple",
@@ -1112,7 +1112,7 @@
           "last_checked_date": "2026-12-19",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-19",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "apple": {
           "id": "apple",
@@ -1333,7 +1333,7 @@
           "last_checked_date": "2026-12-19",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-19",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "ginger": {
           "id": "ginger",
