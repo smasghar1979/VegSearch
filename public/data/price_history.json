@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T08:30:16.505Z",
+  "updated_at": "2026-12-20T11:01:25.162Z",
   "date_pkt": "2026-12-20",
   "stores": {
     "carrefour": {},
@@ -2279,10 +2279,10 @@
         ]
       },
       "cucumber": {
-        "price": 180,
+        "price": 200,
         "last_checked_date": "2026-12-20",
         "site_reported_date": null,
-        "price_last_changed_date": "2026-12-16",
+        "price_last_changed_date": "2026-12-20",
         "log": [
           {
             "d": "2026-11-23",
@@ -2394,7 +2394,7 @@
           },
           {
             "d": "2026-12-20",
-            "p": 180
+            "p": 200
           }
         ]
       },
@@ -4315,10 +4315,10 @@
         ]
       },
       "peas": {
-        "price": 460,
+        "price": 452,
         "last_checked_date": "2026-12-20",
         "site_reported_date": null,
-        "price_last_changed_date": "2026-12-14",
+        "price_last_changed_date": "2026-12-20",
         "log": [
           {
             "d": "2026-11-23",
@@ -4430,7 +4430,7 @@
           },
           {
             "d": "2026-12-20",
-            "p": 460
+            "p": 452
           }
         ]
       },
@@ -4915,10 +4915,10 @@
         ]
       },
       "zucchini": {
-        "price": 280,
+        "price": 250,
         "last_checked_date": "2026-12-20",
         "site_reported_date": null,
-        "price_last_changed_date": "2026-12-16",
+        "price_last_changed_date": "2026-12-20",
         "log": [
           {
             "d": "2026-11-23",
@@ -5030,7 +5030,7 @@
           },
           {
             "d": "2026-12-20",
-            "p": 280
+            "p": 250
           }
         ]
       },
@@ -5155,10 +5155,10 @@
         ]
       },
       "garlic_local": {
-        "price": 492,
+        "price": 540,
         "last_checked_date": "2026-12-20",
         "site_reported_date": null,
-        "price_last_changed_date": "2026-12-11",
+        "price_last_changed_date": "2026-12-20",
         "log": [
           {
             "d": "2026-11-23",
@@ -5270,7 +5270,7 @@
           },
           {
             "d": "2026-12-20",
-            "p": 492
+            "p": 540
           }
         ]
       },
@@ -5491,10 +5491,10 @@
         ]
       },
       "bitter_gourd": {
-        "price": 180,
+        "price": 220,
         "last_checked_date": "2026-12-20",
         "site_reported_date": null,
-        "price_last_changed_date": "2026-12-18",
+        "price_last_changed_date": "2026-12-20",
         "log": [
           {
             "d": "2026-11-23",
@@ -5602,7 +5602,7 @@
           },
           {
             "d": "2026-12-20",
-            "p": 180
+            "p": 220
           }
         ]
       },
@@ -6555,10 +6555,10 @@
         ]
       },
       "apple": {
-        "price": 340,
+        "price": 350,
         "last_checked_date": "2026-12-20",
         "site_reported_date": null,
-        "price_last_changed_date": "2026-12-17",
+        "price_last_changed_date": "2026-12-20",
         "log": [
           {
             "d": "2026-11-23",
@@ -6670,7 +6670,7 @@
           },
           {
             "d": "2026-12-20",
-            "p": 340
+            "p": 350
           }
         ]
       },
@@ -7643,10 +7643,10 @@
         ]
       },
       "pear": {
-        "price": 850,
+        "price": 895,
         "last_checked_date": "2026-12-20",
         "site_reported_date": null,
-        "price_last_changed_date": "2026-12-19",
+        "price_last_changed_date": "2026-12-20",
         "log": [
           {
             "d": "2026-11-23",
@@ -7758,7 +7758,7 @@
           },
           {
             "d": "2026-12-20",
-            "p": 850
+            "p": 895
           }
         ]
       },
@@ -8791,10 +8791,10 @@
         ]
       },
       "apple_irani": {
-        "price": 625,
+        "price": 650,
         "last_checked_date": "2026-12-20",
         "site_reported_date": null,
-        "price_last_changed_date": "2026-12-19",
+        "price_last_changed_date": "2026-12-20",
         "log": [
           {
             "d": "2026-12-11",
@@ -8834,7 +8834,7 @@
           },
           {
             "d": "2026-12-20",
-            "p": 625
+            "p": 650
           }
         ]
       },
