@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21T09:18:47.500Z",
+  "generated_at": "2026-12-21T13:25:47.416Z",
   "date_pkt": "2026-12-21",
-  "run_at_pkt": "21 Dec, 2:18 pm PKT",
+  "run_at_pkt": "21 Dec, 6:25 pm PKT",
   "store_order": [
     "carrefour",
     "metro",
@@ -311,7 +311,7 @@
           "last_checked_date": "2026-12-21",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-21",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "coriander": {
           "id": "coriander",
@@ -350,7 +350,7 @@
           "last_checked_date": "2026-12-21",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-21",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "mint": {
           "id": "mint",
@@ -402,7 +402,7 @@
           "last_checked_date": "2026-12-21",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-21",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "green_chilli": {
           "id": "green_chilli",
@@ -441,7 +441,7 @@
           "last_checked_date": "2026-12-21",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-21",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "beetroot": {
           "id": "beetroot",
@@ -454,7 +454,7 @@
           "last_checked_date": "2026-12-21",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-21",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "cauliflower": {
           "id": "cauliflower",
@@ -467,7 +467,7 @@
           "last_checked_date": "2026-12-21",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-21",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "spinach": {
           "id": "spinach",
@@ -519,7 +519,7 @@
           "last_checked_date": "2026-12-21",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-21",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "peas": {
           "id": "peas",
@@ -545,7 +545,7 @@
           "last_checked_date": "2026-12-21",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-21",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "curry_leaves": {
           "id": "curry_leaves",
@@ -571,7 +571,7 @@
           "last_checked_date": "2026-12-21",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-21",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "beans": {
           "id": "beans",
@@ -623,7 +623,7 @@
           "last_checked_date": "2026-12-21",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-21",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "taro": {
           "id": "taro",
@@ -649,7 +649,7 @@
           "last_checked_date": "2026-12-21",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-21",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "turnip": {
           "id": "turnip",
@@ -727,7 +727,7 @@
           "last_checked_date": "2026-12-21",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-21",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "apple": {
           "id": "apple",
@@ -740,7 +740,7 @@
           "last_checked_date": "2026-12-21",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-21",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "kiwi": {
           "id": "kiwi",
@@ -792,7 +792,7 @@
           "last_checked_date": "2026-12-21",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-21",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "coconut": {
           "id": "coconut",
@@ -857,7 +857,7 @@
           "last_checked_date": "2026-12-21",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-21",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "pineapple": {
           "id": "pineapple",
@@ -900,16 +900,16 @@
         },
         "strawberry": {
           "id": "strawberry",
-          "raw_name": "Prema - Laban Drinking Yogurt Strawberry 180ml",
-          "price": 150,
+          "raw_name": "Almarai - Strawberry Milk (150ml)",
+          "price": 525,
           "unit": "kg",
-          "raw_price": 150,
+          "raw_price": 525,
           "pack_unit": "1kg",
-          "original_pack_label": "Rs. 150 / 1kg",
+          "original_pack_label": "Rs. 525 / 1kg",
           "last_checked_date": "2026-12-21",
           "site_reported_date": null,
-          "price_last_changed_date": "2026-12-12",
-          "status": "unchanged"
+          "price_last_changed_date": "2026-12-21",
+          "status": "updated_today"
         },
         "mango": {
           "id": "mango",
@@ -1088,19 +1088,6 @@
           "price_last_changed_date": "2026-12-20",
           "status": "unchanged"
         },
-        "pineapple": {
-          "id": "pineapple",
-          "raw_name": "Electrolytes Pineapple Sachet",
-          "price": 188,
-          "unit": "piece",
-          "raw_price": 188,
-          "pack_unit": "1 pc",
-          "original_pack_label": "Rs. 188 / 1 pc",
-          "last_checked_date": "2026-12-21",
-          "site_reported_date": null,
-          "price_last_changed_date": "2026-11-23",
-          "status": "unchanged"
-        },
         "banana": {
           "id": "banana",
           "raw_name": "Banana Per Piece",
@@ -1112,19 +1099,6 @@
           "last_checked_date": "2026-12-21",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-19",
-          "status": "unchanged"
-        },
-        "apple": {
-          "id": "apple",
-          "raw_name": "Fresh Sharifa (Custard Apple) – 1 pc",
-          "price": 350,
-          "unit": "kg",
-          "raw_price": 350,
-          "pack_unit": "1 pc",
-          "original_pack_label": "Rs. 350 / 1 pc",
-          "last_checked_date": "2026-12-21",
-          "site_reported_date": null,
-          "price_last_changed_date": "2026-12-11",
           "status": "unchanged"
         },
         "chikoo": {
@@ -1140,6 +1114,19 @@
           "price_last_changed_date": "2026-12-18",
           "status": "unchanged"
         },
+        "pineapple": {
+          "id": "pineapple",
+          "raw_name": "Electrolytes Pineapple Sachet",
+          "price": 188,
+          "unit": "piece",
+          "raw_price": 188,
+          "pack_unit": "1 pc",
+          "original_pack_label": "Rs. 188 / 1 pc",
+          "last_checked_date": "2026-12-21",
+          "site_reported_date": null,
+          "price_last_changed_date": "2026-11-23",
+          "status": "unchanged"
+        },
         "grapes": {
           "id": "grapes",
           "raw_name": "Borges Red Grape Vinegar 500ml",
@@ -1151,6 +1138,19 @@
           "last_checked_date": "2026-12-21",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-20",
+          "status": "unchanged"
+        },
+        "apple": {
+          "id": "apple",
+          "raw_name": "Fresh Sharifa (Custard Apple) – 1 pc",
+          "price": 350,
+          "unit": "kg",
+          "raw_price": 350,
+          "pack_unit": "1 pc",
+          "original_pack_label": "Rs. 350 / 1 pc",
+          "last_checked_date": "2026-12-21",
+          "site_reported_date": null,
+          "price_last_changed_date": "2026-12-11",
           "status": "unchanged"
         },
         "apple_golden": {
@@ -1216,7 +1216,7 @@
           "last_checked_date": "2026-12-21",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-21",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "coconut": {
           "id": "coconut",
@@ -1255,7 +1255,7 @@
           "last_checked_date": "2026-12-21",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-21",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "pear": {
           "id": "pear",
@@ -1268,7 +1268,7 @@
           "last_checked_date": "2026-12-21",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-21",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "cabbage": {
           "id": "cabbage",
@@ -1450,7 +1450,7 @@
           "last_checked_date": "2026-12-21",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-21",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "brinjal": {
           "id": "brinjal",
