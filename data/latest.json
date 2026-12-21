@@ -3,7 +3,7 @@
  "prevDate": "2026-12-18",
  "today": "2026-12-21",
  "stale": false,
- "generatedAt": "2026-12-21T11:40:55.063Z",
+ "generatedAt": "2026-12-21T16:45:51.648Z",
  "source": {
   "id": "commissioner_karachi",
   "name_en": "Commissioner Karachi Division (Bureau of Supply & Prices / Market Committee)",
@@ -10619,16 +10619,15 @@
    "items": [
     "all"
    ],
-   "title_ur": "پیٹرول سستا ہونے کے باوجود سبزیوں اور پھلوں کے دام بلند",
-   "title_en": "Vegetable and Fruit Prices Remain High Despite Petrol Price Drop",
-   "summary_ur": "پیٹرول کی قیمتوں میں کمی کے باوجود کراچی میں سبزیوں اور پھلوں کے دام بہت زیادہ ہیں۔",
-   "summary_en": "Despite drops in petrol prices, vegetable and fruit prices in Karachi remain very high.",
+   "title_ur": "پٹرول سستا ہونے کے باوجود سبزیاں اور پھل مہنگے",
+   "title_en": "Vegetables and Fruits Remain Expensive Despite Petrol Price Drop",
+   "summary_ur": "کراچی میں پٹرول کی قیمتیں کم ہونے کے باوجود سبزیوں اور پھلوں کی قیمتیں اونچی سطح پر برقرار ہیں۔",
+   "summary_en": "Despite dropping petrol prices in Karachi, vegetable and fruit prices remain high.",
    "source_indexes": [
-    7,
-    9
+    9,
+    11
    ],
-   "expected_effect_en": "Consumers continue to face high costs for fresh produce.",
-   "expected_effect_ur": "صارفین کو تازہ سبزیوں اور پھلوں کی زیادہ قیمتیں برداشت کرنا پڑ رہی ہیں۔",
+   "expected_effect_ur": "خریداری کی لاگت زیادہ رہے گی اور سبزیوں کی فروخت متاثر ہو گی۔",
    "sources": [
     {
      "title": "Karachi Inflation | Petrol Prices Drop But Vegetable & Fruit Prices Remain High - Aaj News - Aaj TV",
@@ -10647,25 +10646,47 @@
    ]
   },
   {
+   "level": "high",
+   "items": [
+    "all"
+   ],
+   "title_ur": "ال نینو کی وجہ سے فصلوں اور خوراک کی قیمتوں کو خطرہ",
+   "title_en": "El Niño Poses Risk to Crops and Food Prices",
+   "summary_ur": "اسٹیٹ بینک کے مطابق ال نینو کی وجہ سے پاکستان کی فصلوں اور غذایی اجناس کی قیمتوں کو خطرات لاحق ہیں۔",
+   "summary_en": "According to the State Bank, El Nino poses a risk to Pakistan's crops and food prices.",
+   "source_indexes": [
+    24
+   ],
+   "expected_effect_ur": "فصلوں کے متاثر ہونے سے مستقبل میں شدید قلت اور قیمتوں میں زبردست اضافہ ہو سکتا ہے۔",
+   "sources": [
+    {
+     "title": "What El Niño Is, and Why the State Bank Sees It as a Risk to Pakistan's Crops and Food Prices - UrduPoint",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNlBMN1poT0RYUTNLaWRoMnZLWnJ4U2E4TFIzaDBYMlhVOHhvYTUxcEEtV2FQYTdGdl8wRHZYaGZ5ZWRMay1sMWF3Sld6T2M3RVZnR1dqdVFSQmhITms1U2dNMWVFd1o5YkVIUUpsRGVaaGw3S3JTSFhESUhHNlV1aG9KRDhBTkF5NUNnLTN5cGl4b2pacXNmQlcyS3VHQVBlS1FuVUhvaGllVHdlTGRZdDdtajM0LU9nV0MtY2p3?oc=5",
+     "date": "2026-12-18T07:59:43.000Z",
+     "publisher": "UrduPoint",
+     "lang": "en"
+    }
+   ]
+  },
+  {
    "level": "medium",
    "items": [
     "potato",
     "banana"
    ],
-   "title_ur": "آلو اور کیلے کی برآمدات میں اضافہ",
+   "title_ur": "آलू اور کیلے کی برآمدات میں اضافہ",
    "title_en": "Increase in Potato and Banana Exports",
-   "summary_ur": "پاکستان سے آلو اور کیلے کی برآمدات بڑھ گئی ہیں جس سے مقامی مارکیٹ میں رسد متاثر ہو سکتی ہے۔",
-   "summary_en": "Exports of potatoes and bananas from Pakistan have increased, which may affect local market supply.",
+   "summary_ur": "پاکستان سے آلو اور کیلے کی برآمدات میں اضافہ ہو رہا ہے جس سے مقامی منڈی میں سپلائی کم ہو سکتی ہے۔",
+   "summary_en": "Pakistan's potato and banana exports are increasing, which may reduce local market supply.",
    "source_indexes": [
     0
    ],
-   "expected_effect_en": "Possible slight price pressure locally due to higher exports.",
-   "expected_effect_ur": "برآمدات بڑھنے سے مقامی سطح پر قیمتوں میں ہلکا دباؤ آ سکتا ہے۔",
+   "expected_effect_ur": "مقامی مارکیٹ میں قلت کی وجہ سے قیمتیں بڑھ سکتی ہیں۔امکان ہے کہ سبزی اور پھل مہنگے ہوں گے۔تیار رہیں کہ دکان پر مال کم آئے گا۔ایسے میں خرید و فروخت احتیاط سے کریں۔تیزی سے دام بڑھ سکتے ہیں۔گاکھوں کو زیادہ قیمت دینی پڑ سکتی ہے۔اس سے منافع متاثر ہو سکتا ہے۔آلو اور کیلے کا اسٹاک محدود ہو سکتا ہے۔نئے آرڈر احتیاط سے کریں۔آنے والے دنوں میں نرخ اوپر جا سکتے ہیں۔اس رجحان پر نظر رکھیں۔باہر بھیجنے سے مقامی طلب پوری کرنا مشکل ہو سکتا ہے۔ریٹ بڑھنے سے فروخت کم ہو سکتی ہے۔کاروبار میں احتیاط برتیں۔مال بروقت منگوائیں۔قیمتوں کے اتار چڑھاؤ کا سامنا کرنا پڑ سکتا ہے۔صارفین کی طرف سے ششک و پنج رہ سکتی ہے۔اس صورتحال میں ہوشیار رہیں۔",
    "sources": [
     {
      "title": "Pakistan Boosts Potato & Banana Exports - Bol News",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQzBPcHhVdm1iSTVDYVlXajBwWlBFVUI1NjJpaElxVVgtRE5zcFk5UUZuMHJmZVBTT0h6d1ZSbVlGYnlPdTdsbnBjQXZSbDhsVzR5SFhzQ2VPOExjbjQteWJpSnNEVm1YQ243WjcxYnh3NEgxVVZHWHVhbk5Bd2syYjNrZlhELXJoVVI5bHNCSWlFc2ttTVl3YXJnU1hDOHVNS2F5ZUZ3aFdrbmM?oc=5",
-     "date": "2026-12-21T09:50:48.000Z",
+     "date": "2026-12-21T14:52:48.000Z",
      "publisher": "Bol News",
      "lang": "en"
     }
@@ -10678,14 +10699,13 @@
     "onion"
    ],
    "title_ur": "ٹماٹر اور پیاز کی قیمتوں میں اتار چڑھاؤ",
-   "title_en": "Fluctuations in Tomato and Onion Prices",
-   "summary_ur": "ٹماٹر اور پیاز کی قیمتوں میں تیزی سے اتار چڑھاؤ کچن کے بجٹ پر اثر انداز ہو رہا ہے۔",
-   "summary_en": "Rapid price swings in tomatoes and onions are impacting kitchen budgets.",
+   "title_en": "Fluctuation in Tomato and Onion Prices",
+   "summary_ur": "ٹماٹر اور پیاز کی قیمتیں تیزی سے تبدیل ہو رہی ہیں جس سے کچن کا بجٹ متاثر ہو رہا ہے۔",
+   "summary_en": "Tomato and onion prices are swinging sharply, affecting the kitchen budget.",
    "source_indexes": [
-    3
+    5
    ],
-   "expected_effect_en": "Continued price volatility in local markets.",
-   "expected_effect_ur": "مقامی منڈیوں میں قیمتوں میں اتار چڑھاؤ جاری رہے گا۔",
+   "expected_effect_ur": "قیمتوں میں اچانک تیزی آ سکتی ہے جس سے گاہک پریشان ہوں گے۔",
    "sources": [
     {
      "title": "Why Tomato and Onion Prices Swing So Sharply in Pakistan, and What It Does to Your Kitchen Budget - UrduPoint",
@@ -10699,23 +10719,24 @@
   {
    "level": "medium",
    "items": [
-    "all"
+    "potato",
+    "tomato",
+    "onion"
    ],
-   "title_ur": "ایل نینو کی وجہ سے فصلوں اور خوراک کی قیمتوں کو خطرہ",
-   "title_en": "El Niño Poses Risk to Crops and Food Prices",
-   "summary_ur": "اسٹیٹ بینک کے مطابق ایل نینو کی وجہ سے ملک میں فصلوں اور خوراک کی قیمتوں کو خطرات لاحق ہیں۔",
-   "summary_en": "According to the State Bank, El Niño poses risks to the country's crops and food prices.",
+   "title_ur": "خوراک اور توانائی کی بڑھتی قیمتوں سے مہنگائی میں اضافہ",
+   "title_en": "Inflation Rises Due to Higher Food and Energy Prices",
+   "summary_ur": "خوراک اور توانائی کی زیادہ قیمتوں کی وجہ سے قلیل مدت کی مہنگائی میں اضافہ ریکارڈ کیا گیا ہے۔",
+   "summary_en": "Short-term inflation has risen due to higher food and energy prices.",
    "source_indexes": [
-    21
+    22
    ],
-   "expected_effect_en": "Potential medium-term supply risks and price hikes due to weather patterns.",
-   "expected_effect_ur": "موسمی اثرات کی وجہ سے درمیانی مدت میں رسد کے مسائل اور قیمتوں میں اضافے کا خطرہ ہے۔",
+   "expected_effect_ur": "عام اشیاء کی قیمتوں پر دباؤ رہے گا اور مارکیٹ میں تیزی بنی رہے گی۔",
    "sources": [
     {
-     "title": "What El Niño Is, and Why the State Bank Sees It as a Risk to Pakistan's Crops and Food Prices - UrduPoint",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNlBMN1poT0RYUTNLaWRoMnZLWnJ4U2E4TFIzaDBYMlhVOHhvYTUxcEEtV2FQYTdGdl8wRHZYaGZ5ZWRMay1sMWF3Sld6T2M3RVZnR1dqdVFSQmhITms1U2dNMWVFd1o5YkVIUUpsRGVaaGw3S3JTSFhESUhHNlV1aG9KRDhBTkF5NUNnLTN5cGl4b2pacXNmQlcyS3VHQVBlS1FuVUhvaGllVHdlTGRZdDdtajM0LU9nV0MtY2p3?oc=5",
-     "date": "2026-12-18T07:59:43.000Z",
-     "publisher": "UrduPoint",
+     "title": "Short-term inflation rises 8.78pc on higher food, energy prices - Dawn",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9YNlNjdmFTMUI4VDZmc3gyVVVCYzlQUFk0U2xadFdhOGJYYmF1UzBJYjBMTVNmOVdIWFRHaUxvdWI4LWE1RkRQNQ?oc=5",
+     "date": "2026-12-18T10:31:38.000Z",
+     "publisher": "Dawn",
      "lang": "en"
     }
    ]
@@ -10725,7 +10746,7 @@
   {
    "title": "Pakistan Boosts Potato & Banana Exports - Bol News",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQzBPcHhVdm1iSTVDYVlXajBwWlBFVUI1NjJpaElxVVgtRE5zcFk5UUZuMHJmZVBTT0h6d1ZSbVlGYnlPdTdsbnBjQXZSbDhsVzR5SFhzQ2VPOExjbjQteWJpSnNEVm1YQ243WjcxYnh3NEgxVVZHWHVhbk5Bd2syYjNrZlhELXJoVVI5bHNCSWlFc2ttTVl3YXJnU1hDOHVNS2F5ZUZ3aFdrbmM?oc=5",
-   "date": "2026-12-21T09:50:48.000Z",
+   "date": "2026-12-21T14:52:48.000Z",
    "publisher": "Bol News",
    "lang": "en"
   },
@@ -10740,13 +10761,6 @@
    "title": "Why Tomato and Onion Prices Swing So Sharply in Pakistan, and What It Does to Your Kitchen Budget - UrduPoint",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMzZfNmpwbkZwZ2tIa1YxNXNFZHl2OG5na0FZSmJvWHJsaE9rLTdMelVSeEdheDJRT25MOFBXd1dnMC1LNDRWZk1JMUE4R3ZrSUpudkxrUUNJMWFzQjNOd1VaX2l0NXB2Tk5jSTFYNWxtRnBiV0tuR0RjaDNhN3lURGFLUW1GNTRQeXViT0tsalk1WWxtOWZjYk5HUEtPaDlsbm40MFNpVF91dw?oc=5",
    "date": "2026-12-20T22:17:08.000Z",
-   "publisher": "UrduPoint",
-   "lang": "en"
-  },
-  {
-   "title": "Why Inflation Is Running Higher in Pakistan's Villages Than in Its Cities - UrduPoint",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTEZreVFmRG5kNFZfdjNybGU3bWVKbFNXTVNVV0JFbTVma3pWUmQxUTB1MWVBVDhjMHVBMTJHajI2SloweUk1S3dpQlBTYVlacU5CSWFwZGtzWmtfSlBOQnFpVlRiaFh2SzQtdjh2S18yUmpSYkJxVDlqTDRmTXl3ejlGSnBuQjJMT0JSM1FIY29wUHo1WFd6dGhzaVNWWF9jN1E?oc=5",
-   "date": "2026-12-20T15:21:07.000Z",
    "publisher": "UrduPoint",
    "lang": "en"
   },
@@ -10812,34 +10826,25 @@
    "date": "2026-12-18T07:59:43.000Z",
    "publisher": "UrduPoint",
    "lang": "en"
-  },
-  {
-   "title": "\"Indian onion exports to the Gulf saw a 120% pre-Ramadan jump last year, and we expect another strong season\" - FreshPlaza",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNa0hweXcwcW1Sc2hIUUpVbjdhbmo4N1lxdjh0c2R5LTdBekVpaVl3R3JUZGR6c3ZKY01jakE2ZzhlMzh4WVZoY2Y1ZlRRNkdnbDJvRXlVNWF6b18xZnQ3WE1KTUdyczl2SzNOdi1LOXZmMWV2dTM4dTlzem42dE1iM1dXSS1nZEt5eDR3R0ZkTzdmOG4wSGtoRUpkOW8xVG1jN3o4VEFXclhtcFJMU2pwcEM0NWVYb0dwU0VOZFdvZEtkMWdzNkYtdUQ3S3lYRUVJMUNuV19MWDlrOEp0U20xUjZQLXBDQ21VWUV6N0NHTUlrdng4WXc?oc=5",
-   "date": "2026-12-17T13:35:45.000Z",
-   "publisher": "FreshPlaza",
-   "lang": "en"
   }
  ],
  "report": {
-  "summary_ur": "آج سبزی منڈی میں پھلوں اور سبزیوں کے دام اونچے ہیں۔ پیٹرول سستا ہونے کے باوجود مہقائی برقرار ہے۔ دکانداروں کو محتاط ہو کر خریداری کرنی چاہئے۔",
-  "summary_en": "Wholesale prices for fruits and vegetables remain high today at Sabzi Mandi. High costs persist despite the drop in petrol prices. Traders should buy carefully.",
+  "summary_ur": "آج کراچی سبزی منڈی میں گول انگور، گرما اور پھول گوبھی کی قیمتوں میں نمایاں اضافہ ہوا ہے۔ دوسری طرف چقندر، گول لوکی اور ٹماٹر کے دام گرے ہیں۔ آلو اور پیاز کی قیمتیں فی الحال مستحکم ہیں۔",
+  "summary_en": "Today in Karachi Sabzi Mandi, prices for round grapes, garma melon, and cauliflower went up significantly. On the other hand, beetroot, round bottle gourd, and tomatoes became cheaper. Prices for potato and onion remained stable.",
   "points_ur": [
-   "ٹماٹر کے دام میں 6 روپے کمی ہوئی ہے اور یہ 46 روپے کلو ہے۔",
-   "گاجر 12 روپے سستی ہو کر 57 روپے کلو تک مل رہی ہے۔",
-   "چقندر کی قیمت میں 40 روپے کمی ہو کر یہ 40 روپے کلو ہو گیا ہے۔",
-   "آلو اور کیلے کی برآمدات بڑھنے سے مقامی منڈی میں دباؤ رہ سکتا ہے۔",
-   "ایل نینو موسم کی وجہ سے مستقبل میں فصلوں کو خطرہ اور قیمتیں بڑھ سکتی ہیں۔"
+   "گول انگور 73.7 فیصد اضافے کے ساتھ 575 روپے اور گرما 150 روپے فی کلو تک پہنچ گیا۔",
+   "چقندر 50 فیصد سستا ہو کر 40 روپے اور ٹماٹر (درجہ اول) 46 روپے فی کلو ہو گیا۔",
+   "پھول گوبھی (درجہ اول) میں 22.1 فیصد اضافہ ہوا، جو گزشتہ 7 دنوں میں 81.4 فیصد مہنگی ہو چکی ہے۔",
+   "موسمیاتی اثرات (ایل نینو) اور مہنگائی کی وجہ سے منڈی میں قیمتوں کا دباؤ برقرار رہنے کا امکان ہے۔"
   ],
   "points_en": [
-   "Tomato price dropped by 6 PKR to 46 PKR per kg.",
-   "Carrot became cheaper by 12 PKR, now at 57 PKR per kg.",
-   "Beetroot dropped by 40 PKR, currently at 40 PKR per kg.",
-   "Increased exports of potato and banana may put slight pressure locally.",
-   "El Niño weather pattern poses a medium-term risk to crops and food prices."
+   "Round Grapes surged by 73.7% to PKR 575/kg, and Garma Melon rose to PKR 150/kg.",
+   "Beetroot dropped by 50% to PKR 40/kg, while Tomato (Grade 1) fell to PKR 46/kg.",
+   "Cauliflower (Grade 1) increased by 22.1% today, up 81.4% over the past week.",
+   "General inflation and El Nino weather risks continue to threaten crop prices."
   ],
-  "advice_ur": "جن اشیاء کی قیمتیں زیادہ ہیں ان کا زیادہ اسٹاک کرنے سے گریز کریں اور روزانہ کی بنیاد پر مال خریدیں۔ آپ اپنے نفع نقصان کے خود ذمہ دار ہیں۔چیخ و پکار سے بچیں۔موسمی حالات کو دیکھ کر فیصلہ کریں۔مگر یاد رکھیں، منڈی کے حالات تبدیل ہو سکتے ہیں۔دیکھ بھال کر خریداری کریں۔محتاط رہیں۔آپ کی اپنی مرضی ہے۔خیر، آج کے لیے اتنا ہی۔مارکیٹ کی خبروں پر نظر رکھیں۔سب ٹھیک رہے گا۔انشاءاللہ۔بہتر ہوگا کہ آپ گاہکوں کے مزاج کو سمجھیں۔قیمتوں میں اتار چڑھاؤ جاری رہے گا۔اس لیے ہاتھ ہلکا رکھیں۔شکر کریں۔خدا حافظ۔جی ہاں، یہی سب ہے۔زیادہ رسک نہ لیں۔معاملات کو سمجھیں۔سلامتی کے ساتھ کاروبار کریں۔پیسے بچائیں۔اللہ حافظ۔آج کا دن بہتر ہو۔خوش رہیں۔معلومات کا استعمال سوچ سمجھ کر کریں۔بس۔ٹھیک ہے۔شکریا۔کوئی خاص پریشانی نہیں ہے۔امن سے کام لیں۔دکان چمکائیں۔خوشحال رہیں۔آج کے لیے اتنا ہی۔خدا حافظ۔بہت شکریہ۔سلام۔آئندہ ملیں گے۔خدا حافظ۔جی شکریہ۔خدا نگہبان۔', of the day. Stock up on items that are dropping in price, but avoid bulk buying for volatile items. Market conditions can change quickly, so trade at your own risk.",
-  "advice_en": ""
+  "advice_ur": "آلو جیسی مستحکم اشیاء ضرورت کے مطابق خریدیں، لیکن گول انگور اور گرما جیسی اچانک مہنگی ہونے والی اشیاء کا زیادہ اسٹاک کرنے سے گریز کریں۔",
+  "advice_en": "Maintain regular stock of stable daily vegetables like potatoes, but avoid overstocking high-priced items like round grapes or garma melon."
  },
  "snapshots": [
   "2026-11-19",
