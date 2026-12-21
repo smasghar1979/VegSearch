@@ -3,24 +3,81 @@
   {
    "level": "high",
    "items": [
-    "tomato",
-    "onion"
+    "all"
    ],
-   "title_ur": "کراچی میں سبزیاں اور پھل مہنگے",
-   "title_en": "Vegetable and Fruit Prices Remain High in Karachi",
-   "summary_ur": "پیٹرول کی قیمتیں کم ہونے کے باوجود کراچی میں سبزیوں اور پھلوں کے دام اونچے ہیں۔",
-   "summary_en": "Despite a drop in petrol prices, vegetable and fruit prices remain high in Karachi.",
+   "title_ur": "پیٹرول سستا ہونے کے باوجود سبزیوں اور پھلوں کے دام بلند",
+   "title_en": "Vegetable and Fruit Prices Remain High Despite Petrol Price Drop",
+   "summary_ur": "پیٹرول کی قیمتوں میں کمی کے باوجود کراچی میں سبزیوں اور پھلوں کے دام بہت زیادہ ہیں۔",
+   "summary_en": "Despite drops in petrol prices, vegetable and fruit prices in Karachi remain very high.",
    "source_indexes": [
-    0
+    7,
+    9
    ],
-   "expected_effect_en": "Prices are expected to stay firm in local mandis, keeping retail costs high for shopkeepers.",
-   "expected_effect_ur": "منڈی میں سبزیوں اور پھلوں کے دام زیادہ رہنے کا امکان ہے۔",
+   "expected_effect_en": "Consumers continue to face high costs for fresh produce.",
+   "expected_effect_ur": "صارفین کو تازہ سبزیوں اور پھلوں کی زیادہ قیمتیں برداشت کرنا پڑ رہی ہیں۔",
    "sources": [
     {
      "title": "Karachi Inflation | Petrol Prices Drop But Vegetable & Fruit Prices Remain High - Aaj News - Aaj TV",
      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE41WDdRN0dHbmVVOHlKWUdlc0plSFBCSVZQd2pwbXEzSWVxVTdTQzljQmlrZWRfZDJiTWgxMW1VaXgxeHZwampLN3hLTUXSAUxBVV95cUxONVg3UTdHR25lVTh5SllHZXNKZUhQQklWUHdqcG1xM0llcVU3U0M5Y0Jpa2VkX2QyYk1oMTFtVWl4MXh2cGpqSzd4S01F?oc=5",
      "date": "2026-12-20T10:52:09.000Z",
      "publisher": "Aaj TV",
+     "lang": "en"
+    },
+    {
+     "title": "Pakistan Inflation | Petrol Prices Drop | Vegetable Prices Rise - Aaj News - Aaj English TV",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB2Nm1VSGlrbENNOW1NNGVfVUIzSTBzS1dRSzhHMDFHSl9Ya1JyVlFsNGFFak84aFcxREZ1WXQtdGJmdllYOXFLcWdsamd4U3lXbUNF0gFTQVVfeXFMUHY2bVVIaWtsQ005bU00ZV9VQjNJMHNLV1FLOEcwMUdKX1hrUnJWUWw0YUVqTzhoVzFERnVZdC10YmZ2WVg5cUtxZ2xqZ3hTeVdtQ0U?oc=5",
+     "date": "2026-12-20T08:12:03.000Z",
+     "publisher": "Aaj English TV",
+     "lang": "en"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "items": [
+    "potato",
+    "banana"
+   ],
+   "title_ur": "آلو اور کیلے کی برآمدات میں اضافہ",
+   "title_en": "Increase in Potato and Banana Exports",
+   "summary_ur": "پاکستان سے آلو اور کیلے کی برآمدات بڑھ گئی ہیں جس سے مقامی مارکیٹ میں رسد متاثر ہو سکتی ہے۔",
+   "summary_en": "Exports of potatoes and bananas from Pakistan have increased, which may affect local market supply.",
+   "source_indexes": [
+    0
+   ],
+   "expected_effect_en": "Possible slight price pressure locally due to higher exports.",
+   "expected_effect_ur": "برآمدات بڑھنے سے مقامی سطح پر قیمتوں میں ہلکا دباؤ آ سکتا ہے۔",
+   "sources": [
+    {
+     "title": "Pakistan Boosts Potato & Banana Exports - Bol News",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQzBPcHhVdm1iSTVDYVlXajBwWlBFVUI1NjJpaElxVVgtRE5zcFk5UUZuMHJmZVBTT0h6d1ZSbVlGYnlPdTdsbnBjQXZSbDhsVzR5SFhzQ2VPOExjbjQteWJpSnNEVm1YQ243WjcxYnh3NEgxVVZHWHVhbk5Bd2syYjNrZlhELXJoVVI5bHNCSWlFc2ttTVl3YXJnU1hDOHVNS2F5ZUZ3aFdrbmM?oc=5",
+     "date": "2026-12-21T09:50:48.000Z",
+     "publisher": "Bol News",
+     "lang": "en"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "items": [
+    "tomato",
+    "onion"
+   ],
+   "title_ur": "ٹماٹر اور پیاز کی قیمتوں میں اتار چڑھاؤ",
+   "title_en": "Fluctuations in Tomato and Onion Prices",
+   "summary_ur": "ٹماٹر اور پیاز کی قیمتوں میں تیزی سے اتار چڑھاؤ کچن کے بجٹ پر اثر انداز ہو رہا ہے۔",
+   "summary_en": "Rapid price swings in tomatoes and onions are impacting kitchen budgets.",
+   "source_indexes": [
+    3
+   ],
+   "expected_effect_en": "Continued price volatility in local markets.",
+   "expected_effect_ur": "مقامی منڈیوں میں قیمتوں میں اتار چڑھاؤ جاری رہے گا۔",
+   "sources": [
+    {
+     "title": "Why Tomato and Onion Prices Swing So Sharply in Pakistan, and What It Does to Your Kitchen Budget - UrduPoint",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMzZfNmpwbkZwZ2tIa1YxNXNFZHl2OG5na0FZSmJvWHJsaE9rLTdMelVSeEdheDJRT25MOFBXd1dnMC1LNDRWZk1JMUE4R3ZrSUpudkxrUUNJMWFzQjNOd1VaX2l0NXB2Tk5jSTFYNWxtRnBiV0tuR0RjaDNhN3lURGFLUW1GNTRQeXViT0tsalk1WWxtOWZjYk5HUEtPaDlsbm40MFNpVF91dw?oc=5",
+     "date": "2026-12-20T22:17:08.000Z",
+     "publisher": "UrduPoint",
      "lang": "en"
     }
    ]
@@ -30,15 +87,15 @@
    "items": [
     "all"
    ],
-   "title_ur": "ایل نینو موسم سے فصلوں کو خطرہ",
-   "title_en": "El Nino Poses Risk to Crops and Food Prices",
-   "summary_ur": "اسٹیٹ بینک کے مطابق ایل نینو کا موسم پاکستان کی فصلوں اور مہنگائی کے لیے خطرہ ہے۔",
-   "summary_en": "State Bank warns that El Nino weather patterns are a risk to Pakistan's crops and food prices.",
+   "title_ur": "ایل نینو کی وجہ سے فصلوں اور خوراک کی قیمتوں کو خطرہ",
+   "title_en": "El Niño Poses Risk to Crops and Food Prices",
+   "summary_ur": "اسٹیٹ بینک کے مطابق ایل نینو کی وجہ سے ملک میں فصلوں اور خوراک کی قیمتوں کو خطرات لاحق ہیں۔",
+   "summary_en": "According to the State Bank, El Niño poses risks to the country's crops and food prices.",
    "source_indexes": [
-    13
+    21
    ],
-   "expected_effect_en": "Weather anomalies could impact crop yields, potentially driving up vegetable prices in the coming weeks.",
-   "expected_effect_ur": "موسمی تبدیلیوں سے فصلوں کو نقصان پہنچ سکتا ہے جس سے سبزیاں مہنگی ہو سکتی ہیں۔",
+   "expected_effect_en": "Potential medium-term supply risks and price hikes due to weather patterns.",
+   "expected_effect_ur": "موسمی اثرات کی وجہ سے درمیانی مدت میں رسد کے مسائل اور قیمتوں میں اضافے کا خطرہ ہے۔",
    "sources": [
     {
      "title": "What El Niño Is, and Why the State Bank Sees It as a Risk to Pakistan's Crops and Food Prices - UrduPoint",
@@ -48,41 +105,37 @@
      "lang": "en"
     }
    ]
-  },
-  {
-   "level": "medium",
-   "items": [
-    "onion"
-   ],
-   "title_ur": "پیاز کی برآمدات میں اضافہ",
-   "title_en": "Increase in Onion Exports",
-   "summary_ur": "گلف کی طرف ہندوستانی پیاز کی برآمدات بڑھنے سے مارکیٹ میں قیمتیں اوپر رہ سکتی ہیں۔",
-   "summary_en": "Strong demand and pre-Ramadan jump in regional onion exports keep prices higher.",
-   "source_indexes": [
-    18,
-    19
-   ],
-   "expected_effect_en": "Regional export demand may create supply tightness and keep wholesale onion prices elevated.",
-   "expected_effect_ur": "باہر کے ملکوں میں مانگ زیادہ ہونے سے منڈی میں پیاز مہنگی مل سکتی ہے۔",
-   "sources": [
-    {
-     "title": "\"Indian onion exports to the Gulf saw a 120% pre-Ramadan jump last year, and we expect another strong season\" - FreshPlaza",
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNa0hweXcwcW1Sc2hIUUpVbjdhbmo4N1lxdjh0c2R5LTdBekVpaVl3R3JUZGR6c3ZKY01jakE2ZzhlMzh4WVZoY2Y1ZlRRNkdnbDJvRXlVNWF6b18xZnQ3WE1KTUdyczl2SzNOdi1LOXZmMWV2dTM4dTlzem42dE1iM1dXSS1nZEt5eDR3R0ZkTzdmOG4wSGtoRUpkOW8xVG1jN3o4VEFXclhtcFJMU2pwcEM0NWVYb0dwU0VOZFdvZEtkMWdzNkYtdUQ3S3lYRUVJMUNuV19MWDlrOEp0U20xUjZQLXBDQ21VWUV6N0NHTUlrdng4WXc?oc=5",
-     "date": "2026-12-17T13:35:45.000Z",
-     "publisher": "FreshPlaza",
-     "lang": "en"
-    },
-    {
-     "title": "Strong freight rates and demand keep onion prices higher - FreshPlaza",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSkdCSDJSa0NVQUNjeWc1OTBDSmdhblZFS3RtOWdpVG1JVGk1azZ6ai1pS2lDTWxhU1RFaDhvaExMR2JUUDRkQ1F5TGxyMkdSVEpwd19aOFp6MElqblpZQnJNZlZjaWhyU0dQUXNxZU4zY2luZ2RhVms5OWxWRDVjX1JrTHFETnZOVHY2MENLbFhkNTdDQTBYN1RqcVNqUWM1UE5GNm9Jd0JOS1c3cm1pYWJZQXo?oc=5",
-     "date": "2026-12-17T13:22:08.000Z",
-     "publisher": "FreshPlaza",
-     "lang": "en"
-    }
-   ]
   }
  ],
  "articles": [
+  {
+   "title": "Pakistan Boosts Potato & Banana Exports - Bol News",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQzBPcHhVdm1iSTVDYVlXajBwWlBFVUI1NjJpaElxVVgtRE5zcFk5UUZuMHJmZVBTT0h6d1ZSbVlGYnlPdTdsbnBjQXZSbDhsVzR5SFhzQ2VPOExjbjQteWJpSnNEVm1YQ243WjcxYnh3NEgxVVZHWHVhbk5Bd2syYjNrZlhELXJoVVI5bHNCSWlFc2ttTVl3YXJnU1hDOHVNS2F5ZUZ3aFdrbmM?oc=5",
+   "date": "2026-12-21T09:50:48.000Z",
+   "publisher": "Bol News",
+   "lang": "en"
+  },
+  {
+   "title": "Markets defy official food prices - The Express Tribune",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5KblRta3dXbHlmN2FkRnRkaS1rdnJ0cjd1YXVocGhUSjU1Q0Nxa3Byc0VsXzZxRFg3SllMTXFtekRpd2RqRURPOWFmS24waVhkSEZJVTNnR2xEcUdSQjNYUl9OalV0TmFFZGJLVS0tQlpxcW13VmNzZm1UakjSAYQBQVVfeXFMTW1fYUZKRmtwSl84cS0xZEtkeHZuTjRIQzhCWjhkU3VnVTRlcWFwb0hiVV9JZDcxc0FKdmpMb3M3UjIzc1VZdEowRTc5UDVsdDY0U1ZiSHNGNHdWVWV3MlRrN0RaQmVhSnJTZTlZbFZOUzd5Y2NuUURUSmFUN2xaejlwOUZ1?oc=5",
+   "date": "2026-12-21T02:42:29.000Z",
+   "publisher": "The Express Tribune",
+   "lang": "en"
+  },
+  {
+   "title": "Why Tomato and Onion Prices Swing So Sharply in Pakistan, and What It Does to Your Kitchen Budget - UrduPoint",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMzZfNmpwbkZwZ2tIa1YxNXNFZHl2OG5na0FZSmJvWHJsaE9rLTdMelVSeEdheDJRT25MOFBXd1dnMC1LNDRWZk1JMUE4R3ZrSUpudkxrUUNJMWFzQjNOd1VaX2l0NXB2Tk5jSTFYNWxtRnBiV0tuR0RjaDNhN3lURGFLUW1GNTRQeXViT0tsalk1WWxtOWZjYk5HUEtPaDlsbm40MFNpVF91dw?oc=5",
+   "date": "2026-12-20T22:17:08.000Z",
+   "publisher": "UrduPoint",
+   "lang": "en"
+  },
+  {
+   "title": "Why Inflation Is Running Higher in Pakistan's Villages Than in Its Cities - UrduPoint",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTEZreVFmRG5kNFZfdjNybGU3bWVKbFNXTVNVV0JFbTVma3pWUmQxUTB1MWVBVDhjMHVBMTJHajI2SloweUk1S3dpQlBTYVlacU5CSWFwZGtzWmtfSlBOQnFpVlRiaFh2SzQtdjh2S18yUmpSYkJxVDlqTDRmTXl3ejlGSnBuQjJMT0JSM1FIY29wUHo1WFd6dGhzaVNWWF9jN1E?oc=5",
+   "date": "2026-12-20T15:21:07.000Z",
+   "publisher": "UrduPoint",
+   "lang": "en"
+  },
   {
    "title": "Karachi Inflation | Petrol Prices Drop But Vegetable & Fruit Prices Remain High - Aaj News - Aaj TV",
    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE41WDdRN0dHbmVVOHlKWUdlc0plSFBCSVZQd2pwbXEzSWVxVTdTQzljQmlrZWRfZDJiTWgxMW1VaXgxeHZwampLN3hLTUXSAUxBVV95cUxONVg3UTdHR25lVTh5SllHZXNKZUhQQklWUHdqcG1xM0llcVU3U0M5Y0Jpa2VkX2QyYk1oMTFtVWl4MXh2cGpqSzd4S01F?oc=5",
@@ -91,10 +144,17 @@
    "lang": "en"
   },
   {
-   "title": "Why Tomato and Onion Prices Swing So Sharply in Pakistan, and What It Does to Your Kitchen Budget - UrduPoint",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMzZfNmpwbkZwZ2tIa1YxNXNFZHl2OG5na0FZSmJvWHJsaE9rLTdMelVSeEdheDJRT25MOFBXd1dnMC1LNDRWZk1JMUE4R3ZrSUpudkxrUUNJMWFzQjNOd1VaX2l0NXB2Tk5jSTFYNWxtRnBiV0tuR0RjaDNhN3lURGFLUW1GNTRQeXViT0tsalk1WWxtOWZjYk5HUEtPaDlsbm40MFNpVF91dw?oc=5",
-   "date": "2026-12-19T09:04:52.000Z",
-   "publisher": "UrduPoint",
+   "title": "Pakistan Inflation | Petrol Prices Drop | Vegetable Prices Rise - Aaj News - Aaj English TV",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB2Nm1VSGlrbENNOW1NNGVfVUIzSTBzS1dRSzhHMDFHSl9Ya1JyVlFsNGFFak84aFcxREZ1WXQtdGJmdllYOXFLcWdsamd4U3lXbUNF0gFTQVVfeXFMUHY2bVVIaWtsQ005bU00ZV9VQjNJMHNLV1FLOEcwMUdKX1hrUnJWUWw0YUVqTzhoVzFERnVZdC10YmZ2WVg5cUtxZ2xqZ3hTeVdtQ0U?oc=5",
+   "date": "2026-12-20T08:12:03.000Z",
+   "publisher": "Aaj English TV",
+   "lang": "en"
+  },
+  {
+   "title": "Farmers struggle amid rising costs - Business Recorder",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kNEtYYlJMMGpMQ0tvaEdfMm9QakZQQmtTQnNpcEFhVXQ0OUZ0NHVnazlacmlYSnB5bjVEMDU2TnRBc291U1NhOURrX0JyT1lZc3RnbWN30gFWQVVfeXFMTWQ0S1hiUkwwakxDS29oR18yb1BqRlBCa1NCc2lwQWFVdDQ5RnQ0dWdrOVpyaVhKcHluNUQwNTZOdEFzb3VTU2E5RGtfQnJPWVlzdGdtY3c?oc=5",
+   "date": "2026-12-19T21:19:18.000Z",
+   "publisher": "Business Recorder",
    "lang": "en"
   },
   {
@@ -102,6 +162,13 @@
    "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQVUx4ZlJXNEFKdlp5bE8yd3Rsbm5GNENEWnUydW9tc0xQR2QyY0kxYkZnUEN5VzFyZ1lVYzQ1TnBtWEFkeEVyaXNmMTRORlp4RVZJSWwtZ3RSRTNKVU5HRTBhR2xENUpVUlQ4RndOd1ZjOXBDRFVOOG5XS2FRY0ltQjlvRjRPcXRSWVlwd0xLYi1CU1hOSUFKTjMxWWpjcXZoQ3h6VW5TNXZvSU14WDA2bWFuQVJMWnFHNlRWTUI2cnA0VklmbFkteUt3MEVyVjNibnhhazZiSi1Ka3dVS2MxejdYZEdkWk1VNVBqVC1KaEI4STNMMG5ZMDVoS2rSAYICQVVfeXFMT1ZQSE91OHE5Zmp2cVhIT1ctWUxnTXJEbjBGVTZKTWdSSi04eUY3WmRFdVV4ZEhNTjB2bFhleGJvSXRWUnQ3RnF1MjM3SVFydkFfWnlraFEyYjZKMmFPcDRzeFF3WTN1dDE5dkNVMGhzcS1OT2NBSlVQUFd5UjgtVmNNMm9WbC1GOTBVR1RUYkg5MWlZLUVXTENESE5qakJwWUVaMXlla01PNGZrbDRfcmtCOFJtMDFrV09pWGNPYXR4azNrT0RGbFlHVmNYQ2xqNU9iQWxiU1JaOGxXSFc5VzFqSi1DTGVBakptRFJhU3JiZTFoSEkxbVZKWFdXLUFFZEdB?oc=5",
    "date": "2026-12-19T06:01:27.000Z",
    "publisher": "Livemint",
+   "lang": "en"
+  },
+  {
+   "title": "Khost Achieves Vegetable Self-Sufficiency After Pakistan Trade Closure - TOLOnews",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fcngyQnNJcVVkNVVwVUFXVHNTcGRNMTFkSjI4MTEySUJzYTBRWUZTLVJ4R0h4bjAtaEdTTEszYmVkU3NTN2Vybk9PUFI1eTU2Tzloc3dzSEozcEcydEdocGJycFM?oc=5",
+   "date": "2026-12-19T05:19:27.000Z",
+   "publisher": "TOLOnews",
    "lang": "en"
   },
   {
@@ -138,49 +205,7 @@
    "date": "2026-12-17T13:35:45.000Z",
    "publisher": "FreshPlaza",
    "lang": "en"
-  },
-  {
-   "title": "Strong freight rates and demand keep onion prices higher - FreshPlaza",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSkdCSDJSa0NVQUNjeWc1OTBDSmdhblZFS3RtOWdpVG1JVGk1azZ6ai1pS2lDTWxhU1RFaDhvaExMR2JUUDRkQ1F5TGxyMkdSVEpwd19aOFp6MElqblpZQnJNZlZjaWhyU0dQUXNxZU4zY2luZ2RhVms5OWxWRDVjX1JrTHFETnZOVHY2MENLbFhkNTdDQTBYN1RqcVNqUWM1UE5GNm9Jd0JOS1c3cm1pYWJZQXo?oc=5",
-   "date": "2026-12-17T13:22:08.000Z",
-   "publisher": "FreshPlaza",
-   "lang": "en"
-  },
-  {
-   "title": "Why Inflation Is Running Higher in Pakistan's Villages Than in Its Cities - UrduPoint",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTEZreVFmRG5kNFZfdjNybGU3bWVKbFNXTVNVV0JFbTVma3pWUmQxUTB1MWVBVDhjMHVBMTJHajI2SloweUk1S3dpQlBTYVlacU5CSWFwZGtzWmtfSlBOQnFpVlRiaFh2SzQtdjh2S18yUmpSYkJxVDlqTDRmTXl3ejlGSnBuQjJMT0JSM1FIY29wUHo1WFd6dGhzaVNWWF9jN1E?oc=5",
-   "date": "2026-12-17T12:39:54.000Z",
-   "publisher": "UrduPoint",
-   "lang": "en"
-  },
-  {
-   "title": "Gulf War, Afghanistan Ban Badly Impact Pakistan’s Agriculture Exports - ProPakistani",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYktHMGY0NnZ2cXpIQk1udUhHX1BfcVppLVUxLVBQUml3TXNkVVN4eFJheGxkTTMxUkY5d0xTUU9PR251eExrbkhQQU9nNTFxYW9ZekV6cTJsSGVFeDU2NjcwTWRxUWozZDNBUDdLaEsxOWNpVDFLQTg0b01vN05wdm9heGNDQTZjcG9ycHdfUlFVUEtidTZ2OXRaNmZkRkczOERoN0ZB0gGrAUFVX3lxTE0wZ3NGazJjaFpCaTlIQUdaLWRKS0Y0Rk5ULWJtM2NQOVJOMUF6LW9CVllrOFFzQTA4VEdWc3B0UFJpU0hwcldRVjBHR1Vkblo3X2otSjA0UEF2OWxrTmRyWVhYSHpzUFp1TzlUQWEwYTV6UHdPSG1HdVk4eG1rTmtfclQwa0hOb3dIR0hkb1U5eEtrcFJMaXdJWnVOMXpROC1IWkJhQ0dhQm5pUQ?oc=5",
-   "date": "2026-12-17T11:07:40.000Z",
-   "publisher": "ProPakistani",
-   "lang": "en"
-  },
-  {
-   "title": "Pakistan’s Agricultural Exports Fall 26.8% Amid Regional Conflicts and Border Closures - 247news.com.pk",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1EVkZKenV6Z0Z6THVTdU1ueFg0aHQwWHo4dGFPanpORC0xTlJ5alg3dHZlTXVqRjZvMUZTejFxZ1ZQYTF3NXc?oc=5",
-   "date": "2026-12-17T11:06:22.000Z",
-   "publisher": "247news.com.pk",
-   "lang": "en"
-  },
-  {
-   "title": "Pakistan’s agricultural exports fall 26.8% to $5.18 billion amid Gulf conflict, Afghan border closure, NA told - Profit by Pakistan Today",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNNDBkcTgyemVrWlRyVThfLXlNeDYzZmN5T01BT2NmeE5selp6LXExV1J0NFZRbG12ZFVyR2hpVHhUX25odko0VGE0YmgzcnVCMHZwNlNsR1ZJTUNHUmkwWE9tZlhYWHZsN0NXWVkwakdGYmV0QzFJX3JWNUdmS05OYjFPOThTZG5nSkdRNzY5YWJ5Qk1FMm1wc25LbG1haFlLdkIxb0w5eWMzTkZ1c0hRRVNlUm4ydV9mZzlFTkdmZDNocF9zdENYN3hGTlB0T3hHbDdLVjAta3AwaTlWNzRFSWRqaFVPb2loZ09ORGlfWFlwazkyZ1E?oc=5",
-   "date": "2026-12-17T05:03:02.000Z",
-   "publisher": "Profit by Pakistan Today",
-   "lang": "en"
-  },
-  {
-   "title": "Sargodha Agriculture Conference Focuses on Digital Tools and Climate Resilience - UrduPoint",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObFNMTXQ2VHNyUEJ6elhvSzlIdjNLbXRELXp6NWVJeExJeGhaSlVHT0E2VU40TnpXWjdBRWlzMWM4N0wxUnhXM1N4Q20zWFRiZmpTWi04dXpXYUwxdmpIbEc3RzVpMmZ6MmlTRk5keHNTcm5CQ2wyX0xUYjRreVBEZnVHdzduSHFmV1hjNVM3VGtId1R1dUxZeEV6U2ZacTg?oc=5",
-   "date": "2026-12-16T13:35:16.000Z",
-   "publisher": "UrduPoint",
-   "lang": "en"
   }
  ],
- "updatedAt": "2026-12-20T13:07:42.290Z"
+ "updatedAt": "2026-12-21T11:40:55.060Z"
 }
