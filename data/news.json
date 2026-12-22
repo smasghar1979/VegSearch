@@ -1,19 +1,20 @@
 {
  "alerts": [
   {
-   "level": "high",
+   "level": "medium",
    "items": [
     "all"
    ],
-   "title_ur": "پٹرول سستا ہونے کے باوجود سبزیاں اور پھل مہنگے",
-   "title_en": "Vegetables and Fruits Remain Expensive Despite Petrol Price Drop",
-   "summary_ur": "کراچی میں پٹرول کی قیمتیں کم ہونے کے باوجود سبزیوں اور پھلوں کی قیمتیں اونچی سطح پر برقرار ہیں۔",
-   "summary_en": "Despite dropping petrol prices in Karachi, vegetable and fruit prices remain high.",
+   "title_ur": "کراچی میں سبزیوں اور پھلوں کی قیمتیں بلند",
+   "title_en": "Vegetable and Fruit Prices Remain High in Karachi",
+   "summary_ur": "پیٹرول کی قیمتوں میں کمی کے باوجود کراچی کی منڈیوں میں سبزیوں اور پھلوں کی قیمتیں کم نہیں ہو رہی ہیں۔",
+   "summary_en": "Despite a drop in petrol prices, vegetable and fruit prices in Karachi markets remain stubbornly high.",
    "source_indexes": [
-    9,
-    11
+    11,
+    13
    ],
-   "expected_effect_ur": "خریداری کی لاگت زیادہ رہے گی اور سبزیوں کی فروخت متاثر ہو گی۔",
+   "expected_effect_en": "Prices are likely to remain elevated in the short term.",
+   "expected_effect_ur": "قلیل مدت میں قیمتوں کے بلند رہنے کا امکان ہے۔",
    "sources": [
     {
      "title": "Karachi Inflation | Petrol Prices Drop But Vegetable & Fruit Prices Remain High - Aaj News - Aaj TV",
@@ -32,42 +33,23 @@
    ]
   },
   {
-   "level": "high",
-   "items": [
-    "all"
-   ],
-   "title_ur": "ال نینو کی وجہ سے فصلوں اور خوراک کی قیمتوں کو خطرہ",
-   "title_en": "El Niño Poses Risk to Crops and Food Prices",
-   "summary_ur": "اسٹیٹ بینک کے مطابق ال نینو کی وجہ سے پاکستان کی فصلوں اور غذایی اجناس کی قیمتوں کو خطرات لاحق ہیں۔",
-   "summary_en": "According to the State Bank, El Nino poses a risk to Pakistan's crops and food prices.",
-   "source_indexes": [
-    24
-   ],
-   "expected_effect_ur": "فصلوں کے متاثر ہونے سے مستقبل میں شدید قلت اور قیمتوں میں زبردست اضافہ ہو سکتا ہے۔",
-   "sources": [
-    {
-     "title": "What El Niño Is, and Why the State Bank Sees It as a Risk to Pakistan's Crops and Food Prices - UrduPoint",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNlBMN1poT0RYUTNLaWRoMnZLWnJ4U2E4TFIzaDBYMlhVOHhvYTUxcEEtV2FQYTdGdl8wRHZYaGZ5ZWRMay1sMWF3Sld6T2M3RVZnR1dqdVFSQmhITms1U2dNMWVFd1o5YkVIUUpsRGVaaGw3S3JTSFhESUhHNlV1aG9KRDhBTkF5NUNnLTN5cGl4b2pacXNmQlcyS3VHQVBlS1FuVUhvaGllVHdlTGRZdDdtajM0LU9nV0MtY2p3?oc=5",
-     "date": "2026-12-18T07:59:43.000Z",
-     "publisher": "UrduPoint",
-     "lang": "en"
-    }
-   ]
-  },
-  {
    "level": "medium",
    "items": [
+    "onion",
     "potato",
     "banana"
    ],
-   "title_ur": "آलू اور کیلے کی برآمدات میں اضافہ",
-   "title_en": "Increase in Potato and Banana Exports",
-   "summary_ur": "پاکستان سے آلو اور کیلے کی برآمدات میں اضافہ ہو رہا ہے جس سے مقامی منڈی میں سپلائی کم ہو سکتی ہے۔",
-   "summary_en": "Pakistan's potato and banana exports are increasing, which may reduce local market supply.",
+   "title_ur": "افغان سرحد کی بندش اور برآمدات کے اثرات",
+   "title_en": "Impact of Afghan Border Closure and Export Trends",
+   "summary_ur": "افغان سرحد کی بندش اور پاکستان سے آلو اور کیلے کی بڑھتی ہوئی برآمدات مقامی سپلائی پر دباؤ ڈال سکتی ہیں۔",
+   "summary_en": "The closure of the Afghan border and increased exports of potatoes and bananas from Pakistan may pressure local supply.",
    "source_indexes": [
-    0
+    1,
+    4,
+    28
    ],
-   "expected_effect_ur": "مقامی مارکیٹ میں قلت کی وجہ سے قیمتیں بڑھ سکتی ہیں۔امکان ہے کہ سبزی اور پھل مہنگے ہوں گے۔تیار رہیں کہ دکان پر مال کم آئے گا۔ایسے میں خرید و فروخت احتیاط سے کریں۔تیزی سے دام بڑھ سکتے ہیں۔گاکھوں کو زیادہ قیمت دینی پڑ سکتی ہے۔اس سے منافع متاثر ہو سکتا ہے۔آلو اور کیلے کا اسٹاک محدود ہو سکتا ہے۔نئے آرڈر احتیاط سے کریں۔آنے والے دنوں میں نرخ اوپر جا سکتے ہیں۔اس رجحان پر نظر رکھیں۔باہر بھیجنے سے مقامی طلب پوری کرنا مشکل ہو سکتا ہے۔ریٹ بڑھنے سے فروخت کم ہو سکتی ہے۔کاروبار میں احتیاط برتیں۔مال بروقت منگوائیں۔قیمتوں کے اتار چڑھاؤ کا سامنا کرنا پڑ سکتا ہے۔صارفین کی طرف سے ششک و پنج رہ سکتی ہے۔اس صورتحال میں ہوشیار رہیں۔",
+   "expected_effect_en": "Potential supply tightness for exported items in local markets.",
+   "expected_effect_ur": "مقامی منڈیوں میں برآمد ہونے والی اشیاء کی سپلائی میں کمی کا خدشہ ہے۔",
    "sources": [
     {
      "title": "Pakistan Boosts Potato & Banana Exports - Bol News",
@@ -75,60 +57,32 @@
      "date": "2026-12-21T14:52:48.000Z",
      "publisher": "Bol News",
      "lang": "en"
-    }
-   ]
-  },
-  {
-   "level": "medium",
-   "items": [
-    "tomato",
-    "onion"
-   ],
-   "title_ur": "ٹماٹر اور پیاز کی قیمتوں میں اتار چڑھاؤ",
-   "title_en": "Fluctuation in Tomato and Onion Prices",
-   "summary_ur": "ٹماٹر اور پیاز کی قیمتیں تیزی سے تبدیل ہو رہی ہیں جس سے کچن کا بجٹ متاثر ہو رہا ہے۔",
-   "summary_en": "Tomato and onion prices are swinging sharply, affecting the kitchen budget.",
-   "source_indexes": [
-    5
-   ],
-   "expected_effect_ur": "قیمتوں میں اچانک تیزی آ سکتی ہے جس سے گاہک پریشان ہوں گے۔",
-   "sources": [
+    },
     {
-     "title": "Why Tomato and Onion Prices Swing So Sharply in Pakistan, and What It Does to Your Kitchen Budget - UrduPoint",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMzZfNmpwbkZwZ2tIa1YxNXNFZHl2OG5na0FZSmJvWHJsaE9rLTdMelVSeEdheDJRT25MOFBXd1dnMC1LNDRWZk1JMUE4R3ZrSUpudkxrUUNJMWFzQjNOd1VaX2l0NXB2Tk5jSTFYNWxtRnBiV0tuR0RjaDNhN3lURGFLUW1GNTRQeXViT0tsalk1WWxtOWZjYk5HUEtPaDlsbm40MFNpVF91dw?oc=5",
-     "date": "2026-12-20T22:17:08.000Z",
-     "publisher": "UrduPoint",
+     "title": "Pakistan’s Afghan Border Closure Exposes Export Market Dependence - 247news.com.pk",
+     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5kVHNYUEhsbWFlOW5nV0d0MnA5VVlGejZUUUU2c1U0M25kMUZ5VkJHU3Z1Z3JOcHA4bkFnMjRVdUVjLUlQLUE?oc=5",
+     "date": "2026-12-21T05:32:31.000Z",
+     "publisher": "247news.com.pk",
      "lang": "en"
-    }
-   ]
-  },
-  {
-   "level": "medium",
-   "items": [
-    "potato",
-    "tomato",
-    "onion"
-   ],
-   "title_ur": "خوراک اور توانائی کی بڑھتی قیمتوں سے مہنگائی میں اضافہ",
-   "title_en": "Inflation Rises Due to Higher Food and Energy Prices",
-   "summary_ur": "خوراک اور توانائی کی زیادہ قیمتوں کی وجہ سے قلیل مدت کی مہنگائی میں اضافہ ریکارڈ کیا گیا ہے۔",
-   "summary_en": "Short-term inflation has risen due to higher food and energy prices.",
-   "source_indexes": [
-    22
-   ],
-   "expected_effect_ur": "عام اشیاء کی قیمتوں پر دباؤ رہے گا اور مارکیٹ میں تیزی بنی رہے گی۔",
-   "sources": [
+    },
     {
-     "title": "Short-term inflation rises 8.78pc on higher food, energy prices - Dawn",
-     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9YNlNjdmFTMUI4VDZmc3gyVVVCYzlQUFk0U2xadFdhOGJYYmF1UzBJYjBMTVNmOVdIWFRHaUxvdWI4LWE1RkRQNQ?oc=5",
-     "date": "2026-12-18T10:31:38.000Z",
-     "publisher": "Dawn",
+     "title": "Khost Achieves Vegetable Self-Sufficiency After Pakistan Trade Closure - TOLOnews",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fcngyQnNJcVVkNVVwVUFXVHNTcGRNMTFkSjI4MTEySUJzYTBRWUZTLVJ4R0h4bjAtaEdTTEszYmVkU3NTN2Vybk9PUFI1eTU2Tzloc3dzSEozcEcydEdocGJycFM?oc=5",
+     "date": "2026-12-19T05:19:27.000Z",
+     "publisher": "TOLOnews",
      "lang": "en"
     }
    ]
   }
  ],
  "articles": [
+  {
+   "title": "Kandahar Exports 2,340 Tons of Onions Worth $3.26 Million to UAE - TOLOnews",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5YTHZXTHpZRzFsdXI2d2ZWdkkzaDNsVnVSSUxXUFlVSUgxQnpXWG1Ubk5nVEZsc1ZRdkpDa3lmNUVWeHFhRGQyTS1HRkY?oc=5",
+   "date": "2026-12-22T01:14:54.000Z",
+   "publisher": "TOLOnews",
+   "lang": "en"
+  },
   {
    "title": "Pakistan Boosts Potato & Banana Exports - Bol News",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQzBPcHhVdm1iSTVDYVlXajBwWlBFVUI1NjJpaElxVVgtRE5zcFk5UUZuMHJmZVBTT0h6d1ZSbVlGYnlPdTdsbnBjQXZSbDhsVzR5SFhzQ2VPOExjbjQteWJpSnNEVm1YQ243WjcxYnh3NEgxVVZHWHVhbk5Bd2syYjNrZlhELXJoVVI5bHNCSWlFc2ttTVl3YXJnU1hDOHVNS2F5ZUZ3aFdrbmM?oc=5",
@@ -137,10 +91,17 @@
    "lang": "en"
   },
   {
-   "title": "Markets defy official food prices - The Express Tribune",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5KblRta3dXbHlmN2FkRnRkaS1rdnJ0cjd1YXVocGhUSjU1Q0Nxa3Byc0VsXzZxRFg3SllMTXFtekRpd2RqRURPOWFmS24waVhkSEZJVTNnR2xEcUdSQjNYUl9OalV0TmFFZGJLVS0tQlpxcW13VmNzZm1UakjSAYQBQVVfeXFMTW1fYUZKRmtwSl84cS0xZEtkeHZuTjRIQzhCWjhkU3VnVTRlcWFwb0hiVV9JZDcxc0FKdmpMb3M3UjIzc1VZdEowRTc5UDVsdDY0U1ZiSHNGNHdWVWV3MlRrN0RaQmVhSnJTZTlZbFZOUzd5Y2NuUURUSmFUN2xaejlwOUZ1?oc=5",
-   "date": "2026-12-21T02:42:29.000Z",
-   "publisher": "The Express Tribune",
+   "title": "Cucumber Price in Rahim Yar Khan, 21 December 2026: Rs 60–70 - UrduPoint",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYnMwYmMwWnRuNG9lb09UR1JYQkZGVmRnWGpIWmpheFhJQVJxY3pFdHNBa3A4d0xoblJwYmFxWjRsNTFiUkl5TmZQLWg4Q2ZuREp4UHY3ZHFna1FTTEFtb082eDNJQnFtUTJyUXpTdTV3WDVob1ZwV0ZoMDVBZXdsN2g1TFJCSlQzZGx0dmQtY3hTS2Qw?oc=5",
+   "date": "2026-12-21T11:19:04.000Z",
+   "publisher": "UrduPoint",
+   "lang": "en"
+  },
+  {
+   "title": "Pakistan’s Afghan Border Closure Exposes Export Market Dependence - 247news.com.pk",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5kVHNYUEhsbWFlOW5nV0d0MnA5VVlGejZUUUU2c1U0M25kMUZ5VkJHU3Z1Z3JOcHA4bkFnMjRVdUVjLUlQLUE?oc=5",
+   "date": "2026-12-21T05:32:31.000Z",
+   "publisher": "247news.com.pk",
    "lang": "en"
   },
   {
@@ -172,6 +133,41 @@
    "lang": "en"
   },
   {
+   "title": "Dehydrated Red Onion Powder Prices & Trade in Pakistan — Market Overview 2026 - Tridge",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1hRnFFMkZSY3BfclAwNlhXMmo4UHpIMk80QXlpV1lpQU1rMEdYUTI1dm1wT2xTQ0J5TUxMR0J3QjdmV3dJRlp0V1d5Yk1zYlhyWnExS1E5M0FLbi16d1lrWXVyQ3RsMklWWE5FSnB4TGhJMXBUY29YTA?oc=5",
+   "date": "2026-12-19T08:00:00.000Z",
+   "publisher": "Tridge",
+   "lang": "en"
+  },
+  {
+   "title": "Fresh Onion Price: 0.61 USD/kg (Dec 2026) - Tridge",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBoWWswYmgwaGFJSXB3ejBrZnliTGlVSFUycEhIeHZuYVB2aGx0cTB5WGFhRTNtdlpzT1AwRmVEVkdkSldBSThDUDB1R0NNNGVLRDZLZ2Z2cEdtMVFmTXJN?oc=5",
+   "date": "2026-12-19T08:00:00.000Z",
+   "publisher": "Tridge",
+   "lang": "en"
+  },
+  {
+   "title": "Fresh White Onion Suppliers, Trade & Prices — Market Overview 2026 - Tridge",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xZTJTa0IySUtXQ0M3eWRVUUlGSTNKcmkyWElzbkNHMXRnd0hQU2c5YjZ6RFhpb2FKQ2t0WXFmellvT1RMNmtvSU0tYkk5R293M0N4UllIVDN4TGZCbHE4d3dwVzEzT3M?oc=5",
+   "date": "2026-12-19T08:00:00.000Z",
+   "publisher": "Tridge",
+   "lang": "en"
+  },
+  {
+   "title": "Fresh Potato Price: 0.12–0.60 USD/kg (Dec 2026) - Tridge",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ZWnJjSG1OenlvaVRVM2xrVDJzYV95UVJfVWlsZWQzeFREZkRxcTRLMUJTaTc4TXloT3hNTEh4TW1meGdUVERveWNMWGJKTEllRmx5M0lpWHpoeERDMUtLMg?oc=5",
+   "date": "2026-12-19T08:00:00.000Z",
+   "publisher": "Tridge",
+   "lang": "en"
+  },
+  {
+   "title": "Fresh Sweet Potato Price: 0.37–0.64 USD/kg (Dec 2026) - Tridge",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWV2tfeFVObmJzdjRWNnZmZGRqMHo0YzhmQUtSbXl5dzJQWFdSb3ZWOE93cU55M1lCNmE1Y0Rrc2hNQ2p2NmJ1ZTdya2ZrYi1GYzIyWXFRbUxoMjYtaEJGNkhrUk1LN0Qt?oc=5",
+   "date": "2026-12-19T08:00:00.000Z",
+   "publisher": "Tridge",
+   "lang": "en"
+  },
+  {
    "title": "Homecooked meals: Veg and non-veg thalis now cost 11% more as price of onions, rice and pulses push food expenses higher - Livemint",
    "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQVUx4ZlJXNEFKdlp5bE8yd3Rsbm5GNENEWnUydW9tc0xQR2QyY0kxYkZnUEN5VzFyZ1lVYzQ1TnBtWEFkeEVyaXNmMTRORlp4RVZJSWwtZ3RSRTNKVU5HRTBhR2xENUpVUlQ4RndOd1ZjOXBDRFVOOG5XS2FRY0ltQjlvRjRPcXRSWVlwd0xLYi1CU1hOSUFKTjMxWWpjcXZoQ3h6VW5TNXZvSU14WDA2bWFuQVJMWnFHNlRWTUI2cnA0VklmbFkteUt3MEVyVjNibnhhazZiSi1Ka3dVS2MxejdYZEdkWk1VNVBqVC1KaEI4STNMMG5ZMDVoS2rSAYICQVVfeXFMT1ZQSE91OHE5Zmp2cVhIT1ctWUxnTXJEbjBGVTZKTWdSSi04eUY3WmRFdVV4ZEhNTjB2bFhleGJvSXRWUnQ3RnF1MjM3SVFydkFfWnlraFEyYjZKMmFPcDRzeFF3WTN1dDE5dkNVMGhzcS1OT2NBSlVQUFd5UjgtVmNNMm9WbC1GOTBVR1RUYkg5MWlZLUVXTENESE5qakJwWUVaMXlla01PNGZrbDRfcmtCOFJtMDFrV09pWGNPYXR4azNrT0RGbFlHVmNYQ2xqNU9iQWxiU1JaOGxXSFc5VzFqSi1DTGVBakptRFJhU3JiZTFoSEkxbVZKWFdXLUFFZEdB?oc=5",
    "date": "2026-12-19T06:01:27.000Z",
@@ -184,35 +180,7 @@
    "date": "2026-12-19T05:19:27.000Z",
    "publisher": "TOLOnews",
    "lang": "en"
-  },
-  {
-   "title": "Pakistan weekly inflation rises 8.78% year on year to December 17 - Investify",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOS0VhM3lUMHl3VmFLWXVUWXFsd3h0cjdDUlFEUWJtTGw2WHE1WW5NVWY4V0pPT21SN2ZoVk9Fc0h5MUJPMTc3cEZNS2dUTHBCZ05talY5QnY5bGt5TUFsVXpWWWVNLWRsQm9tMXdyTnNJeW1HZ2NjNzMtcFN3MVF2b296NnhJa0wzN1Q1c0RuT3dXMkRZd1NlUld6QTlVVUVoMk13VVFPT20ybU0?oc=5",
-   "date": "2026-12-18T11:00:00.000Z",
-   "publisher": "Investify",
-   "lang": "en"
-  },
-  {
-   "title": "Pakistan’s weekly inflation falls 0.67%, annual rate at 8.78% - samaa tv",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeVU5dUFKWFdoRVdnQXlDYm5Oc2hpeUt6M05fNTRhZ2FqeUk0RHluemNIY1hXaXJCZkVHS0I3d3ZWOVlQUmpsTDdQQWg4b0QzRkE0NWNaRWlnREJkU2hkM1NJZ1VZWkNVQU5oT3o2SlpnU3RUcW03d3pkVzNWQ2I3ejVfWjR1MUV3ZF9SWHlwRkRPaHVM?oc=5",
-   "date": "2026-12-18T10:56:58.000Z",
-   "publisher": "samaa tv",
-   "lang": "en"
-  },
-  {
-   "title": "Short-term inflation rises 8.78pc on higher food, energy prices - Dawn",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9YNlNjdmFTMUI4VDZmc3gyVVVCYzlQUFk0U2xadFdhOGJYYmF1UzBJYjBMTVNmOVdIWFRHaUxvdWI4LWE1RkRQNQ?oc=5",
-   "date": "2026-12-18T10:31:38.000Z",
-   "publisher": "Dawn",
-   "lang": "en"
-  },
-  {
-   "title": "What El Niño Is, and Why the State Bank Sees It as a Risk to Pakistan's Crops and Food Prices - UrduPoint",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNlBMN1poT0RYUTNLaWRoMnZLWnJ4U2E4TFIzaDBYMlhVOHhvYTUxcEEtV2FQYTdGdl8wRHZYaGZ5ZWRMay1sMWF3Sld6T2M3RVZnR1dqdVFSQmhITms1U2dNMWVFd1o5YkVIUUpsRGVaaGw3S3JTSFhESUhHNlV1aG9KRDhBTkF5NUNnLTN5cGl4b2pacXNmQlcyS3VHQVBlS1FuVUhvaGllVHdlTGRZdDdtajM0LU9nV0MtY2p3?oc=5",
-   "date": "2026-12-18T07:59:43.000Z",
-   "publisher": "UrduPoint",
-   "lang": "en"
   }
  ],
- "updatedAt": "2026-12-21T16:45:51.644Z"
+ "updatedAt": "2026-12-22T11:06:46.747Z"
 }
