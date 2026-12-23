@@ -3,7 +3,7 @@
  "prevDate": "2026-12-22",
  "today": "2026-12-23",
  "stale": false,
- "generatedAt": "2026-12-23T11:19:49.359Z",
+ "generatedAt": "2026-12-23T14:43:40.687Z",
  "source": {
   "id": "commissioner_karachi",
   "name_en": "Commissioner Karachi Division (Bureau of Supply & Prices / Market Committee)",
@@ -11883,52 +11883,20 @@
  ],
  "alerts": [
   {
-   "level": "high",
-   "items": [
-    "all"
-   ],
-   "title_ur": "ایران اور افغانستان سرحد پر پھل اور سبزیاں پھنس گئیں",
-   "title_en": "Fresh produce stranded at Pakistan-Iran and Afghan borders",
-   "summary_ur": "پاکستان اور ایران کے درمیان سرحد پر تازہ پیداوار پھنس گئی ہے، جس سے کراچی کی منڈیوں میں سپلائی متاثر ہونے کا خدشہ ہے۔",
-   "summary_en": "Fresh produce is stranded at the Pakistan-Iran border, and trade disruptions at the Afghan border are threatening supply chains to Karachi markets.",
-   "source_indexes": [
-    13,
-    18
-   ],
-   "expected_effect_en": "Shortages and price hikes for imported fruits and vegetables in Karachi.",
-   "expected_effect_ur": "کراچی میں درآمدی پھلوں اور سبزیوں کی قلت اور قیمتوں میں اضافے کا امکان ہے۔",
-   "sources": [
-    {
-     "title": "Fresh produce stranded at Pakistan-Iran border crossings - FreshPlaza",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObnh2RFVvbXNOMjZfdVJoTnNDQk13SU1uaWpLUHBQYUpkb0F1a1FUZDEwaEUzSG4tczdMUFU1eWF1RmdKSFI5VVBsVE1QWlJBOVNLRXNiRHlzem9aczNrU1hEcndKNkd1c0kyRW5ZbXNfdkhxY01QOHZtQmdYOW9oZEl4LVpPcUtFeGhBNHJjMUV0RU10VEtVRDNLSC0zTzR4emx6Zkx3TjE?oc=5",
-     "date": "2026-12-22T13:42:02.000Z",
-     "publisher": "FreshPlaza",
-     "lang": "en"
-    },
-    {
-     "title": "Pakistan’s Afghan Border Closure Exposes Export Market Dependence - 247news.com.pk",
-     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5kVHNYUEhsbWFlOW5nV0d0MnA5VVlGejZUUUU2c1U0M25kMUZ5VkJHU3Z1Z3JOcHA4bkFnMjRVdUVjLUlQLUE?oc=5",
-     "date": "2026-12-21T05:32:31.000Z",
-     "publisher": "247news.com.pk",
-     "lang": "en"
-    }
-   ]
-  },
-  {
    "level": "medium",
    "items": [
     "all"
    ],
-   "title_ur": "کراچی میں سبزیوں اور پھلوں کی قیمتیں بلند",
-   "title_en": "Vegetable and fruit prices remain high in Karachi",
-   "summary_ur": "پیٹرول کی قیمتوں میں کمی کے باوجود کراچی میں سبزیوں اور پھلوں کی قیمتیں مسلسل زیادہ ہیں۔",
-   "summary_en": "Despite a drop in petrol prices, vegetable and fruit prices in Karachi remain stubbornly high.",
+   "title_ur": "کراچی میں سبزیوں اور پھلوں کی قیمتیں برقرار",
+   "title_en": "High Vegetable and Fruit Prices in Karachi",
+   "summary_ur": "پٹرول سستا ہونے کے باوجود کراچی میں سبزیوں اور پھلوں کے دام کم نہیں ہو رہے اور قیمتیں تیز ہیں۔",
+   "summary_en": "Despite reductions in petrol prices, fresh vegetable and fruit prices remain high in Karachi and across Pakistan.",
    "source_indexes": [
-    26,
-    29
+    23,
+    26
    ],
-   "expected_effect_en": "Continued high retail prices for consumers.",
-   "expected_effect_ur": "صارفین کے لیے خوردہ قیمتوں میں مسلسل تیزی برقرار رہے گی۔",
+   "expected_effect_en": "Retail prices for fresh produce are expected to stay high in Karachi mandis.",
+   "expected_effect_ur": "منڈیوں میں سبزیوں اور پھلوں کے ریٹ فی الحال اونچے رہنے کا امکان ہے۔",
    "sources": [
     {
      "title": "Karachi Inflation | Petrol Prices Drop But Vegetable & Fruit Prices Remain High - Aaj News - Aaj TV",
@@ -11945,9 +11913,89 @@
      "lang": "en"
     }
    ]
+  },
+  {
+   "level": "medium",
+   "items": [
+    "all"
+   ],
+   "title_ur": "ایل نینو سے فصلوں کو خطرہ",
+   "title_en": "El Nino Climate Risk to Pakistan Crops",
+   "summary_ur": "اسٹیٹ بینک کے مطابق ایل نینو کی وجہ سے فصلوں کو نقصان اور کھانے پینے کی اشیاء مہنگی ہونے کا خطرہ ہے۔",
+   "summary_en": "The State Bank highlighted El Nino weather patterns as a risk to Pakistan's crop yields and food inflation.",
+   "source_indexes": [
+    1
+   ],
+   "expected_effect_en": "Supply disruptions could cause sudden price hikes in upcoming harvests.",
+   "expected_effect_ur": "فصلیں متاثر ہونے سے آنے والے دنوں میں سبزیوں کی رسد کم اور قیمتیں تیز ہو سکتی ہیں۔",
+   "sources": [
+    {
+     "title": "What El Niño Is, and Why the State Bank Sees It as a Risk to Pakistan's Crops and Food Prices - UrduPoint",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNlBMN1poT0RYUTNLaWRoMnZLWnJ4U2E4TFIzaDBYMlhVOHhvYTUxcEEtV2FQYTdGdl8wRHZYaGZ5ZWRMay1sMWF3Sld6T2M3RVZnR1dqdVFSQmhITms1U2dNMWVFd1o5YkVIUUpsRGVaaGw3S3JTSFhESUhHNlV1aG9KRDhBTkF5NUNnLTN5cGl4b2pacXNmQlcyS3VHQVBlS1FuVUhvaGllVHdlTGRZdDdtajM0LU9nV0MtY2p3?oc=5",
+     "date": "2026-12-23T10:49:31.000Z",
+     "publisher": "UrduPoint",
+     "lang": "en"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "items": [
+    "all"
+   ],
+   "title_ur": "کسانوں کی لاگت میں اضافہ",
+   "title_en": "Rising Input Costs for Farmers",
+   "summary_ur": "پیداواری اخراجات بڑھنے سے کسانوں کو مشکلات کا سامنا ہے جس سے فصل کی پیداوار پر اثر پڑ سکتا ہے۔",
+   "summary_en": "Farmers across Pakistan are struggling with rising production costs, straining agricultural supply.",
+   "source_indexes": [
+    27
+   ],
+   "expected_effect_en": "Higher farming costs may lead to higher wholesale mandi prices.",
+   "expected_effect_ur": "لاگت بڑھنے سے ہول سیل منڈیوں میں سبزیوں کی قیمتیں اوپر جا سکتی ہیں۔",
+   "sources": [
+    {
+     "title": "Farmers struggle amid rising costs - Business Recorder",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kNEtYYlJMMGpMQ0tvaEdfMm9QakZQQmtTQnNpcEFhVXQ0OUZ0NHVnazlacmlYSnB5bjVEMDU2TnRBc291U1NhOURrX0JyT1lZc3RnbWN30gFWQVVfeXFMTWQ0S1hiUkwwakxDS29oR18yb1BqRlBCa1NCc2lwQWFVdDQ5RnQ0dWdrOVpyaVhKcHluNUQwNTZOdEFzb3VTU2E5RGtfQnJPWVlzdGdtY3c?oc=5",
+     "date": "2026-12-19T21:19:18.000Z",
+     "publisher": "Business Recorder",
+     "lang": "en"
+    }
+   ]
+  },
+  {
+   "level": "low",
+   "items": [
+    "potato",
+    "banana"
+   ],
+   "title_ur": "آلو اور کیلے کی برآمدات میں اضافہ",
+   "title_en": "Increase in Potato and Banana Exports",
+   "summary_ur": "پاکستان سے آلو اور کیلے کی بیرون ملک برآمدات میں اضافہ دیکھا جا رہا ہے۔",
+   "summary_en": "Pakistan has boosted export volumes for potatoes and bananas.",
+   "source_indexes": [
+    15
+   ],
+   "expected_effect_en": "Export demand will keep wholesale prices stable with healthy trading activity.",
+   "expected_effect_ur": "برآمدات کی وجہ سے منڈی میں مال کی طلب اور قیمتیں مستحکم رہیں گی۔",
+   "sources": [
+    {
+     "title": "Pakistan Boosts Potato & Banana Exports - Bol News",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQzBPcHhVdm1iSTVDYVlXajBwWlBFVUI1NjJpaElxVVgtRE5zcFk5UUZuMHJmZVBTT0h6d1ZSbVlGYnlPdTdsbnBjQXZSbDhsVzR5SFhzQ2VPOExjbjQteWJpSnNEVm1YQ243WjcxYnh3NEgxVVZHWHVhbk5Bd2syYjNrZlhELXJoVVI5bHNCSWlFc2ttTVl3YXJnU1hDOHVNS2F5ZUZ3aFdrbmM?oc=5",
+     "date": "2026-12-21T14:52:48.000Z",
+     "publisher": "Bol News",
+     "lang": "en"
+    }
+   ]
   }
  ],
  "news": [
+  {
+   "title": "What El Niño Is, and Why the State Bank Sees It as a Risk to Pakistan's Crops and Food Prices - UrduPoint",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNlBMN1poT0RYUTNLaWRoMnZLWnJ4U2E4TFIzaDBYMlhVOHhvYTUxcEEtV2FQYTdGdl8wRHZYaGZ5ZWRMay1sMWF3Sld6T2M3RVZnR1dqdVFSQmhITms1U2dNMWVFd1o5YkVIUUpsRGVaaGw3S3JTSFhESUhHNlV1aG9KRDhBTkF5NUNnLTN5cGl4b2pacXNmQlcyS3VHQVBlS1FuVUhvaGllVHdlTGRZdDdtajM0LU9nV0MtY2p3?oc=5",
+   "date": "2026-12-23T10:49:31.000Z",
+   "publisher": "UrduPoint",
+   "lang": "en"
+  },
   {
    "title": "Potato Prices Steady in Pakistan Trade, 23 Dec 2026 - CMB News",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbHdPOGlvaUZrT3RfX3A2dE1QTko1cFZCN0RSQm1MdlRkZDJoRGhJLTZOT0F2MXJpazFkeENXUFl6Z1VYUjl2SmJSN214YktJVzZvdi1uWjkyUWhyVFJVSnB4a3Z5ZUNaSEVSY3B2amR4Z2MzSHAzUVlNMTEtV3hXYjN2dUp6SHhnNVViWDQ2eHRJb0x2WHhhQ1RhWDlrOHVPT01mMktjeDAxUQ?oc=5",
@@ -11970,20 +12018,6 @@
    "lang": "en"
   },
   {
-   "title": "Fresh produce stranded at Pakistan-Iran border crossings - FreshPlaza",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObnh2RFVvbXNOMjZfdVJoTnNDQk13SU1uaWpLUHBQYUpkb0F1a1FUZDEwaEUzSG4tczdMUFU1eWF1RmdKSFI5VVBsVE1QWlJBOVNLRXNiRHlzem9aczNrU1hEcndKNkd1c0kyRW5ZbXNfdkhxY01QOHZtQmdYOW9oZEl4LVpPcUtFeGhBNHJjMUV0RU10VEtVRDNLSC0zTzR4emx6Zkx3TjE?oc=5",
-   "date": "2026-12-22T13:42:02.000Z",
-   "publisher": "FreshPlaza",
-   "lang": "en"
-  },
-  {
-   "title": "Kandahar Exports 2,340 Tons of Onions Worth $3.26 Million to UAE - TOLOnews",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5YTHZXTHpZRzFsdXI2d2ZWdkkzaDNsVnVSSUxXUFlVSUgxQnpXWG1Ubk5nVEZsc1ZRdkpDa3lmNUVWeHFhRGQyTS1HRkY?oc=5",
-   "date": "2026-12-22T01:14:54.000Z",
-   "publisher": "TOLOnews",
-   "lang": "en"
-  },
-  {
    "title": "Pakistan Boosts Potato & Banana Exports - Bol News",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQzBPcHhVdm1iSTVDYVlXajBwWlBFVUI1NjJpaElxVVgtRE5zcFk5UUZuMHJmZVBTT0h6d1ZSbVlGYnlPdTdsbnBjQXZSbDhsVzR5SFhzQ2VPOExjbjQteWJpSnNEVm1YQ243WjcxYnh3NEgxVVZHWHVhbk5Bd2syYjNrZlhELXJoVVI5bHNCSWlFc2ttTVl3YXJnU1hDOHVNS2F5ZUZ3aFdrbmM?oc=5",
    "date": "2026-12-21T14:52:48.000Z",
@@ -11995,13 +12029,6 @@
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYnMwYmMwWnRuNG9lb09UR1JYQkZGVmRnWGpIWmpheFhJQVJxY3pFdHNBa3A4d0xoblJwYmFxWjRsNTFiUkl5TmZQLWg4Q2ZuREp4UHY3ZHFna1FTTEFtb082eDNJQnFtUTJyUXpTdTV3WDVob1ZwV0ZoMDVBZXdsN2g1TFJCSlQzZGx0dmQtY3hTS2Qw?oc=5",
    "date": "2026-12-21T11:19:04.000Z",
    "publisher": "UrduPoint",
-   "lang": "en"
-  },
-  {
-   "title": "Pakistan’s Afghan Border Closure Exposes Export Market Dependence - 247news.com.pk",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5kVHNYUEhsbWFlOW5nV0d0MnA5VVlGejZUUUU2c1U0M25kMUZ5VkJHU3Z1Z3JOcHA4bkFnMjRVdUVjLUlQLUE?oc=5",
-   "date": "2026-12-21T05:32:31.000Z",
-   "publisher": "247news.com.pk",
    "lang": "en"
   },
   {
@@ -12041,22 +12068,22 @@
   }
  ],
  "report": {
-  "summary_ur": "آج کراچی سبزی منڈی میں آلو، پیاز اور ٹماٹر کے دام مستحکم رہے۔ انگور اور اروی کی قیمتوں میں تیزی دیکھی گئی، جبکہ ایرانی کھجور اور ہری مرچ کے نرخ گرے ہیں۔ بارڈر کی بندش کی وجہ سے آنے والے دنوں میں درآمدی مال کی رسد متاثر ہو سکتی ہے۔",
-  "summary_en": "Basic vegetables like potatoes, onions, and tomatoes remained stable in Karachi Sabzi Mandi today. Grapes and taro saw noticeable price hikes, while Irani dates and green chillies became cheaper. Ongoing border delays may cause supply shortages and price increases for imported items soon.",
+  "summary_ur": "آج منڈی میں پیاز اور آلو کی قیمتیں مستحکم رہیں جبکہ انگور اور گریپ فروٹ کی قیمتوں میں بڑا اضافہ دیکھا گیا۔ ایرانی مضافاتی کھجور اور شکرقندی کے داموں میں نمایاں کمی آئی ہے۔ کاشتکاری کے بڑھتے اخراجات کی وجہ سے مجموعی طور پر منڈی میں قیمتیں تیز ہیں۔",
+  "summary_en": "Today, main staples like potatoes and onions remained stable, while grape and grapefruit prices surged significantly. Irani Muzafati dates and sweet potatoes saw noticeable price drops. High farming input costs continue to keep general mandi rates firm.",
   "points_ur": [
-   "آلو 34 روپے، پیاز 80 روپے اور ٹماٹر 46 روپے فی کلو پر مستحکم رہے۔",
-   "گول انگور 255 روپے اضافے سے 575 روپے اور اروی 26 روپے اضافے سے 138 روپے فی کلو ہو گئی۔",
-   "ایرانی مضافاتی کھجور 138 روپے سستی ہو کر 437 روپے اور ہری مرچ 13 روپے کمی کے ساتھ 92 روپے پر آگئی۔",
-   "ایران اور افغان سرحد پر مال رکنے سے آنے والے دنوں میں پھلوں اور درآمدی سبزیوں کی قلت کا خدشہ ہے۔"
+   "گول انگور کی قیمت 79.7% اضافے کے ساتھ 575 روپے فی کلو ہو گئی اور گریپ فروٹ کی قیمت میں بھی بڑا اضافہ ہوا-",
+   "درجہ دوئم کی ایرانی مضافاتی کھجور 44.3% سستی ہو کر 320 روپے فی کلو پر آ گئی-",
+   "اروی کی قیمت 23.2% بڑھ کر 138 روپے ہو گئی، جبکہ ہری مرچ 12.4% سستی ہو کر 92 روپے فی کلو ہو گئی-",
+   "پچھلے ایک ہفتے میں لیموں، پھول گوبھی اور چقندر کی قیمتوں میں مسلسل تیزی دیکھی گئی ہے-"
   ],
   "points_en": [
-   "Potatoes (PKR 34/kg), onions (PKR 80/kg), and tomatoes (PKR 46/kg) held steady today.",
-   "Round grapes jumped by PKR 255 to PKR 575/kg, and taro (arvi) increased by PKR 26 to PKR 138/kg.",
-   "Irani Muzafati dates fell by PKR 138 to PKR 437/kg, while green chillies dropped by PKR 13 to PKR 92/kg.",
-   "Border transit disruptions with Iran and Afghanistan could trigger shortages and spikes in imported produce."
+   "Round Grapes jumped by 79.7% to 575 PKR/kg, and Grapefruit prices saw a sharp spike today.",
+   "Grade 2 Irani Muzafati Dates dropped heavily by 44.3% down to 320 PKR/kg.",
+   "Taro (Arvi) increased by 23.2% to reach 138 PKR/kg, while Green Chilli fell 12.4% to 92 PKR/kg.",
+   "Over the past 7 days, items like Lemon, Cauliflower, and Beetroot have shown strong upward price trends."
   ],
-  "advice_ur": "درآمدی پھلوں میں محتاط رہ کر ضرورت کے مطابق خریداری کریں اور قیمتوں میں ممکنہ اتار چڑھاؤ پر نظر رکھیں۔旬۔",
-  "advice_en": ""
+  "advice_ur": "ایرانی کھجور اور شکرقندی کے دام کم ہونے پر ان کی خرید پر غور کریں، لیکن تیز قیمت والے پھلوں جیسے انگور کی زیادہ خریداری سے بچیں۔",
+  "advice_en": "Consider stocking up cautiously on Irani dates and sweet potatoes while prices are down, but keep orders light on rapidly surging fruits like grapes."
  },
  "snapshots": [
   "2026-11-19",
