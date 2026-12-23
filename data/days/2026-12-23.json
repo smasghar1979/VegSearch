@@ -1,0 +1,950 @@
+{
+ "date": "2026-12-23",
+ "source": {
+  "id": "commissioner_karachi",
+  "name_en": "Commissioner Karachi Division (Bureau of Supply & Prices / Market Committee)",
+  "name_ur": "کمشنر کراچی ڈویژن (بیورو آف سپلائی اینڈ پرائسز / مارکیٹ کمیٹی)",
+  "page": "https://commissionerkarachi.gos.pk/price-list",
+  "date": "2026-12-23",
+  "url": "https://commissionerkarachi.gos.pk/storage/price-lists/F1mO8gWNKJM4qjN6rIIiwfj0qJHmGZHbzKNkmrEw.jpg"
+ },
+ "files": [
+  {
+   "kind": "fruits",
+   "url": "https://commissionerkarachi.gos.pk/storage/price-lists/F1mO8gWNKJM4qjN6rIIiwfj0qJHmGZHbzKNkmrEw.jpg",
+   "count": 42,
+   "listedDate": "2026-12-23",
+   "printedDate": "2026-12-23"
+  },
+  {
+   "kind": "vegetables",
+   "url": "https://commissionerkarachi.gos.pk/storage/price-lists/9cKrNcVl710TVQqoKwspp9VGG926BVtXVI3TGVqD.jpg",
+   "count": 50,
+   "listedDate": "2026-12-23",
+   "printedDate": "2026-12-23"
+  }
+ ],
+ "items": [
+  {
+   "id": "banana",
+   "en": "Banana (Grade 1)",
+   "ur": "کیلا (درجہ اول)",
+   "cat": "fruit",
+   "unit": "dozen",
+   "a": 85,
+   "w": 97,
+   "r": null
+  },
+  {
+   "id": "garma",
+   "en": "Garma Melon",
+   "ur": "گرما",
+   "cat": "fruit",
+   "unit": "kg",
+   "a": 130,
+   "w": 150,
+   "r": null
+  },
+  {
+   "id": "banana_g2",
+   "en": "Banana (Grade 2)",
+   "ur": "کیلا (درجہ دوئم)",
+   "cat": "fruit",
+   "unit": "dozen",
+   "a": 70,
+   "w": 81,
+   "r": null
+  },
+  {
+   "id": "golarchi",
+   "en": "Golarchi",
+   "ur": "گولارچی",
+   "cat": "fruit",
+   "unit": "kg",
+   "a": null,
+   "w": null,
+   "r": null
+  },
+  {
+   "id": "apricot",
+   "en": "Apricot (Grade 1)",
+   "ur": "خوبانی (درجہ اول)",
+   "cat": "fruit",
+   "unit": "kg",
+   "a": 134,
+   "w": 154,
+   "r": null
+  },
+  {
+   "id": "papaya",
+   "en": "Papaya (Grade 1)",
+   "ur": "پپیتا (درجہ اول)",
+   "cat": "fruit",
+   "unit": "kg",
+   "a": null,
+   "w": null,
+   "r": null
+  },
+  {
+   "id": "apricot_g2",
+   "en": "Apricot (Grade 2)",
+   "ur": "خوبانی (درجہ دوئم)",
+   "cat": "fruit",
+   "unit": "kg",
+   "a": 115,
+   "w": 132,
+   "r": null
+  },
+  {
+   "id": "papaya_g2",
+   "en": "Papaya (Grade 2)",
+   "ur": "پپیتا (درجہ دوئم)",
+   "cat": "fruit",
+   "unit": "kg",
+   "a": null,
+   "w": null,
+   "r": null
+  },
+  {
+   "id": "apple_kala_kulu",
+   "en": "Apple (Kala Kulu) (Grade 1)",
+   "ur": "سیب (کالا کولو) (درجہ اول)",
+   "cat": "fruit",
+   "unit": "kg",
+   "a": 189,
+   "w": 217,
+   "r": null
+  },
+  {
+   "id": "mango_dussehri",
+   "en": "Mango (Dussehri) (Grade 1)",
+   "ur": "آم (دسہری) (درجہ اول)",
+   "cat": "fruit",
+   "unit": "kg",
+   "a": 247,
+   "w": 284,
+   "r": null
+  },
+  {
+   "id": "apple_kala_kulu_g2",
+   "en": "Apple (Kala Kulu) (Grade 2)",
+   "ur": "سیب (کالا کولو) (درجہ دوئم)",
+   "cat": "fruit",
+   "unit": "kg",
+   "a": 170,
+   "w": 207,
+   "r": null
+  },
+  {
+   "id": "amlok",
+   "en": "Amlok (Date Plum)",
+   "ur": "املوک",
+   "cat": "fruit",
+   "unit": "kg",
+   "a": 220,
+   "w": 265,
+   "r": null
+  },
+  {
+   "id": "apple_golden",
+   "en": "Apple (Golden) (Grade 1)",
+   "ur": "سیب (گولڈن) (درجہ اول)",
+   "cat": "fruit",
+   "unit": "kg",
+   "a": null,
+   "w": null,
+   "r": null
+  },
+  {
+   "id": "kinnow",
+   "en": "Kinnow (Grade 1)",
+   "ur": "کینو (درجہ اول)",
+   "cat": "fruit",
+   "unit": "dozen",
+   "a": 19,
+   "w": 21,
+   "r": null
+  },
+  {
+   "id": "apple_golden_g2",
+   "en": "Apple (Golden) (Grade 2)",
+   "ur": "سیب (گولڈن) (درجہ دوئم)",
+   "cat": "fruit",
+   "unit": "kg",
+   "a": null,
+   "w": null,
+   "r": null
+  },
+  {
+   "id": "kinnow_g2",
+   "en": "Kinnow (Grade 2)",
+   "ur": "کینو (درجہ دوئم)",
+   "cat": "fruit",
+   "unit": "dozen",
+   "a": 15,
+   "w": 17,
+   "r": null
+  },
+  {
+   "id": "grapefruit",
+   "en": "Grapefruit",
+   "ur": "گریپ فروٹ",
+   "cat": "fruit",
+   "unit": "piece",
+   "a": 130,
+   "w": 150,
+   "r": null
+  },
+  {
+   "id": "melon",
+   "en": "Melon (Grade 1)",
+   "ur": "خربوزہ (درجہ اول)",
+   "cat": "fruit",
+   "unit": "kg",
+   "a": 116,
+   "w": 133,
+   "r": null
+  },
+  {
+   "id": "grapefruit_g2",
+   "en": "Grapefruit (Grade 2)",
+   "ur": "گریپ فروٹ (درجہ دوئم)",
+   "cat": "fruit",
+   "unit": "piece",
+   "a": 220,
+   "w": 253,
+   "r": null
+  },
+  {
+   "id": "falsa",
+   "en": "Falsa",
+   "ur": "فالسہ",
+   "cat": "fruit",
+   "unit": "kg",
+   "a": null,
+   "w": null,
+   "r": null
+  },
+  {
+   "id": "melon_g2",
+   "en": "Melon (Grade 2)",
+   "ur": "خربوزہ (درجہ دوئم)",
+   "cat": "fruit",
+   "unit": "kg",
+   "a": 100,
+   "w": 115,
+   "r": null
+  },
+  {
+   "id": "guava",
+   "en": "Guava",
+   "ur": "امرود",
+   "cat": "fruit",
+   "unit": "kg",
+   "a": 129,
+   "w": 148,
+   "r": null
+  },
+  {
+   "id": "watermelon",
+   "en": "Watermelon",
+   "ur": "تربوز",
+   "cat": "fruit",
+   "unit": "kg",
+   "a": 120,
+   "w": 138,
+   "r": null
+  },
+  {
+   "id": "guava_larkana",
+   "en": "Guava (Larkana)",
+   "ur": "امرود (لاڑکانہ)",
+   "cat": "fruit",
+   "unit": "kg",
+   "a": 140,
+   "w": 161,
+   "r": null
+  },
+  {
+   "id": "watermelon_long",
+   "en": "Watermelon (Long)",
+   "ur": "تربوز لمبا",
+   "cat": "fruit",
+   "unit": "kg",
+   "a": 120,
+   "w": 138,
+   "r": null
+  },
+  {
+   "id": "plum",
+   "en": "Plum",
+   "ur": "آلو بخارا",
+   "cat": "fruit",
+   "unit": "kg",
+   "a": 670,
+   "w": 770,
+   "r": null
+  },
+  {
+   "id": "pomegranate_irani",
+   "en": "Pomegranate (Irani) (Grade 1)",
+   "ur": "انار (ایرانی) (درجہ اول)",
+   "cat": "fruit",
+   "unit": "kg",
+   "a": null,
+   "w": null,
+   "r": null
+  },
+  {
+   "id": "mosambi",
+   "en": "Mosambi (Sweet Lime) (Grade 1)",
+   "ur": "موسمی (درجہ اول)",
+   "cat": "fruit",
+   "unit": "dozen",
+   "a": 136,
+   "w": 155,
+   "r": null
+  },
+  {
+   "id": "pomegranate_kandhari",
+   "en": "Pomegranate (Kandhari) (Grade 1)",
+   "ur": "انار (قندھاری) (درجہ اول)",
+   "cat": "fruit",
+   "unit": "kg",
+   "a": null,
+   "w": null,
+   "r": null
+  },
+  {
+   "id": "mosambi_g2",
+   "en": "Mosambi (Sweet Lime) (Grade 2)",
+   "ur": "موسمی (درجہ دوئم)",
+   "cat": "fruit",
+   "unit": "dozen",
+   "a": 115,
+   "w": 132,
+   "r": null
+  },
+  {
+   "id": "pomegranate_kandhari_g2",
+   "en": "Pomegranate (Kandhari) (Grade 2)",
+   "ur": "انار (قندھاری) (درجہ دوئم)",
+   "cat": "fruit",
+   "unit": "kg",
+   "a": null,
+   "w": null,
+   "r": null
+  },
+  {
+   "id": "mango_anwar_ratol",
+   "en": "Mango (Anwar Ratol)",
+   "ur": "آم (انور رٹول)",
+   "cat": "fruit",
+   "unit": "kg",
+   "a": 141,
+   "w": 162,
+   "r": null
+  },
+  {
+   "id": "chikoo",
+   "en": "Chikoo (Sapodilla) (Grade 1)",
+   "ur": "چیکو (درجہ اول)",
+   "cat": "fruit",
+   "unit": "kg",
+   "a": null,
+   "w": null,
+   "r": null
+  },
+  {
+   "id": "mango_chaunsa",
+   "en": "Mango (Chaunsa) (Grade 1)",
+   "ur": "آم (چونسا) (درجہ اول)",
+   "cat": "fruit",
+   "unit": "kg",
+   "a": 120,
+   "w": 138,
+   "r": null
+  },
+  {
+   "id": "chikoo_g2",
+   "en": "Chikoo (Sapodilla) (Grade 2)",
+   "ur": "چیکو (درجہ دوئم)",
+   "cat": "fruit",
+   "unit": "kg",
+   "a": null,
+   "w": null,
+   "r": null
+  },
+  {
+   "id": "mango_chaunsa_kala",
+   "en": "Mango (Chaunsa Black)",
+   "ur": "آم چونسا اول (کالا)",
+   "cat": "fruit",
+   "unit": "kg",
+   "a": 580,
+   "w": 667,
+   "r": null
+  },
+  {
+   "id": "dates_muzafati",
+   "en": "Dates (Irani Muzafati) (Grade 1)",
+   "ur": "کھجور (ایرانی مضافاتی) (درجہ اول)",
+   "cat": "fruit",
+   "unit": "kg",
+   "a": 380,
+   "w": 437,
+   "r": null
+  },
+  {
+   "id": "grapes_sundarkhani",
+   "en": "Grapes (Sundarkhani)",
+   "ur": "انگور (سندرخانی)",
+   "cat": "fruit",
+   "unit": "kg",
+   "a": 500,
+   "w": 575,
+   "r": null
+  },
+  {
+   "id": "dates_muzafati_g2",
+   "en": "Dates (Irani Muzafati) (Grade 2)",
+   "ur": "کھجور (ایرانی مضافاتی) (درجہ دوئم)",
+   "cat": "fruit",
+   "unit": "kg",
+   "a": 279,
+   "w": 320,
+   "r": null
+  },
+  {
+   "id": "grapes_round",
+   "en": "Grapes (Round)",
+   "ur": "انگور گول",
+   "cat": "fruit",
+   "unit": "kg",
+   "a": 500,
+   "w": 575,
+   "r": null
+  },
+  {
+   "id": "dates_zahidi",
+   "en": "Dates (Zahidi Basra) (Grade 1)",
+   "ur": "کھجور (زاہدی بصرہ) (درجہ اول)",
+   "cat": "fruit",
+   "unit": "kg",
+   "a": 510,
+   "w": 586,
+   "r": null
+  },
+  {
+   "id": "pear",
+   "en": "Pear",
+   "ur": "ناشپاتی",
+   "cat": "fruit",
+   "unit": "kg",
+   "a": 450,
+   "w": 518,
+   "r": null
+  },
+  {
+   "id": "potato",
+   "en": "Potato (Grade 1)",
+   "ur": "آلو (درجہ اول)",
+   "cat": "veg",
+   "unit": "kg",
+   "a": 30,
+   "w": 34,
+   "r": 35
+  },
+  {
+   "id": "potato_g2",
+   "en": "Potato (Grade 2)",
+   "ur": "آلو (درجہ دوئم)",
+   "cat": "veg",
+   "unit": "kg",
+   "a": 26,
+   "w": 30,
+   "r": 31
+  },
+  {
+   "id": "potato_red",
+   "en": "Red Potato (Grade 1)",
+   "ur": "لال آلو (درجہ اول)",
+   "cat": "veg",
+   "unit": "kg",
+   "a": 56,
+   "w": 64,
+   "r": 66
+  },
+  {
+   "id": "potato_new",
+   "en": "New Potato",
+   "ur": "نیا آلو",
+   "cat": "veg",
+   "unit": "kg",
+   "a": 70,
+   "w": 80,
+   "r": 82
+  },
+  {
+   "id": "onion",
+   "en": "Onion (Grade 1)",
+   "ur": "پیاز (درجہ اول)",
+   "cat": "veg",
+   "unit": "kg",
+   "a": 70,
+   "w": 80,
+   "r": 82
+  },
+  {
+   "id": "onion_small",
+   "en": "Onion (Small)",
+   "ur": "پیاز چھوٹی",
+   "cat": "veg",
+   "unit": "kg",
+   "a": 40,
+   "w": 46,
+   "r": 47
+  },
+  {
+   "id": "tomato",
+   "en": "Tomato (Grade 1)",
+   "ur": "ٹماٹر (درجہ اول)",
+   "cat": "veg",
+   "unit": "kg",
+   "a": 40,
+   "w": 46,
+   "r": 47
+  },
+  {
+   "id": "tomato_g2",
+   "en": "Tomato (Grade 2)",
+   "ur": "ٹماٹر (درجہ دوئم)",
+   "cat": "veg",
+   "unit": "kg",
+   "a": 25,
+   "w": 29,
+   "r": 29
+  },
+  {
+   "id": "cabbage",
+   "en": "Cabbage (Grade 1)",
+   "ur": "بند گوبھی (درجہ اول)",
+   "cat": "veg",
+   "unit": "kg",
+   "a": 40,
+   "w": 46,
+   "r": 47
+  },
+  {
+   "id": "cabbage_g2",
+   "en": "Cabbage (Grade 2)",
+   "ur": "بند گوبھی (درجہ دوئم)",
+   "cat": "veg",
+   "unit": "kg",
+   "a": 25,
+   "w": 29,
+   "r": 29
+  },
+  {
+   "id": "cauliflower",
+   "en": "Cauliflower (Grade 1)",
+   "ur": "پھول گوبھی (درجہ اول)",
+   "cat": "veg",
+   "unit": "kg",
+   "a": 110,
+   "w": 127,
+   "r": 129
+  },
+  {
+   "id": "cauliflower_g2",
+   "en": "Cauliflower (Grade 2)",
+   "ur": "پھول گوبھی (درجہ دوئم)",
+   "cat": "veg",
+   "unit": "kg",
+   "a": 80,
+   "w": 92,
+   "r": 94
+  },
+  {
+   "id": "bottle_gourd_round",
+   "en": "Bottle Gourd (Round)",
+   "ur": "لوکی گول",
+   "cat": "veg",
+   "unit": "kg",
+   "a": 80,
+   "w": 92,
+   "r": 94
+  },
+  {
+   "id": "bottle_gourd",
+   "en": "Bottle Gourd",
+   "ur": "لوکی",
+   "cat": "veg",
+   "unit": "kg",
+   "a": 90,
+   "w": 103,
+   "r": 105
+  },
+  {
+   "id": "ridge_gourd",
+   "en": "Ridge Gourd (Tori) (Grade 1)",
+   "ur": "توری (درجہ اول)",
+   "cat": "veg",
+   "unit": "kg",
+   "a": 86,
+   "w": 99,
+   "r": 101
+  },
+  {
+   "id": "ridge_gourd_g2",
+   "en": "Ridge Gourd (Tori) (Grade 2)",
+   "ur": "توری (درجہ دوئم)",
+   "cat": "veg",
+   "unit": "kg",
+   "a": 54,
+   "w": 62,
+   "r": 63
+  },
+  {
+   "id": "brinjal",
+   "en": "Brinjal",
+   "ur": "بینگن",
+   "cat": "veg",
+   "unit": "kg",
+   "a": 40,
+   "w": 46,
+   "r": 47
+  },
+  {
+   "id": "brinjal_long",
+   "en": "Brinjal (Long)",
+   "ur": "بینگن لمبا",
+   "cat": "veg",
+   "unit": "kg",
+   "a": 50,
+   "w": 57,
+   "r": 59
+  },
+  {
+   "id": "okra",
+   "en": "Okra (Lady Finger) (Grade 1)",
+   "ur": "بھنڈی (درجہ اول)",
+   "cat": "veg",
+   "unit": "kg",
+   "a": 150,
+   "w": 172,
+   "r": 176
+  },
+  {
+   "id": "okra_g2",
+   "en": "Okra (Lady Finger) (Grade 2)",
+   "ur": "بھنڈی (درجہ دوئم)",
+   "cat": "veg",
+   "unit": "kg",
+   "a": 80,
+   "w": 92,
+   "r": 94
+  },
+  {
+   "id": "bitter_gourd",
+   "en": "Bitter Gourd (Grade 1)",
+   "ur": "کریلا (درجہ اول)",
+   "cat": "veg",
+   "unit": "kg",
+   "a": 100,
+   "w": 115,
+   "r": 117
+  },
+  {
+   "id": "bitter_gourd_g2",
+   "en": "Bitter Gourd (Grade 2)",
+   "ur": "کریلا (درجہ دوئم)",
+   "cat": "veg",
+   "unit": "kg",
+   "a": 70,
+   "w": 80,
+   "r": 82
+  },
+  {
+   "id": "cucumber",
+   "en": "Cucumber (Grade 1)",
+   "ur": "کھیرا (درجہ اول)",
+   "cat": "veg",
+   "unit": "kg",
+   "a": 60,
+   "w": 69,
+   "r": 71
+  },
+  {
+   "id": "cucumber_g2",
+   "en": "Cucumber (Grade 2)",
+   "ur": "کھیرا (درجہ دوئم)",
+   "cat": "veg",
+   "unit": "kg",
+   "a": 50,
+   "w": 57,
+   "r": 59
+  },
+  {
+   "id": "taro",
+   "en": "Taro (Arvi)",
+   "ur": "اروی",
+   "cat": "veg",
+   "unit": "kg",
+   "a": 120,
+   "w": 138,
+   "r": 141
+  },
+  {
+   "id": "round_gourd",
+   "en": "Round Gourd (Tinda)",
+   "ur": "ٹینڈے",
+   "cat": "veg",
+   "unit": "kg",
+   "a": 160,
+   "w": 184,
+   "r": 188
+  },
+  {
+   "id": "round_gourd_china",
+   "en": "Tinda (China)",
+   "ur": "ٹنڈا (چائنہ)",
+   "cat": "veg",
+   "unit": "kg",
+   "a": 110,
+   "w": 127,
+   "r": 129
+  },
+  {
+   "id": "carrot",
+   "en": "Carrot",
+   "ur": "گاجر",
+   "cat": "veg",
+   "unit": "kg",
+   "a": 50,
+   "w": 57,
+   "r": 59
+  },
+  {
+   "id": "garlic_local",
+   "en": "Garlic (Local) (Grade 1)",
+   "ur": "لہسن (دیسی) (درجہ اول)",
+   "cat": "veg",
+   "unit": "kg",
+   "a": 227,
+   "w": 261,
+   "r": 267
+  },
+  {
+   "id": "garlic_local_g2",
+   "en": "Garlic (Local) (Grade 2)",
+   "ur": "لہسن (دیسی) (درجہ دوئم)",
+   "cat": "veg",
+   "unit": "kg",
+   "a": 162,
+   "w": 186,
+   "r": 190
+  },
+  {
+   "id": "garlic_china_pk",
+   "en": "Garlic China (Pakistani)",
+   "ur": "لہسن چائنہ (پاکستانی)",
+   "cat": "veg",
+   "unit": "kg",
+   "a": 325,
+   "w": 374,
+   "r": 382
+  },
+  {
+   "id": "ginger_china",
+   "en": "Ginger (China) (Grade 1)",
+   "ur": "ادرک (چائنہ) (درجہ اول)",
+   "cat": "veg",
+   "unit": "kg",
+   "a": 274,
+   "w": 315,
+   "r": 322
+  },
+  {
+   "id": "ginger_thai",
+   "en": "Ginger (Bangkok/Thai) (Grade 1)",
+   "ur": "ادرک (بینکاک) (درجہ اول)",
+   "cat": "veg",
+   "unit": "kg",
+   "a": 233,
+   "w": 268,
+   "r": 274
+  },
+  {
+   "id": "capsicum",
+   "en": "Capsicum (Grade 1)",
+   "ur": "شملہ مرچ (درجہ اول)",
+   "cat": "veg",
+   "unit": "kg",
+   "a": 70,
+   "w": 80,
+   "r": 82
+  },
+  {
+   "id": "capsicum_g2",
+   "en": "Capsicum (Grade 2)",
+   "ur": "شملہ مرچ (درجہ دوئم)",
+   "cat": "veg",
+   "unit": "kg",
+   "a": 41,
+   "w": 47,
+   "r": 48
+  },
+  {
+   "id": "green_chilli",
+   "en": "Green Chilli",
+   "ur": "ہری مرچ",
+   "cat": "veg",
+   "unit": "kg",
+   "a": 80,
+   "w": 92,
+   "r": 94
+  },
+  {
+   "id": "chilli_shehzadi",
+   "en": "Chilli (Shehzadi)",
+   "ur": "مرچ شہزادی",
+   "cat": "veg",
+   "unit": "kg",
+   "a": 60,
+   "w": 69,
+   "r": 71
+  },
+  {
+   "id": "lemon",
+   "en": "Lemon (Grade 1)",
+   "ur": "لیموں (درجہ اول)",
+   "cat": "veg",
+   "unit": "kg",
+   "a": 200,
+   "w": 230,
+   "r": 235
+  },
+  {
+   "id": "lemon_g2",
+   "en": "Lemon (Grade 2)",
+   "ur": "لیموں (درجہ دوئم)",
+   "cat": "veg",
+   "unit": "kg",
+   "a": 100,
+   "w": 115,
+   "r": 117
+  },
+  {
+   "id": "turnip",
+   "en": "Turnip",
+   "ur": "شلجم",
+   "cat": "veg",
+   "unit": "kg",
+   "a": 70,
+   "w": 80,
+   "r": 82
+  },
+  {
+   "id": "beetroot",
+   "en": "Beetroot",
+   "ur": "چقندر",
+   "cat": "veg",
+   "unit": "kg",
+   "a": 50,
+   "w": 57,
+   "r": 59
+  },
+  {
+   "id": "green_onion",
+   "en": "Green Onion",
+   "ur": "ہری پیاز",
+   "cat": "veg",
+   "unit": "kg",
+   "a": 70,
+   "w": 80,
+   "r": 82
+  },
+  {
+   "id": "spinach",
+   "en": "Spinach",
+   "ur": "پالک",
+   "cat": "veg",
+   "unit": "kg",
+   "a": 40,
+   "w": 46,
+   "r": 47
+  },
+  {
+   "id": "coriander",
+   "en": "Coriander",
+   "ur": "ہرا دھنیا",
+   "cat": "veg",
+   "unit": "bunch",
+   "a": 8,
+   "w": 9,
+   "r": 9
+  },
+  {
+   "id": "mint",
+   "en": "Mint",
+   "ur": "پودینہ",
+   "cat": "veg",
+   "unit": "bunch",
+   "a": 8,
+   "w": 9,
+   "r": 9
+  },
+  {
+   "id": "peas_classic",
+   "en": "Peas (Classic)",
+   "ur": "مٹر کلاسک",
+   "cat": "veg",
+   "unit": "kg",
+   "a": 170,
+   "w": 195,
+   "r": 200
+  },
+  {
+   "id": "peas",
+   "en": "Green Peas",
+   "ur": "مٹر",
+   "cat": "veg",
+   "unit": "kg",
+   "a": 120,
+   "w": 138,
+   "r": 141
+  },
+  {
+   "id": "jameri",
+   "en": "Jameri",
+   "ur": "جمِیری",
+   "cat": "veg",
+   "unit": "kg",
+   "a": 97,
+   "w": 112,
+   "r": 114
+  },
+  {
+   "id": "radish",
+   "en": "Radish",
+   "ur": "مولی",
+   "cat": "veg",
+   "unit": "kg",
+   "a": 40,
+   "w": 46,
+   "r": 47
+  },
+  {
+   "id": "sweet_potato",
+   "en": "Sweet Potato",
+   "ur": "شکرقندی",
+   "cat": "veg",
+   "unit": "kg",
+   "a": 97,
+   "w": 112,
+   "r": 114
+  }
+ ],
+ "updatedAt": "2026-12-23T11:15:34.647Z"
+}
