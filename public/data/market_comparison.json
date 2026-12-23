@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T08:56:52.342Z",
+  "generated_at": "2026-12-23T12:35:35.301Z",
   "date_pkt": "2026-12-23",
-  "run_at_pkt": "23 Dec, 1:56 pm PKT",
+  "run_at_pkt": "23 Dec, 5:35 pm PKT",
   "store_order": [
     "carrefour",
     "metro",
@@ -324,7 +324,7 @@
           "last_checked_date": "2026-12-23",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-23",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "onion": {
           "id": "onion",
@@ -415,7 +415,7 @@
           "last_checked_date": "2026-12-23",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-23",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "green_chilli": {
           "id": "green_chilli",
@@ -493,7 +493,7 @@
           "last_checked_date": "2026-12-23",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-23",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "bottle_gourd": {
           "id": "bottle_gourd",
@@ -571,7 +571,7 @@
           "last_checked_date": "2026-12-23",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-23",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "curry_leaves": {
           "id": "curry_leaves",
@@ -597,7 +597,7 @@
           "last_checked_date": "2026-12-23",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-23",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "beans": {
           "id": "beans",
@@ -662,7 +662,7 @@
           "last_checked_date": "2026-12-23",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-23",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "brinjal": {
           "id": "brinjal",
@@ -766,7 +766,7 @@
           "last_checked_date": "2026-12-23",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-23",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "melon": {
           "id": "melon",
@@ -805,7 +805,7 @@
           "last_checked_date": "2026-12-23",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-23",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "apple_golden": {
           "id": "apple_golden",
@@ -818,7 +818,7 @@
           "last_checked_date": "2026-12-23",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-23",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "mosambi": {
           "id": "mosambi",
@@ -922,7 +922,7 @@
           "last_checked_date": "2026-12-23",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-23",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "dates": {
           "id": "dates",
@@ -935,7 +935,7 @@
           "last_checked_date": "2026-12-23",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-23",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "pomegranate": {
           "id": "pomegranate",
@@ -1075,19 +1075,6 @@
       "site_reported_date": null,
       "price_last_changed_date": "2026-12-23",
       "items": {
-        "papaya": {
-          "id": "papaya",
-          "raw_name": "Papaya (Papita) – Per Piece",
-          "price": 450,
-          "unit": "kg",
-          "raw_price": 450,
-          "pack_unit": "1 pc",
-          "original_pack_label": "Rs. 450 / 1 pc",
-          "last_checked_date": "2026-12-23",
-          "site_reported_date": null,
-          "price_last_changed_date": "2026-11-23",
-          "status": "unchanged"
-        },
         "pomegranate": {
           "id": "pomegranate",
           "raw_name": "Fresh Cut Anar (Pomegranate) Box",
@@ -1096,6 +1083,19 @@
           "raw_price": 800,
           "pack_unit": "1kg",
           "original_pack_label": "Rs. 800 / 1kg",
+          "last_checked_date": "2026-12-23",
+          "site_reported_date": null,
+          "price_last_changed_date": "2026-11-23",
+          "status": "unchanged"
+        },
+        "papaya": {
+          "id": "papaya",
+          "raw_name": "Papaya (Papita) – Per Piece",
+          "price": 450,
+          "unit": "kg",
+          "raw_price": 450,
+          "pack_unit": "1 pc",
+          "original_pack_label": "Rs. 450 / 1 pc",
           "last_checked_date": "2026-12-23",
           "site_reported_date": null,
           "price_last_changed_date": "2026-11-23",
@@ -1190,7 +1190,7 @@
           "last_checked_date": "2026-12-23",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-23",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "guava": {
           "id": "guava",
