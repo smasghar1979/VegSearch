@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T09:03:44.818Z",
+  "generated_at": "2026-12-24T12:45:59.306Z",
   "date_pkt": "2026-12-24",
-  "run_at_pkt": "24 Dec, 2:03 pm PKT",
+  "run_at_pkt": "24 Dec, 5:45 pm PKT",
   "store_order": [
     "carrefour",
     "metro",
@@ -311,7 +311,7 @@
           "last_checked_date": "2026-12-24",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-24",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "coriander": {
           "id": "coriander",
@@ -454,7 +454,7 @@
           "last_checked_date": "2026-12-24",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-24",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "beetroot": {
           "id": "beetroot",
@@ -480,7 +480,7 @@
           "last_checked_date": "2026-12-24",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-24",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "spinach": {
           "id": "spinach",
@@ -506,7 +506,7 @@
           "last_checked_date": "2026-12-24",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-24",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "ridge_gourd": {
           "id": "ridge_gourd",
@@ -519,7 +519,7 @@
           "last_checked_date": "2026-12-24",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-24",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "garlic_china": {
           "id": "garlic_china",
@@ -545,7 +545,7 @@
           "last_checked_date": "2026-12-24",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-24",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "cabbage": {
           "id": "cabbage",
@@ -597,7 +597,7 @@
           "last_checked_date": "2026-12-24",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-24",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "garlic_local": {
           "id": "garlic_local",
@@ -636,7 +636,7 @@
           "last_checked_date": "2026-12-24",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-24",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "bitter_gourd": {
           "id": "bitter_gourd",
@@ -649,7 +649,7 @@
           "last_checked_date": "2026-12-24",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-24",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "brinjal": {
           "id": "brinjal",
@@ -688,7 +688,7 @@
           "last_checked_date": "2026-12-24",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-24",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "turnip": {
           "id": "turnip",
@@ -779,7 +779,7 @@
           "last_checked_date": "2026-12-24",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-24",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "melon": {
           "id": "melon",
@@ -857,7 +857,7 @@
           "last_checked_date": "2026-12-24",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-24",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "pomegranate_irani": {
           "id": "pomegranate_irani",
@@ -870,7 +870,7 @@
           "last_checked_date": "2026-12-24",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-24",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "pear": {
           "id": "pear",
@@ -935,7 +935,7 @@
           "last_checked_date": "2026-12-24",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-24",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "pomegranate": {
           "id": "pomegranate",
