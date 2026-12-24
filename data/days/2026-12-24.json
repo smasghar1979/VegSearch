@@ -15,6 +15,13 @@
    "count": 50,
    "listedDate": "2026-12-24",
    "printedDate": "2026-12-24"
+  },
+  {
+   "kind": "fruits",
+   "url": "https://commissionerkarachi.gos.pk/storage/price-lists/X6IOaOboA3GWkxhGshOJAZ7zl8BHG1q9eZRMfpn9.jpg",
+   "count": 1,
+   "listedDate": "2026-12-24",
+   "printedDate": "2026-12-24"
   }
  ],
  "items": [
@@ -517,7 +524,17 @@
    "a": 97,
    "w": 112,
    "r": null
+  },
+  {
+   "id": "banana",
+   "en": "Banana (Grade 1)",
+   "ur": "کیلا (درجہ اول)",
+   "cat": "fruit",
+   "unit": "dozen",
+   "a": null,
+   "w": 97,
+   "r": null
   }
  ],
- "updatedAt": "2026-12-24T11:25:43.946Z"
+ "updatedAt": "2026-12-24T14:47:43.785Z"
 }

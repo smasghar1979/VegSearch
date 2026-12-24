@@ -3,7 +3,7 @@
  "prevDate": "2026-12-23",
  "today": "2026-12-24",
  "stale": false,
- "generatedAt": "2026-12-24T11:28:02.794Z",
+ "generatedAt": "2026-12-24T14:50:02.918Z",
  "source": {
   "id": "commissioner_karachi",
   "name_en": "Commissioner Karachi Division (Bureau of Supply & Prices / Market Committee)",
@@ -7640,7 +7640,7 @@
    "cat": "fruit",
    "unit": "dozen",
    "a": null,
-   "w": null,
+   "w": 97,
    "r": null,
    "pa": 85,
    "pw": 97,
@@ -7775,6 +7775,12 @@
     {
      "d": "2026-12-23",
      "a": 85,
+     "w": 97,
+     "r": null
+    },
+    {
+     "d": "2026-12-24",
+     "a": null,
      "w": 97,
      "r": null
     }
@@ -12186,20 +12192,16 @@
   {
    "level": "high",
    "items": [
-    "pomegranate_irani",
-    "apple_golden",
-    "tomato",
-    "garlic_china_pk"
+    "all"
    ],
-   "title_ur": "پاک ایران سرحد پر تازہ پھل اور سبزیاں پھنس گئیں",
+   "title_ur": "پاک ایران سرحد پر سبزیوں اور پھلوں سے لدے ٹرک پھنس گئے",
    "title_en": "Fresh Produce Stranded at Pakistan-Iran Border",
-   "summary_ur": "پاک ایران بارڈر پر رکاوٹ کی وجہ سے پھلوں اور سبزیوں کی گاڑیاں پھنسی ہوئی ہیں۔",
-   "summary_en": "Fresh produce shipments are stranded at Pakistan-Iran border crossings due to trade disruptions.",
+   "summary_ur": "پاک ایران بارڈر کی وجہ سے تازہ پھلوں اور سبزیوں کے ٹرک سرحد پر پھنسے ہوئے ہیں۔",
+   "summary_en": "Fresh fruit and vegetable shipments are stranded at Pakistan-Iran border crossings due to trade disruptions.",
    "source_indexes": [
-    17
+    19
    ],
-   "expected_effect_en": "Shortage and price rise for imported fruits and vegetables in local wholesale markets.",
-   "expected_effect_ur": "منڈی میں ایرانی پھلوں اور سبزیوں کی آمد کم ہوگی جس سے قیمتیں بڑھ سکتی ہیں۔",
+   "expected_effect_ur": "سرحد پر مال پھنسنے سے کراچی کی منڈی میں سپلائی متاثر ہوگی اور قیمتیں بڑھ سکتی ہیں۔ shipping delay will lower mandi supply and push prices up. Expected effect: Price hikes on imported items like garlic and tomatoes. ur: لہسن اور ٹماٹر کی قیمتوں میں اضافہ ہو سکتا ہے۔",
    "sources": [
     {
      "title": "Fresh produce stranded at Pakistan-Iran border crossings - FreshPlaza",
@@ -12213,22 +12215,27 @@
   {
    "level": "medium",
    "items": [
-    "apple_kala_kulu",
-    "pomegranate_kandhari",
     "onion",
     "tomato"
    ],
-   "title_ur": "پاک افغان سرحد کی بندش سے تجارت متاثر",
-   "title_en": "Pakistan-Afghanistan Border Closure Hits Produce Trade",
-   "summary_ur": "افغانستان سے سرحدی تنازع کے باعث پھلوں اور سبزیوں کی تجارت پر اثر پڑ رہا ہے۔",
-   "summary_en": "The ongoing border closure with Afghanistan is disrupting agricultural trade and transport.",
+   "title_ur": "پاک افغان سرحد کی بندش سے تجارتی مشکلات",
+   "title_en": "Pakistan-Afghanistan Border Standoff Affects Produce Supply",
+   "summary_ur": "افغانستان سرحد کی مسلسل بندش سے دونوں ملکوں کے درمیان سبزیوں کی تجارت پر اثر پڑ رہا ہے۔",
+   "summary_en": "Continued border standoff between Pakistan and Afghanistan is affecting cross-border fruit and vegetable trade.",
    "source_indexes": [
-    4,
-    22
+    1,
+    6,
+    24
    ],
-   "expected_effect_en": "Disrupted supply of imported Afghan fruits and vegetables, risking local price hikes.",
-   "expected_effect_ur": "افغانی پھلوں اور سبزیوں کی سپلائی متاثر ہوگی اور منڈی میں ریٹ تیز ہو سکتے ہیں۔",
+   "expected_effect_ur": "پیاز اور ٹماٹر کی سپلائی متاثر ہونے سے منڈی پر دباؤ ا سکتا ہے۔ trade disruption could reduce supply of onions and regional produce.",
    "sources": [
+    {
+     "title": "Kandahar Grower Blames Afghan Taliban for Deepening Trade Crisis with Pakistan - Balochistan Pulse",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbXdNWjRTVVlWNFk2a3VxelRacWNSZVRtSlRpQ2dRR0M3dUJFbGh2S2N6aEQ4VHhIN0FCLTIwQ1dlSVBqay1kT2U3eDlrYl9Ed0tMNk5JalBWYlNpMWVvYWpGWFBRdmMyTmt4UHphV0phZ3JCVV9HRHZuUVNvR3doamZzdm52VjctZXNRdGJkZFhMMklSWlRmd1dJOW1FdGJKUFpoQ3F0YlRXUy0x0gGsAUFVX3lxTFBtd01aNFNVWVY0WTZrdXF6VFpxY1JlVG1KVGlDZ1FHQzd1QkVsaHZLY3poRDhUeEg3QUItMjBDV2VJUGprLWRPZTd4OWtiX0R3S0w2TklqUFZiU2kxZW9hakZYUFF2YzJOa3hQemFXSmFnckJVX0dEdm5RU29Hd2hqZnN2bnZWNy1lc1F0YmRkWEwySVJaVGZ3V0k5bUV0YkpQWmhDcXRiVFdTLTE?oc=5",
+     "date": "2026-12-24T11:21:47.000Z",
+     "publisher": "Balochistan Pulse",
+     "lang": "en"
+    },
     {
      "title": "Pakistan Reports $1.5 Billion Trade Losses as Afghanistan Border Standoff Continues - LawStreet Journal",
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdEQyZVZRMWdjQmxhN0x5MTd1am9tLWx4TW5LdENIN0xscjl2TjZtOTdrWGdyUkR5UHNSQ0txYlJCVFg4LXNaRGlpTGZ4QWVGQVNaakdDcTZVME5wNWhBWmgtMURNSVM3dmMwZi1FVXY1TXUzVG9mMUc3eGFXRmp4ZmhTel8xNXJkUFp2Q0UxV3NvRGtEakMxbkcyLVBRTHVPck1GcHlnZnR5RlJMSHZKQWZmVlh0UTQ?oc=5",
@@ -12250,15 +12257,14 @@
    "items": [
     "all"
    ],
-   "title_ur": "ایل نینو سے فصلوں اور قیمتوں کو خطرہ",
-   "title_en": "State Bank Warns of El Niño Impact on Crops",
-   "summary_ur": "اسٹیٹ بینک نے خبردار کیا ہے کہ ایل نینو کی وجہ سے فصلوں کو نقصان اور مہنگائی ہو سکتی ہے۔",
-   "summary_en": "The State Bank of Pakistan identified El Niño weather conditions as a threat to crops and food prices.",
+   "title_ur": "ایل نینو سے فصلوں اور خوراک کی قیمتوں کو خطرہ",
+   "title_en": "El Nino Risk to Pakistan Crops and Produce Prices",
+   "summary_ur": "اسٹیٹ بینک نے خبردار کیا ہے کہ ایل نینو کے سبب فصلوں کی پیداوار متاثر ہو سکتی ہے۔",
+   "summary_en": "State Bank warns El Nino climate patterns pose a risk to Pakistan crops and food prices.",
    "source_indexes": [
-    5
+    7
    ],
-   "expected_effect_en": "Potential crop output reductions causing medium-term price increases across agricultural items.",
-   "expected_effect_ur": "آنے والے ہفتوں میں فصلیں متاثر ہونے کی وجہ سے سبزیوں کے دام بڑھ سکتے ہیں۔",
+   "expected_effect_ur": "موسمی تبدیلیوں سے فصلوں کو نقصان اور قیمتیں بڑھنے کا خدشہ ہے۔ Adverse weather could reduce supply and cause price surges.",
    "sources": [
     {
      "title": "What El Niño Is, and Why the State Bank Sees It as a Risk to Pakistan's Crops and Food Prices - UrduPoint",
@@ -12268,9 +12274,40 @@
      "lang": "en"
     }
    ]
+  },
+  {
+   "level": "medium",
+   "items": [
+    "banana",
+    "apple_golden"
+   ],
+   "title_ur": "پٹرول سستا ہونے کے باوجود پھل مہنگے",
+   "title_en": "Fruit Prices Surge Despite Drop in Fuel Costs",
+   "summary_ur": "پٹرول کی قیمتوں میں کمی کے باوجود منڈیوں میں پھلوں کے دام تیزی سے بڑھ رہے ہیں۔",
+   "summary_en": "Fruit prices are surging sharply despite reduced petrol transport costs.",
+   "source_indexes": [
+    14
+   ],
+   "expected_effect_ur": "شہر کی منڈیوں میں پھل مزید مہنگے فروخت ہونے کا امکان ہے۔ Fruit prices may stay high in city retail markets.",
+   "sources": [
+    {
+     "title": "Lahore Fruit Prices Soar Despite Falling Petrol Prices - Aaj News - Aaj English TV",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBSakZjRm8wS05PbnRDOEJrdzJmd2NTSkpmNHJEemd4NHhkNFZ5UVB3bnplZU9mby1Wb1ZNUnFnWUNGM1dJeWFBUlBJZGPSAVNBVV95cUxQSkc4TEYxdUpjVEdGdmFtMlRGTHAwQVJmWHVsSFkwUXR3Q3FZOXNldUNyR21aU0ZUMkd6VzhubktFc0ZXUnJhcWhJYUpjYUlGUWY4Zw?oc=5",
+     "date": "2026-12-22T19:52:05.000Z",
+     "publisher": "Aaj English TV",
+     "lang": "en"
+    }
+   ]
   }
  ],
  "news": [
+  {
+   "title": "Kandahar Grower Blames Afghan Taliban for Deepening Trade Crisis with Pakistan - Balochistan Pulse",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbXdNWjRTVVlWNFk2a3VxelRacWNSZVRtSlRpQ2dRR0M3dUJFbGh2S2N6aEQ4VHhIN0FCLTIwQ1dlSVBqay1kT2U3eDlrYl9Ed0tMNk5JalBWYlNpMWVvYWpGWFBRdmMyTmt4UHphV0phZ3JCVV9HRHZuUVNvR3doamZzdm52VjctZXNRdGJkZFhMMklSWlRmd1dJOW1FdGJKUFpoQ3F0YlRXUy0x0gGsAUFVX3lxTFBtd01aNFNVWVY0WTZrdXF6VFpxY1JlVG1KVGlDZ1FHQzd1QkVsaHZLY3poRDhUeEg3QUItMjBDV2VJUGprLWRPZTd4OWtiX0R3S0w2TklqUFZiU2kxZW9hakZYUFF2YzJOa3hQemFXSmFnckJVX0dEdm5RU29Hd2hqZnN2bnZWNy1lc1F0YmRkWEwySVJaVGZ3V0k5bUV0YkpQWmhDcXRiVFdTLTE?oc=5",
+   "date": "2026-12-24T11:21:47.000Z",
+   "publisher": "Balochistan Pulse",
+   "lang": "en"
+  },
   {
    "title": "Pakistan Reports $1.5 Billion Trade Losses as Afghanistan Border Standoff Continues - LawStreet Journal",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdEQyZVZRMWdjQmxhN0x5MTd1am9tLWx4TW5LdENIN0xscjl2TjZtOTdrWGdyUkR5UHNSQ0txYlJCVFg4LXNaRGlpTGZ4QWVGQVNaakdDcTZVME5wNWhBWmgtMURNSVM3dmMwZi1FVXY1TXUzVG9mMUc3eGFXRmp4ZmhTel8xNXJkUFp2Q0UxV3NvRGtEakMxbkcyLVBRTHVPck1GcHlnZnR5RlJMSHZKQWZmVlh0UTQ?oc=5",
@@ -12343,22 +12380,22 @@
   }
  ],
  "report": {
-  "summary_ur": "آج کراچی سبزی منڈی میں اکثر چیزوں کے ریٹ کل کی طرح مستحکم ہیں۔ پاکستانی چائنہ لہسن 11 روپے مہنگا ہو کر 385 روپے فی کلو ہو گیا ہے۔ پاک ایران اور افغان سرحد کی صورتحال کی وجہ سے آنے والے دنوں میں سپلائی متاثر ہو سکتی ہے۔",
-  "summary_en": "Wholesale prices in Karachi Sabzi Mandi are mostly stable today compared to yesterday. Pakistani Garlic China saw a slight increase of Rs 11 to Rs 385 per kg. Supply risks remain due to border disruptions affecting imported produce.",
+  "summary_ur": "آج کراچی سبزی منڈی میں قیمتیں زیادہ تر مستحکم ہیں۔ صرف لہسن چائنہ کی قیمت میں معمولی اضافہ ہوا ہے جبکہ باقی اشیاء کی قیمتیں کل جیسی ہیں۔",
+  "summary_en": "Prices in the Karachi vegetable market are mostly stable today. Only Chinese garlic saw a slight increase, while all other items remain at yesterday's rates.",
   "points_ur": [
-   "پاکستانی چائنہ لہسن کی قیمت میں آج 11 روپے اضافہ ہوا اور نیا ریٹ 385 روپے فی کلو ہے۔",
-   "پچھلے ایک ہفتے میں پھول گوبھی (84٪) اور لوکی (75٪) کے ریٹ کافی اوپر گئے ہیں۔",
-   "ٹماٹر کا ریٹ گزشتہ 7 دنوں میں 34٪ کم ہو کر 46 روپے فی کلو پر آ گیا ہے۔",
-   "ایران اور افغانستان سرحد کی بندش کے باعث لہسن اور ٹماٹر کی ترسیل میں رکاوٹ آ سکتی ہے۔"
+   "لہسن چائنہ کی قیمت 374 سے بڑھ کر 385 روپے فی کلو ہو گئی ہے۔",
+   "پھول گوبھی اور توری جیسی سبزیوں کی قیمتوں میں گزشتہ ہفتے کے مقابلے میں نمایاں اضافہ ہوا ہے۔",
+   "پاکستان-ایران سرحد پر پھنسے سامان کی وجہ سے مارکیٹ میں رسد کا خطرہ موجود ہے۔",
+   "ٹماٹر اور پیاز کی سپلائی پر پاک-افغان سرحد کے حالات کا اثر پڑ سکتا ہے۔"
   ],
   "points_en": [
-   "Pakistani Garlic China increased by Rs 11 today to reach Rs 385 per kg.",
-   "Cauliflower (+84%) and Bottle Gourd (+75%) have experienced heavy price gains over the past week.",
-   "Tomato prices dropped by 34% over the last 7 days to Rs 46 per kg.",
-   "Border closures with Iran and Afghanistan may disrupt supply of garlic and tomatoes soon."
+   "Chinese garlic price increased from 374 to 385 PKR per kg.",
+   "Vegetables like cauliflower and ridge gourd have seen significant price hikes over the last week.",
+   "There is a supply risk due to fresh produce being stranded at the Pakistan-Iran border.",
+   "The Pakistan-Afghanistan border standoff may impact the supply of onions and tomatoes."
   ],
-  "advice_ur": "لہسن کی خریداری سوچ سمجھ کر کریں اور سرحد کی صورتحال پر نظر رکھتے ہوئے ضرورت کے مطابق مال لیں۔",
-  "advice_en": "Keep minimal stock of garlic and monitor border news closely before making big purchasing decisions."
+  "advice_ur": "سرحدی صورتحال کے پیش نظر محتاط رہیں اور ضرورت کے مطابق خریداری کریں کیونکہ رسد میں خلل سے قیمتیں بڑھ سکتی ہیں۔",
+  "advice_en": ""
  },
  "snapshots": [
   "2026-11-19",
