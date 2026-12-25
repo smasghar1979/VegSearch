@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T09:16:40.508Z",
+  "generated_at": "2026-12-25T12:31:05.008Z",
   "date_pkt": "2026-12-25",
-  "run_at_pkt": "25 Dec, 2:16 pm PKT",
+  "run_at_pkt": "25 Dec, 5:31 pm PKT",
   "store_order": [
     "carrefour",
     "metro",
@@ -282,7 +282,7 @@
       "name_ur": "فریش باسکٹ",
       "url": "https://freshbasket.com.pk",
       "status": "ok",
-      "item_count": 52,
+      "item_count": 50,
       "last_checked_date": "2026-12-25",
       "site_reported_date": null,
       "price_last_changed_date": "2026-12-25",
@@ -311,7 +311,7 @@
           "last_checked_date": "2026-12-25",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-25",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "coriander": {
           "id": "coriander",
@@ -402,7 +402,7 @@
           "last_checked_date": "2026-12-25",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-25",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "ginger": {
           "id": "ginger",
@@ -441,7 +441,7 @@
           "last_checked_date": "2026-12-25",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-25",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "okra": {
           "id": "okra",
@@ -545,7 +545,7 @@
           "last_checked_date": "2026-12-25",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-25",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "cabbage": {
           "id": "cabbage",
@@ -586,19 +586,6 @@
           "price_last_changed_date": "2026-11-30",
           "status": "unchanged"
         },
-        "zucchini": {
-          "id": "zucchini",
-          "raw_name": "Mara Kadoo/Zucchini",
-          "price": 266,
-          "unit": "kg",
-          "raw_price": 133,
-          "pack_unit": "0.5kg",
-          "original_pack_label": "Rs. 133 / 0.5kg",
-          "last_checked_date": "2026-12-25",
-          "site_reported_date": null,
-          "price_last_changed_date": "2026-12-23",
-          "status": "unchanged"
-        },
         "beans": {
           "id": "beans",
           "raw_name": "French Beans",
@@ -610,7 +597,7 @@
           "last_checked_date": "2026-12-25",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-25",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "garlic_local": {
           "id": "garlic_local",
@@ -649,7 +636,7 @@
           "last_checked_date": "2026-12-25",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-25",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "bitter_gourd": {
           "id": "bitter_gourd",
@@ -703,19 +690,6 @@
           "price_last_changed_date": "2026-12-14",
           "status": "unchanged"
         },
-        "radish": {
-          "id": "radish",
-          "raw_name": "White Radish/Mooli (1KG)",
-          "price": 110,
-          "unit": "kg",
-          "raw_price": 110,
-          "pack_unit": "1kg",
-          "original_pack_label": "Rs. 110 / 1kg",
-          "last_checked_date": "2026-12-25",
-          "site_reported_date": null,
-          "price_last_changed_date": "2026-12-12",
-          "status": "unchanged"
-        },
         "banana": {
           "id": "banana",
           "raw_name": "Banana/Kela (Semi Ripe)",
@@ -727,7 +701,7 @@
           "last_checked_date": "2026-12-25",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-25",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "papaya": {
           "id": "papaya",
@@ -779,7 +753,7 @@
           "last_checked_date": "2026-12-25",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-25",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "melon": {
           "id": "melon",
@@ -818,7 +792,7 @@
           "last_checked_date": "2026-12-25",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-25",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "mosambi": {
           "id": "mosambi",
@@ -844,7 +818,7 @@
           "last_checked_date": "2026-12-25",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-25",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "grapes": {
           "id": "grapes",
@@ -870,7 +844,7 @@
           "last_checked_date": "2026-12-25",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-25",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "pear": {
           "id": "pear",
@@ -883,7 +857,7 @@
           "last_checked_date": "2026-12-25",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-25",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "pineapple": {
           "id": "pineapple",
@@ -961,7 +935,7 @@
           "last_checked_date": "2026-12-25",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-25",
-          "status": "updated_today"
+          "status": "unchanged"
         }
       }
     },
@@ -1099,7 +1073,7 @@
           "last_checked_date": "2026-12-25",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-25",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "pineapple": {
           "id": "pineapple",
@@ -1151,7 +1125,7 @@
           "last_checked_date": "2026-12-25",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-25",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "grapefruit": {
           "id": "grapefruit",
