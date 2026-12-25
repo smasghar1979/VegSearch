@@ -1,9 +1,9 @@
 {
  "date": "2026-12-24",
  "prevDate": "2026-12-23",
- "today": "2026-12-24",
- "stale": false,
- "generatedAt": "2026-12-24T14:50:02.918Z",
+ "today": "2026-12-25",
+ "stale": true,
+ "generatedAt": "2026-12-25T11:31:23.653Z",
  "source": {
   "id": "commissioner_karachi",
   "name_en": "Commissioner Karachi Division (Bureau of Supply & Prices / Market Committee)",
@@ -7189,9 +7189,9 @@
    "ur": "سیب (کالا کولو) (درجہ اول)",
    "cat": "fruit",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 189,
+   "w": 217,
+   "r": 222,
    "pa": 189,
    "pw": 217,
    "pr": null,
@@ -7279,6 +7279,12 @@
      "a": 189,
      "w": 217,
      "r": null
+    },
+    {
+     "d": "2026-12-24",
+     "a": 189,
+     "w": 217,
+     "r": 222
     }
    ]
   },
@@ -7288,9 +7294,9 @@
    "ur": "سیب (کالا کولو) (درجہ دوئم)",
    "cat": "fruit",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 170,
+   "w": 207,
+   "r": 211,
    "pa": 170,
    "pw": 207,
    "pr": null,
@@ -7378,6 +7384,12 @@
      "a": 170,
      "w": 207,
      "r": null
+    },
+    {
+     "d": "2026-12-24",
+     "a": 170,
+     "w": 207,
+     "r": 211
     }
    ]
   },
@@ -7387,9 +7399,9 @@
    "ur": "سیب (گولڈن) (درجہ اول)",
    "cat": "fruit",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 244,
+   "w": 280,
+   "r": 286,
    "pa": null,
    "pw": null,
    "pr": null,
@@ -7483,6 +7495,12 @@
      "a": null,
      "w": null,
      "r": null
+    },
+    {
+     "d": "2026-12-24",
+     "a": 244,
+     "w": 280,
+     "r": 286
     }
    ]
   },
@@ -7492,9 +7510,9 @@
    "ur": "سیب (گولڈن) (درجہ دوئم)",
    "cat": "fruit",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 220,
+   "w": 265,
+   "r": 270,
    "pa": null,
    "pw": null,
    "pr": null,
@@ -7576,6 +7594,12 @@
      "a": null,
      "w": null,
      "r": null
+    },
+    {
+     "d": "2026-12-24",
+     "a": 220,
+     "w": 265,
+     "r": 270
     }
    ]
   },
@@ -7639,9 +7663,9 @@
    "ur": "کیلا (درجہ اول)",
    "cat": "fruit",
    "unit": "dozen",
-   "a": null,
+   "a": 85,
    "w": 97,
-   "r": null,
+   "r": 100,
    "pa": 85,
    "pw": 97,
    "pr": null,
@@ -7780,9 +7804,9 @@
     },
     {
      "d": "2026-12-24",
-     "a": null,
+     "a": 85,
      "w": 97,
-     "r": null
+     "r": 100
     }
    ]
   },
@@ -7792,9 +7816,9 @@
    "ur": "کیلا (درجہ دوئم)",
    "cat": "fruit",
    "unit": "dozen",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 70,
+   "w": 81,
+   "r": 82,
    "pa": 70,
    "pw": 81,
    "pr": null,
@@ -7918,6 +7942,12 @@
      "a": 70,
      "w": 81,
      "r": null
+    },
+    {
+     "d": "2026-12-24",
+     "a": 70,
+     "w": 81,
+     "r": 82
     }
    ]
   },
@@ -7927,9 +7957,9 @@
    "ur": "کینو (درجہ اول)",
    "cat": "fruit",
    "unit": "dozen",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 233,
+   "w": 268,
+   "r": 274,
    "pa": 19,
    "pw": 21,
    "pr": null,
@@ -7963,6 +7993,12 @@
      "a": 19,
      "w": 21,
      "r": null
+    },
+    {
+     "d": "2026-12-24",
+     "a": 233,
+     "w": 268,
+     "r": 274
     }
    ]
   },
@@ -7972,9 +8008,9 @@
    "ur": "کینو (درجہ دوئم)",
    "cat": "fruit",
    "unit": "dozen",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 210,
+   "w": 241,
+   "r": 246,
    "pa": 15,
    "pw": 17,
    "pr": null,
@@ -8008,6 +8044,12 @@
      "a": 15,
      "w": 17,
      "r": null
+    },
+    {
+     "d": "2026-12-24",
+     "a": 210,
+     "w": 241,
+     "r": 246
     }
    ]
   },
@@ -8017,9 +8059,9 @@
    "ur": "موسمی (درجہ اول)",
    "cat": "fruit",
    "unit": "dozen",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 132,
+   "w": 152,
+   "r": 155,
    "pa": 136,
    "pw": 155,
    "pr": null,
@@ -8131,6 +8173,12 @@
      "a": 136,
      "w": 155,
      "r": null
+    },
+    {
+     "d": "2026-12-24",
+     "a": 132,
+     "w": 152,
+     "r": 155
     }
    ]
   },
@@ -8140,9 +8188,9 @@
    "ur": "موسمی (درجہ دوئم)",
    "cat": "fruit",
    "unit": "dozen",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 115,
+   "w": 132,
+   "r": 135,
    "pa": 115,
    "pw": 132,
    "pr": null,
@@ -8248,6 +8296,12 @@
      "a": 115,
      "w": 132,
      "r": null
+    },
+    {
+     "d": "2026-12-24",
+     "a": 115,
+     "w": 132,
+     "r": 135
     }
    ]
   },
@@ -8257,9 +8311,9 @@
    "ur": "امرود",
    "cat": "fruit",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 129,
+   "w": 148,
+   "r": 151,
    "pa": 129,
    "pw": 148,
    "pr": null,
@@ -8353,6 +8407,12 @@
      "a": 129,
      "w": 148,
      "r": null
+    },
+    {
+     "d": "2026-12-24",
+     "a": 129,
+     "w": 148,
+     "r": 151
     }
    ]
   },
@@ -8362,9 +8422,9 @@
    "ur": "پپیتا (درجہ اول)",
    "cat": "fruit",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 132,
+   "w": 152,
+   "r": 155,
    "pa": null,
    "pw": null,
    "pr": null,
@@ -8482,6 +8542,12 @@
      "a": null,
      "w": null,
      "r": null
+    },
+    {
+     "d": "2026-12-24",
+     "a": 132,
+     "w": 152,
+     "r": 155
     }
    ]
   },
@@ -8491,9 +8557,9 @@
    "ur": "پپیتا (درجہ دوئم)",
    "cat": "fruit",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 115,
+   "w": 132,
+   "r": 135,
    "pa": null,
    "pw": null,
    "pr": null,
@@ -8611,6 +8677,12 @@
      "a": null,
      "w": null,
      "r": null
+    },
+    {
+     "d": "2026-12-24",
+     "a": 115,
+     "w": 132,
+     "r": 135
     }
    ]
   },
@@ -8620,9 +8692,9 @@
    "ur": "خربوزہ (درجہ اول)",
    "cat": "fruit",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 116,
+   "w": 133,
+   "r": 136,
    "pa": 116,
    "pw": 133,
    "pr": null,
@@ -8746,6 +8818,12 @@
      "a": 116,
      "w": 133,
      "r": null
+    },
+    {
+     "d": "2026-12-24",
+     "a": 116,
+     "w": 133,
+     "r": 136
     }
    ]
   },
@@ -8755,9 +8833,9 @@
    "ur": "خربوزہ (درجہ دوئم)",
    "cat": "fruit",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 100,
+   "w": 115,
+   "r": 117,
    "pa": 100,
    "pw": 115,
    "pr": null,
@@ -8881,6 +8959,12 @@
      "a": 100,
      "w": 115,
      "r": null
+    },
+    {
+     "d": "2026-12-24",
+     "a": 100,
+     "w": 115,
+     "r": 117
     }
    ]
   },
@@ -8890,9 +8974,9 @@
    "ur": "تربوز",
    "cat": "fruit",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 120,
+   "w": 138,
+   "r": 141,
    "pa": 120,
    "pw": 138,
    "pr": null,
@@ -9004,6 +9088,12 @@
      "a": 120,
      "w": 138,
      "r": null
+    },
+    {
+     "d": "2026-12-24",
+     "a": 120,
+     "w": 138,
+     "r": 141
     }
    ]
   },
@@ -9013,9 +9103,9 @@
    "ur": "چیکو (درجہ اول)",
    "cat": "fruit",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 140,
+   "w": 161,
+   "r": 164,
    "pa": null,
    "pw": null,
    "pr": null,
@@ -9121,6 +9211,12 @@
      "a": null,
      "w": null,
      "r": null
+    },
+    {
+     "d": "2026-12-24",
+     "a": 140,
+     "w": 161,
+     "r": 164
     }
    ]
   },
@@ -9130,9 +9226,9 @@
    "ur": "چیکو (درجہ دوئم)",
    "cat": "fruit",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 120,
+   "w": 138,
+   "r": 141,
    "pa": null,
    "pw": null,
    "pr": null,
@@ -9238,6 +9334,12 @@
      "a": null,
      "w": null,
      "r": null
+    },
+    {
+     "d": "2026-12-24",
+     "a": 120,
+     "w": 138,
+     "r": 141
     }
    ]
   },
@@ -9247,9 +9349,9 @@
    "ur": "ناشپاتی",
    "cat": "fruit",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 500,
+   "w": 575,
+   "r": 587,
    "pa": 450,
    "pw": 518,
    "pr": null,
@@ -9367,6 +9469,12 @@
      "a": 450,
      "w": 518,
      "r": null
+    },
+    {
+     "d": "2026-12-24",
+     "a": 500,
+     "w": 575,
+     "r": 587
     }
    ]
   },
@@ -9840,13 +9948,13 @@
   },
   {
    "id": "grapefruit",
-   "en": "Grapefruit",
-   "ur": "گریپ فروٹ",
+   "en": "Grapefruit (Grade 1)",
+   "ur": "گریپ فروٹ (درجہ اول)",
    "cat": "fruit",
    "unit": "piece",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 19,
+   "w": 21,
+   "r": 22,
    "pa": 130,
    "pw": 150,
    "pr": null,
@@ -9964,6 +10072,12 @@
      "a": 130,
      "w": 150,
      "r": null
+    },
+    {
+     "d": "2026-12-24",
+     "a": 19,
+     "w": 21,
+     "r": 22
     }
    ]
   },
@@ -9973,9 +10087,9 @@
    "ur": "گریپ فروٹ (درجہ دوئم)",
    "cat": "fruit",
    "unit": "piece",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 15,
+   "w": 17,
+   "r": 18,
    "pa": 220,
    "pw": 253,
    "pr": null,
@@ -10093,6 +10207,12 @@
      "a": 220,
      "w": 253,
      "r": null
+    },
+    {
+     "d": "2026-12-24",
+     "a": 15,
+     "w": 17,
+     "r": 18
     }
    ]
   },
@@ -10102,9 +10222,9 @@
    "ur": "گرما",
    "cat": "fruit",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 130,
+   "w": 150,
+   "r": 153,
    "pa": 130,
    "pw": 150,
    "pr": null,
@@ -10228,6 +10348,12 @@
      "a": 130,
      "w": 150,
      "r": null
+    },
+    {
+     "d": "2026-12-24",
+     "a": 130,
+     "w": 150,
+     "r": 153
     }
    ]
   },
@@ -10360,9 +10486,9 @@
    "ur": "تربوز لمبا",
    "cat": "fruit",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 120,
+   "w": 138,
+   "r": 141,
    "pa": 120,
    "pw": 138,
    "pr": null,
@@ -10480,6 +10606,12 @@
      "a": 120,
      "w": 138,
      "r": null
+    },
+    {
+     "d": "2026-12-24",
+     "a": 120,
+     "w": 138,
+     "r": 141
     }
    ]
   },
@@ -10489,9 +10621,9 @@
    "ur": "انار (ایرانی) (درجہ اول)",
    "cat": "fruit",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 670,
+   "w": 770,
+   "r": 787,
    "pa": null,
    "pw": null,
    "pr": null,
@@ -10603,6 +10735,12 @@
      "a": null,
      "w": null,
      "r": null
+    },
+    {
+     "d": "2026-12-24",
+     "a": 670,
+     "w": 770,
+     "r": 787
     }
    ]
   },
@@ -10714,9 +10852,9 @@
    "ur": "انگور (سندرخانی)",
    "cat": "fruit",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 390,
+   "w": 448,
+   "r": 458,
    "pa": 500,
    "pw": 575,
    "pr": null,
@@ -10834,6 +10972,12 @@
      "a": 500,
      "w": 575,
      "r": null
+    },
+    {
+     "d": "2026-12-24",
+     "a": 390,
+     "w": 448,
+     "r": 458
     }
    ]
   },
@@ -10843,9 +10987,9 @@
    "ur": "امرود (لاڑکانہ)",
    "cat": "fruit",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 140,
+   "w": 161,
+   "r": 164,
    "pa": 140,
    "pw": 161,
    "pr": null,
@@ -10963,6 +11107,12 @@
      "a": 140,
      "w": 161,
      "r": null
+    },
+    {
+     "d": "2026-12-24",
+     "a": 140,
+     "w": 161,
+     "r": 164
     }
    ]
   },
@@ -10972,9 +11122,9 @@
    "ur": "کھجور (ایرانی مضافاتی) (درجہ اول)",
    "cat": "fruit",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 580,
+   "w": 667,
+   "r": 681,
    "pa": 380,
    "pw": 437,
    "pr": null,
@@ -11098,6 +11248,12 @@
      "a": 380,
      "w": 437,
      "r": null
+    },
+    {
+     "d": "2026-12-24",
+     "a": 580,
+     "w": 667,
+     "r": 681
     }
    ]
   },
@@ -11107,9 +11263,9 @@
    "ur": "کھجور (ایرانی مضافاتی) (درجہ دوئم)",
    "cat": "fruit",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 500,
+   "w": 575,
+   "r": 588,
    "pa": 279,
    "pw": 320,
    "pr": null,
@@ -11227,6 +11383,12 @@
      "a": 279,
      "w": 320,
      "r": null
+    },
+    {
+     "d": "2026-12-24",
+     "a": 500,
+     "w": 575,
+     "r": 588
     }
    ]
   },
@@ -11236,9 +11398,9 @@
    "ur": "کھجور (زاہدی بصرہ) (درجہ اول)",
    "cat": "fruit",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 500,
+   "w": 575,
+   "r": 588,
    "pa": 510,
    "pw": 586,
    "pr": null,
@@ -11362,6 +11524,12 @@
      "a": 510,
      "w": 586,
      "r": null
+    },
+    {
+     "d": "2026-12-24",
+     "a": 500,
+     "w": 575,
+     "r": 588
     }
    ]
   },
@@ -11371,9 +11539,9 @@
    "ur": "کھجور (زاہدی بصرہ) (درجہ دوئم)",
    "cat": "fruit",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 450,
+   "w": 518,
+   "r": 529,
    "pa": null,
    "pw": null,
    "pr": null,
@@ -11479,6 +11647,12 @@
      "a": 130,
      "w": 150,
      "r": null
+    },
+    {
+     "d": "2026-12-24",
+     "a": 450,
+     "w": 518,
+     "r": 529
     }
    ]
   },
@@ -11913,13 +12087,13 @@
   },
   {
    "id": "grapes_round",
-   "en": "Grapes (Round)",
+   "en": "Grapes Round",
    "ur": "انگور گول",
    "cat": "fruit",
    "unit": "kg",
-   "a": null,
-   "w": null,
-   "r": null,
+   "a": 270,
+   "w": 310,
+   "r": 317,
    "pa": 500,
    "pw": 575,
    "pr": null,
@@ -12031,6 +12205,12 @@
      "a": 500,
      "w": 575,
      "r": null
+    },
+    {
+     "d": "2026-12-24",
+     "a": 270,
+     "w": 310,
+     "r": 317
     }
    ]
   },
@@ -12186,22 +12366,46 @@
      "r": null
     }
    ]
+  },
+  {
+   "id": "fruiter",
+   "en": "Fruiter",
+   "ur": "فروٹر فی درجن",
+   "cat": "fruit",
+   "unit": "dozen",
+   "a": 130,
+   "w": 150,
+   "r": 153,
+   "pa": null,
+   "pw": null,
+   "pr": null,
+   "series": [
+    {
+     "d": "2026-12-24",
+     "a": 130,
+     "w": 150,
+     "r": 153
+    }
+   ]
   }
  ],
  "alerts": [
   {
    "level": "high",
    "items": [
-    "all"
+    "pomegranate_irani",
+    "dates_muzafati",
+    "apple_golden"
    ],
-   "title_ur": "پاک ایران سرحد پر سبزیوں اور پھلوں سے لدے ٹرک پھنس گئے",
-   "title_en": "Fresh Produce Stranded at Pakistan-Iran Border",
-   "summary_ur": "پاک ایران بارڈر کی وجہ سے تازہ پھلوں اور سبزیوں کے ٹرک سرحد پر پھنسے ہوئے ہیں۔",
-   "summary_en": "Fresh fruit and vegetable shipments are stranded at Pakistan-Iran border crossings due to trade disruptions.",
+   "title_ur": "پاک ایران سرحد پر تازا پھل اور سبزیاں پھنس گئیں",
+   "title_en": "Fresh produce stranded at Pakistan-Iran border",
+   "summary_ur": "پاک ایران بارڈر پر رکاوٹ کی وجہ سے پھلوں اور سبزیوں کی گاڑیاں پھنسی ہوئی ہیں۔",
+   "summary_en": "Trade disruptions at Iran border crossings have stranded shipments of fresh fruits and vegetables.",
    "source_indexes": [
-    19
+    25
    ],
-   "expected_effect_ur": "سرحد پر مال پھنسنے سے کراچی کی منڈی میں سپلائی متاثر ہوگی اور قیمتیں بڑھ سکتی ہیں۔ shipping delay will lower mandi supply and push prices up. Expected effect: Price hikes on imported items like garlic and tomatoes. ur: لہسن اور ٹماٹر کی قیمتوں میں اضافہ ہو سکتا ہے۔",
+   "expected_effect_en": "Supply of imported Iranian produce may drop, leading to short-term price hikes in Karachi markets.",
+   "expected_effect_ur": "ایرانی پھلوں کی آمد کم ہونے سے منڈی میں ان کے دام بڑھ سکتے ہیں۔",
    "sources": [
     {
      "title": "Fresh produce stranded at Pakistan-Iran border crossings - FreshPlaza",
@@ -12215,19 +12419,20 @@
   {
    "level": "medium",
    "items": [
+    "pomegranate_kandhari",
     "onion",
-    "tomato"
+    "grapes_sundarkhani"
    ],
-   "title_ur": "پاک افغان سرحد کی بندش سے تجارتی مشکلات",
-   "title_en": "Pakistan-Afghanistan Border Standoff Affects Produce Supply",
-   "summary_ur": "افغانستان سرحد کی مسلسل بندش سے دونوں ملکوں کے درمیان سبزیوں کی تجارت پر اثر پڑ رہا ہے۔",
-   "summary_en": "Continued border standoff between Pakistan and Afghanistan is affecting cross-border fruit and vegetable trade.",
+   "title_ur": "پاک افغان سرحد کی بندش سے تجارت متاثر",
+   "title_en": "Ongoing Afghanistan border standoff impacts trade",
+   "summary_ur": "افغان بارڈر کی خرابی اور کشیدگی سے پھلوں اور سبزیوں کی آمدورفت بند ہے۔",
+   "summary_en": "Continued trade standoff at the Afghan border is disrupting the supply of regional produce between the two countries.",
    "source_indexes": [
-    1,
-    6,
-    24
+    9,
+    14
    ],
-   "expected_effect_ur": "پیاز اور ٹماٹر کی سپلائی متاثر ہونے سے منڈی پر دباؤ ا سکتا ہے۔ trade disruption could reduce supply of onions and regional produce.",
+   "expected_effect_en": "Reduced supply of Afghan fruits and onions could increase price pressures in wholesale markets.",
+   "expected_effect_ur": "افغانی پیاز اور پھلوں کی سپلائی کم ہونے سے قیمتوں پر دباؤ آئے گا۔",
    "sources": [
     {
      "title": "Kandahar Grower Blames Afghan Taliban for Deepening Trade Crisis with Pakistan - Balochistan Pulse",
@@ -12242,13 +12447,6 @@
      "date": "2026-12-23T11:54:02.000Z",
      "publisher": "LawStreet Journal",
      "lang": "en"
-    },
-    {
-     "title": "Pakistan’s Afghan Border Closure Exposes Export Market Dependence - 247news.com.pk",
-     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5kVHNYUEhsbWFlOW5nV0d0MnA5VVlGejZUUUU2c1U0M25kMUZ5VkJHU3Z1Z3JOcHA4bkFnMjRVdUVjLUlQLUE?oc=5",
-     "date": "2026-12-21T05:32:31.000Z",
-     "publisher": "247news.com.pk",
-     "lang": "en"
     }
    ]
   },
@@ -12257,44 +12455,21 @@
    "items": [
     "all"
    ],
-   "title_ur": "ایل نینو سے فصلوں اور خوراک کی قیمتوں کو خطرہ",
-   "title_en": "El Nino Risk to Pakistan Crops and Produce Prices",
-   "summary_ur": "اسٹیٹ بینک نے خبردار کیا ہے کہ ایل نینو کے سبب فصلوں کی پیداوار متاثر ہو سکتی ہے۔",
-   "summary_en": "State Bank warns El Nino climate patterns pose a risk to Pakistan crops and food prices.",
+   "title_ur": "ایل نینو سے فصلوں کو خطرہ",
+   "title_en": "State Bank warns of El Nino weather risk to crops",
+   "summary_ur": "اسٹیٹ بینک نے خبردار کیا ہے کہ موسمی تبدیلیوں سے ملک میں فصلیں اور سبزیوں کی پیداوا متاثر ہو سکتی ہے۔",
+   "summary_en": "State Bank of Pakistan flagged El Nino weather patterns as a key risk to agricultural production and food inflation.",
    "source_indexes": [
-    7
+    15
    ],
-   "expected_effect_ur": "موسمی تبدیلیوں سے فصلوں کو نقصان اور قیمتیں بڑھنے کا خدشہ ہے۔ Adverse weather could reduce supply and cause price surges.",
+   "expected_effect_en": "Unpredictable weather could harm crop yields and push up overall vegetable prices in coming weeks.",
+   "expected_effect_ur": "خراب موسم سے سبزیوں کی فصلیں متاثر ہو کر منڈی میں مہنگائی بڑھا سکتی ہیں۔",
    "sources": [
     {
      "title": "What El Niño Is, and Why the State Bank Sees It as a Risk to Pakistan's Crops and Food Prices - UrduPoint",
      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNlBMN1poT0RYUTNLaWRoMnZLWnJ4U2E4TFIzaDBYMlhVOHhvYTUxcEEtV2FQYTdGdl8wRHZYaGZ5ZWRMay1sMWF3Sld6T2M3RVZnR1dqdVFSQmhITms1U2dNMWVFd1o5YkVIUUpsRGVaaGw3S3JTSFhESUhHNlV1aG9KRDhBTkF5NUNnLTN5cGl4b2pacXNmQlcyS3VHQVBlS1FuVUhvaGllVHdlTGRZdDdtajM0LU9nV0MtY2p3?oc=5",
      "date": "2026-12-23T10:49:31.000Z",
      "publisher": "UrduPoint",
-     "lang": "en"
-    }
-   ]
-  },
-  {
-   "level": "medium",
-   "items": [
-    "banana",
-    "apple_golden"
-   ],
-   "title_ur": "پٹرول سستا ہونے کے باوجود پھل مہنگے",
-   "title_en": "Fruit Prices Surge Despite Drop in Fuel Costs",
-   "summary_ur": "پٹرول کی قیمتوں میں کمی کے باوجود منڈیوں میں پھلوں کے دام تیزی سے بڑھ رہے ہیں۔",
-   "summary_en": "Fruit prices are surging sharply despite reduced petrol transport costs.",
-   "source_indexes": [
-    14
-   ],
-   "expected_effect_ur": "شہر کی منڈیوں میں پھل مزید مہنگے فروخت ہونے کا امکان ہے۔ Fruit prices may stay high in city retail markets.",
-   "sources": [
-    {
-     "title": "Lahore Fruit Prices Soar Despite Falling Petrol Prices - Aaj News - Aaj English TV",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBSakZjRm8wS05PbnRDOEJrdzJmd2NTSkpmNHJEemd4NHhkNFZ5UVB3bnplZU9mby1Wb1ZNUnFnWUNGM1dJeWFBUlBJZGPSAVNBVV95cUxQSkc4TEYxdUpjVEdGdmFtMlRGTHAwQVJmWHVsSFkwUXR3Q3FZOXNldUNyR21aU0ZUMkd6VzhubktFc0ZXUnJhcWhJYUpjYUlGUWY4Zw?oc=5",
-     "date": "2026-12-22T19:52:05.000Z",
-     "publisher": "Aaj English TV",
      "lang": "en"
     }
    ]
@@ -12337,65 +12512,32 @@
    "lang": "en"
   },
   {
-   "title": "Lahore Fruit Prices Soar Despite Falling Petrol Prices - Aaj News - Aaj English TV",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBSakZjRm8wS05PbnRDOEJrdzJmd2NTSkpmNHJEemd4NHhkNFZ5UVB3bnplZU9mby1Wb1ZNUnFnWUNGM1dJeWFBUlBJZGPSAVNBVV95cUxQSkc4TEYxdUpjVEdGdmFtMlRGTHAwQVJmWHVsSFkwUXR3Q3FZOXNldUNyR21aU0ZUMkd6VzhubktFc0ZXUnJhcWhJYUpjYUlGUWY4Zw?oc=5",
-   "date": "2026-12-22T19:52:05.000Z",
-   "publisher": "Aaj English TV",
-   "lang": "en"
-  },
-  {
    "title": "Fresh produce stranded at Pakistan-Iran border crossings - FreshPlaza",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObnh2RFVvbXNOMjZfdVJoTnNDQk13SU1uaWpLUHBQYUpkb0F1a1FUZDEwaEUzSG4tczdMUFU1eWF1RmdKSFI5VVBsVE1QWlJBOVNLRXNiRHlzem9aczNrU1hEcndKNkd1c0kyRW5ZbXNfdkhxY01QOHZtQmdYOW9oZEl4LVpPcUtFeGhBNHJjMUV0RU10VEtVRDNLSC0zTzR4emx6Zkx3TjE?oc=5",
    "date": "2026-12-22T13:42:02.000Z",
    "publisher": "FreshPlaza",
    "lang": "en"
-  },
-  {
-   "title": "Kandahar Exports 2,340 Tons of Onions Worth $3.26 Million to UAE - TOLOnews",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5YTHZXTHpZRzFsdXI2d2ZWdkkzaDNsVnVSSUxXUFlVSUgxQnpXWG1Ubk5nVEZsc1ZRdkpDa3lmNUVWeHFhRGQyTS1HRkY?oc=5",
-   "date": "2026-12-22T01:14:54.000Z",
-   "publisher": "TOLOnews",
-   "lang": "en"
-  },
-  {
-   "title": "Cucumber Price in Rahim Yar Khan, 21 December 2026: Rs 60–70 - UrduPoint",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYnMwYmMwWnRuNG9lb09UR1JYQkZGVmRnWGpIWmpheFhJQVJxY3pFdHNBa3A4d0xoblJwYmFxWjRsNTFiUkl5TmZQLWg4Q2ZuREp4UHY3ZHFna1FTTEFtb082eDNJQnFtUTJyUXpTdTV3WDVob1ZwV0ZoMDVBZXdsN2g1TFJCSlQzZGx0dmQtY3hTS2Qw?oc=5",
-   "date": "2026-12-21T11:19:04.000Z",
-   "publisher": "UrduPoint",
-   "lang": "en"
-  },
-  {
-   "title": "Pakistan’s Afghan Border Closure Exposes Export Market Dependence - 247news.com.pk",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5kVHNYUEhsbWFlOW5nV0d0MnA5VVlGejZUUUU2c1U0M25kMUZ5VkJHU3Z1Z3JOcHA4bkFnMjRVdUVjLUlQLUE?oc=5",
-   "date": "2026-12-21T05:32:31.000Z",
-   "publisher": "247news.com.pk",
-   "lang": "en"
-  },
-  {
-   "title": "Why Tomato and Onion Prices Swing So Sharply in Pakistan, and What It Does to Your Kitchen Budget - UrduPoint",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMzZfNmpwbkZwZ2tIa1YxNXNFZHl2OG5na0FZSmJvWHJsaE9rLTdMelVSeEdheDJRT25MOFBXd1dnMC1LNDRWZk1JMUE4R3ZrSUpudkxrUUNJMWFzQjNOd1VaX2l0NXB2Tk5jSTFYNWxtRnBiV0tuR0RjaDNhN3lURGFLUW1GNTRQeXViT0tsalk1WWxtOWZjYk5HUEtPaDlsbm40MFNpVF91dw?oc=5",
-   "date": "2026-12-20T22:17:08.000Z",
-   "publisher": "UrduPoint",
-   "lang": "en"
   }
  ],
  "report": {
-  "summary_ur": "آج کراچی سبزی منڈی میں قیمتیں زیادہ تر مستحکم ہیں۔ صرف لہسن چائنہ کی قیمت میں معمولی اضافہ ہوا ہے جبکہ باقی اشیاء کی قیمتیں کل جیسی ہیں۔",
-  "summary_en": "Prices in the Karachi vegetable market are mostly stable today. Only Chinese garlic saw a slight increase, while all other items remain at yesterday's rates.",
+  "summary_ur": "آج سبزی منڈی میں زیادہ تر سبزیوں کے ریٹ مستحکم رہے اور کوئی بڑا اتار چڑھاؤ نہیں دیکھا گیا۔ تاہم پھلوں میں ایرانی مضافاتی کھجور کی قیمت میں بڑا اضافہ ہوا ہے جبکہ انگور کے دام کم ہوئے ہیں۔ پاک ایران سرحد پر مال پھنسنے کی وجہ سے آنے والے دنوں میں ایرانی پھلوں کی رسد متاثر ہو سکتی ہے۔",
+  "summary_en": "Vegetable prices remained mostly stable across Karachi wholesale market today with minimal changes. In fruits, Irani Muzafati dates saw a steep price jump, while grape rates dropped significantly. Ongoing border issues with Iran may tighten the supply of imported fruits in the coming days.",
   "points_ur": [
-   "لہسن چائنہ کی قیمت 374 سے بڑھ کر 385 روپے فی کلو ہو گئی ہے۔",
-   "پھول گوبھی اور توری جیسی سبزیوں کی قیمتوں میں گزشتہ ہفتے کے مقابلے میں نمایاں اضافہ ہوا ہے۔",
-   "پاکستان-ایران سرحد پر پھنسے سامان کی وجہ سے مارکیٹ میں رسد کا خطرہ موجود ہے۔",
-   "ٹماٹر اور پیاز کی سپلائی پر پاک-افغان سرحد کے حالات کا اثر پڑ سکتا ہے۔"
+   "بنیادی سبزیاں جیسے آلو 34 روپے، پیاز 80 روپے اور ٹماٹر 46 روپے فی کلو پر برقرار رہے۔",
+   "ایرانی مضافاتی کھجور 230 روپے اضافے کے بعد 667 روپے فی کلو تک پہنچ گئی۔",
+   "انگور سندرخانی کے نرخ 127 روپے کمی سے 448 روپے اور گول انگور 310 روپے فی کلو ہو گئے۔",
+   "گزشتہ ایک ہفتے میں پھول گوبھی 84 فیصد مہنگی جبکہ ٹماٹر کے دام 34 فیصد کم ہوئے ہیں۔",
+   "پاک ایران بارڈر کی بندش کے باعث ایرانی انار، سیب اور کھجور کی رسد میں کمی کا خطرہ ہے۔"
   ],
   "points_en": [
-   "Chinese garlic price increased from 374 to 385 PKR per kg.",
-   "Vegetables like cauliflower and ridge gourd have seen significant price hikes over the last week.",
-   "There is a supply risk due to fresh produce being stranded at the Pakistan-Iran border.",
-   "The Pakistan-Afghanistan border standoff may impact the supply of onions and tomatoes."
+   "Core vegetables held steady, with potato at 34 PKR, onion at 80 PKR, and tomato at 46 PKR per kg.",
+   "Irani Muzafati dates surged by 230 PKR to reach 667 PKR per kg today.",
+   "Sundarkhani grapes dropped by 127 PKR to 448 PKR per kg, while round grapes fell to 310 PKR per kg.",
+   "Over the past 7 days, cauliflower has gained 84% while tomato prices have fallen 34%.",
+   "Supply delays at the Iran border pose a price risk for imported pomegranate, apples, and dates."
   ],
-  "advice_ur": "سرحدی صورتحال کے پیش نظر محتاط رہیں اور ضرورت کے مطابق خریداری کریں کیونکہ رسد میں خلل سے قیمتیں بڑھ سکتی ہیں۔",
-  "advice_en": ""
+  "advice_ur": "انگور کے گھٹتے ریٹ پر خریداری مناسب ہے، لیکن ایرانی پھلوں اور کھجور میں بارڈر کی صورتحال کے پیش نظر محتاط مال اٹھائیں۔",
+  "advice_en": "Consider buying grapes as prices have softened, but be cautious with imported Iranian fruits and dates as supplies may remain volatile."
  },
  "snapshots": [
   "2026-11-19",
