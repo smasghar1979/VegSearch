@@ -3,25 +3,24 @@
   {
    "level": "high",
    "items": [
-    "pomegranate_irani",
-    "dates_muzafati",
-    "apple_golden"
+    "banana",
+    "banana_g2"
    ],
-   "title_ur": "پاک ایران سرحد پر تازا پھل اور سبزیاں پھنس گئیں",
-   "title_en": "Fresh produce stranded at Pakistan-Iran border",
-   "summary_ur": "پاک ایران بارڈر پر رکاوٹ کی وجہ سے پھلوں اور سبزیوں کی گاڑیاں پھنسی ہوئی ہیں۔",
-   "summary_en": "Trade disruptions at Iran border crossings have stranded shipments of fresh fruits and vegetables.",
+   "title_ur": "کیلے کی قیمتوں میں اضافے سے مہنگائی بڑھی",
+   "title_en": "Banana Prices Push Weekly Inflation Up",
+   "summary_ur": "حالیہ ہفتوار رپورٹ کے مطابق کیلے کی قیمت بڑھنے سے مہنگائی میں اضافہ ہوا ہے۔",
+   "summary_en": "Bananas were cited as one of the major commodities driving up weekly inflation in Pakistan.",
    "source_indexes": [
-    25
+    0
    ],
-   "expected_effect_en": "Supply of imported Iranian produce may drop, leading to short-term price hikes in Karachi markets.",
-   "expected_effect_ur": "ایرانی پھلوں کی آمد کم ہونے سے منڈی میں ان کے دام بڑھ سکتے ہیں۔",
+   "expected_effect_en": "Banana prices are expected to remain high in wholesale and retail markets.",
+   "expected_effect_ur": "منڈی اور دکانوں پر کیلے کی قیمت فی الحال تیز رہنے کا امکان ہے۔",
    "sources": [
     {
-     "title": "Fresh produce stranded at Pakistan-Iran border crossings - FreshPlaza",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObnh2RFVvbXNOMjZfdVJoTnNDQk13SU1uaWpLUHBQYUpkb0F1a1FUZDEwaEUzSG4tczdMUFU1eWF1RmdKSFI5VVBsVE1QWlJBOVNLRXNiRHlzem9aczNrU1hEcndKNkd1c0kyRW5ZbXNfdkhxY01QOHZtQmdYOW9oZEl4LVpPcUtFeGhBNHJjMUV0RU10VEtVRDNLSC0zTzR4emx6Zkx3TjE?oc=5",
-     "date": "2026-12-22T13:42:02.000Z",
-     "publisher": "FreshPlaza",
+     "title": "Electricity, Flour and Bananas Push Weekly Inflation Higher in Pakistan - Bloom Pakistan",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTklNMm1lNWFJaHBQNUJ1Q19rM1BWckhoSTdGQ2xiWmpSTHc1SzdNc0hsZGQtZjVqUXV0VnR3YnNsU1paMHFMUWw2WWN4ODZSTXpuOFptTHRXMDd3S2hnM1dfQjBtcGQ1LVd5NjNNaTlqaUU1aTBVZXY3X1pvM1d6M0lHSW1DSGw5T2FJQm9STG1kUHR0T3BYU0pjeFkxdw?oc=5",
+     "date": "2026-12-25T12:57:36.000Z",
+     "publisher": "Bloom Pakistan",
      "lang": "en"
     }
    ]
@@ -30,19 +29,20 @@
    "level": "medium",
    "items": [
     "pomegranate_kandhari",
+    "apple_kala_kulu",
     "onion",
-    "grapes_sundarkhani"
+    "tomato"
    ],
-   "title_ur": "پاک افغان سرحد کی بندش سے تجارت متاثر",
-   "title_en": "Ongoing Afghanistan border standoff impacts trade",
-   "summary_ur": "افغان بارڈر کی خرابی اور کشیدگی سے پھلوں اور سبزیوں کی آمدورفت بند ہے۔",
-   "summary_en": "Continued trade standoff at the Afghan border is disrupting the supply of regional produce between the two countries.",
+   "title_ur": "پاکستان افغانستان بارڈر بندش سے تجارت متاثر",
+   "title_en": "Pak-Afghan Border Standoff Affects Produce Trade",
+   "summary_ur": "افغانستان کے ساتھ بارڈر کشیدگی سے پھلوں اور سبزیوں کی باہمی تجارت شدید متاثر ہو رہی ہے۔",
+   "summary_en": "Ongoing trade standoff at the Pak-Afghan border is causing heavy trade losses and delaying fresh produce shipments.",
    "source_indexes": [
-    9,
-    14
+    14,
+    18
    ],
-   "expected_effect_en": "Reduced supply of Afghan fruits and onions could increase price pressures in wholesale markets.",
-   "expected_effect_ur": "افغانی پیاز اور پھلوں کی سپلائی کم ہونے سے قیمتوں پر دباؤ آئے گا۔",
+   "expected_effect_en": "Reduced arrivals of Afghan fruits and vegetables could push prices up in local markets.",
+   "expected_effect_ur": "افغانی سیب اور انار کی آمد کم ہونے سے منڈی میں قیمتیں اوپر جا سکتی ہیں۔",
    "sources": [
     {
      "title": "Kandahar Grower Blames Afghan Taliban for Deepening Trade Crisis with Pakistan - Balochistan Pulse",
@@ -63,17 +63,43 @@
   {
    "level": "medium",
    "items": [
+    "tomato",
+    "apple_golden",
+    "garlic_china_pk"
+   ],
+   "title_ur": "پاک ایران بارڈر پر پھل اور سبزیاں پھنس گئیں",
+   "title_en": "Fresh Produce Stranded at Pak-Iran Border Crossings",
+   "summary_ur": "ایران سرحد پر تازہم پھلوں اور سبزیوں سے لدے ٹرک پھنسے ہوئے ہیں جس سے مال خراب ہونے کا ڈر ہے۔",
+   "summary_en": "Fresh fruit and vegetable shipments are stranded at Pakistan-Iran border crossings due to border delays.",
+   "source_indexes": [
+    29
+   ],
+   "expected_effect_en": "Short-term supply tightness for imported items in Karachi markets may lift prices.",
+   "expected_effect_ur": "کراچی کی منڈیوں میں ایرانی مال کی تاخیر سے قیمتوں میں تھوڑا اضافہ ہو سکتا ہے۔",
+   "sources": [
+    {
+     "title": "Fresh produce stranded at Pakistan-Iran border crossings - FreshPlaza",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObnh2RFVvbXNOMjZfdVJoTnNDQk13SU1uaWpLUHBQYUpkb0F1a1FUZDEwaEUzSG4tczdMUFU1eWF1RmdKSFI5VVBsVE1QWlJBOVNLRXNiRHlzem9aczNrU1hEcndKNkd1c0kyRW5ZbXNfdkhxY01QOHZtQmdYOW9oZEl4LVpPcUtFeGhBNHJjMUV0RU10VEtVRDNLSC0zTzR4emx6Zkx3TjE?oc=5",
+     "date": "2026-12-22T13:42:02.000Z",
+     "publisher": "FreshPlaza",
+     "lang": "en"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "items": [
     "all"
    ],
-   "title_ur": "ایل نینو سے فصلوں کو خطرہ",
-   "title_en": "State Bank warns of El Nino weather risk to crops",
-   "summary_ur": "اسٹیٹ بینک نے خبردار کیا ہے کہ موسمی تبدیلیوں سے ملک میں فصلیں اور سبزیوں کی پیداوا متاثر ہو سکتی ہے۔",
-   "summary_en": "State Bank of Pakistan flagged El Nino weather patterns as a key risk to agricultural production and food inflation.",
+   "title_ur": "ایل نینو کی وجہ سے فصلوں کو خطرہ",
+   "title_en": "El Niño Threatens Crop Yields and Food Prices",
+   "summary_ur": "اسٹیٹ بینک کے مطابق ایل نینو کے باعث شدید موسم فصلوں کو نقصان پہنچا سکتا ہے۔",
+   "summary_en": "State Bank of Pakistan highlighted El Niño weather patterns as a major risk to upcoming crop production.",
    "source_indexes": [
-    15
+    19
    ],
-   "expected_effect_en": "Unpredictable weather could harm crop yields and push up overall vegetable prices in coming weeks.",
-   "expected_effect_ur": "خراب موسم سے سبزیوں کی فصلیں متاثر ہو کر منڈی میں مہنگائی بڑھا سکتی ہیں۔",
+   "expected_effect_en": "Potential yield losses could cause supply shocks and higher vegetable prices in coming weeks.",
+   "expected_effect_ur": "موسمی تبدیلی سے سبزیوں کی فصل متاثر ہو سکتی ہے جس سے ریٹ بڑھ سکتے ہیں۔",
    "sources": [
     {
      "title": "What El Niño Is, and Why the State Bank Sees It as a Risk to Pakistan's Crops and Food Prices - UrduPoint",
@@ -86,6 +112,13 @@
   }
  ],
  "articles": [
+  {
+   "title": "Electricity, Flour and Bananas Push Weekly Inflation Higher in Pakistan - Bloom Pakistan",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTklNMm1lNWFJaHBQNUJ1Q19rM1BWckhoSTdGQ2xiWmpSTHc1SzdNc0hsZGQtZjVqUXV0VnR3YnNsU1paMHFMUWw2WWN4ODZSTXpuOFptTHRXMDd3S2hnM1dfQjBtcGQ1LVd5NjNNaTlqaUU1aTBVZXY3X1pvM1d6M0lHSW1DSGw5T2FJQm9STG1kUHR0T3BYU0pjeFkxdw?oc=5",
+   "date": "2026-12-25T12:57:36.000Z",
+   "publisher": "Bloom Pakistan",
+   "lang": "en"
+  },
   {
    "title": "Kandahar Grower Blames Afghan Taliban for Deepening Trade Crisis with Pakistan - Balochistan Pulse",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbXdNWjRTVVlWNFk2a3VxelRacWNSZVRtSlRpQ2dRR0M3dUJFbGh2S2N6aEQ4VHhIN0FCLTIwQ1dlSVBqay1kT2U3eDlrYl9Ed0tMNk5JalBWYlNpMWVvYWpGWFBRdmMyTmt4UHphV0phZ3JCVV9HRHZuUVNvR3doamZzdm52VjctZXNRdGJkZFhMMklSWlRmd1dJOW1FdGJKUFpoQ3F0YlRXUy0x0gGsAUFVX3lxTFBtd01aNFNVWVY0WTZrdXF6VFpxY1JlVG1KVGlDZ1FHQzd1QkVsaHZLY3poRDhUeEg3QUItMjBDV2VJUGprLWRPZTd4OWtiX0R3S0w2TklqUFZiU2kxZW9hakZYUFF2YzJOa3hQemFXSmFnckJVX0dEdm5RU29Hd2hqZnN2bnZWNy1lc1F0YmRkWEwySVJaVGZ3V0k5bUV0YkpQWmhDcXRiVFdTLTE?oc=5",
@@ -129,5 +162,5 @@
    "lang": "en"
   }
  ],
- "updatedAt": "2026-12-25T11:31:23.649Z"
+ "updatedAt": "2026-12-25T14:35:41.001Z"
 }
