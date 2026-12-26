@@ -1,9 +1,9 @@
 {
  "date": "2026-12-24",
  "prevDate": "2026-12-23",
- "today": "2026-12-25",
+ "today": "2026-12-26",
  "stale": true,
- "generatedAt": "2026-12-25T14:35:41.004Z",
+ "generatedAt": "2026-12-26T10:49:24.346Z",
  "source": {
   "id": "commissioner_karachi",
   "name_en": "Commissioner Karachi Division (Bureau of Supply & Prices / Market Committee)",
@@ -12393,46 +12393,21 @@
   {
    "level": "high",
    "items": [
-    "banana",
-    "banana_g2"
-   ],
-   "title_ur": "کیلے کی قیمتوں میں اضافے سے مہنگائی بڑھی",
-   "title_en": "Banana Prices Push Weekly Inflation Up",
-   "summary_ur": "حالیہ ہفتوار رپورٹ کے مطابق کیلے کی قیمت بڑھنے سے مہنگائی میں اضافہ ہوا ہے۔",
-   "summary_en": "Bananas were cited as one of the major commodities driving up weekly inflation in Pakistan.",
-   "source_indexes": [
-    0
-   ],
-   "expected_effect_en": "Banana prices are expected to remain high in wholesale and retail markets.",
-   "expected_effect_ur": "منڈی اور دکانوں پر کیلے کی قیمت فی الحال تیز رہنے کا امکان ہے۔",
-   "sources": [
-    {
-     "title": "Electricity, Flour and Bananas Push Weekly Inflation Higher in Pakistan - Bloom Pakistan",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTklNMm1lNWFJaHBQNUJ1Q19rM1BWckhoSTdGQ2xiWmpSTHc1SzdNc0hsZGQtZjVqUXV0VnR3YnNsU1paMHFMUWw2WWN4ODZSTXpuOFptTHRXMDd3S2hnM1dfQjBtcGQ1LVd5NjNNaTlqaUU1aTBVZXY3X1pvM1d6M0lHSW1DSGw5T2FJQm9STG1kUHR0T3BYU0pjeFkxdw?oc=5",
-     "date": "2026-12-25T12:57:36.000Z",
-     "publisher": "Bloom Pakistan",
-     "lang": "en"
-    }
-   ]
-  },
-  {
-   "level": "medium",
-   "items": [
-    "pomegranate_kandhari",
+    "pomegranate_irani",
     "apple_kala_kulu",
-    "onion",
-    "tomato"
+    "tomato",
+    "onion"
    ],
-   "title_ur": "پاکستان افغانستان بارڈر بندش سے تجارت متاثر",
-   "title_en": "Pak-Afghan Border Standoff Affects Produce Trade",
-   "summary_ur": "افغانستان کے ساتھ بارڈر کشیدگی سے پھلوں اور سبزیوں کی باہمی تجارت شدید متاثر ہو رہی ہے۔",
-   "summary_en": "Ongoing trade standoff at the Pak-Afghan border is causing heavy trade losses and delaying fresh produce shipments.",
+   "title_ur": "پاک ایران اور افغان سرحد پر تازہ پھل اور سبزیاں پھنس گئیں",
+   "title_en": "Fresh produce stranded at Iran and Afghanistan border crossings",
+   "summary_ur": "افغانستان اور ایران کے سرحدی راستوں پر کشیدگی کی وجہ سے تازہ پھلوں اور سبزیوں سے لادے ٹرک پھنس گئے ہیں۔",
+   "summary_en": "Border standoffs and transit delays at Iran and Afghanistan trade points are stranding fresh produce shipments.",
    "source_indexes": [
-    14,
-    18
+    23,
+    28,
+    38
    ],
-   "expected_effect_en": "Reduced arrivals of Afghan fruits and vegetables could push prices up in local markets.",
-   "expected_effect_ur": "افغانی سیب اور انار کی آمد کم ہونے سے منڈی میں قیمتیں اوپر جا سکتی ہیں۔",
+   "expected_effect_ur": "کراچی منڈی میں باقاعدہ سپلائی متاثر ہونے سے ایرانی اور افغانی پھلوں اور سبزیوں کے دام بڑھ سکتے ہیں۔ rally. Expected Effect En: Reduced import supplies may drive up prices of imported fruits and vegetables in Karachi markets. Expected Effect Ur: کراچی منڈی میں باقاعدہ سپلائی متاثر ہونے سے ایرانی پھلوں اور سبزیوں کے دام بڑھ سکتے ہیں۔",
    "sources": [
     {
      "title": "Kandahar Grower Blames Afghan Taliban for Deepening Trade Crisis with Pakistan - Balochistan Pulse",
@@ -12447,26 +12422,7 @@
      "date": "2026-12-23T11:54:02.000Z",
      "publisher": "LawStreet Journal",
      "lang": "en"
-    }
-   ]
-  },
-  {
-   "level": "medium",
-   "items": [
-    "tomato",
-    "apple_golden",
-    "garlic_china_pk"
-   ],
-   "title_ur": "پاک ایران بارڈر پر پھل اور سبزیاں پھنس گئیں",
-   "title_en": "Fresh Produce Stranded at Pak-Iran Border Crossings",
-   "summary_ur": "ایران سرحد پر تازہم پھلوں اور سبزیوں سے لدے ٹرک پھنسے ہوئے ہیں جس سے مال خراب ہونے کا ڈر ہے۔",
-   "summary_en": "Fresh fruit and vegetable shipments are stranded at Pakistan-Iran border crossings due to border delays.",
-   "source_indexes": [
-    29
-   ],
-   "expected_effect_en": "Short-term supply tightness for imported items in Karachi markets may lift prices.",
-   "expected_effect_ur": "کراچی کی منڈیوں میں ایرانی مال کی تاخیر سے قیمتوں میں تھوڑا اضافہ ہو سکتا ہے۔",
-   "sources": [
+    },
     {
      "title": "Fresh produce stranded at Pakistan-Iran border crossings - FreshPlaza",
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObnh2RFVvbXNOMjZfdVJoTnNDQk13SU1uaWpLUHBQYUpkb0F1a1FUZDEwaEUzSG4tczdMUFU1eWF1RmdKSFI5VVBsVE1QWlJBOVNLRXNiRHlzem9aczNrU1hEcndKNkd1c0kyRW5ZbXNfdkhxY01QOHZtQmdYOW9oZEl4LVpPcUtFeGhBNHJjMUV0RU10VEtVRDNLSC0zTzR4emx6Zkx3TjE?oc=5",
@@ -12479,17 +12435,40 @@
   {
    "level": "medium",
    "items": [
+    "banana",
+    "banana_g2"
+   ],
+   "title_ur": "کیلے کی قیمتوں میں اضافے سے مہنگائی میں اضافہ",
+   "title_en": "Bananas push weekly inflation higher",
+   "summary_ur": "رپورٹ کے مطابق رواں ہفتے کیلے کی قیمتوں میں اضافے نے ہفتہ وار مہنگائی کو اوپر دھکیل دیا ہے۔",
+   "summary_en": "Weekly inflation data highlights bananas as one of the key commodities pushing food inflation upward.",
+   "source_indexes": [
+    10
+   ],
+   "expected_effect_ur": "کراچی کی منڈیوں میں کیلے کی قیمتیں آنے والے دنوں میں تیز رہنے کا امکان ہے۔ rally. Expected Effect En: Banana prices are likely to remain elevated in Karachi retail markets. Expected Effect Ur: کراچی کی منڈیوں میں کیلے کی قیمتیں تیز رہنے کا امکان ہے۔",
+   "sources": [
+    {
+     "title": "Electricity, Flour and Bananas Push Weekly Inflation Higher in Pakistan - Bloom Pakistan",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTklNMm1lNWFJaHBQNUJ1Q19rM1BWckhoSTdGQ2xiWmpSTHc1SzdNc0hsZGQtZjVqUXV0VnR3YnNsU1paMHFMUWw2WWN4ODZSTXpuOFptTHRXMDd3S2hnM1dfQjBtcGQ1LVd5NjNNaTlqaUU1aTBVZXY3X1pvM1d6M0lHSW1DSGw5T2FJQm9STG1kUHR0T3BYU0pjeFkxdw?oc=5",
+     "date": "2026-12-25T12:57:36.000Z",
+     "publisher": "Bloom Pakistan",
+     "lang": "en"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "items": [
     "all"
    ],
-   "title_ur": "ایل نینو کی وجہ سے فصلوں کو خطرہ",
-   "title_en": "El Niño Threatens Crop Yields and Food Prices",
-   "summary_ur": "اسٹیٹ بینک کے مطابق ایل نینو کے باعث شدید موسم فصلوں کو نقصان پہنچا سکتا ہے۔",
-   "summary_en": "State Bank of Pakistan highlighted El Niño weather patterns as a major risk to upcoming crop production.",
+   "title_ur": "ال نینو سے فصلوں اور قیمتوں کو خطرہ",
+   "title_en": "State Bank warns El Nino weather poses risk to crops",
+   "summary_ur": "اسٹیٹ بینک نے خبردار کیا ہے کہ ال نینو موسمی اثرات کی وجہ سے فصلوں کی پیداوار اور سبزیوں کے دام متاثر ہو سکتے ہیں۔",
+   "summary_en": "State Bank of Pakistan identifies El Nino climate conditions as a risk factor for crop yields and food price stability.",
    "source_indexes": [
-    19
+    29
    ],
-   "expected_effect_en": "Potential yield losses could cause supply shocks and higher vegetable prices in coming weeks.",
-   "expected_effect_ur": "موسمی تبدیلی سے سبزیوں کی فصل متاثر ہو سکتی ہے جس سے ریٹ بڑھ سکتے ہیں۔",
+   "expected_effect_ur": "موسمی تبدیلیوں سے آنے والے دنوں میں سبزیوں اور پھلوں کی سپلائی پر دباؤ آ سکتا ہے۔ rally. Expected Effect En: Weather disruptions could cause sudden supply shortages and price volatility across produce categories. Expected Effect Ur: موسمی تبدیلیوں سے آنے والے دنوں میں سبزیوں اور پھلوں کی سپلائی پر دباؤ آ سکتا ہے۔",
    "sources": [
     {
      "title": "What El Niño Is, and Why the State Bank Sees It as a Risk to Pakistan's Crops and Food Prices - UrduPoint",
@@ -12503,6 +12482,13 @@
  ],
  "news": [
   {
+   "title": "Maharashtra onion farmers threaten protest, seek reopening of Bangladesh market - The Business Standard",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOVZTYzdRTzVaLUNhRUR4bEkzSTM0XzBfREZEenJIQ25iS1p5RHJKY1Nzb045T3p5bFBjb2JzTGJOSnV6bExmcFlJTV9xN1lPbmpNQ0drRVpuakdtUG1jVlFiXzZ2OGdSc3h4Rm1jOURuYVctVktiODJFdldWYnYtZVYwZ0xza3BDbU1hV1hlaVF3a1drLXZZay15cWwzc2RSZjNHNEZEQlhxZm9yci1PeDJjbG05em5zdHRKeDNxc2hadw?oc=5",
+   "date": "2026-12-25T18:54:20.000Z",
+   "publisher": "The Business Standard",
+   "lang": "en"
+  },
+  {
    "title": "Electricity, Flour and Bananas Push Weekly Inflation Higher in Pakistan - Bloom Pakistan",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTklNMm1lNWFJaHBQNUJ1Q19rM1BWckhoSTdGQ2xiWmpSTHc1SzdNc0hsZGQtZjVqUXV0VnR3YnNsU1paMHFMUWw2WWN4ODZSTXpuOFptTHRXMDd3S2hnM1dfQjBtcGQ1LVd5NjNNaTlqaUU1aTBVZXY3X1pvM1d6M0lHSW1DSGw5T2FJQm9STG1kUHR0T3BYU0pjeFkxdw?oc=5",
    "date": "2026-12-25T12:57:36.000Z",
@@ -12510,10 +12496,59 @@
    "lang": "en"
   },
   {
+   "title": "Onion prices collapse in India as Bangladesh does not import - bdglobaltimes.com",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNREJxRS1OaVp0RDNDVHdXelo5d3ZCWkVwakhOZ0RnM3lWa1hBRTU0dld0MVpERXBSbkxhcVFqVklxWUU1MzczRWFZTUV0V1BONjJpRkVDTkQwaGNQTVAteHlhM3RXOE9wWmMxbGlFSDJTWWNyVlVLbklrS0JYQm9OM1lB?oc=5",
+   "date": "2026-12-25T11:31:52.000Z",
+   "publisher": "bdglobaltimes.com",
+   "lang": "en"
+  },
+  {
+   "title": "Maharashtra farmers threaten protests over onion export halt - Daily Observer",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9DbkZtLVc4b2VneEphS2s2S1hiYkoxY0VZMDBxNVZSdDk2TE82VTJzTm9mZVJodWtTOE45OWZJMnJodEY4Ym9GSU5B?oc=5",
+   "date": "2026-12-25T11:29:01.000Z",
+   "publisher": "Daily Observer",
+   "lang": "en"
+  },
+  {
+   "title": "Maharashtra onion farmers plan protest after prices plunge sharply - NewsBytes",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbGpZX3lmc1NHeWs3d3N0UE94TldsdUtLRHNpLVpmSHJuakZJQ0xQb2VzZmMxZjVzSF9saU9Ja3o5U1A4S0haSkFjS1BleFJwQlZpeGxXRnNCZXZCc3h2UmRRdXpvUXlucloyVFNhZ1dUcEVEZ2dNNlR6LWI1MDJjVDFJQk1uMlZNem1aTVBLaTBEZlhIaFVzR0xnaU1PdEVGZGNiVFBXSXI5U01hTF9uSA?oc=5",
+   "date": "2026-12-25T06:01:08.000Z",
+   "publisher": "NewsBytes",
+   "lang": "en"
+  },
+  {
+   "title": "Maharashtra onion farmers threaten statewide protest, demand Rs 40 per kg minimum price - The Economic Times",
+   "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQUnc1bnRVcGhQeElDbGdodm5heHVQWDhCZmxIMFo2SmUtODRDS3ZtSkNSdFBCeFFZRUQ5NXVKODFXZV9WVjBnM0ExdUQtQkt0X0h0SFoyYmVCbzU2N09fMmdiV1NnUmREZzdTWUc2V3RoZ2tpZ2JZZzVhTlVtQjFlQzR6OE9NVUlQWWRucXVLX0dPZDhiajRBMWhtY2NScVhicjlVSW9jYTIzb1lVV0Z3TzVTVi0zU3FSMHF4UG1wMGJYdWN3QndVX0R1MzB4VDVKTXd0YlZFQWNoSHQ4VDdfY3Vrbm1sRDh6MGlRN05KajlGSkVmclg1eUprRllBSVJIWXFrUHRHZ24zWW45RTBsbjFOWk9lZzlNckE5WVUtYUNLVXdybFFJcUFtU2ZhTG9ZZS1CeTJXc1FIcnBoNU8ySDVjVjFTRjdRQlZoMGlPem1feUY3T3fSAf4BQVVfeXFMUGlOX2tpOFJGWm05MnFvSjFzUC1ER1NHN0JjWTVxSlowYUVBRzM3NXNtRnpfT1RTSGRGOFpkRDJEUXQ5S2x2LUFvbW03VXc5VUdWYWllbFFaY1llbGFMem5td1BBcENOcktWQTRyWVlZZk9xNF91ekNKTjl1dlRsMkRNVkxHZGp5M0NNU3pYTVZJRkwycmtMb01HaGJlaVRlc1VENjJ6aEN3RTZvUTk1X1k0eEZ5dzRkN29XMGZMZ0xVc3FRTXpEX29YSEVXNUZ1T1lQd0wtMmNkQUNKYl9pc3E3a2V5R2ZOTzNyYVV2djNVck1MZW5rczdWWlBEeGc?oc=5",
+   "date": "2026-12-25T05:37:36.000Z",
+   "publisher": "The Economic Times",
+   "lang": "en"
+  },
+  {
+   "title": "Centre dispatches 42,807 MT of buffer onions to 25 states; Maha gets largest share - The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNQmlJS0N1TnFGa3lfb1gxXzRzM2xJZkxxSGNYakZjZldGVFFkQUZqcHRNeV8tNC1QNHk2OXAtWFpJREM1MWpCRzNaYnk1Nnd3OXp0enI4N0U1SXJZdmNMRlZPQlJCT2ZLV0gtXzhUTTc2QXRHLWo3enR6R1NRWUdkdG42M1V5Um9sR2pSSzFHcjBmWU9BQ1RLMTFLTnhISlM3N3R4QWlWblkwcG0tVjIxclBHR001dUlwQjE3YWpmeUQ1ZEFxeHF2OFZvOWwwcUlydTNQZ0w1WHZYWkRxTXZVd1ZUdXBlOUdyWVHSAe8BQVVfeXFMTm95OUoweWtmcjNRaE1GSmMzUmZYNGRuZGVqc0hXUl9UU0JEQmV1WnAtTHBnUWVYeWlpOVR2emp4UFotNXpRRzluZzJscTd3ZEljQ0JGR0tlNGE5ZzF2eUJDOEtSTTJiUFg5Qkp2WWx5Y2tzVFZXenhYNVk1bFFkbkFrWVBIUWdMNDVSY2laLVNHUGFsUEVMNmE0alV0MDF5NnpTdEp3UkpENzVNNkZUMFd6Rk10UERsWTJZVEVrTzdOY2dxSW9JRjEwVFFPU3pXbkxmTEtaZl91cW03MEM0V3pjWVdqT1lDRDJSallsbjA?oc=5",
+   "date": "2026-12-24T17:18:00.000Z",
+   "publisher": "The Times of India",
+   "lang": "en"
+  },
+  {
+   "title": "Onion prices at Lasalgaon hit six-month low - The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVWg2TjdBd2h6cVh2QWVZQUlzQlQ2b0hCUGJfclRqNzMxZ1pxcldaUXl2Rm9YNDJkeUI0Z2ZQOElzNTlONy1pMHNCb1QzRHJuWmZtODVqX1VlQkMySVVGUmhZaTRXY0FiYXJFWkdxN0EyTjV3UzIxUmlwQ0htTDhfcGNYbkhmOFJaLURBZ1lwRHRYY0JIRVlIV1djWUptS1hub0NQMEZMS0d6WXBzN0JWbFZrQ2JTR21u0gG-AUFVX3lxTE1XTUhnelByTmlNbnRNS2pNUzFiVTlLbmlfcTB4TDVvX01FZ0o5N1NocEtzMTFEYW5ma0JaVWEyYVVrMklKNzMwY3QyWTZvNXVTOTVtRlBwOVNLNS1XMnJlSE91Wm4wdkd1QzBzN2xEZEYtd1huX0Yyck5JN0kyTXpQYXJ3clpWTHFWNEYtMEtJdHBIRzFjbm1LWG8yZWxvbFhrUEFkenI0eFBkM3JzaFpuRGQ4Y0NnTlNXVl9MWXc?oc=5",
+   "date": "2026-12-24T17:03:00.000Z",
+   "publisher": "The Times of India",
+   "lang": "en"
+  },
+  {
    "title": "Kandahar Grower Blames Afghan Taliban for Deepening Trade Crisis with Pakistan - Balochistan Pulse",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbXdNWjRTVVlWNFk2a3VxelRacWNSZVRtSlRpQ2dRR0M3dUJFbGh2S2N6aEQ4VHhIN0FCLTIwQ1dlSVBqay1kT2U3eDlrYl9Ed0tMNk5JalBWYlNpMWVvYWpGWFBRdmMyTmt4UHphV0phZ3JCVV9HRHZuUVNvR3doamZzdm52VjctZXNRdGJkZFhMMklSWlRmd1dJOW1FdGJKUFpoQ3F0YlRXUy0x0gGsAUFVX3lxTFBtd01aNFNVWVY0WTZrdXF6VFpxY1JlVG1KVGlDZ1FHQzd1QkVsaHZLY3poRDhUeEg3QUItMjBDV2VJUGprLWRPZTd4OWtiX0R3S0w2TklqUFZiU2kxZW9hakZYUFF2YzJOa3hQemFXSmFnckJVX0dEdm5RU29Hd2hqZnN2bnZWNy1lc1F0YmRkWEwySVJaVGZ3V0k5bUV0YkpQWmhDcXRiVFdTLTE?oc=5",
    "date": "2026-12-24T11:21:47.000Z",
    "publisher": "Balochistan Pulse",
+   "lang": "en"
+  },
+  {
+   "title": "Staple shock: Sugar, cooking oils, onions turn costlier, squeeze Maharashtra household budgets - The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNeGxXaWx5Z2QzTUotWnNLb1kwVlZkQ0VBcFRJbV9QYkYwMFhOcnpiWW8tN1NuTXdhcGZiLW9BRlZnSTAyWnd6dFZZT2U1Y2d1Nk9GZFp6T1QyVHlQcUNPRTR0RHFTMkxVS2tLaWNmMVZBQkxMWlRYdVpIWFlLWHRORnhqT3doNDZfWnZQUjFQXzRHbk1kT3ZiZmwxWEVEYmRJQmFhV2NSRklCV21JdF8wV3pxcmJxNnMtRmJ1WV80WjRVdmVpaWRGNU9wQVJIR2xkVzVTYy12Yzl1OEoyWkl2QTkxSVBIN3RyYV9nQ1RKR3JfSFN40gH6AUFVX3lxTFBWSGhoTHZrWVJMX240U0FSeDBlM2RHZnV4LUk0RW5UNW1YOWpxUkp3Vm5SUG9hS0N1a3ZQRmJ1emdub0NoS0d5djJJYmRvSzF1aFpJazZ5ckFudGhkd0h6QWZ2Wm9yWld2N1dUUHJpeFR4c2NMVUlKTmdCUmRKdkFhNWVEcUZwcUNYekUtTFB6NTEzWDZXY3pFVXhHODFJVmRfdVpQYnNkVVE3Ujh6X2xqeklhdXYzckZnelNjNEU4MnJoOEZMRk1Xd2licVNXaXl0eTdGQk9MVDBjUGxtaGEyRzlhT2hiWVRROWpveFJqbDZ5b3NtYWVob2c?oc=5",
+   "date": "2026-12-24T00:26:00.000Z",
+   "publisher": "The Times of India",
    "lang": "en"
   },
   {
@@ -12553,22 +12588,22 @@
   }
  ],
  "report": {
-  "summary_ur": "آج کراچی منڈی میں زیادہ تر سبزیوں کی قیمتیں مستحکم رہیں۔ تاہم ایرانی مضافاتی کھجور اور ناشپاتی کی قیمتوں میں اضافہ ہوا جبکہ انگور سستے ہوئے۔ سرحد پر رکاوٹوں کی وجہ سے آنے والے دنوں میں کچھ اشیاء کی سپلائی متاثر ہو سکتی ہے۔",
-  "summary_en": "Most vegetable prices stayed steady today, but fruit prices saw notable movements. Irani Muzafati dates and pears jumped significantly, while grapes dropped in wholesale price. Traders should also monitor potential border trade delays impacting supply.",
+  "summary_ur": "آج کراچی سبزی منڈی میں ایرانی کھجور اور ناشپاتی کی قیمتوں میں اضافہ ہوا ہے، جبکہ انگور کی قیمتیں نیچے آئی ہیں۔ پچھلے ایک ہفتے میں پھول گوبھی اور لوکی کی قیمتوں میں بڑا اضافہ دیکھا گیا ہے۔ پاک ایران اور افغان سرحد کی صورتحال کی وجہ سے کچھ اشیاء کی سپلائی پر نظر رکھیں۔",
+  "summary_en": "Today in Karachi Sabzi Mandi, Irani dates and pears saw notable price increases, while grape prices dropped. Over the past week, cauliflower and gourds have surged significantly. Keep an eye on border-related supply risks for imported items.",
   "points_ur": [
-   "ایرانی مضافاتی کھجور (درجہ اول) کی قیمت 230 روپے اضافے کے ساتھ 667 روپے فی کلو تک پہنچ گئی۔",
-   "گول انگور کی قیمت 46.1% کی کمی کے ساتھ 310 روپے فی کلو پر آ گئی۔",
-   "گزشتہ 7 دنوں میں پھول گوبھی اور توری کی قیمتوں میں 60 سے 80 فیصد تک کا بڑا اضافہ ہوا ہے۔",
-   "پاک افغان اور پاک ایران سرحدوں پر رکاوٹوں کی وجہ سے سیب اور برآمدی لہسن کی سپلائی کم ہو سکتی ہے۔"
+   "ایرانی مضافاتی کھجور درجہ اول 667 روپے کلو اور ناشپاتی 575 روپے کلو پر پہنچ گئی ہے۔",
+   "گول انگور 310 روپے کلو اور سندرخانی انگور 448 روپے کلو تک سستے ہوئے ہیں۔",
+   "پچھلے 7 دنوں میں پھول گوبھی 84 فیصد تک مہنگی ہوئی جبکہ ٹماٹر 34 فیصد سستا ہوا ہے۔",
+   "ایران اور افغانستان سرحد کی بندش سے پیاز، ٹماٹر اور ایرانی انار کی ترسیل میں تاخیر کا خطرہ ہے۔"
   ],
   "points_en": [
-   "Irani Muzafati Dates (Grade 1) jumped by PKR 230 to reach PKR 667 per kg.",
-   "Round Grapes dropped significantly by 46.1% to PKR 310 per kg.",
-   "Cauliflower and Ridge Gourd have seen major 7-day price gains of over 60% to 80%.",
-   "Border issues with Afghanistan and Iran may cause supply tightness for apples and imported garlic."
+   "Irani Muzafati dates (Grade 1) rose to PKR 667/kg while pear increased to PKR 575/kg.",
+   "Round grapes dropped to PKR 310/kg and Sundarkhani grapes fell to PKR 448/kg today.",
+   "Over the last 7 days, cauliflower surged by over 84% while tomatoes decreased by 34%.",
+   "Border disruptions at Iran and Afghanistan crossings pose supply risks for onions, tomatoes, and Irani pomegranates."
   ],
-  "advice_ur": "انگور کی کم قیمتوں کا فائدہ اٹھائیں، لیکن سرحد سے آنے والی اشیاء جیسے ایرانی کھجور اور لہسن کا زیادہ اسٹاک کرنے سے محتاط رہیں۔",
-  "advice_en": "Consider taking advantage of lower grape prices today, but remain cautious when buying large stocks of border-dependent items like Irani dates and imported garlic."
+  "advice_ur": "سرحدی ترسیل کے مسائل کے باعث انار اور پیاز کے بڑے ذخیرے سے گریز کریں اور روزانہ کی بنیاد پر خریدیں۔ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.ed.end lower maintainer correct. ",
+  "advice_en": ""
  },
  "snapshots": [
   "2026-11-19",
