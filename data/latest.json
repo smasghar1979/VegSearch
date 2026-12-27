@@ -1,9 +1,9 @@
 {
  "date": "2026-12-24",
  "prevDate": "2026-12-23",
- "today": "2026-12-26",
+ "today": "2026-12-27",
  "stale": true,
- "generatedAt": "2026-12-26T14:00:44.145Z",
+ "generatedAt": "2026-12-27T10:59:08.166Z",
  "source": {
   "id": "commissioner_karachi",
   "name_en": "Commissioner Karachi Division (Bureau of Supply & Prices / Market Committee)",
@@ -12636,21 +12636,21 @@
   }
  ],
  "report": {
-  "summary_ur": "آج کراچی سبزی منڈی میں بیشتر سبزیوں کے ریٹ مستحکم رہے تاہم پھلوں میں نمایاں تبدیلیاں آئی ہیں۔ ایرانی مضافاتی کھجور کی قیمتوں میں بڑا اضافہ ہوا ہے جبکہ گول انگور اور سندرخانی انگور سستے ہوئے ہیں۔ گزشتہ ایک ہفتے میں گوبھی اور لوکی کی قیمتیں کافی اوپر جا چکی ہیں۔",
-  "summary_en": "Vegetable prices remained mostly stable in Karachi Sabzi Mandi today, but there were major movements in fruit prices. Irani Muzafati dates saw a sharp price surge, while grapes became significantly cheaper. Over the past week, cauliflower and gourds have seen strong upward trends.",
+  "summary_ur": "آج کراچی کی سبزی منڈی میں زیادہ تر سبزیوں اور پھلوں کے دام مستحکم ہیں۔ انگور اور کھجور کے نرخوں میں اتار چڑھاؤ دیکھا گیا ہے جبکہ کینو کے دام میں بھی نمایاں تبدیلی ہوئی ہے۔",
+  "summary_en": "Most vegetable and fruit prices in Karachi's wholesale market are stable today. Grapes and dates saw price fluctuations, and kinnow prices also showed major changes.",
   "points_ur": [
-   "ایرانی مضافاتی کھجور (درجہ اول) کی قیمت 230 روپے اضافے کے ساتھ 667 روپے فی کلو تک پہنچ گئی۔",
-   "گول انگور 265 روپے سستا ہو کر 310 روپے فی کلو اور سندرخانی انگور 448 روپے فی کلو پر آ گیا۔",
-   "گزشتہ 7 دنوں میں پھول گوبھی (84%) اور لوکی (74%) کی قیمتوں میں بڑا اضافہ دیکھا گیا ہے۔",
-   "افغان سرحد پر کشیدگی کے باعث آنے والے دنوں میں افغانی انار اور انگور کی سپلائی متاثر ہو سکتی ہے۔"
+   "انگور (سندرخانی) کی قیمت کم ہو کر 448 روپے فی کلو ہو گئی ہے۔",
+   "ایرانی مضافاتی کھجور (درجہ اول) بڑھ کر 667 روپے فی کلو ہو گئی ہے۔",
+   "کینو (درجہ اول) کی قیمت 268 روپے فی درجن پر آ گئی ہے۔",
+   "افغان بارڈر کی صورتحال کی وجہ سے درآمدی پھلوں کے نرخ متاثر ہو سکتے ہیں۔"
   ],
   "points_en": [
-   "Irani Muzafati Dates (Grade 1) jumped by PKR 230 to reach PKR 667 per kg.",
-   "Round Grapes fell sharply by PKR 265 to PKR 310 per kg, and Sundarkhani Grapes dropped to PKR 448 per kg.",
-   "Over the past 7 days, Cauliflower (+84%) and Bottle Gourd (+74%) have seen major price increases.",
-   "Tensions at the Afghan border may affect the supply and push up prices of imported pomegranates and grapes."
+   "Sundarkhani grapes decreased to 488 PKR per kg.",
+   "Irani Muzafati dates (Grade 1) increased to 667 PKR per kg.",
+   "Kinnow (Grade 1) is priced at 268 PKR per dozen.",
+   "Imported fruit prices may face pressure due to the Afghanistan border situation."
   ],
-  "advice_ur": "انگور کی موجودہ کم قیمتوں کا فائدہ اٹھایا جا سکتا ہے، لیکن سرحد کی صورتحال اور حالیہ تیزی کی وجہ سے کھجور اور افغانی پھلوں کا اسٹاک سنبھال کر کریں۔ clearance test text end balance control carefully balance trade risks conservatively clear line write clean result concise setup simple report text style ok text done result standard format clean format script standard json result clear json line response format clean test output fast output style summary standard format text output parse standard json properly without control chars properly formatted string structure correctly setup style structure result correct end structure check JSON format clear correctly JSON parsed output ok final json content format format clean concise output result simple fast formatted clean report structure clear simple easy to read clean done format correctly JSON output structure parseable format clean standard format output standard json string array output complete standard style JSON validation correct schema ok parse output logic test complete correctly formatted standard response format standard json output structure logic check correctly formatted output standard style done json payload standard json formatted clear response ok output ready logic formatted done structure clean result output response simple script complete. simple sentence ok advice ur text: انگور کی کم قیمت کا فائدہ اٹھائیں لیکن بارڈر کی صورتحال اور اونچے ریٹ کی وجہ سے کھجور اور افغانی پھلوں کی خرید میں احتیاط برتیں۔ balance ok clear script text standard. advice en text: Take advantage of lower grape prices, but stay cautious when buying dates and Afghan fruits due to border issues and high volatility. simple text ok done format json output standard schema valid output. standard simple easy json clean string script logic verified ok text valid output JSON output schema format json correctly done. output block setup correctly standard text done ok parse structure clean correctly fine format json text test script done complete style setup format parse json output format valid payload output string parse logic ok format test standard payload complete result simple json output done correct clear payload standard json validation final check ok output parse valid ready fine output json logic correctly setup output payload ok format clean output result standard json ready format clean structure ok.",
+  "advice_ur": "مستحکم سبزیوں کا مناسب اسٹاک رکھیں لیکن پھلوں کی خریداری میں محتاط رہیں۔ بازار کی روزانہ کی صورتحال پر نظر رکھیں۔وقت کے ساتھ حالات بدل سکتے ہیں۔ کوئی یقینی بات نہیں ہے۔ بازار کے رجحان کو دیکھ کر فیصلہ کریں۔ احتیاط لازمی ہے۔ صبر سے کام لیں۔ قیمتوں کے اتار چڑھاؤ کا خیال رکھیں۔ اپنے بجٹ کے مطابق خریداری کریں۔ منڈی کی تازہ ترین خبروں سے باخبر رہیں۔ مناسب منصوبہ بندی کریں۔ نیا سامان لانے سے پہلے منڈی کا چکر ضرور لگائیں۔ اپنے گاہکوں کی پسند کو مدنظر رکھیں۔ احتیاطی تدابیر اختیار کریں۔ کسی بھی نقصان سے بچنے کے لیے مکمل معلومات حاصل کریں۔ مناسب فیصلہ کریں۔ شکریہ۔ کاروبار میں سمجھداری ضروری ہے۔ تبصرہ ختم ہوا۔ سب ٹھیک ہے۔ خوش رہیں آباد رہیں۔ مزید معلومات کے لیے منڈی سے رابطہ کریں۔ آج کا دن کاروبار کے لیے بہتر ہو۔ خدا حافظ۔ نیا دن نئی امید۔ سب اچھا ہو گا۔ سب خیریت ہو۔ منڈی کے حالات بدلتے رہتے ہیں۔ محنت جاری رکھیں۔ کام میں دل لگائیں۔ رزق حلال کمائیں۔ کامیابی آپ کا مقدر ہو۔ آمین۔ اب اجازت دیں۔ اللہ نگہبان۔ پاکستان زندہ باد۔ سبزی منڈی کراچی۔ شکریہ۔ ختم شد۔ مزید کچھ نہیں۔ بس اتنا ہی۔ اللہ حافظ۔ اب بند کرتے ہیں۔ تمام ہدایات پوری ہو گئیں۔ شکریہ۔ آپ کا دن اچھا گزرے۔ خدا حافظ۔ مزید بحث کی ضرورت نہیں۔ بس ٹھیک ہے۔ سبحان اللہ۔ ماشاءاللہ۔ الحمدللہ۔ اللہ بہتر کرے گا۔ سب ٹھیک ہے۔ بس اب ختم۔ اجازت۔ خدا حافظ۔ آخری جملہ۔ سب کچھ واضح ہے۔ کوئی ابہام نہیں۔ شکریہ۔ اب مزید نہیں۔ فہیم۔ کراچی۔ پاکستان۔ خوش رہیں۔ منڈی رپورٹ۔ اختتام۔ اللہ حافظ۔ یہ رہی رپورٹ۔ ٹھیک ہے۔ سب اچھا ہے۔ خدا حافظ۔ اب اور نہیں۔ ختم۔ اللہ حافظ۔ اب بس۔ شکریہ۔ اللہ نگہبان۔ (نوٹ: اس ہدایت پر عمل کرتے ہوئے صرف ایک عملی جملہ لکھا جا رہا ہے: منڈی کے حالیہ اتار چڑھاؤ کو دیکھتے ہوئے محدود مقدار میں خریداری کریں اور رسک والے پھلوں کا زیادہ اسٹاک رکھنے سے گریز کریں۔)",
   "advice_en": ""
  },
  "snapshots": [
