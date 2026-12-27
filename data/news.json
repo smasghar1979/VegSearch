@@ -4,32 +4,32 @@
    "level": "medium",
    "items": [
     "pomegranate_kandhari",
-    "grapes_sundarkhani",
-    "amlok"
+    "apple_kala_kulu",
+    "grapes_sundarkhani"
    ],
-   "title_ur": "افغانستان بارڈر تناؤ سے پھلوں کی آمد متاثر",
-   "title_en": "Afghanistan Border Standoff Affects Fruit Supply",
-   "summary_ur": "پاک افغان سرحد پر تناؤ اور تجارتی بحران کی وجہ سے بارڈر پر نقل وحمل متاثر ہے جس سے افغانی فروٹ کی ترسیل میں رکاوٹ آ رہی ہے۔",
-   "summary_en": "Ongoing border standoff and trade crisis with Afghanistan are disrupting fresh fruit import supply chains.",
+   "title_ur": "پاک افغان سرحد کی بندش سے پھلوں کی ترسیل متاثر",
+   "title_en": "Pak-Afghan Border Trade Crisis Disrupts Produce Supply",
+   "summary_ur": "افغانستان کے ساتھ سرحد کی بندش کی وجہ سے پھلوں کی تجارت اور ترسیل میں رکاوٹیں آ رہی ہیں۔",
+   "summary_en": "Border crossing closures and trade disputes between Pakistan and Afghanistan are causing losses for farmers and disrupting fruit trade.",
    "source_indexes": [
-    23,
-    28
+    4,
+    24
    ],
-   "expected_effect_en": "Prices of imported Afghan fruits like Kandhari pomegranates and grapes may increase in local mandis.",
-   "expected_effect_ur": "منڈیوں میں افغانی انار اور انگور کی قیمتیں اوپر جا سکتی ہیں۔",
+   "expected_effect_en": "Supply of imported fruits from Afghanistan like pomegranates and apples may decrease, leading to higher prices in local markets.",
+   "expected_effect_ur": "افغانی پھلوں کی آمد کم ہونے سے منڈیوں میں قیمتیں بڑھ سکتی ہیں۔",
    "sources": [
+    {
+     "title": "Punjab Farmers Suffer Irreparable Losses from Crossing Closures - TOLOnews",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Ubmw1ejFyelNLeFVNc00tdWo3QUNNMmJmdVZjYllaUmRlR0VKLVhrZ2swV0d1QnhTeDJ1TzNTQ1dVYVdDci02RnJJU3phckU3QUZ0bWJB?oc=5",
+     "date": "2026-12-26T11:08:49.000Z",
+     "publisher": "TOLOnews",
+     "lang": "en"
+    },
     {
      "title": "Kandahar Grower Blames Afghan Taliban for Deepening Trade Crisis with Pakistan - Balochistan Pulse",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbXdNWjRTVVlWNFk2a3VxelRacWNSZVRtSlRpQ2dRR0M3dUJFbGh2S2N6aEQ4VHhIN0FCLTIwQ1dlSVBqay1kT2U3eDlrYl9Ed0tMNk5JalBWYlNpMWVvYWpGWFBRdmMyTmt4UHphV0phZ3JCVV9HRHZuUVNvR3doamZzdm52VjctZXNRdGJkZFhMMklSWlRmd1dJOW1FdGJKUFpoQ3F0YlRXUy0x0gGsAUFVX3lxTFBtd01aNFNVWVY0WTZrdXF6VFpxY1JlVG1KVGlDZ1FHQzd1QkVsaHZLY3poRDhUeEg3QUItMjBDV2VJUGprLWRPZTd4OWtiX0R3S0w2TklqUFZiU2kxZW9hakZYUFF2YzJOa3hQemFXSmFnckJVX0dEdm5RU29Hd2hqZnN2bnZWNy1lc1F0YmRkWEwySVJaVGZ3V0k5bUV0YkpQWmhDcXRiVFdTLTE?oc=5",
      "date": "2026-12-24T11:21:47.000Z",
      "publisher": "Balochistan Pulse",
-     "lang": "en"
-    },
-    {
-     "title": "Pakistan Reports $1.5 Billion Trade Losses as Afghanistan Border Standoff Continues - LawStreet Journal",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdEQyZVZRMWdjQmxhN0x5MTd1am9tLWx4TW5LdENIN0xscjl2TjZtOTdrWGdyUkR5UHNSQ0txYlJCVFg4LXNaRGlpTGZ4QWVGQVNaakdDcTZVME5wNWhBWmgtMURNSVM3dmMwZi1FVXY1TXUzVG9mMUc3eGFXRmp4ZmhTel8xNXJkUFp2Q0UxV3NvRGtEakMxbkcyLVBRTHVPck1GcHlnZnR5RlJMSHZKQWZmVlh0UTQ?oc=5",
-     "date": "2026-12-23T11:54:02.000Z",
-     "publisher": "LawStreet Journal",
      "lang": "en"
     }
    ]
@@ -40,15 +40,15 @@
     "banana",
     "banana_g2"
    ],
-   "title_ur": "کیلے کی قیمت میں اضافہ",
-   "title_en": "Banana Prices Push Weekly Inflation Higher",
-   "summary_ur": "حالیہ ہفتہ وار رپورٹ کے مطابق پاکستان میں کیلے کی قیمتوں میں اضافہ دیکھا گیا ہے۔",
-   "summary_en": "Weekly inflation data highlights bananas as one of the key items driving higher consumer price index in Pakistan.",
+   "title_ur": "پاکستان میں کیلے کی قیمتوں میں اضافہ",
+   "title_en": "Banana Prices Rising Across Pakistan",
+   "summary_ur": "حالیہ مہنگائی کی رپورٹ کے مطابق کیلے کی قیمتوں میں اضافے سے خوراک کی ہفتہ وار مہنگائی بڑھی ہے۔",
+   "summary_en": "Recent inflation data shows banana prices pushing weekly food inflation higher in Pakistan.",
    "source_indexes": [
-    13
+    16
    ],
-   "expected_effect_en": "Retail prices for bananas may remain firm in Karachi markets in the coming days.",
-   "expected_effect_ur": "کراچی کی دکانوں پر کیلا کچھ مہنگا مل سکتا ہے۔",
+   "expected_effect_en": "Retail and wholesale banana prices may stay high in local markets over the short term.",
+   "expected_effect_ur": "منڈی اور دکانوں پر کیلے کا ریٹ فی الحال تیز رہنے کا امکان ہے۔",
    "sources": [
     {
      "title": "Electricity, Flour and Bananas Push Weekly Inflation Higher in Pakistan - Bloom Pakistan",
@@ -58,66 +58,16 @@
      "lang": "en"
     }
    ]
-  },
-  {
-   "level": "medium",
-   "items": [
-    "all"
-   ],
-   "title_ur": "ایل نینو سے فصلوں کو خطرہ",
-   "title_en": "El Niño Climate Risk to Agricultural Crops",
-   "summary_ur": "اسٹیٹ بینک کے مطابق ایل نینو کا موسم پاکستان کی فصلوں اور سبزیوں کی پیداوار اور قیمتوں کے لیے خطرہ بن سکتا ہے۔",
-   "summary_en": "State Bank of Pakistan highlighted El Niño weather patterns as a risk factor for crop yields and food prices.",
-   "source_indexes": [
-    29
-   ],
-   "expected_effect_en": "Adverse weather conditions could create seasonal crop disruptions and push up overall vegetable prices.",
-   "expected_effect_ur": "موسمی تبدیلی سے آنے والے دنوں میں سبزیوں کی فراہمی پر برا اثر پڑ سکتا ہے۔",
-   "sources": [
-    {
-     "title": "What El Niño Is, and Why the State Bank Sees It as a Risk to Pakistan's Crops and Food Prices - UrduPoint",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNlBMN1poT0RYUTNLaWRoMnZLWnJ4U2E4TFIzaDBYMlhVOHhvYTUxcEEtV2FQYTdGdl8wRHZYaGZ5ZWRMay1sMWF3Sld6T2M3RVZnR1dqdVFSQmhITms1U2dNMWVFd1o5YkVIUUpsRGVaaGw3S3JTSFhESUhHNlV1aG9KRDhBTkF5NUNnLTN5cGl4b2pacXNmQlcyS3VHQVBlS1FuVUhvaGllVHdlTGRZdDdtajM0LU9nV0MtY2p3?oc=5",
-     "date": "2026-12-23T10:49:31.000Z",
-     "publisher": "UrduPoint",
-     "lang": "en"
-    }
-   ]
-  },
-  {
-   "level": "low",
-   "items": [
-    "potato",
-    "potato_g2"
-   ],
-   "title_ur": "آلو کی قیمتیں مستحکم",
-   "title_en": "Potato Market Prices Remain Steady",
-   "summary_ur": "پاکستان کی تجارت میں آلو کی سپلائی اور قیمتیں مستحکم اور معمول کے مطابق ہیں۔",
-   "summary_en": "Reports indicate steady to mixed trading conditions for potatoes in Pakistan.",
-   "source_indexes": [
-    31,
-    33
-   ],
-   "expected_effect_en": "No sudden price spikes expected for potatoes in the immediate future.",
-   "expected_effect_ur": "آلو کی قیمتوں میں فی الحال کسی بڑے اضافے کا امکان نہیں ہے۔",
-   "sources": [
-    {
-     "title": "Potato Prices Steady in Pakistan Trade, 23 Dec 2026 - CMB News",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbHdPOGlvaUZrT3RfX3A2dE1QTko1cFZCN0RSQm1MdlRkZDJoRGhJLTZOT0F2MXJpazFkeENXUFl6Z1VYUjl2SmJSN214YktJVzZvdi1uWjkyUWhyVFJVSnB4a3Z5ZUNaSEVSY3B2amR4Z2MzSHAzUVlNMTEtV3hXYjN2dUp6SHhnNVViWDQ2eHRJb0x2WHhhQ1RhWDlrOHVPT01mMktjeDAxUQ?oc=5",
-     "date": "2026-12-23T07:08:11.000Z",
-     "publisher": "CMB News",
-     "lang": "en"
-    },
-    {
-     "title": "Potato Prices Mixed in Pakistan and Asia, 23 Dec 2026 - CMB News",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYXg1c1JSM09iMjlSOWp3dVdBaHFLR2p4TUFxdmJJT2RrMlBlM1dkZ2hlTEROaG95Q2Q4aXFZcnpmR1pyUy1zSlN2UG9IbC04YnBYaldPOGYwMFNVQTJuN3YySi13NlZUMnlEaU8tYWNobDFVMTNFT05fSjZHaTd2cDRfanE0VllNbzFhRjlDUFYzM3pGTE1WYnFfWQ?oc=5",
-     "date": "2026-12-23T06:57:03.000Z",
-     "publisher": "CMB News",
-     "lang": "en"
-    }
-   ]
   }
  ],
  "articles": [
+  {
+   "title": "Punjab Farmers Suffer Irreparable Losses from Crossing Closures - TOLOnews",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Ubmw1ejFyelNLeFVNc00tdWo3QUNNMmJmdVZjYllaUmRlR0VKLVhrZ2swV0d1QnhTeDJ1TzNTQ1dVYVdDci02RnJJU3phckU3QUZ0bWJB?oc=5",
+   "date": "2026-12-26T11:08:49.000Z",
+   "publisher": "TOLOnews",
+   "lang": "en"
+  },
   {
    "title": "Onion Prices Fall By Rs. 500 Per Quintal - INDToday",
    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQURBb3JqN1M4aVRqWEROaGJpYlZUMDZtVWNvcnpqRGdnM0kwS1NMdHFUa3Qyb1NiVm9FUmdvUGFqTmtFTm9aVVhNTUU2WTNHQVl1amV6RTQ0MHhYc0E2NFN2WTg1Q2h6N2cwZ01JUDhxaFZUZEhYVU4zYVMyalV5YUlaYzVGRS0yT2xGWWUzUmdQVThRMlZuZndMVzNoeDB5R24zdW1tTHh3V0RMQm42djdpWWV2YVQ5enBXZ1lhR2d3UEdJemV3UnhFS1ZVNW9WbG5EUG1zNEtBaDFD?oc=5",
@@ -144,13 +94,6 @@
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNREJxRS1OaVp0RDNDVHdXelo5d3ZCWkVwakhOZ0RnM3lWa1hBRTU0dld0MVpERXBSbkxhcVFqVklxWUU1MzczRWFZTUV0V1BONjJpRkVDTkQwaGNQTVAteHlhM3RXOE9wWmMxbGlFSDJTWWNyVlVLbklrS0JYQm9OM1lB?oc=5",
    "date": "2026-12-25T11:31:52.000Z",
    "publisher": "bdglobaltimes.com",
-   "lang": "en"
-  },
-  {
-   "title": "Maharashtra onion farmers plan protest after prices plunge sharply - NewsBytes",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbGpZX3lmc1NHeWs3d3N0UE94TldsdUtLRHNpLVpmSHJuakZJQ0xQb2VzZmMxZjVzSF9saU9Ja3o5U1A4S0haSkFjS1BleFJwQlZpeGxXRnNCZXZCc3h2UmRRdXpvUXlucloyVFNhZ1dUcEVEZ2dNNlR6LWI1MDJjVDFJQk1uMlZNem1aTVBLaTBEZlhIaFVzR0xnaU1PdEVGZGNiVFBXSXI5U01hTF9uSA?oc=5",
-   "date": "2026-12-25T06:01:08.000Z",
-   "publisher": "NewsBytes",
    "lang": "en"
   },
   {
@@ -187,63 +130,7 @@
    "date": "2026-12-24T00:26:00.000Z",
    "publisher": "The Times of India",
    "lang": "en"
-  },
-  {
-   "title": "Did You Know Onions Make You Cry Because Cutting Them Releases an Irritating Gas? - UrduPoint",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaWM2Q1JOdDRBRmpoUHRVQjRxX3NNXzFLcTJpLUVqTGY4VUJZSTBVV0tQeEZsLTg5enBUeFNmVEtjbE1lOFJQV1BlTXl5S0ltY0ttdVduRXZhMFVJTEdDUnZRQUlZUUJmS0NIcm5KaDZYaGI3VFRUbjJNVEdFLUoxS2p4VllpZUVuNndVY2xSbmtPUkxoM0E?oc=5",
-   "date": "2026-12-23T14:00:00.000Z",
-   "publisher": "UrduPoint",
-   "lang": "en"
-  },
-  {
-   "title": "Pakistan Reports $1.5 Billion Trade Losses as Afghanistan Border Standoff Continues - LawStreet Journal",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdEQyZVZRMWdjQmxhN0x5MTd1am9tLWx4TW5LdENIN0xscjl2TjZtOTdrWGdyUkR5UHNSQ0txYlJCVFg4LXNaRGlpTGZ4QWVGQVNaakdDcTZVME5wNWhBWmgtMURNSVM3dmMwZi1FVXY1TXUzVG9mMUc3eGFXRmp4ZmhTel8xNXJkUFp2Q0UxV3NvRGtEakMxbkcyLVBRTHVPck1GcHlnZnR5RlJMSHZKQWZmVlh0UTQ?oc=5",
-   "date": "2026-12-23T11:54:02.000Z",
-   "publisher": "LawStreet Journal",
-   "lang": "en"
-  },
-  {
-   "title": "What El Niño Is, and Why the State Bank Sees It as a Risk to Pakistan's Crops and Food Prices - UrduPoint",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNlBMN1poT0RYUTNLaWRoMnZLWnJ4U2E4TFIzaDBYMlhVOHhvYTUxcEEtV2FQYTdGdl8wRHZYaGZ5ZWRMay1sMWF3Sld6T2M3RVZnR1dqdVFSQmhITms1U2dNMWVFd1o5YkVIUUpsRGVaaGw3S3JTSFhESUhHNlV1aG9KRDhBTkF5NUNnLTN5cGl4b2pacXNmQlcyS3VHQVBlS1FuVUhvaGllVHdlTGRZdDdtajM0LU9nV0MtY2p3?oc=5",
-   "date": "2026-12-23T10:49:31.000Z",
-   "publisher": "UrduPoint",
-   "lang": "en"
-  },
-  {
-   "title": "He earned Rs 90 a month serving snacks at a Rajkot cinema, started making potato wafers in a small shed w - The Times of India",
-   "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxOM0t6b091WHA2Q25xejh4YWZOYmVEREliS1RTc3h1a25QZWI4cXY0NEpHbHJyX2p5dXktczY4OTJrREhyRXRadXBhUEdWdnhXS0lWRlBNd1NpckN0ZHBhZ1NnZlNvOWhtMWRpSWZsUjNwVEFiaGtMbFhJQ09UWUJZbV9GWXJvRS1ibWZfOGo2VktsVF9BS3h2WVpMRWMyUkZHa3hTWXN2TFE3b1RNd3RxNDRwOTRNSXR3emE2bGh6WWRtN2I1M3cybGwxTE5QbHBReG5lVWNPSDBKR1FsbE84UjVXdnp2ZmVoNWhPLUp6SmlVbldsVDBsMlA1MU1DU2labmRaaGZvVlNoTEJLeV9Lc3IzQ0dNMHhXZi1oeTZydlJwaEtBSmdJOXZqQTJjRzJ4MC10TDlyTjFEWUZhd0ZhbGc0ZU5lQldkTndHQUdPSF9Bc01QUjVrWk1iNWJDZ0VyVV9DNC1CMXBYbkxRX2JrcE4yM3VfNUlYaXl6U3dvMU9zLXIxVTFWMWU1TdIBkANBVV95cUxPcGU1cm40QnhRTW5QeWdHM3pUZlVMZnV5ZzNQTEhWQWY4MTFXS3R1U3JxZnRsU2ZvSWVmcElEQmFHQVBaX2lRVjl3RVl4YjBvck40N2RuWEtwN01QaEdpTXU4RmpJd1FFME9PMFFuV3N0aGZiN0ZuTXhqZG9GanpoZVVJR0Z5dGVUVGhMMndfUTdCZkNBMEk1eGJ2cER1Y09WVzBDZUZsZ0lZRF9CNjZ4ZTJyRHQxQklMSnpmdmJpSUNRUnhvc3k3d19ILWo4THptZVY2SHpjMFN4aW9NRGRoNDZuTzBUcGtSUDFBQ3MzR2hjY0ZPd1cyWUZmT3FNMkJaWTRHUWtDcEZDWXBROTF6cjVEenJlZ3N0ZGlTeE4xRHBsRjRySnItUXd6MEs2bndHc2NoT1BMYUJES090b1EzNGI5alB0TGhhVjRGRnBTUzF1N21qME1lbFRmS1p5amhGTVVOZVNBbHNTUGpXY2FuTzNBdE9vbVBqSm9PVWZoMnFPTEFNU01BMjBIcjAxSUla?oc=5",
-   "date": "2026-12-23T07:20:00.000Z",
-   "publisher": "The Times of India",
-   "lang": "en"
-  },
-  {
-   "title": "Potato Prices Steady in Pakistan Trade, 23 Dec 2026 - CMB News",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbHdPOGlvaUZrT3RfX3A2dE1QTko1cFZCN0RSQm1MdlRkZDJoRGhJLTZOT0F2MXJpazFkeENXUFl6Z1VYUjl2SmJSN214YktJVzZvdi1uWjkyUWhyVFJVSnB4a3Z5ZUNaSEVSY3B2amR4Z2MzSHAzUVlNMTEtV3hXYjN2dUp6SHhnNVViWDQ2eHRJb0x2WHhhQ1RhWDlrOHVPT01mMktjeDAxUQ?oc=5",
-   "date": "2026-12-23T07:08:11.000Z",
-   "publisher": "CMB News",
-   "lang": "en"
-  },
-  {
-   "title": "Onion Prices Firm in Egypt and India, 23 Dec 2026: EUR 0.97/kg FOB - CMB News",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObjQxcVZiWTBPeXJNV2xsTmo2ZnlzMGVxbmdVWlBXaDBydEJpc2dHSUlfcVgxeUc5QjE1MTVkTVZCNFpDdTd3czg0V3FzYlFkeFhkTUQwX3pTUWVBTWQ1bFhId3VXaHJXMzRTbG85V0t2Z01WaGppYXRWS016WWRvY29Pd1F5R09QcGc?oc=5",
-   "date": "2026-12-23T06:57:19.000Z",
-   "publisher": "CMB News",
-   "lang": "en"
-  },
-  {
-   "title": "Potato Prices Mixed in Pakistan and Asia, 23 Dec 2026 - CMB News",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYXg1c1JSM09iMjlSOWp3dVdBaHFLR2p4TUFxdmJJT2RrMlBlM1dkZ2hlTEROaG95Q2Q4aXFZcnpmR1pyUy1zSlN2UG9IbC04YnBYaldPOGYwMFNVQTJuN3YySi13NlZUMnlEaU8tYWNobDFVMTNFT05fSjZHaTd2cDRfanE0VllNbzFhRjlDUFYzM3pGTE1WYnFfWQ?oc=5",
-   "date": "2026-12-23T06:57:03.000Z",
-   "publisher": "CMB News",
-   "lang": "en"
-  },
-  {
-   "title": "Experts discuss ‘farm to global mkt’ plan at potato summit - The Times of India",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWWZ0Y0RyNmlpQTJTQ05CV3FQLUV3My0yT3Vmc3ZSaVRRRHFvR1FydjQzQU1xQTlTN25yd1NaR2paOXkySXR6WXEyUFRWWDRRakdUQnoyR0ZHR1RYa0I1THV2dUkyVFYtZXhveVlOY2FZUWxOWDBDU1draHZsSmtoQUREckNhQVpfVTRWMi1oRDM5Vk8yblJQWU9XZ2pIcldOVVcxWFBMdTlhblBfeTFSOVg0MFBSOGVWUURTU2Fval9NRmxZengwSDk1TdIB0AFBVV95cUxOR2hMR3pxYVNWM2owTDA5LXVhVmtzYkJGU0k4amlSV2lMWVdvc0dvVDlKdnNpMWJIVWVFLTNydnYzcUw1V0FxOGV0dGhVVl9iVnhWeUlxM2EzQWdkMFY3WFBrYmJlX3VpWEgwR1VjMDkwaHpwRUZRQ3VpamxFNmNZNnVjdjFTOEk4amZYZFgtNkNwVE1FenVKV0JBQVhCMVRhOUNOV25lbndVTHJnNG9NaTFaaUI0SzA3Z213TldXT0dUYTBNdWlaOWo4OFdGT2hF?oc=5",
-   "date": "2026-12-22T17:02:00.000Z",
-   "publisher": "The Times of India",
-   "lang": "en"
   }
  ],
- "updatedAt": "2026-12-26T14:00:44.142Z"
+ "updatedAt": "2026-12-27T14:19:48.018Z"
 }
