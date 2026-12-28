@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-28T10:01:56.323Z",
+  "generated_at": "2026-12-28T14:47:34.099Z",
   "date_pkt": "2026-12-28",
-  "run_at_pkt": "28 Dec, 3:01 pm PKT",
+  "run_at_pkt": "28 Dec, 7:47 pm PKT",
   "store_order": [
     "carrefour",
     "metro",
@@ -311,7 +311,7 @@
           "last_checked_date": "2026-12-28",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-28",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "coriander": {
           "id": "coriander",
@@ -363,7 +363,7 @@
           "last_checked_date": "2026-12-28",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-28",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "mint": {
           "id": "mint",
@@ -402,7 +402,7 @@
           "last_checked_date": "2026-12-28",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-28",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "ginger": {
           "id": "ginger",
@@ -441,7 +441,7 @@
           "last_checked_date": "2026-12-28",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-28",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "okra": {
           "id": "okra",
@@ -454,7 +454,7 @@
           "last_checked_date": "2026-12-28",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-28",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "beetroot": {
           "id": "beetroot",
@@ -480,7 +480,7 @@
           "last_checked_date": "2026-12-28",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-28",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "spinach": {
           "id": "spinach",
@@ -493,7 +493,7 @@
           "last_checked_date": "2026-12-28",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-28",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "bottle_gourd": {
           "id": "bottle_gourd",
@@ -506,7 +506,7 @@
           "last_checked_date": "2026-12-28",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-28",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "ridge_gourd": {
           "id": "ridge_gourd",
@@ -545,7 +545,7 @@
           "last_checked_date": "2026-12-28",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-28",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "cabbage": {
           "id": "cabbage",
@@ -558,7 +558,7 @@
           "last_checked_date": "2026-12-28",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-28",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "curry_leaves": {
           "id": "curry_leaves",
@@ -597,7 +597,7 @@
           "last_checked_date": "2026-12-28",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-28",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "garlic_local": {
           "id": "garlic_local",
@@ -649,7 +649,7 @@
           "last_checked_date": "2026-12-28",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-28",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "brinjal": {
           "id": "brinjal",
@@ -662,7 +662,7 @@
           "last_checked_date": "2026-12-28",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-28",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "taro": {
           "id": "taro",
@@ -701,7 +701,7 @@
           "last_checked_date": "2026-12-28",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-28",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "radish": {
           "id": "radish",
@@ -714,7 +714,7 @@
           "last_checked_date": "2026-12-28",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-28",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "banana": {
           "id": "banana",
@@ -727,7 +727,7 @@
           "last_checked_date": "2026-12-28",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-28",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "papaya": {
           "id": "papaya",
@@ -766,7 +766,7 @@
           "last_checked_date": "2026-12-28",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-28",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "kiwi": {
           "id": "kiwi",
@@ -831,7 +831,7 @@
           "last_checked_date": "2026-12-28",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-28",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "mosambi": {
           "id": "mosambi",
@@ -1099,7 +1099,7 @@
           "last_checked_date": "2026-12-28",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-28",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "chikoo": {
           "id": "chikoo",
