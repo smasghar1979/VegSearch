@@ -3,52 +3,17 @@
   {
    "level": "medium",
    "items": [
-    "pomegranate_kandhari",
-    "apple_kala_kulu",
-    "grapes_sundarkhani"
+    "banana"
    ],
-   "title_ur": "پاک افغان سرحد کی بندش سے پھلوں کی ترسیل متاثر",
-   "title_en": "Pak-Afghan Border Trade Crisis Disrupts Produce Supply",
-   "summary_ur": "افغانستان کے ساتھ سرحد کی بندش کی وجہ سے پھلوں کی تجارت اور ترسیل میں رکاوٹیں آ رہی ہیں۔",
-   "summary_en": "Border crossing closures and trade disputes between Pakistan and Afghanistan are causing losses for farmers and disrupting fruit trade.",
+   "title_ur": "کیلے کی قیمتوں میں اضافہ",
+   "title_en": "Increase in Banana Prices",
+   "summary_ur": "پاکستان میں ہفتہ وار مہنگائی میں اضافے کی ایک وجہ کیلے کی قیمتوں میں تیزی ہے۔",
+   "summary_en": "Rising banana prices are contributing to the recent increase in weekly inflation in Pakistan.",
    "source_indexes": [
-    4,
-    24
+    25
    ],
-   "expected_effect_en": "Supply of imported fruits from Afghanistan like pomegranates and apples may decrease, leading to higher prices in local markets.",
-   "expected_effect_ur": "افغانی پھلوں کی آمد کم ہونے سے منڈیوں میں قیمتیں بڑھ سکتی ہیں۔",
-   "sources": [
-    {
-     "title": "Punjab Farmers Suffer Irreparable Losses from Crossing Closures - TOLOnews",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Ubmw1ejFyelNLeFVNc00tdWo3QUNNMmJmdVZjYllaUmRlR0VKLVhrZ2swV0d1QnhTeDJ1TzNTQ1dVYVdDci02RnJJU3phckU3QUZ0bWJB?oc=5",
-     "date": "2026-12-26T11:08:49.000Z",
-     "publisher": "TOLOnews",
-     "lang": "en"
-    },
-    {
-     "title": "Kandahar Grower Blames Afghan Taliban for Deepening Trade Crisis with Pakistan - Balochistan Pulse",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbXdNWjRTVVlWNFk2a3VxelRacWNSZVRtSlRpQ2dRR0M3dUJFbGh2S2N6aEQ4VHhIN0FCLTIwQ1dlSVBqay1kT2U3eDlrYl9Ed0tMNk5JalBWYlNpMWVvYWpGWFBRdmMyTmt4UHphV0phZ3JCVV9HRHZuUVNvR3doamZzdm52VjctZXNRdGJkZFhMMklSWlRmd1dJOW1FdGJKUFpoQ3F0YlRXUy0x0gGsAUFVX3lxTFBtd01aNFNVWVY0WTZrdXF6VFpxY1JlVG1KVGlDZ1FHQzd1QkVsaHZLY3poRDhUeEg3QUItMjBDV2VJUGprLWRPZTd4OWtiX0R3S0w2TklqUFZiU2kxZW9hakZYUFF2YzJOa3hQemFXSmFnckJVX0dEdm5RU29Hd2hqZnN2bnZWNy1lc1F0YmRkWEwySVJaVGZ3V0k5bUV0YkpQWmhDcXRiVFdTLTE?oc=5",
-     "date": "2026-12-24T11:21:47.000Z",
-     "publisher": "Balochistan Pulse",
-     "lang": "en"
-    }
-   ]
-  },
-  {
-   "level": "medium",
-   "items": [
-    "banana",
-    "banana_g2"
-   ],
-   "title_ur": "پاکستان میں کیلے کی قیمتوں میں اضافہ",
-   "title_en": "Banana Prices Rising Across Pakistan",
-   "summary_ur": "حالیہ مہنگائی کی رپورٹ کے مطابق کیلے کی قیمتوں میں اضافے سے خوراک کی ہفتہ وار مہنگائی بڑھی ہے۔",
-   "summary_en": "Recent inflation data shows banana prices pushing weekly food inflation higher in Pakistan.",
-   "source_indexes": [
-    16
-   ],
-   "expected_effect_en": "Retail and wholesale banana prices may stay high in local markets over the short term.",
-   "expected_effect_ur": "منڈی اور دکانوں پر کیلے کا ریٹ فی الحال تیز رہنے کا امکان ہے۔",
+   "expected_effect_en": "Possible upward pressure on banana prices in local markets.",
+   "expected_effect_ur": "مقامی منڈیوں میں کیلے کی قیمتوں میں ممکنہ اضافہ ہو سکتا ہے۔",
    "sources": [
     {
      "title": "Electricity, Flour and Bananas Push Weekly Inflation Higher in Pakistan - Bloom Pakistan",
@@ -58,14 +23,108 @@
      "lang": "en"
     }
    ]
+  },
+  {
+   "level": "medium",
+   "items": [
+    "onion"
+   ],
+   "title_ur": "پیاز کی قیمتوں میں اتار چڑھاؤ",
+   "title_en": "Onion Price Volatility",
+   "summary_ur": "بھارت اور بنگلہ دیش میں پیاز کی تجارت میں رکاوٹوں کے باعث قیمتوں میں غیر یقینی صورتحال ہے۔",
+   "summary_en": "Uncertainty in onion prices due to trade disruptions between India and Bangladesh.",
+   "source_indexes": [
+    15,
+    23,
+    27,
+    28,
+    30
+   ],
+   "expected_effect_en": "Potential volatility in onion supply and prices due to regional trade shifts.",
+   "expected_effect_ur": "علاقائی تجارت میں تبدیلیوں کی وجہ سے پیاز کی سپلائی اور قیمتوں میں اتار چڑھاؤ کا امکان ہے۔",
+   "sources": [
+    {
+     "title": "Onion Prices Fall By Rs. 500 Per Quintal - INDToday",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQURBb3JqN1M4aVRqWEROaGJpYlZUMDZtVWNvcnpqRGdnM0kwS1NMdHFUa3Qyb1NiVm9FUmdvUGFqTmtFTm9aVVhNTUU2WTNHQVl1amV6RTQ0MHhYc0E2NFN2WTg1Q2h6N2cwZ01JUDhxaFZUZEhYVU4zYVMyalV5YUlaYzVGRS0yT2xGWWUzUmdQVThRMlZuZndMVzNoeDB5R24zdW1tTHh3V0RMQm42djdpWWV2YVQ5enBXZ1lhR2d3UEdJemV3UnhFS1ZVNW9WbG5EUG1zNEtBaDFD?oc=5",
+     "date": "2026-12-26T09:24:40.000Z",
+     "publisher": "INDToday",
+     "lang": "en"
+    },
+    {
+     "title": "Maharashtra onion farmers threaten protest, seek reopening of Bangladesh market - The Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOVZTYzdRTzVaLUNhRUR4bEkzSTM0XzBfREZEenJIQ25iS1p5RHJKY1Nzb045T3p5bFBjb2JzTGJOSnV6bExmcFlJTV9xN1lPbmpNQ0drRVpuakdtUG1jVlFiXzZ2OGdSc3h4Rm1jOURuYVctVktiODJFdldWYnYtZVYwZ0xza3BDbU1hV1hlaVF3a1drLXZZay15cWwzc2RSZjNHNEZEQlhxZm9yci1PeDJjbG05em5zdHRKeDNxc2hadw?oc=5",
+     "date": "2026-12-25T18:54:20.000Z",
+     "publisher": "The Business Standard",
+     "lang": "en"
+    },
+    {
+     "title": "Onion prices collapse in India as Bangladesh does not import - bdglobaltimes.com",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNREJxRS1OaVp0RDNDVHdXelo5d3ZCWkVwakhOZ0RnM3lWa1hBRTU0dld0MVpERXBSbkxhcVFqVklxWUU1MzczRWFZTUV0V1BONjJpRkVDTkQwaGNQTVAteHlhM3RXOE9wWmMxbGlFSDJTWWNyVlVLbklrS0JYQm9OM1lB?oc=5",
+     "date": "2026-12-25T11:31:52.000Z",
+     "publisher": "bdglobaltimes.com",
+     "lang": "en"
+    },
+    {
+     "title": "Maharashtra onion farmers threaten statewide protest, demand Rs 40 per kg minimum price - The Economic Times",
+     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPWk9ZbmFiY2xtV0pjVW5RYmtwYllRUndRQk0wVWRHVG9ZVk84Qjh3RzBhTkxtLXY5OTVJVFZTTTNGY0hUOEdjTV9zeTZWR0N4RXA5SGRrcjRtWXZHaFY1YWYzeGh5M2N2Rk9QT2t4cmdGZkZDYm1ZLTNyeF9zUDZvRk0yM2RTLWNDNzllOVQ4aXFsQkxEdXg2bnRqUEhsbExjc0lHUGNLYjRHYVV0SEZfXzlOSEU4a29ETUhnMWRmWDNZbWRHNzVEcWZPa3BrOVZ2azROTnE5Wk5wWnNkNlNtSjMydlRrblBQa1VrcHpVb1lnOWc5UV9zbtIB_gFBVV95cUxQaU5fa2k4UkZabTkycW9KMXNQLURHU0c3QmNZNXFKWjBhRUFHMzc1c21Gel9PVFNIZEY4WmREMkRRdDlLbHYtQW9tbTdVdzlVR1ZhaWVsUVpjWWVsYUx6bm13UEFwQ05yS1ZBNHJZWVlmT3E0X3V6Q0pOOXV2VGwyRE1WTEdkankzQ01TelhNVklGTDJya0xvTUdoYmVpVGVzVUQ2MnpoQ3dFNm9ROTVfWTR4Rnl3NGQ3b1cwZkxnTFVzcVFNekRfb1hIRVc1RnVPWVB3TC0yY2RBQ0piX2lzcTdrZXlHZk5PM3JhVXZ2M1VyTUxlbmtzN1ZaUER4Zw?oc=5",
+     "date": "2026-12-25T05:37:36.000Z",
+     "publisher": "The Economic Times",
+     "lang": "en"
+    },
+    {
+     "title": "Onion prices at Lasalgaon hit six-month low - The Times of India",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVWg2TjdBd2h6cVh2QWVZQUlzQlQ2b0hCUGJfclRqNzMxZ1pxcldaUXl2Rm9YNDJkeUI0Z2ZQOElzNTlONy1pMHNCb1QzRHJuWmZtODVqX1VlQkMySVVGUmhZaTRXY0FiYXJFWkdxN0EyTjV3UzIxUmlwQ0htTDhfcGNYbkhmOFJaLURBZ1lwRHRYY0JIRVlIV1djWUptS1hub0NQMEZMS0d6WXBzN0JWbFZrQ2JTR21u0gG-AUFVX3lxTE1XTUhnelByTmlNbnRNS2pNUzFiVTlLbmlfcTB4TDVvX01FZ0o5N1NocEtzMTFEYW5ma0JaVWEyYVVrMklKNzMwY3QyWTZvNXVTOTVtRlBwOVNLNS1XMnJlSE91Wm4wdkd1QzBzN2xEZEYtd1huX0Yyck5JN0kyTXpQYXJ3clpWTHFWNEYtMEtJdHBIRzFjbm1LWG8yZWxvbFhrUEFkenI0eFBkM3JzaFpuRGQ4Y0NnTlNXVl9MWXc?oc=5",
+     "date": "2026-12-24T17:03:00.000Z",
+     "publisher": "The Times of India",
+     "lang": "en"
+    }
+   ]
+  },
+  {
+   "level": "low",
+   "items": [
+    "potato"
+   ],
+   "title_ur": "آلو کی سپلائی مستحکم",
+   "title_en": "Stable Potato Supply",
+   "summary_ur": "پاکستان میں آلو کی قیمتیں مستحکم ہیں اور بیج کی صلاحیت میں بہتری آئی ہے۔",
+   "summary_en": "Potato prices remain steady in Pakistan with improved seed capacity.",
+   "source_indexes": [
+    1
+   ],
+   "expected_effect_en": "Stable supply and prices for potatoes in the near term.",
+   "expected_effect_ur": "قریب مستقبل میں آلو کی سپلائی اور قیمتیں مستحکم رہیں گی۔",
+   "sources": [
+    {
+     "title": "Potato Prices Steady, Pakistan Seed Capacity Rises, 28 Dec 2026 - CMB News",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPc3NfS2FINHBUTW4wbGZQQWtxcGVzZzd1M1c5aDMxYTllSzd6dDZfODlqREduckFSZnBlT1pqRmk2c0NEUFhqd2ZxTkt6T29kNzVRQ2FzZVlFMWZWcTYzYTc2TFJvUnNBV2FxNUo2U2F2ckhWR2dUcUJnaEJnclRQU2p2MWVaYm1ZeU1lbkQ5cW1SVHAxbHZn?oc=5",
+     "date": "2026-12-28T08:10:30.000Z",
+     "publisher": "CMB News",
+     "lang": "en"
+    }
+   ]
   }
  ],
  "articles": [
   {
-   "title": "Punjab Farmers Suffer Irreparable Losses from Crossing Closures - TOLOnews",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Ubmw1ejFyelNLeFVNc00tdWo3QUNNMmJmdVZjYllaUmRlR0VKLVhrZ2swV0d1QnhTeDJ1TzNTQ1dVYVdDci02RnJJU3phckU3QUZ0bWJB?oc=5",
-   "date": "2026-12-26T11:08:49.000Z",
-   "publisher": "TOLOnews",
+   "title": "Potato Prices Steady, Pakistan Seed Capacity Rises, 28 Dec 2026 - CMB News",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPc3NfS2FINHBUTW4wbGZQQWtxcGVzZzd1M1c5aDMxYTllSzd6dDZfODlqREduckFSZnBlT1pqRmk2c0NEUFhqd2ZxTkt6T29kNzVRQ2FzZVlFMWZWcTYzYTc2TFJvUnNBV2FxNUo2U2F2ckhWR2dUcUJnaEJnclRQU2p2MWVaYm1ZeU1lbkQ5cW1SVHAxbHZn?oc=5",
+   "date": "2026-12-28T08:10:30.000Z",
+   "publisher": "CMB News",
+   "lang": "en"
+  },
+  {
+   "title": "Prices of flour, chicken and other items continue to rise - Business Recorder",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYXBkTVhaelhWWVhjYW1VUmJJZTNmWU5vZ3FhRWt2cUFwRXRuVDRGMzFZdVRqNTJPRWlXa3RfMlBDZlZFdHBQUFc1RDVpZXNfNFhfb3JEQ2EtZ2Q5NURvbFYzTjJ2U2NscVFhdHlRNTRjLVZJTlQxQTNaSjNlYUppeDRjaFZPUVB6WllMbnJlS2o4ZUdOMjJNNWxLdmjSAVZBVV95cUxNWkNDWFRsZV9ORE5UOERtVXRTWFMxcDU1TFJFNC0tWWs3WWp2dm9BdFBxX1l6aEhyeGtPU3lyX2ItRE04dzYxdEFEWlJiLVBKQzJPWDB4dw?oc=5",
+   "date": "2026-12-28T00:03:56.000Z",
+   "publisher": "Business Recorder",
+   "lang": "en"
+  },
+  {
+   "title": "Prices of essential kitchen items show rising trend - Business Recorder",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQalQ3Y192NzFycTRTdXYxQVFRbENmSjAwSTZnaTZZYXdEN2ZjRkRUYVcyNENabnN4NUQtWEpOVlBrV0lDbWRBeHU5VndxYjBDbENBSVhXUjQtUmloNmltMW1tUE81d0g4bGw5a09TRGQzSE1RdnR4YnNCR1g0VEp2VGNoaUVRd2tndDhWS3lEZ2lCekRGdlHSAVZBVV95cUxNbGdsVjJaOVhqWmotUlF3VHljU01lNW54MHI4WGNocWVFSTFKa2FGRWxTOW1vdDFPWWR5cEFEbUNZbWdpSGZKRmF4bFRGVW9ZSF9FbEN3dw?oc=5",
+   "date": "2026-12-26T21:08:36.000Z",
+   "publisher": "Business Recorder",
    "lang": "en"
   },
   {
@@ -73,6 +132,13 @@
    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQURBb3JqN1M4aVRqWEROaGJpYlZUMDZtVWNvcnpqRGdnM0kwS1NMdHFUa3Qyb1NiVm9FUmdvUGFqTmtFTm9aVVhNTUU2WTNHQVl1amV6RTQ0MHhYc0E2NFN2WTg1Q2h6N2cwZ01JUDhxaFZUZEhYVU4zYVMyalV5YUlaYzVGRS0yT2xGWWUzUmdQVThRMlZuZndMVzNoeDB5R24zdW1tTHh3V0RMQm42djdpWWV2YVQ5enBXZ1lhR2d3UEdJemV3UnhFS1ZVNW9WbG5EUG1zNEtBaDFD?oc=5",
    "date": "2026-12-26T09:24:40.000Z",
    "publisher": "INDToday",
+   "lang": "en"
+  },
+  {
+   "title": "Inflation Rises Again in Pakistan: 18 Essential Items Become More Expensive - MM News",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeGlUbzlaZXBJNVZhVWE3VkRaekhDdWk1Mzd3dVJUMDRDMzdOX3ItLWRWMWZOcU5UZl9KaVZ0bkQ0emx1U3JCWk9VMXItenhJUGJIb1VjOXpTQnVvRjI3T3NnaHh4RURyMWNHMVV1M2hLVW1XQlpkcTZSeE9IcHhEeW1nU0lQOGVOUWxITUU4SVJFc1pVYlZfVQ?oc=5",
+   "date": "2026-12-26T07:24:56.000Z",
+   "publisher": "MM News",
    "lang": "en"
   },
   {
@@ -98,16 +164,9 @@
   },
   {
    "title": "Maharashtra onion farmers threaten statewide protest, demand Rs 40 per kg minimum price - The Economic Times",
-   "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQUnc1bnRVcGhQeElDbGdodm5heHVQWDhCZmxIMFo2SmUtODRDS3ZtSkNSdFBCeFFZRUQ5NXVKODFXZV9WVjBnM0ExdUQtQkt0X0h0SFoyYmVCbzU2N09fMmdiV1NnUmREZzdTWUc2V3RoZ2tpZ2JZZzVhTlVtQjFlQzR6OE9NVUlQWWRucXVLX0dPZDhiajRBMWhtY2NScVhicjlVSW9jYTIzb1lVV0Z3TzVTVi0zU3FSMHF4UG1wMGJYdWN3QndVX0R1MzB4VDVKTXd0YlZFQWNoSHQ4VDdfY3Vrbm1sRDh6MGlRN05KajlGSkVmclg1eUprRllBSVJIWXFrUHRHZ24zWW45RTBsbjFOWk9lZzlNckE5WVUtYUNLVXdybFFJcUFtU2ZhTG9ZZS1CeTJXc1FIcnBoNU8ySDVjVjFTRjdRQlZoMGlPem1feUY3T3fSAf4BQVVfeXFMUGlOX2tpOFJGWm05MnFvSjFzUC1ER1NHN0JjWTVxSlowYUVBRzM3NXNtRnpfT1RTSGRGOFpkRDJEUXQ5S2x2LUFvbW03VXc5VUdWYWllbFFaY1llbGFMem5td1BBcENOcktWQTRyWVlZZk9xNF91ekNKTjl1dlRsMkRNVkxHZGp5M0NNU3pYTVZJRkwycmtMb01HaGJlaVRlc1VENjJ6aEN3RTZvUTk1X1k0eEZ5dzRkN29XMGZMZ0xVc3FRTXpEX29YSEVXNUZ1T1lQd0wtMmNkQUNKYl9pc3E3a2V5R2ZOTzNyYVV2djNVck1MZW5rczdWWlBEeGc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPWk9ZbmFiY2xtV0pjVW5RYmtwYllRUndRQk0wVWRHVG9ZVk84Qjh3RzBhTkxtLXY5OTVJVFZTTTNGY0hUOEdjTV9zeTZWR0N4RXA5SGRrcjRtWXZHaFY1YWYzeGh5M2N2Rk9QT2t4cmdGZkZDYm1ZLTNyeF9zUDZvRk0yM2RTLWNDNzllOVQ4aXFsQkxEdXg2bnRqUEhsbExjc0lHUGNLYjRHYVV0SEZfXzlOSEU4a29ETUhnMWRmWDNZbWRHNzVEcWZPa3BrOVZ2azROTnE5Wk5wWnNkNlNtSjMydlRrblBQa1VrcHpVb1lnOWc5UV9zbtIB_gFBVV95cUxQaU5fa2k4UkZabTkycW9KMXNQLURHU0c3QmNZNXFKWjBhRUFHMzc1c21Gel9PVFNIZEY4WmREMkRRdDlLbHYtQW9tbTdVdzlVR1ZhaWVsUVpjWWVsYUx6bm13UEFwQ05yS1ZBNHJZWVlmT3E0X3V6Q0pOOXV2VGwyRE1WTEdkankzQ01TelhNVklGTDJya0xvTUdoYmVpVGVzVUQ2MnpoQ3dFNm9ROTVfWTR4Rnl3NGQ3b1cwZkxnTFVzcVFNekRfb1hIRVc1RnVPWVB3TC0yY2RBQ0piX2lzcTdrZXlHZk5PM3JhVXZ2M1VyTUxlbmtzN1ZaUER4Zw?oc=5",
    "date": "2026-12-25T05:37:36.000Z",
    "publisher": "The Economic Times",
-   "lang": "en"
-  },
-  {
-   "title": "Centre dispatches 42,807 MT of buffer onions to 25 states; Maha gets largest share - The Times of India",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNQmlJS0N1TnFGa3lfb1gxXzRzM2xJZkxxSGNYakZjZldGVFFkQUZqcHRNeV8tNC1QNHk2OXAtWFpJREM1MWpCRzNaYnk1Nnd3OXp0enI4N0U1SXJZdmNMRlZPQlJCT2ZLV0gtXzhUTTc2QXRHLWo3enR6R1NRWUdkdG42M1V5Um9sR2pSSzFHcjBmWU9BQ1RLMTFLTnhISlM3N3R4QWlWblkwcG0tVjIxclBHR001dUlwQjE3YWpmeUQ1ZEFxeHF2OFZvOWwwcUlydTNQZ0w1WHZYWkRxTXZVd1ZUdXBlOUdyWVHSAe8BQVVfeXFMTm95OUoweWtmcjNRaE1GSmMzUmZYNGRuZGVqc0hXUl9UU0JEQmV1WnAtTHBnUWVYeWlpOVR2emp4UFotNXpRRzluZzJscTd3ZEljQ0JGR0tlNGE5ZzF2eUJDOEtSTTJiUFg5Qkp2WWx5Y2tzVFZXenhYNVk1bFFkbkFrWVBIUWdMNDVSY2laLVNHUGFsUEVMNmE0alV0MDF5NnpTdEp3UkpENzVNNkZUMFd6Rk10UERsWTJZVEVrTzdOY2dxSW9JRjEwVFFPU3pXbkxmTEtaZl91cW03MEM0V3pjWVdqT1lDRDJSallsbjA?oc=5",
-   "date": "2026-12-24T17:18:00.000Z",
-   "publisher": "The Times of India",
    "lang": "en"
   },
   {
@@ -116,21 +175,7 @@
    "date": "2026-12-24T17:03:00.000Z",
    "publisher": "The Times of India",
    "lang": "en"
-  },
-  {
-   "title": "Kandahar Grower Blames Afghan Taliban for Deepening Trade Crisis with Pakistan - Balochistan Pulse",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbXdNWjRTVVlWNFk2a3VxelRacWNSZVRtSlRpQ2dRR0M3dUJFbGh2S2N6aEQ4VHhIN0FCLTIwQ1dlSVBqay1kT2U3eDlrYl9Ed0tMNk5JalBWYlNpMWVvYWpGWFBRdmMyTmt4UHphV0phZ3JCVV9HRHZuUVNvR3doamZzdm52VjctZXNRdGJkZFhMMklSWlRmd1dJOW1FdGJKUFpoQ3F0YlRXUy0x0gGsAUFVX3lxTFBtd01aNFNVWVY0WTZrdXF6VFpxY1JlVG1KVGlDZ1FHQzd1QkVsaHZLY3poRDhUeEg3QUItMjBDV2VJUGprLWRPZTd4OWtiX0R3S0w2TklqUFZiU2kxZW9hakZYUFF2YzJOa3hQemFXSmFnckJVX0dEdm5RU29Hd2hqZnN2bnZWNy1lc1F0YmRkWEwySVJaVGZ3V0k5bUV0YkpQWmhDcXRiVFdTLTE?oc=5",
-   "date": "2026-12-24T11:21:47.000Z",
-   "publisher": "Balochistan Pulse",
-   "lang": "en"
-  },
-  {
-   "title": "Staple shock: Sugar, cooking oils, onions turn costlier, squeeze Maharashtra household budgets - The Times of India",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNeGxXaWx5Z2QzTUotWnNLb1kwVlZkQ0VBcFRJbV9QYkYwMFhOcnpiWW8tN1NuTXdhcGZiLW9BRlZnSTAyWnd6dFZZT2U1Y2d1Nk9GZFp6T1QyVHlQcUNPRTR0RHFTMkxVS2tLaWNmMVZBQkxMWlRYdVpIWFlLWHRORnhqT3doNDZfWnZQUjFQXzRHbk1kT3ZiZmwxWEVEYmRJQmFhV2NSRklCV21JdF8wV3pxcmJxNnMtRmJ1WV80WjRVdmVpaWRGNU9wQVJIR2xkVzVTYy12Yzl1OEoyWkl2QTkxSVBIN3RyYV9nQ1RKR3JfSFN40gH6AUFVX3lxTFBWSGhoTHZrWVJMX240U0FSeDBlM2RHZnV4LUk0RW5UNW1YOWpxUkp3Vm5SUG9hS0N1a3ZQRmJ1emdub0NoS0d5djJJYmRvSzF1aFpJazZ5ckFudGhkd0h6QWZ2Wm9yWld2N1dUUHJpeFR4c2NMVUlKTmdCUmRKdkFhNWVEcUZwcUNYekUtTFB6NTEzWDZXY3pFVXhHODFJVmRfdVpQYnNkVVE3Ujh6X2xqeklhdXYzckZnelNjNEU4MnJoOEZMRk1Xd2licVNXaXl0eTdGQk9MVDBjUGxtaGEyRzlhT2hiWVRROWpveFJqbDZ5b3NtYWVob2c?oc=5",
-   "date": "2026-12-24T00:26:00.000Z",
-   "publisher": "The Times of India",
-   "lang": "en"
   }
  ],
- "updatedAt": "2026-12-27T14:19:48.018Z"
+ "updatedAt": "2026-12-28T13:02:26.802Z"
 }
