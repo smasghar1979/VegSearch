@@ -3,7 +3,7 @@
  "prevDate": "2026-12-28",
  "today": "2026-12-29",
  "stale": false,
- "generatedAt": "2026-12-29T12:10:02.221Z",
+ "generatedAt": "2026-12-29T15:41:37.920Z",
  "source": {
   "id": "commissioner_karachi",
   "name_en": "Commissioner Karachi Division (Bureau of Supply & Prices / Market Committee)",
@@ -13529,103 +13529,47 @@
   {
    "level": "medium",
    "items": [
-    "banana"
+    "all"
    ],
-   "title_ur": "کیلے کی قیمتوں میں اضافہ",
-   "title_en": "Increase in Banana Prices",
-   "summary_ur": "پاکستان میں ہفتہ وار مہنگائی میں اضافے کے ساتھ کیلے کی قیمتوں میں بھی اضافہ دیکھا گیا ہے۔",
-   "summary_en": "Banana prices have contributed to the rise in weekly inflation in Pakistan.",
+   "title_ur": "سرحدی راستے بند ہونے سے زرعی تجارت متاثر",
+   "title_en": "Border Crossing Closures Affect Agricultural Trade",
+   "summary_ur": "سرحدی راستوں کی بندش سے کسانوں کو بڑا نقصان ہو رہا ہے اور سبزیوں و پھلوں کی نقل و حمل متاثر ہو رہی ہے۔",
+   "summary_en": "Border closures are causing losses to farmers and disrupting cross-border trade of agricultural products.",
    "source_indexes": [
-    31
+    20
    ],
-   "expected_effect_en": "Possible upward pressure on banana prices in local markets.",
-   "expected_effect_ur": "مقامی منڈیوں میں کیلے کی قیمتوں میں ممکنہ اضافہ ہو سکتا ہے۔",
+   "expected_effect_en": "Disruption in cross-border trade could cause temporary supply tightness for imported or exported fresh produce.",
+   "expected_effect_ur": "سرحدی تجارت میں رکاوٹ سے کچھ سبزیوں اور پھلوں کی آمد میں عارضی کمی ہو سکتی ہے۔",
    "sources": [
     {
-     "title": "Electricity, Flour and Bananas Push Weekly Inflation Higher in Pakistan - Bloom Pakistan",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTklNMm1lNWFJaHBQNUJ1Q19rM1BWckhoSTdGQ2xiWmpSTHc1SzdNc0hsZGQtZjVqUXV0VnR3YnNsU1paMHFMUWw2WWN4ODZSTXpuOFptTHRXMDd3S2hnM1dfQjBtcGQ1LVd5NjNNaTlqaUU1aTBVZXY3X1pvM1d6M0lHSW1DSGw5T2FJQm9STG1kUHR0T3BYU0pjeFkxdw?oc=5",
-     "date": "2026-12-25T12:57:36.000Z",
-     "publisher": "Bloom Pakistan",
+     "title": "Punjab Farmers Suffer Irreparable Losses from Crossing Closures - TOLOnews",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Ubmw1ejFyelNLeFVNc00tdWo3QUNNMmJmdVZjYllaUmRlR0VKLVhrZ2swV0d1QnhTeDJ1TzNTQ1dVYVdDci02RnJJU3phckU3QUZ0bWJB?oc=5",
+     "date": "2026-12-26T11:08:49.000Z",
+     "publisher": "TOLOnews",
      "lang": "en"
     }
    ]
   },
   {
-   "level": "medium",
+   "level": "low",
    "items": [
-    "all"
+    "potato"
    ],
-   "title_ur": "ضروری اشیاء کی قیمتوں میں عمومی اضافہ",
-   "title_en": "General Rise in Essential Item Prices",
-   "summary_ur": "پاکستان میں ہفتہ وار مہنگائی میں اضافہ ہوا ہے اور 18 ضروری اشیاء مہنگی ہو گئی ہیں۔",
-   "summary_en": "Weekly inflation in Pakistan has risen, with 18 essential items becoming more expensive.",
+   "title_ur": "پاکستان میں آلو کے بیج کی صلاحیت میں اضافہ",
+   "title_en": "Pakistan Potato Seed Capacity Rises",
+   "summary_ur": "پاکستان میں آلو کے بیج بنانے کی صلاحیت بڑھ گئی ہے اور قیمتیں مستحکم ہیں۔",
+   "summary_en": "Pakistan's potato seed production capacity has increased while prices remain steady.",
    "source_indexes": [
-    12,
-    15,
-    17,
-    21,
-    22,
-    23,
-    27,
-    30
+    5
    ],
-   "expected_effect_en": "Broad inflationary pressure on vegetable and fruit prices in Karachi.",
-   "expected_effect_ur": "کراچی میں سبزیوں اور پھلوں کی قیمتوں پر عمومی مہنگائی کا دباؤ رہے گا۔",
+   "expected_effect_en": "Better seed availability will support stable potato supply and prices in Karachi.",
+   "expected_effect_ur": "بیج کی بہتر دستیابی سے آنے والی فصلوں میں آلو کی رسد اور قیمتیں مستحکم رہیں گی۔",
    "sources": [
     {
-     "title": "Prices of essential kitchen items show rising trend - Business Recorder",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQalQ3Y192NzFycTRTdXYxQVFRbENmSjAwSTZnaTZZYXdEN2ZjRkRUYVcyNENabnN4NUQtWEpOVlBrV0lDbWRBeHU5VndxYjBDbENBSVhXUjQtUmloNmltMW1tUE81d0g4bGw5a09TRGQzSE1RdnR4YnNCR1g0VEp2VGNoaUVRd2tndDhWS3lEZ2lCekRGdlHSAVZBVV95cUxNbGdsVjJaOVhqWmotUlF3VHljU01lNW54MHI4WGNocWVFSTFKa2FGRWxTOW1vdDFPWWR5cEFEbUNZbWdpSGZKRmF4bFRGVW9ZSF9FbEN3dw?oc=5",
-     "date": "2026-12-26T21:08:36.000Z",
-     "publisher": "Business Recorder",
-     "lang": "en"
-    },
-    {
-     "title": "Weekly inflation rises 0.38% as annual rate reaches 9.29% in Pakistan - Minute Mirror",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSXIycW5aMGRlVmJzaHVrWDA2cGJ4cHRoS212cHFOcFB0dTlCRS1UU1RHUDlzY2xEQTFsQjlqeDlET2oyQ2cwd0k4NjlVYVJkdGFJT1FFMGJISUhtdzdJaXBHaHctTkRicGQtX3dVVmE4QTMybjRyRXptWmlMSmtSTnF4NDMxZVNLbS1KWnBhclZ2T2MyczhWRWU3eF9UU2tKME9KWk5n?oc=5",
-     "date": "2026-12-26T13:03:14.000Z",
-     "publisher": "Minute Mirror",
-     "lang": "en"
-    },
-    {
-     "title": "Pakistan Inflation hits 9.29pc as Flour, LPG and Electricity Prices Skyrocket - Pakistan Observer",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVU9VbWFVMmhHSlNYMm85aURFOE12U1ljR3lYODlENnRDQzFITEVTN0wydjdQQUJfUkZpRVdjYXJuSFpHbWFqOGlZMHByLTBZQVplazVzVHM1Wl9iUGtvWjNaUTNvemRRWFF6ejVJY0lhdEZhcThkRjMzbVVydkVkaDhtdUt0MHk3UGVoamEybmdaWnFhVjNmTWdJWmxORlZXV0c0?oc=5",
-     "date": "2026-12-26T11:43:20.000Z",
-     "publisher": "Pakistan Observer",
-     "lang": "en"
-    },
-    {
-     "title": "Weekly inflation rises 0.38pc, annual rate hits 9.29pc - Pakistan Observer",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYjZwM19JT3hjSzFfYlRXX1JNd3FtaWpBMDY3RHAwR2VSdFNKSWdPblJmOXF1NWs0Sm5Xai1TZC1kcENVejNuMDNLYlJQMmE3VkVLQ01tOHExNUt3TkF6RElJQjEwLUZyY3JJNTV1M2NGX0pUanJTZllpbFgzQWd6ZzFxa3o?oc=5",
-     "date": "2026-12-26T07:39:35.000Z",
-     "publisher": "Pakistan Observer",
-     "lang": "en"
-    },
-    {
-     "title": "Inflation Rises Again in Pakistan: 18 Essential Items Become More Expensive - MM News",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeGlUbzlaZXBJNVZhVWE3VkRaekhDdWk1Mzd3dVJUMDRDMzdOX3ItLWRWMWZOcU5UZl9KaVZ0bkQ0emx1U3JCWk9VMXItenhJUGJIb1VjOXpTQnVvRjI3T3NnaHh4RURyMWNHMVV1M2hLVW1XQlpkcTZSeE9IcHhEeW1nU0lQOGVOUWxITUU4SVJFc1pVYlZfVQ?oc=5",
-     "date": "2026-12-26T07:24:56.000Z",
-     "publisher": "MM News",
-     "lang": "en"
-    },
-    {
-     "title": "Pakistan’s weekly inflation rises 0.38% after six-week decline, annual SPI hits 9.29% - Profit by Pakistan Today",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPT18yMUFDeTRheFVzU3l0YXVwaWpzblR1S0JqSjNJZVEyQWs5Rk0zb1B4WVdCMUpjcmxYYnZIQ0NSTjc1TVJ6dktRZkgtdjU5a0J4WnNncGs3VTdtNDkwZXJMV3FPWERualBLM3ZpRVYzYWpCUi1SVTZzMHdtVTdvaWIxUWYtZVBKUmJ5SUoxWXh1d0p4aS1iWnZKZHFVc0wxR0hNRmxzdkg1NDFKbkxGUFF5dmJucFN0ankxQ0c0cGpqYUpVeVF3aFg1bGd4VDhTTjRoZmNQSQ?oc=5",
-     "date": "2026-12-26T03:43:57.000Z",
-     "publisher": "Profit by Pakistan Today",
-     "lang": "en"
-    },
-    {
-     "title": "Weekly inflation rises 0.38pc, annual rate reaches 9.29pc: PBS - Dunya News",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcXVZc2tndVplZFJSZ1RWU2VyZDl2YTEtenRydEoySlIxU1Ytengxa1NZNGYwUzkxRkYwWDhmaDdYOU5WaGhETFVaeUQyejRTTGd1ODhxMHlUdWE0STh0SU9WN0NrV0VialFPbVFSY0cxQmNGUU8ycTBhTHh3allzaDVEV0UwREJ5RVJ4X0FvUk5hc2xBNTZrUEd1WUhrR1hHem01ZtIBVkFVX3lxTE9CWXZHQ1NoSnYwNzFLUlFiRExTdzRoUmw1U3ZDSW5ZdDdtYWVfTUVsSWJSbFRQcFNJb3hkOXRfV3hIcGsyYlFWaS1WeVMzWXFNTi01THdB?oc=5",
-     "date": "2026-12-25T20:26:15.000Z",
-     "publisher": "Dunya News",
-     "lang": "en"
-    },
-    {
-     "title": "Pakistan’s Weekly Inflation Rises 0.38% in Week Ended Dec. 24 - UrduPoint",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTGJYcFJHVGI0WGpVYnFaOG1fS3kyektFcC1fM3Q0SC1aTDRPR3BKYThlV0ZUVkdDMVNIM3ZwLXVZMkl0aGlORkRGcFpJbTJaT3YwZGhWS2ktWVVOTzE5RUhRMG9ZUmY2bEdzNEptb2JHa1VrbUJnQ0hUT2p5ck5jLXpwM2ZNZThxTnRWQkVKWW9od2l3?oc=5",
-     "date": "2026-12-25T14:56:56.000Z",
-     "publisher": "UrduPoint",
+     "title": "Potato Prices Steady, Pakistan Seed Capacity Rises, 28 Dec 2026 - CMB News",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPc3NfS2FINHBUTW4wbGZQQWtxcGVzZzd1M1c5aDMxYTllSzd6dDZfODlqREduckFSZnBlT1pqRmk2c0NEUFhqd2ZxTkt6T29kNzVRQ2FzZVlFMWZWcTYzYTc2TFJvUnNBV2FxNUo2U2F2ckhWR2dUcUJnaEJnclRQU2p2MWVaYm1ZeU1lbkQ5cW1SVHAxbHZn?oc=5",
+     "date": "2026-12-28T08:10:30.000Z",
+     "publisher": "CMB News",
      "lang": "en"
     }
    ]
@@ -13633,86 +13577,79 @@
  ],
  "news": [
   {
-   "title": "Prices of essential kitchen items show rising trend - Business Recorder",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQalQ3Y192NzFycTRTdXYxQVFRbENmSjAwSTZnaTZZYXdEN2ZjRkRUYVcyNENabnN4NUQtWEpOVlBrV0lDbWRBeHU5VndxYjBDbENBSVhXUjQtUmloNmltMW1tUE81d0g4bGw5a09TRGQzSE1RdnR4YnNCR1g0VEp2VGNoaUVRd2tndDhWS3lEZ2lCekRGdlHSAVZBVV95cUxNbGdsVjJaOVhqWmotUlF3VHljU01lNW54MHI4WGNocWVFSTFKa2FGRWxTOW1vdDFPWWR5cEFEbUNZbWdpSGZKRmF4bFRGVW9ZSF9FbEN3dw?oc=5",
-   "date": "2026-12-26T21:08:36.000Z",
-   "publisher": "Business Recorder",
+   "title": "Over 200 tonnes of Afghan onions exported to Iran - Pajhwok Afghan News",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOU3pQSWVZUjFLMHg1WTQ4RnNfeXRXSVFKV3JnNGRVSGNMbkVFMFVGdVhIZnY4bUQzai05c2RPMTBkY2FKcjctQm1rV0ZtMTJiM193cXpxcnFFU01OWkRFZkdCbnV2OFkyTWJxOVVCZW5Ga0hXNmhxNURfZlBybkRZSDNfblc4X21y?oc=5",
+   "date": "2026-12-29T06:59:39.000Z",
+   "publisher": "Pajhwok Afghan News",
    "lang": "en"
   },
   {
-   "title": "Weekly inflation rises 0.38% as annual rate reaches 9.29% in Pakistan - Minute Mirror",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSXIycW5aMGRlVmJzaHVrWDA2cGJ4cHRoS212cHFOcFB0dTlCRS1UU1RHUDlzY2xEQTFsQjlqeDlET2oyQ2cwd0k4NjlVYVJkdGFJT1FFMGJISUhtdzdJaXBHaHctTkRicGQtX3dVVmE4QTMybjRyRXptWmlMSmtSTnF4NDMxZVNLbS1KWnBhclZ2T2MyczhWRWU3eF9UU2tKME9KWk5n?oc=5",
-   "date": "2026-12-26T13:03:14.000Z",
-   "publisher": "Minute Mirror",
+   "title": "Potato Prices Fall in India, 29 Dec 2026: EUR 0.68/kg FCA - CMB News",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSDAxRHRFLU9PSzBSOWF6WHNOTzRRSUdNdzNXc1g1SGxwUi1sSDlMV0RhNUJuS212Mzd1UkJ1ZG5QOXdBd01lY0RrQnZrUlJxZnJFOVZtcTB6M3N5R29NYlNqMXEwbFZVMWJUVEVhNEdRTUNvRVdZTmFFb09uYldQcU51X0pFQQ?oc=5",
+   "date": "2026-12-29T05:39:19.000Z",
+   "publisher": "CMB News",
    "lang": "en"
   },
   {
-   "title": "Pakistan Inflation hits 9.29pc as Flour, LPG and Electricity Prices Skyrocket - Pakistan Observer",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVU9VbWFVMmhHSlNYMm85aURFOE12U1ljR3lYODlENnRDQzFITEVTN0wydjdQQUJfUkZpRVdjYXJuSFpHbWFqOGlZMHByLTBZQVplazVzVHM1Wl9iUGtvWjNaUTNvemRRWFF6ejVJY0lhdEZhcThkRjMzbVVydkVkaDhtdUt0MHk3UGVoamEybmdaWnFhVjNmTWdJWmxORlZXV0c0?oc=5",
-   "date": "2026-12-26T11:43:20.000Z",
-   "publisher": "Pakistan Observer",
+   "title": "Potato Prices Steady, Pakistan Seed Capacity Rises, 28 Dec 2026 - CMB News",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPc3NfS2FINHBUTW4wbGZQQWtxcGVzZzd1M1c5aDMxYTllSzd6dDZfODlqREduckFSZnBlT1pqRmk2c0NEUFhqd2ZxTkt6T29kNzVRQ2FzZVlFMWZWcTYzYTc2TFJvUnNBV2FxNUo2U2F2ckhWR2dUcUJnaEJnclRQU2p2MWVaYm1ZeU1lbkQ5cW1SVHAxbHZn?oc=5",
+   "date": "2026-12-28T08:10:30.000Z",
+   "publisher": "CMB News",
    "lang": "en"
   },
   {
-   "title": "Weekly inflation rises 0.38pc, annual rate hits 9.29pc - Pakistan Observer",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYjZwM19JT3hjSzFfYlRXX1JNd3FtaWpBMDY3RHAwR2VSdFNKSWdPblJmOXF1NWs0Sm5Xai1TZC1kcENVejNuMDNLYlJQMmE3VkVLQ01tOHExNUt3TkF6RElJQjEwLUZyY3JJNTV1M2NGX0pUanJTZllpbFgzQWd6ZzFxa3o?oc=5",
-   "date": "2026-12-26T07:39:35.000Z",
-   "publisher": "Pakistan Observer",
+   "title": "Bangladesh joins 4th International Food and Agriculture Exhibition in Karachi - New Age BD",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBOY3QzcFRkd1VVeVhUMG1JcGF5MW53SmtzRzRJeHd5SHF1eEp3WTBWVnpXaTE3UjNwS2RsbXVoeWo2LUNNQzZpcHMwV0JPUlAtNnZxbVhRcmpRWnI2cjlYUzBKRUw3UDBEcC1peVBzYUZEV2g4S2ZTeA?oc=5",
+   "date": "2026-12-26T17:34:35.000Z",
+   "publisher": "New Age BD",
    "lang": "en"
   },
   {
-   "title": "Inflation Rises Again in Pakistan: 18 Essential Items Become More Expensive - MM News",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeGlUbzlaZXBJNVZhVWE3VkRaekhDdWk1Mzd3dVJUMDRDMzdOX3ItLWRWMWZOcU5UZl9KaVZ0bkQ0emx1U3JCWk9VMXItenhJUGJIb1VjOXpTQnVvRjI3T3NnaHh4RURyMWNHMVV1M2hLVW1XQlpkcTZSeE9IcHhEeW1nU0lQOGVOUWxITUU4SVJFc1pVYlZfVQ?oc=5",
-   "date": "2026-12-26T07:24:56.000Z",
-   "publisher": "MM News",
+   "title": "Punjab Farmers Suffer Irreparable Losses from Crossing Closures - TOLOnews",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Ubmw1ejFyelNLeFVNc00tdWo3QUNNMmJmdVZjYllaUmRlR0VKLVhrZ2swV0d1QnhTeDJ1TzNTQ1dVYVdDci02RnJJU3phckU3QUZ0bWJB?oc=5",
+   "date": "2026-12-26T11:08:49.000Z",
+   "publisher": "TOLOnews",
    "lang": "en"
   },
   {
-   "title": "Pakistan’s weekly inflation rises 0.38% after six-week decline, annual SPI hits 9.29% - Profit by Pakistan Today",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPT18yMUFDeTRheFVzU3l0YXVwaWpzblR1S0JqSjNJZVEyQWs5Rk0zb1B4WVdCMUpjcmxYYnZIQ0NSTjc1TVJ6dktRZkgtdjU5a0J4WnNncGs3VTdtNDkwZXJMV3FPWERualBLM3ZpRVYzYWpCUi1SVTZzMHdtVTdvaWIxUWYtZVBKUmJ5SUoxWXh1d0p4aS1iWnZKZHFVc0wxR0hNRmxzdkg1NDFKbkxGUFF5dmJucFN0ankxQ0c0cGpqYUpVeVF3aFg1bGd4VDhTTjRoZmNQSQ?oc=5",
-   "date": "2026-12-26T03:43:57.000Z",
-   "publisher": "Profit by Pakistan Today",
+   "title": "Onion Prices Fall By Rs. 500 Per Quintal - INDToday",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQURBb3JqN1M4aVRqWEROaGJpYlZUMDZtVWNvcnpqRGdnM0kwS1NMdHFUa3Qyb1NiVm9FUmdvUGFqTmtFTm9aVVhNTUU2WTNHQVl1amV6RTQ0MHhYc0E2NFN2WTg1Q2h6N2cwZ01JUDhxaFZUZEhYVU4zYVMyalV5YUlaYzVGRS0yT2xGWWUzUmdQVThRMlZuZndMVzNoeDB5R24zdW1tTHh3V0RMQm42djdpWWV2YVQ5enBXZ1lhR2d3UEdJemV3UnhFS1ZVNW9WbG5EUG1zNEtBaDFD?oc=5",
+   "date": "2026-12-26T09:24:40.000Z",
+   "publisher": "INDToday",
    "lang": "en"
   },
   {
-   "title": "Weekly inflation rises 0.38pc, annual rate reaches 9.29pc: PBS - Dunya News",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcXVZc2tndVplZFJSZ1RWU2VyZDl2YTEtenRydEoySlIxU1Ytengxa1NZNGYwUzkxRkYwWDhmaDdYOU5WaGhETFVaeUQyejRTTGd1ODhxMHlUdWE0STh0SU9WN0NrV0VialFPbVFSY0cxQmNGUU8ycTBhTHh3allzaDVEV0UwREJ5RVJ4X0FvUk5hc2xBNTZrUEd1WUhrR1hHem01ZtIBVkFVX3lxTE9CWXZHQ1NoSnYwNzFLUlFiRExTdzRoUmw1U3ZDSW5ZdDdtYWVfTUVsSWJSbFRQcFNJb3hkOXRfV3hIcGsyYlFWaS1WeVMzWXFNTi01THdB?oc=5",
-   "date": "2026-12-25T20:26:15.000Z",
-   "publisher": "Dunya News",
+   "title": "Maharashtra onion farmers threaten protest, seek reopening of Bangladesh market - The Business Standard",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOVZTYzdRTzVaLUNhRUR4bEkzSTM0XzBfREZEenJIQ25iS1p5RHJKY1Nzb045T3p5bFBjb2JzTGJOSnV6bExmcFlJTV9xN1lPbmpNQ0drRVpuakdtUG1jVlFiXzZ2OGdSc3h4Rm1jOURuYVctVktiODJFdldWYnYtZVYwZ0xza3BDbU1hV1hlaVF3a1drLXZZay15cWwzc2RSZjNHNEZEQlhxZm9yci1PeDJjbG05em5zdHRKeDNxc2hadw?oc=5",
+   "date": "2026-12-25T18:54:20.000Z",
+   "publisher": "The Business Standard",
    "lang": "en"
   },
   {
-   "title": "Pakistan’s Weekly Inflation Rises 0.38% in Week Ended Dec. 24 - UrduPoint",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTGJYcFJHVGI0WGpVYnFaOG1fS3kyektFcC1fM3Q0SC1aTDRPR3BKYThlV0ZUVkdDMVNIM3ZwLXVZMkl0aGlORkRGcFpJbTJaT3YwZGhWS2ktWVVOTzE5RUhRMG9ZUmY2bEdzNEptb2JHa1VrbUJnQ0hUT2p5ck5jLXpwM2ZNZThxTnRWQkVKWW9od2l3?oc=5",
-   "date": "2026-12-25T14:56:56.000Z",
-   "publisher": "UrduPoint",
-   "lang": "en"
-  },
-  {
-   "title": "Electricity, Flour and Bananas Push Weekly Inflation Higher in Pakistan - Bloom Pakistan",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTklNMm1lNWFJaHBQNUJ1Q19rM1BWckhoSTdGQ2xiWmpSTHc1SzdNc0hsZGQtZjVqUXV0VnR3YnNsU1paMHFMUWw2WWN4ODZSTXpuOFptTHRXMDd3S2hnM1dfQjBtcGQ1LVd5NjNNaTlqaUU1aTBVZXY3X1pvM1d6M0lHSW1DSGw5T2FJQm9STG1kUHR0T3BYU0pjeFkxdw?oc=5",
-   "date": "2026-12-25T12:57:36.000Z",
-   "publisher": "Bloom Pakistan",
+   "title": "Maharashtra Farmers Warn of Protests Over Onion Export Curbs - The Avenue Mail",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMDdFUFdYdnRhb0w1WHg3bTNiRDhJSXNPNUVCeGxMTkdNNTFyeEloRm1NNS1UNzlCbXlRTHBCSTVpdjFVQlhKR254SVBqRjAtdWk4RTRnd0xHeW4zYWxianRGQ1pvQ3p4ZGQzZXMxdHpFd3prVFRTTXQ1NFRZQ051eUY4NmN3ZF9yVkEw0gGQAUFVX3lxTE5kV3NkSHBpbk1USTU0bXpHWGY0TVR0d01WYWppbkw3M0pvVUFOeC1OcGhNTEYtSTZvanFpWnZyUFRJQlpjNE1La3FxT1AwSVJpV0dsdEwzSlF6MV9aa28tRzZJakE4LTFyT3FZT3QwVEIyRHpoQTEwVXJCc2N3cTNpUDBXdHl6Tm9jcTNXcEpUbQ?oc=5",
+   "date": "2026-12-25T17:33:48.000Z",
+   "publisher": "The Avenue Mail",
    "lang": "en"
   }
  ],
  "report": {
-  "summary_ur": "آج منڈی میں آلو، پیاز اور ٹماٹر کے دام مستحکم رہے، جبکہ کھیرے کی قیمت میں تیزی دیکھی گئی۔ دوسری طرف فروٹر اور کیلے سمیت زیادہ تر پھل کل کے مقابلے میں سستے فروخت ہو رہے ہیں۔ مجموعی طور پر سبزیوں میں ملا جلا رجحان اور پھلوں میں مندی کا اثر رہا۔",
-  "summary_en": "Today in the market, staples like potatoes, onions, and tomatoes held steady, while cucumber prices saw a sharp spike. On the fruit side, items like fruiter and bananas became significantly cheaper compared to yesterday. Overall, vegetables showed mixed trends while fruits experienced price drops.",
+  "summary_ur": "آج کراچی سبزی منڈی میں فروٹر اور قندھاری انار سمیت کئی پھلوں کے ریٹ نمایاں طور پر کم ہوئے۔ سبزیوں میں کھیرے کی قیمت میں تیز اضافہ دیکھا گیا جبکہ آلو اور پیاز مستحکم رہے۔ بارڈر بندش کی وجہ سے مال کی آمد متاثر ہونے کا خدشہ ہے۔",
+  "summary_en": "Today in Karachi Sabzi Mandi, prices for several fruits including Fruiter and Kandhari Pomegranate dropped significantly. On the vegetable side, Cucumber saw a sharp price increase while Potato and Onion stayed stable. Potential border closures may affect produce supply soon.",
   "points_ur": [
-   "کھیرے (درجہ اول) کے نرخ 69 روپے سے اچانک بڑھ کر 115 روپے فی کلو ہو گئے (66.7% اضافہ)۔",
-   "فروٹر کی قیمت میں بڑی گراوٹ آئی جو 238 روپے سے کم ہو کر 120 روپے فی درجن ہو گیا۔",
-   "آلو 34 روپے اور پیاز 69 روپے فی کلو پر بغیر کسی تبدیلی کے برقرار رہے۔",
-   "کیلا سستا ہو کر 89 روپے فی درجن پر آ گیا ہے، مگر مارکیٹ میں جلد ریٹ بڑھنے کا امکان ظاہر کیا گیا ہے۔"
+   "کھیرا درجہ اول کا ریٹ 66.7 فیصد اضافے کے ساتھ 115 روپے فی کلو ہو گیا۔",
+   "فروٹر فی درجن کی قیمت 49.6 فیصد کم ہو کر 120 روپے ہو گئی۔",
+   "پھول گوبھی اور کھیرے کے ریٹ پچھلے 7 دنوں سے مسلسل اوپر جا رہے ہیں۔",
+   "سرحدی راستوں کی بندش سے باہر سے آنے والے مال کی سپلائی متاثر ہو سکتی ہے۔"
   ],
   "points_en": [
-   "Cucumber (Grade 1) surged sharply by 66.7%, rising from 69 to 115 PKR/kg.",
-   "Fruiter saw a steep drop, falling nearly 50% from 238 to 120 PKR/dozen.",
-   "Staples remained steady with potato at 34 PKR/kg and onion at 69 PKR/kg.",
-   "Bananas dropped to 89 PKR/dozen, but risk alerts point to possible upward pressure soon."
+   "Cucumber Grade 1 jumped by 66.7% today to reach Rs 115/kg.",
+   "Fruiter prices dropped sharply by 49.6% down to Rs 120 per dozen.",
+   "Cauliflower and Cucumber have shown a strong upward trend over the last 7 days.",
+   "Border crossing closures could cause supply tightness for imported items."
   ],
-  "advice_ur": "کیلے کے دام عارضی طور پر کم ہونے کا فائدہ اٹھا سکتے ہیں، جبکہ مہنگے کھیرے کی خریداری ضرورت کے مطابق ہی رکھیں۔",
-  "advice_en": "Consider lifting bananas while rates are temporarily low, but buy cucumbers conservatively due to high risk of price correction."
+  "advice_ur": "فروٹر جیسے سستے ہونے والے پھلوں پر دھیان دیں لیکن کھیرے جیسی مہنگی سبزیوں کا زیادہ اسٹاک کرنے سے گریز کریں۔",
+  "advice_en": "Take advantage of lower fruit prices like Fruiter, but be cautious with stocking high-priced items like Cucumber."
  },
  "snapshots": [
   "2026-11-19",
