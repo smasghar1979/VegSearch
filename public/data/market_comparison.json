@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-29T09:48:38.205Z",
+  "generated_at": "2026-12-29T13:50:55.851Z",
   "date_pkt": "2026-12-29",
-  "run_at_pkt": "29 Dec, 2:48 pm PKT",
+  "run_at_pkt": "29 Dec, 6:50 pm PKT",
   "store_order": [
     "carrefour",
     "metro",
@@ -493,7 +493,7 @@
           "last_checked_date": "2026-12-29",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-29",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "bottle_gourd": {
           "id": "bottle_gourd",
@@ -545,7 +545,7 @@
           "last_checked_date": "2026-12-29",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-29",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "cabbage": {
           "id": "cabbage",
@@ -597,7 +597,7 @@
           "last_checked_date": "2026-12-29",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-29",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "garlic_local": {
           "id": "garlic_local",
@@ -649,7 +649,7 @@
           "last_checked_date": "2026-12-29",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-29",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "brinjal": {
           "id": "brinjal",
@@ -662,7 +662,7 @@
           "last_checked_date": "2026-12-29",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-29",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "taro": {
           "id": "taro",
@@ -714,7 +714,7 @@
           "last_checked_date": "2026-12-29",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-29",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "banana": {
           "id": "banana",
@@ -753,7 +753,7 @@
           "last_checked_date": "2026-12-29",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-29",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "apple": {
           "id": "apple",
@@ -766,7 +766,7 @@
           "last_checked_date": "2026-12-29",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-29",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "kiwi": {
           "id": "kiwi",
@@ -779,7 +779,7 @@
           "last_checked_date": "2026-12-29",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-29",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "melon": {
           "id": "melon",
@@ -805,7 +805,7 @@
           "last_checked_date": "2026-12-29",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-29",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "guava": {
           "id": "guava",
@@ -831,7 +831,7 @@
           "last_checked_date": "2026-12-29",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-29",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "strawberry": {
           "id": "strawberry",
@@ -900,12 +900,12 @@
         },
         "pineapple": {
           "id": "pineapple",
-          "raw_name": "Del Monte - Pineapple Slices (822g)",
-          "price": 1374.7,
-          "unit": "kg",
-          "raw_price": 1130,
-          "pack_unit": "822g",
-          "original_pack_label": "Rs. 1130 / 822g",
+          "raw_name": "Nestle - Pineapple (1Ltr)",
+          "price": 525,
+          "unit": "piece",
+          "raw_price": 525,
+          "pack_unit": "1 pc",
+          "original_pack_label": "Rs. 525 / 1 pc",
           "last_checked_date": "2026-12-29",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-29",
@@ -1112,7 +1112,7 @@
           "last_checked_date": "2026-12-29",
           "site_reported_date": null,
           "price_last_changed_date": "2026-12-29",
-          "status": "updated_today"
+          "status": "unchanged"
         },
         "guava": {
           "id": "guava",
