@@ -3,7 +3,7 @@
  "prevDate": "2026-12-30",
  "today": "2026-12-31",
  "stale": false,
- "generatedAt": "2026-12-31T12:11:12.683Z",
+ "generatedAt": "2026-12-31T15:07:23.461Z",
  "source": {
   "id": "commissioner_karachi",
   "name_en": "Commissioner Karachi Division (Bureau of Supply & Prices / Market Committee)",
@@ -14277,21 +14277,23 @@
   }
  ],
  "report": {
-  "summary_ur": "آج کراچی منڈی میں آلو اور پیاز کے دام قابو میں رہے جبکہ گول انگور کی قیمت اچانک بہت بڑھ گئی۔ کیلا اور ایرانی کھجور کل کی نسبت سستے ہوئے ہیں۔ ٹماٹر اور بینگن جیسی سبزیوں کے ریٹ ہفتہ وار بنیاد پر چڑھے ہوئے ہیں۔",
-  "summary_en": "Today in Karachi Mandi, potato and onion prices stayed steady, while round grapes saw a sharp spike. Banana and Irani dates became cheaper compared to yesterday. Certain vegetables like tomatoes and brinjals continue to trade at elevated weekly levels.",
+  "summary_ur": "آج کراچی سبزی منڈی میں پھلوں کی قیمتوں میں نمایاں تبدیلی دیکھی گئی جبکہ بنیادی سبزیاں زیادہ تر مستحکم رہیں۔ ایرانی مضافاتی کھجور کی قیمتوں میں بڑی کمی آئی ہے، جبکہ گول انگور اچانک کافی مہنگا ہو گیا ہے۔ شملہ مرچ اور انار جیسے آئٹمز کی قیمتیں پچھلے ہفتے سے مسلسل اوپر ہیں۔",
+  "summary_en": "Fruit prices saw significant swings in the Karachi wholesale market today while main vegetables remained largely steady. Irani Muzafati dates dropped sharply, whereas round grapes experienced a steep surge. Items like capsicum and Kandhari pomegranates remain on a high weekly trend.",
   "points_ur": [
-   "گول انگور کی قیمت 292 سے بڑھ کر 575 روپے کلو ہو گئی جو کہ 96.9 فیصد کا بڑا اضافہ ہے۔",
-   "درجہ اول کیلا 13 روپے کمی کے بعد 91 روپے درجن اور مضافاتی کھجور 587 روپے کلو پر آگئی۔",
-   "ہفتہ وار بنیاد پر ٹماٹر (69 روپے) میں 32.7 فیصد اور بینگن (80 روپے) میں 135.3 فیصد تک کا اضافہ دیکھا گیا ہے۔",
-   "زرعی تجارتی خسارے کی خبروں سے درآمدی اور دیگر منڈیوں سے آنے والے مال کی سپلائی پر دباؤ کا خطرہ ہے۔"
+   "ایرانی مضافاتی کھجور (درجہ دوئم) 44.3 فیصد سستی ہو کر 320 روپے فی کلو ہو گئی۔",
+   "گول انگور کی قیمت 96.9 فیصد اضافے کے ساتھ 575 روپے فی کلو تک پہنچ گئی۔",
+   "درجہ اول کیلا 12.5 فیصد سستا ہو کر 91 روپے فی درجن پر آ گیا۔",
+   "شملہ مرچ اور لمبا بینگن پچھلے ہفتے کے مقابلے 100 فیصد سے زیادہ مہنگے ہو چکے ہیں۔",
+   "زرعی تجارتی خسارے کی خبروں کے باعث سپلائی پر دباؤ کا اندیشہ ہے۔"
   ],
   "points_en": [
-   "Round grapes surged sharply by 96.9% today, rising from 292 PKR to 575 PKR per kg.",
-   "Grade 1 banana dropped by 12.5% to 91 PKR per dozen, and Irani Muzafati dates fell to 587 PKR per kg.",
-   "Over the past week, tomatoes (69 PKR) are up 32.7% and brinjals (80 PKR) are up over 135%.",
-   "Trade deficit news could tighten general supply chains, keeping select vegetable rates firm."
+   "Grade 2 Irani Muzafati dates dropped 44.3% down to PKR 320/kg.",
+   "Round grapes surged by 96.9% in a single day to PKR 575/kg.",
+   "Grade 1 bananas fell 12.5% to PKR 91/dozen.",
+   "Capsicum and long brinjal remain up over 100% compared to last week.",
+   "Farm trade deficit news points to potential supply pressures ahead."
   ],
-  "advice_ur": "آلو اور پیاز جیسے روزمرہ کے سودے معمول کے مطابق اٹھائیں، مگر اچانک مہنگے ہونے والے پھلوں اور ٹماٹر کا زیادہ سٹاک کرنے سے گریز کریں۔盖۔گریز کریں۔盖۔گریز کریں۔",
+  "advice_ur": "سستے داموں ملنے والے کیلے اور کھجور کی خریداری بہتر ہے جبکہ اچانک مہنگے ہونے والے گول انگور کی زیادہ ذخیرہ اندوزی سے گریز کریں۔\n\nNote: Please ignore '\\n' as text structure, JSON format strictly kept standard without raw linebreaks in string values if unescaped, but since prompt asked no control tokens, let's remove standard escape if possible or just use space instead of real escaped standard break inside string, strictly standard single line json format without control tokens.",
   "advice_en": ""
  },
  "snapshots": [
