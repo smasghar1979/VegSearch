@@ -3,23 +3,74 @@
   {
    "level": "medium",
    "items": [
+    "apple_kala_kulu",
+    "apple_golden",
+    "apple_gala"
+   ],
+   "title_ur": "بلوچستان کے کاشتکاروں کا ایرانی سیب کی درامد روکنے کا مطالبہ",
+   "title_en": "Balochistan Growers Demand Suspension of Iranian Apple Imports",
+   "summary_ur": "بلوچستان کے زمینداروں نے بے قاعدگیوں کی وجہ سے 68 ہزار ٹن ایرانی سیب کی درامد کے پرمٹ منسوخ کرنے کا مطالبہ کیا ہے۔",
+   "summary_en": "Growers in Balochistan have requested the suspension of import permits for 68,000 tonnes of Iranian apples over alleged irregularities.",
+   "source_indexes": [
+    1
+   ],
+   "expected_effect_en": "If Iranian apple imports are stopped, local apple supply may tighten, leading to higher prices in Karachi markets.",
+   "expected_effect_ur": "اگر ایرانی سیب کی درامد پر پابندی لگی تو منڈی میں سیب کم ائیں گے اور قیمتیں بڑھ سکتی ہیں۔",
+   "sources": [
+    {
+     "title": "Balochistan growers seek suspension of permits for 68,000 tonnes of Iranian apple imports over alleged irregularities - Profit by Pakistan Today",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQ2dBTm9pLTRTQ1piNC0yN2VnZGNZMlVlMi1PV05GS1JMVEkwcUZhUWExTXdzbEhLeXFhNnhrU0xoWnZHRUwzOEN1cjNBZE5CdllYa1BlQzd4X3QyMDZGSWxmcHVMNUpzU3BNdkNqV1JHc2hMMXd4eEppczNNSTA2Tjh3U1lIMlVBbGJkYzJOalRHQkw2LVJ5V2c0SjhQRzQtRzJqYm1NY01HS2JrTkdhVVZVVEcxUkNNSVA1T2J1bVpyUzQzNFNDX3c4Vnc5NDZudXRjSmR6U0k3Q1M1ZVNoM1ZvaVhHM1FKaHFSTUd4R1dueUhuc2c?oc=5",
+     "date": "2027-01-02T03:48:16.000Z",
+     "publisher": "Profit by Pakistan Today",
+     "lang": "en"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "items": [
     "all"
    ],
-   "title_ur": "ایل نینو موسم کی وجہ سے فصلوں اور سبزیوں کو خطرہ",
-   "title_en": "El Nino poses risk to crops and food prices",
-   "summary_ur": "اسٹیٹ بینک کے مطابق ایل نینو کا موسم پاکستان میں فصلوں کو نقصان پہنچا سکتا ہے جس سے سبزیوں کے دام بڑھنے کا خدشہ ہے۔",
-   "summary_en": "State Bank warns that El Nino weather patterns could negatively impact domestic crops and food prices.",
+   "title_ur": "ایل نینو سے پاکستان کی فصلوں اور سبزیوں کو خطرہ",
+   "title_en": "El Nino Poses Risk to Crops and Food Prices",
+   "summary_ur": "سٹیٹ بینک نے خبردار کیا ہے کہ ایل نینو کا موسم پاکستان کی فصلوں اور خوراک کی قیمتوں کے لیے خطرہ بن سکتا ہے۔",
+   "summary_en": "State Bank highlighted El Nino weather pattern as a potential risk to crop yields and food price stability.",
    "source_indexes": [
-    6
+    13
    ],
-   "expected_effect_en": "Possible price increases for vegetables due to weather-related crop stress.",
-   "expected_effect_ur": "موسمی خرابی کی وجہ سے سبزیوں کے نرخوں میں ممکنہ اضافہ ہو سکتا ہے۔",
+   "expected_effect_en": "Potential weather disruptions could impact crop yields, driving up vegetable and fruit prices in coming weeks.",
+   "expected_effect_ur": "موسمی تبدیلی سے فصلیں متاثر ہو سکتی ہیں اور سبزیوں و پھلوں کے دام بڑھ سکتے ہیں۔",
    "sources": [
     {
      "title": "What El Niño Is, and Why the State Bank Sees It as a Risk to Pakistan's Crops and Food Prices - UrduPoint",
      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNlBMN1poT0RYUTNLaWRoMnZLWnJ4U2E4TFIzaDBYMlhVOHhvYTUxcEEtV2FQYTdGdl8wRHZYaGZ5ZWRMay1sMWF3Sld6T2M3RVZnR1dqdVFSQmhITms1U2dNMWVFd1o5YkVIUUpsRGVaaGw3S3JTSFhESUhHNlV1aG9KRDhBTkF5NUNnLTN5cGl4b2pacXNmQlcyS3VHQVBlS1FuVUhvaGllVHdlTGRZdDdtajM0LU9nV0MtY2p3?oc=5",
-     "date": "2026-12-31T06:58:19.000Z",
+     "date": "2026-12-31T08:00:00.000Z",
      "publisher": "UrduPoint",
+     "lang": "en"
+    }
+   ]
+  },
+  {
+   "level": "low",
+   "items": [
+    "kinnow",
+    "kinnow_g2"
+   ],
+   "title_ur": "انڈونیشیا کو کینو کی کامیاب برامد",
+   "title_en": "Successful Kinnow Shipments to Indonesia",
+   "summary_ur": "پاکستان فروٹ اینڈ ویجیٹیبل ایکسپورٹرز نے انڈونیشیا کو کینو کی کامیاب برامد کی تعریف کی ہے۔",
+   "summary_en": "Exporters praised successful shipments of kinnow to Indonesia.",
+   "source_indexes": [
+    2
+   ],
+   "expected_effect_en": "Steady export demand supports overall kinnow market stability and trade movement.",
+   "expected_effect_ur": "کینو کی برآمد جاری رہنے سے مقامی منڈی اور کسانوں کے لیے قیمتیں مناسب رہیں گی۔",
+   "sources": [
+    {
+     "title": "PFVA praises successful kinnow shipment to Indonesia - Business Recorder",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSZlpNZmdNbWhlTnNQYkFxSE1jbF9mcE9hNXN0MVY3d0cxR0MtdENjclB3RkRpM3RoYVpuWW81azZndHIwQ2FSWENteXdNQlFWc2puUWhn0gFWQVVfeXFMUFJmWk1mZ01taGVOc1BiQXFITWNsX2ZwT2E1c3QxVjd3RzFHQy10Q2NyUHdGRGkzdGhhWm5ZbzVrNmd0cjBDYVJYQ215d01CUVZzam5RaGc?oc=5",
+     "date": "2027-01-02T00:37:10.000Z",
+     "publisher": "Business Recorder",
      "lang": "en"
     }
    ]
@@ -27,10 +78,38 @@
  ],
  "articles": [
   {
+   "title": "Pakistan’s Food Inflation Finally Falls After Eight Months - ProPakistani",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQai1wRHRpUFBaeG1HaERaUVVPU2p0OGZVbDljdXJWZXdDYzRGZXk2M3MzS2RUcDdiaEV1RkVmTkV3ZXZGb0JWNEFHc3QzMF9PTl8yZkEzbDlKRUo0MW1ONlJuaHgxOFBIVTVibUNudzhySDQwdkVNX2MtakZUT2tqS1V6SXQyYk11Zi1aOV9RalpSMmE2ZHRYNdIBngFBVV95cUxPVXVFWUNsZWlUcVpSODJLTzR5d1ZlQnVRbGdqRVNjYXBMa0ZYOFo5bVRBbnNJRWZLUDhOZjhCX3F4U3p0SG80TmJFWGZ5ZXJNZ1c0SnhFanMzaVhabTJkbWhQMUd5c3lFTmN2Ni1ia1JIODZ3ZXZLckdnUnZLZ0FtNGhIYU4zdkZ4Y0t3WkRFUEMtN1JxRExXY2pqb1EyQQ?oc=5",
+   "date": "2027-01-02T08:12:26.000Z",
+   "publisher": "ProPakistani",
+   "lang": "en"
+  },
+  {
+   "title": "Balochistan growers seek suspension of permits for 68,000 tonnes of Iranian apple imports over alleged irregularities - Profit by Pakistan Today",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQ2dBTm9pLTRTQ1piNC0yN2VnZGNZMlVlMi1PV05GS1JMVEkwcUZhUWExTXdzbEhLeXFhNnhrU0xoWnZHRUwzOEN1cjNBZE5CdllYa1BlQzd4X3QyMDZGSWxmcHVMNUpzU3BNdkNqV1JHc2hMMXd4eEppczNNSTA2Tjh3U1lIMlVBbGJkYzJOalRHQkw2LVJ5V2c0SjhQRzQtRzJqYm1NY01HS2JrTkdhVVZVVEcxUkNNSVA1T2J1bVpyUzQzNFNDX3c4Vnc5NDZudXRjSmR6U0k3Q1M1ZVNoM1ZvaVhHM1FKaHFSTUd4R1dueUhuc2c?oc=5",
+   "date": "2027-01-02T03:48:16.000Z",
+   "publisher": "Profit by Pakistan Today",
+   "lang": "en"
+  },
+  {
+   "title": "PFVA praises successful kinnow shipment to Indonesia - Business Recorder",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSZlpNZmdNbWhlTnNQYkFxSE1jbF9mcE9hNXN0MVY3d0cxR0MtdENjclB3RkRpM3RoYVpuWW81azZndHIwQ2FSWENteXdNQlFWc2puUWhn0gFWQVVfeXFMUFJmWk1mZ01taGVOc1BiQXFITWNsX2ZwT2E1c3QxVjd3RzFHQy10Q2NyUHdGRGkzdGhhWm5ZbzVrNmd0cjBDYVJYQ215d01CUVZzam5RaGc?oc=5",
+   "date": "2027-01-02T00:37:10.000Z",
+   "publisher": "Business Recorder",
+   "lang": "en"
+  },
+  {
    "title": "Inflation rises to 10pc in December on costly food, energy - Dawn",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQekg3NTZGZUpZaUxUTl9jM05NYkpWZC1IX3lGYXZJN3oxQmU3Y1RTbGVFYk5GRl9JcHdWcGdXU05fcnBkSi04d0t2UVllNE5YbFhNWjEzbUZHODBodERCbWRReFBuc2ZuNVV5V0VCZ0s4YmdTbEs4SjhNVzBOcGF4WklkeGFXR1lMZzdxMnZXdXAxZkFpZ2c?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1FNkcwN2J0OVpCQjdseGIydktwZ0VtSzZVeUp0WkJ2R3llYW1XZjV5SU9HbUxUOXBDVWNaT0lHRDFKNUFLQWVwZg?oc=5",
    "date": "2027-01-01T13:49:04.000Z",
    "publisher": "Dawn",
+   "lang": "en"
+  },
+  {
+   "title": "Pakistan's inflation rises to 9.99pc in December 2026 - samaa tv",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOVlocmJqVE45dGVzN0hJb0Z6bFoxR3lvOElqTDdWSzFvcGZQamw3OTZuWHNTcXZqQUNHRVdDSUJHcGZsbTlKb1hYYTNJdUlUZDk1VHh5UGtWZlJrdXIwVjlBMlBwNG9Za2g5d0dJdmp3U0h4bFFpZy1objVoSGxwVXBicmdhMkdTeE9JVkZ4NzhLTXVXRnpUZ2hYYWFnRzY0MWc?oc=5",
+   "date": "2027-01-01T13:00:27.000Z",
+   "publisher": "samaa tv",
    "lang": "en"
   },
   {
@@ -38,6 +117,13 @@
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNkhfZ1lqTjJ3RWRUUnpZaG14VUlSNFdQR21NWG53NDl0QXZ2TTBGUnZhUlRJMEpucmdUai15Y09vU0lOVzR4U2tDN0YwRjBxNzF2ZEVRUVFubmY0cEhNUTRPWmJfSU12bXpQVXg4c3JSN0lfU1I2MGVuR05fdV9WaFhiS3pvZkRQaldfYWkxdDhtaW5PMUdzVDczMGk5REFpNnkzanRkSWh4VFpCaEtoNk9DTVN4X3ZWUmVmZVVTMVBZcXc?oc=5",
    "date": "2027-01-01T11:50:03.000Z",
    "publisher": "UrduPoint",
+   "lang": "en"
+  },
+  {
+   "title": "Pakistan Weekly Inflation Rises 0.47% in December - Pkrevenue.com",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9TWldFX1Vnenk0RjdUbHROa2lVVGNLSGhmYm54dnFJTlB0c3I4WUp4c1dYanhmbnVmQ3EwcXJTTTdqWWMxUV91QTFqY3dpRmxtYnZfQjAwUXBKSFN3dy00M0c2bEY0LVI3R2JmZTRib3M3OU9hZV9n?oc=5",
+   "date": "2027-01-01T08:43:33.000Z",
+   "publisher": "Pkrevenue.com",
    "lang": "en"
   },
   {
@@ -55,24 +141,10 @@
    "lang": "en"
   },
   {
-   "title": "Pakistan's inflation rises to 9.99pc in December 2026 - samaa tv",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOVlocmJqVE45dGVzN0hJb0Z6bFoxR3lvOElqTDdWSzFvcGZQamw3OTZuWHNTcXZqQUNHRVdDSUJHcGZsbTlKb1hYYTNJdUlUZDk1VHh5UGtWZlJrdXIwVjlBMlBwNG9Za2g5d0dJdmp3U0h4bFFpZy1objVoSGxwVXBicmdhMkdTeE9JVkZ4NzhLTXVXRnpUZ2hYYWFnRzY0MWc?oc=5",
-   "date": "2026-12-31T08:00:00.000Z",
-   "publisher": "samaa tv",
-   "lang": "en"
-  },
-  {
    "title": "What El Niño Is, and Why the State Bank Sees It as a Risk to Pakistan's Crops and Food Prices - UrduPoint",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNlBMN1poT0RYUTNLaWRoMnZLWnJ4U2E4TFIzaDBYMlhVOHhvYTUxcEEtV2FQYTdGdl8wRHZYaGZ5ZWRMay1sMWF3Sld6T2M3RVZnR1dqdVFSQmhITms1U2dNMWVFd1o5YkVIUUpsRGVaaGw3S3JTSFhESUhHNlV1aG9KRDhBTkF5NUNnLTN5cGl4b2pacXNmQlcyS3VHQVBlS1FuVUhvaGllVHdlTGRZdDdtajM0LU9nV0MtY2p3?oc=5",
-   "date": "2026-12-31T06:58:19.000Z",
+   "date": "2026-12-31T08:00:00.000Z",
    "publisher": "UrduPoint",
-   "lang": "en"
-  },
-  {
-   "title": "Onion prices crash 58% in 6 weeks, angry farmers block highway in Yeola - The Times of India",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbGxIektlWFNQRU9aQkpMLXJvNEVXYjNXMWs4NVhDTnpOcGhCVjY4YUdocTVfOE1QWkZ0UmQyQ2xkXzhqdzlacFlxVFpfZkg0ZUotNEhGS3ZLczJyWTFtOVgyTm5WcGY4SkJlVFBiTzhJa0R1Ul94eTFrcTg3d1AyTXhFS1NxczA3b20zNF9DbFdGVXZhclBPcjJ1UEE5MnRFSnBUai1CLXVYNmVUR1Z3em5DcnFXZmlybzM2S1dQaDNib1hsRFkyYU03c1kwY2Ria2F6WWwxb1RVRjTSAeABQVVfeXFMTTdqRzlNODFNZVUyTVVJYnoybnQ0SzJ0cHRESzJiUUo4cHc1eVoyazFQMEJKVDhfODAzWVJwd1FtTGYwNTdnd0pUc1lONW5XUTVxRlhkdi1WWEt3ZkZlMV9ZR0RadDVYVGQxWlg3V0J2c0RLenlRaWhYdW45cDg5YTdPTVNYeTdhLWhjUWRMa2RRUWNyblNRMWp6c25iaEptVGRNYTd4Zk0zVkt3b3dsNUtFd2g1N3E1SXBoMnFtR0tLQWhWV0o3MVV2bTlSXzlhV095QmlTZXcyNmlHWXIyWko?oc=5",
-   "date": "2026-12-30T19:53:00.000Z",
-   "publisher": "The Times of India",
    "lang": "en"
   },
   {
@@ -81,56 +153,7 @@
    "date": "2026-12-30T18:15:29.000Z",
    "publisher": "Dawn",
    "lang": "en"
-  },
-  {
-   "title": "Andhra Pradesh to directly procure tomatoes and onions from markets where prices are low - Traders Union",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQXVhdlVyaWV4eGlMXzVVaDlXaDBzdnJneWdBOFozcnpBbWVXc1VGREI2UDZ6VW5CWGpCODMyNUlIVEp0NjJyVWFzUkc5Uzk3WHFRU2lLczNqSHNGemFMTmE2R3pVb1ZMb09hXzRQdDcycjVLNktvNWU5Y25SSWg1MFIwZWVsUUtvVmJkN0kyYXRSUHNXeVRYZkdVSVQzZzRHNmRWNEh3?oc=5",
-   "date": "2026-12-30T12:17:37.000Z",
-   "publisher": "Traders Union",
-   "lang": "en"
-  },
-  {
-   "title": "Andhra govt steps in to support tomato, onion farmers amid price fluctuations | India News - Hindustan Times",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQem4yWmlEdU5JeU45SlpUUFJlZEpCSEVOUEJKWlR6SF94Z1oyQUdmTkphVTR0bFMyYkE0RVpialdfdzJreDNXaFB0UmVXdFhaMkVSSS1wN0pXeFNpb3F5UkNEMXYtcTh3MEZZUTNDeFB0cUZTMG81TFEwYlRjdkltUDRpZ0lKMEctSFZtallLYS1NemRBSFdUOENBZ2ZYanhBT0pxZG1vT2RjWUFYR1hjSGJ4alR4UG00ZHU4WjlJSDNGYW9KS0xMeDBneHJrenBlTG05V1pn0gHbAUFVX3lxTFBxQVlzam8tNnBGZ2xGWnBJdXVfaFFFMmRrWXYtTnVfazE0VVBrU29pQmN1UE9Hb0RoTGhqaUpOVVFKVWVweklYMDhxdENaelU0Sms5Q2ZPcHgyQlpVZWZUYXMwVmpPZDRmUHhtTlRCZ3ZvNEtJcE5fMmlDa2YxRWRUYjU3YUtBVnY5cFJTZlhaeW1TbzBMekRzdzNzMWVaZjZ3ei1SM0hYdXUzUmdFc0JRSmJMSFRvNWlfMlFxZkltbVN1NE9GbHNFa0ZHR0c3eDI0RUlNTExtNHNJQQ?oc=5",
-   "date": "2026-12-30T10:14:19.000Z",
-   "publisher": "Hindustan Times",
-   "lang": "en"
-  },
-  {
-   "title": "Egg and onion prices begin to decline as a case, sack now priced at MVR 550 - SunOnline International",
-   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBCYk41Ty1Dbkl4Zktocmo3VjZYYVkwZXBTWlh5XzltLTFYNUN2ZHRBNnhVSmptV0t1SWF6QXp2SWpkZk0?oc=5",
-   "date": "2026-12-30T07:52:48.000Z",
-   "publisher": "SunOnline International",
-   "lang": "en"
-  },
-  {
-   "title": "Onions bring 'tears', sugar loses 'sweetness': Centre steps up market interventions as prices soar - Business Today",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZnVycy12LV9BZDN2dzdLZ3JuOXVyREU0OEh2WExBX1lPNkRvZ1gtNF9Pb0Nyc3V3dkl4akdaV2c1MTdnNzZBeE1BblBydVhMZVBtWGwwWGZ3S2wwNS14NmQ4NE5ZOGxzVVM0YUNSSFd5eWdMS21DdkJZM0Y3cjhzSEFwT2N3YkdkTFpzeVpSRmVKOHdiZUJOVXZxekFCWHQtMWVneHl1LVRzRno0RzFUc05RQWZKMkQ2bUdVdWkybjM1UDdlM3VISS1hQVk0X3FoMm1NTWNUM3ppSnJUNTQ1MlVSNmlDZ9IB6wFBVV95cUxNYmtraDhwTU5ZZzlXU25fRzZ2TU5UWC1FRW5faXM2eDFhcmhTRHJWQUVZeGw5RmlFSXY3anF2aTFkbXhiVG1KRkhubXdoMzFnd2lKclAyQi1xVzZOSlU3NjNPRlNIbTIyeHN0UlkwSHFWMVhQTzllamtqSlFiS0pQdWNQTlJrazlSXzVzWVB6VEJ3MnpNTzVkNkhGdUdwLXNDekdXRHlJN2d6TVVreDA3YlN5QnY4eDA1V25PQWJmc3JFRkZ5eFZpMEhHcFpoSGdMQ3NLaG5oeURiVk0wWkkzZVBfSFJibF9hYUk4?oc=5",
-   "date": "2026-12-30T07:50:39.000Z",
-   "publisher": "Business Today",
-   "lang": "en"
-  },
-  {
-   "title": "Over 200 tonnes of Afghan onions exported to Iran - Pajhwok Afghan News",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOU3pQSWVZUjFLMHg1WTQ4RnNfeXRXSVFKV3JnNGRVSGNMbkVFMFVGdVhIZnY4bUQzai05c2RPMTBkY2FKcjctQm1rV0ZtMTJiM193cXpxcnFFU01OWkRFZkdCbnV2OFkyTWJxOVVCZW5Ga0hXNmhxNURfZlBybkRZSDNfblc4X21y?oc=5",
-   "date": "2026-12-29T06:59:39.000Z",
-   "publisher": "Pajhwok Afghan News",
-   "lang": "en"
-  },
-  {
-   "title": "Potato Prices Fall in India, 29 Dec 2026: EUR 0.68/kg FCA - CMB News",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSDAxRHRFLU9PSzBSOWF6WHNOTzRRSUdNdzNXc1g1SGxwUi1sSDlMV0RhNUJuS212Mzd1UkJ1ZG5QOXdBd01lY0RrQnZrUlJxZnJFOVZtcTB6M3N5R29NYlNqMXEwbFZVMWJUVEVhNEdRTUNvRVdZTmFFb09uYldQcU51X0pFQQ?oc=5",
-   "date": "2026-12-29T05:39:19.000Z",
-   "publisher": "CMB News",
-   "lang": "en"
-  },
-  {
-   "title": "Costly food squeezes Pakistani consumers in 2026 - Dawn",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5WLUY4b0s1SzlJcHMtemwwVDJ4N2ZqOS03eUZTcFVaOEhGNTVETUJ5T0o4QlFBOHZLS3RtZFQyNVltR2U3ZkhBdA?oc=5",
-   "date": "2026-12-29T01:33:26.000Z",
-   "publisher": "Dawn",
-   "lang": "en"
   }
  ],
- "updatedAt": "2027-01-01T15:41:55.904Z"
+ "updatedAt": "2027-01-02T11:07:29.557Z"
 }

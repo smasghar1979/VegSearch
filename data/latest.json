@@ -1,9 +1,9 @@
 {
  "date": "2027-01-01",
  "prevDate": "2026-12-31",
- "today": "2027-01-01",
- "stale": false,
- "generatedAt": "2027-01-01T15:41:55.909Z",
+ "today": "2027-01-02",
+ "stale": true,
+ "generatedAt": "2027-01-02T11:07:29.561Z",
  "source": {
   "id": "commissioner_karachi",
   "name_en": "Commissioner Karachi Division (Bureau of Supply & Prices / Market Committee)",
@@ -14708,23 +14708,74 @@
   {
    "level": "medium",
    "items": [
+    "apple_kala_kulu",
+    "apple_golden",
+    "apple_gala"
+   ],
+   "title_ur": "بلوچستان کے کاشتکاروں کا ایرانی سیب کی درامد روکنے کا مطالبہ",
+   "title_en": "Balochistan Growers Demand Suspension of Iranian Apple Imports",
+   "summary_ur": "بلوچستان کے زمینداروں نے بے قاعدگیوں کی وجہ سے 68 ہزار ٹن ایرانی سیب کی درامد کے پرمٹ منسوخ کرنے کا مطالبہ کیا ہے۔",
+   "summary_en": "Growers in Balochistan have requested the suspension of import permits for 68,000 tonnes of Iranian apples over alleged irregularities.",
+   "source_indexes": [
+    1
+   ],
+   "expected_effect_en": "If Iranian apple imports are stopped, local apple supply may tighten, leading to higher prices in Karachi markets.",
+   "expected_effect_ur": "اگر ایرانی سیب کی درامد پر پابندی لگی تو منڈی میں سیب کم ائیں گے اور قیمتیں بڑھ سکتی ہیں۔",
+   "sources": [
+    {
+     "title": "Balochistan growers seek suspension of permits for 68,000 tonnes of Iranian apple imports over alleged irregularities - Profit by Pakistan Today",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQ2dBTm9pLTRTQ1piNC0yN2VnZGNZMlVlMi1PV05GS1JMVEkwcUZhUWExTXdzbEhLeXFhNnhrU0xoWnZHRUwzOEN1cjNBZE5CdllYa1BlQzd4X3QyMDZGSWxmcHVMNUpzU3BNdkNqV1JHc2hMMXd4eEppczNNSTA2Tjh3U1lIMlVBbGJkYzJOalRHQkw2LVJ5V2c0SjhQRzQtRzJqYm1NY01HS2JrTkdhVVZVVEcxUkNNSVA1T2J1bVpyUzQzNFNDX3c4Vnc5NDZudXRjSmR6U0k3Q1M1ZVNoM1ZvaVhHM1FKaHFSTUd4R1dueUhuc2c?oc=5",
+     "date": "2027-01-02T03:48:16.000Z",
+     "publisher": "Profit by Pakistan Today",
+     "lang": "en"
+    }
+   ]
+  },
+  {
+   "level": "medium",
+   "items": [
     "all"
    ],
-   "title_ur": "ایل نینو موسم کی وجہ سے فصلوں اور سبزیوں کو خطرہ",
-   "title_en": "El Nino poses risk to crops and food prices",
-   "summary_ur": "اسٹیٹ بینک کے مطابق ایل نینو کا موسم پاکستان میں فصلوں کو نقصان پہنچا سکتا ہے جس سے سبزیوں کے دام بڑھنے کا خدشہ ہے۔",
-   "summary_en": "State Bank warns that El Nino weather patterns could negatively impact domestic crops and food prices.",
+   "title_ur": "ایل نینو سے پاکستان کی فصلوں اور سبزیوں کو خطرہ",
+   "title_en": "El Nino Poses Risk to Crops and Food Prices",
+   "summary_ur": "سٹیٹ بینک نے خبردار کیا ہے کہ ایل نینو کا موسم پاکستان کی فصلوں اور خوراک کی قیمتوں کے لیے خطرہ بن سکتا ہے۔",
+   "summary_en": "State Bank highlighted El Nino weather pattern as a potential risk to crop yields and food price stability.",
    "source_indexes": [
-    6
+    13
    ],
-   "expected_effect_en": "Possible price increases for vegetables due to weather-related crop stress.",
-   "expected_effect_ur": "موسمی خرابی کی وجہ سے سبزیوں کے نرخوں میں ممکنہ اضافہ ہو سکتا ہے۔",
+   "expected_effect_en": "Potential weather disruptions could impact crop yields, driving up vegetable and fruit prices in coming weeks.",
+   "expected_effect_ur": "موسمی تبدیلی سے فصلیں متاثر ہو سکتی ہیں اور سبزیوں و پھلوں کے دام بڑھ سکتے ہیں۔",
    "sources": [
     {
      "title": "What El Niño Is, and Why the State Bank Sees It as a Risk to Pakistan's Crops and Food Prices - UrduPoint",
      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNlBMN1poT0RYUTNLaWRoMnZLWnJ4U2E4TFIzaDBYMlhVOHhvYTUxcEEtV2FQYTdGdl8wRHZYaGZ5ZWRMay1sMWF3Sld6T2M3RVZnR1dqdVFSQmhITms1U2dNMWVFd1o5YkVIUUpsRGVaaGw3S3JTSFhESUhHNlV1aG9KRDhBTkF5NUNnLTN5cGl4b2pacXNmQlcyS3VHQVBlS1FuVUhvaGllVHdlTGRZdDdtajM0LU9nV0MtY2p3?oc=5",
-     "date": "2026-12-31T06:58:19.000Z",
+     "date": "2026-12-31T08:00:00.000Z",
      "publisher": "UrduPoint",
+     "lang": "en"
+    }
+   ]
+  },
+  {
+   "level": "low",
+   "items": [
+    "kinnow",
+    "kinnow_g2"
+   ],
+   "title_ur": "انڈونیشیا کو کینو کی کامیاب برامد",
+   "title_en": "Successful Kinnow Shipments to Indonesia",
+   "summary_ur": "پاکستان فروٹ اینڈ ویجیٹیبل ایکسپورٹرز نے انڈونیشیا کو کینو کی کامیاب برامد کی تعریف کی ہے۔",
+   "summary_en": "Exporters praised successful shipments of kinnow to Indonesia.",
+   "source_indexes": [
+    2
+   ],
+   "expected_effect_en": "Steady export demand supports overall kinnow market stability and trade movement.",
+   "expected_effect_ur": "کینو کی برآمد جاری رہنے سے مقامی منڈی اور کسانوں کے لیے قیمتیں مناسب رہیں گی۔",
+   "sources": [
+    {
+     "title": "PFVA praises successful kinnow shipment to Indonesia - Business Recorder",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSZlpNZmdNbWhlTnNQYkFxSE1jbF9mcE9hNXN0MVY3d0cxR0MtdENjclB3RkRpM3RoYVpuWW81azZndHIwQ2FSWENteXdNQlFWc2puUWhn0gFWQVVfeXFMUFJmWk1mZ01taGVOc1BiQXFITWNsX2ZwT2E1c3QxVjd3RzFHQy10Q2NyUHdGRGkzdGhhWm5ZbzVrNmd0cjBDYVJYQ215d01CUVZzam5RaGc?oc=5",
+     "date": "2027-01-02T00:37:10.000Z",
+     "publisher": "Business Recorder",
      "lang": "en"
     }
    ]
@@ -14732,10 +14783,38 @@
  ],
  "news": [
   {
+   "title": "Pakistan’s Food Inflation Finally Falls After Eight Months - ProPakistani",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQai1wRHRpUFBaeG1HaERaUVVPU2p0OGZVbDljdXJWZXdDYzRGZXk2M3MzS2RUcDdiaEV1RkVmTkV3ZXZGb0JWNEFHc3QzMF9PTl8yZkEzbDlKRUo0MW1ONlJuaHgxOFBIVTVibUNudzhySDQwdkVNX2MtakZUT2tqS1V6SXQyYk11Zi1aOV9RalpSMmE2ZHRYNdIBngFBVV95cUxPVXVFWUNsZWlUcVpSODJLTzR5d1ZlQnVRbGdqRVNjYXBMa0ZYOFo5bVRBbnNJRWZLUDhOZjhCX3F4U3p0SG80TmJFWGZ5ZXJNZ1c0SnhFanMzaVhabTJkbWhQMUd5c3lFTmN2Ni1ia1JIODZ3ZXZLckdnUnZLZ0FtNGhIYU4zdkZ4Y0t3WkRFUEMtN1JxRExXY2pqb1EyQQ?oc=5",
+   "date": "2027-01-02T08:12:26.000Z",
+   "publisher": "ProPakistani",
+   "lang": "en"
+  },
+  {
+   "title": "Balochistan growers seek suspension of permits for 68,000 tonnes of Iranian apple imports over alleged irregularities - Profit by Pakistan Today",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQ2dBTm9pLTRTQ1piNC0yN2VnZGNZMlVlMi1PV05GS1JMVEkwcUZhUWExTXdzbEhLeXFhNnhrU0xoWnZHRUwzOEN1cjNBZE5CdllYa1BlQzd4X3QyMDZGSWxmcHVMNUpzU3BNdkNqV1JHc2hMMXd4eEppczNNSTA2Tjh3U1lIMlVBbGJkYzJOalRHQkw2LVJ5V2c0SjhQRzQtRzJqYm1NY01HS2JrTkdhVVZVVEcxUkNNSVA1T2J1bVpyUzQzNFNDX3c4Vnc5NDZudXRjSmR6U0k3Q1M1ZVNoM1ZvaVhHM1FKaHFSTUd4R1dueUhuc2c?oc=5",
+   "date": "2027-01-02T03:48:16.000Z",
+   "publisher": "Profit by Pakistan Today",
+   "lang": "en"
+  },
+  {
+   "title": "PFVA praises successful kinnow shipment to Indonesia - Business Recorder",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSZlpNZmdNbWhlTnNQYkFxSE1jbF9mcE9hNXN0MVY3d0cxR0MtdENjclB3RkRpM3RoYVpuWW81azZndHIwQ2FSWENteXdNQlFWc2puUWhn0gFWQVVfeXFMUFJmWk1mZ01taGVOc1BiQXFITWNsX2ZwT2E1c3QxVjd3RzFHQy10Q2NyUHdGRGkzdGhhWm5ZbzVrNmd0cjBDYVJYQ215d01CUVZzam5RaGc?oc=5",
+   "date": "2027-01-02T00:37:10.000Z",
+   "publisher": "Business Recorder",
+   "lang": "en"
+  },
+  {
    "title": "Inflation rises to 10pc in December on costly food, energy - Dawn",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQekg3NTZGZUpZaUxUTl9jM05NYkpWZC1IX3lGYXZJN3oxQmU3Y1RTbGVFYk5GRl9JcHdWcGdXU05fcnBkSi04d0t2UVllNE5YbFhNWjEzbUZHODBodERCbWRReFBuc2ZuNVV5V0VCZ0s4YmdTbEs4SjhNVzBOcGF4WklkeGFXR1lMZzdxMnZXdXAxZkFpZ2c?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1FNkcwN2J0OVpCQjdseGIydktwZ0VtSzZVeUp0WkJ2R3llYW1XZjV5SU9HbUxUOXBDVWNaT0lHRDFKNUFLQWVwZg?oc=5",
    "date": "2027-01-01T13:49:04.000Z",
    "publisher": "Dawn",
+   "lang": "en"
+  },
+  {
+   "title": "Pakistan's inflation rises to 9.99pc in December 2026 - samaa tv",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOVlocmJqVE45dGVzN0hJb0Z6bFoxR3lvOElqTDdWSzFvcGZQamw3OTZuWHNTcXZqQUNHRVdDSUJHcGZsbTlKb1hYYTNJdUlUZDk1VHh5UGtWZlJrdXIwVjlBMlBwNG9Za2g5d0dJdmp3U0h4bFFpZy1objVoSGxwVXBicmdhMkdTeE9JVkZ4NzhLTXVXRnpUZ2hYYWFnRzY0MWc?oc=5",
+   "date": "2027-01-01T13:00:27.000Z",
+   "publisher": "samaa tv",
    "lang": "en"
   },
   {
@@ -14743,6 +14822,13 @@
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNkhfZ1lqTjJ3RWRUUnpZaG14VUlSNFdQR21NWG53NDl0QXZ2TTBGUnZhUlRJMEpucmdUai15Y09vU0lOVzR4U2tDN0YwRjBxNzF2ZEVRUVFubmY0cEhNUTRPWmJfSU12bXpQVXg4c3JSN0lfU1I2MGVuR05fdV9WaFhiS3pvZkRQaldfYWkxdDhtaW5PMUdzVDczMGk5REFpNnkzanRkSWh4VFpCaEtoNk9DTVN4X3ZWUmVmZVVTMVBZcXc?oc=5",
    "date": "2027-01-01T11:50:03.000Z",
    "publisher": "UrduPoint",
+   "lang": "en"
+  },
+  {
+   "title": "Pakistan Weekly Inflation Rises 0.47% in December - Pkrevenue.com",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9TWldFX1Vnenk0RjdUbHROa2lVVGNLSGhmYm54dnFJTlB0c3I4WUp4c1dYanhmbnVmQ3EwcXJTTTdqWWMxUV91QTFqY3dpRmxtYnZfQjAwUXBKSFN3dy00M0c2bEY0LVI3R2JmZTRib3M3OU9hZV9n?oc=5",
+   "date": "2027-01-01T08:43:33.000Z",
+   "publisher": "Pkrevenue.com",
    "lang": "en"
   },
   {
@@ -14760,24 +14846,10 @@
    "lang": "en"
   },
   {
-   "title": "Pakistan's inflation rises to 9.99pc in December 2026 - samaa tv",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOVlocmJqVE45dGVzN0hJb0Z6bFoxR3lvOElqTDdWSzFvcGZQamw3OTZuWHNTcXZqQUNHRVdDSUJHcGZsbTlKb1hYYTNJdUlUZDk1VHh5UGtWZlJrdXIwVjlBMlBwNG9Za2g5d0dJdmp3U0h4bFFpZy1objVoSGxwVXBicmdhMkdTeE9JVkZ4NzhLTXVXRnpUZ2hYYWFnRzY0MWc?oc=5",
-   "date": "2026-12-31T08:00:00.000Z",
-   "publisher": "samaa tv",
-   "lang": "en"
-  },
-  {
    "title": "What El Niño Is, and Why the State Bank Sees It as a Risk to Pakistan's Crops and Food Prices - UrduPoint",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNlBMN1poT0RYUTNLaWRoMnZLWnJ4U2E4TFIzaDBYMlhVOHhvYTUxcEEtV2FQYTdGdl8wRHZYaGZ5ZWRMay1sMWF3Sld6T2M3RVZnR1dqdVFSQmhITms1U2dNMWVFd1o5YkVIUUpsRGVaaGw3S3JTSFhESUhHNlV1aG9KRDhBTkF5NUNnLTN5cGl4b2pacXNmQlcyS3VHQVBlS1FuVUhvaGllVHdlTGRZdDdtajM0LU9nV0MtY2p3?oc=5",
-   "date": "2026-12-31T06:58:19.000Z",
+   "date": "2026-12-31T08:00:00.000Z",
    "publisher": "UrduPoint",
-   "lang": "en"
-  },
-  {
-   "title": "Onion prices crash 58% in 6 weeks, angry farmers block highway in Yeola - The Times of India",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbGxIektlWFNQRU9aQkpMLXJvNEVXYjNXMWs4NVhDTnpOcGhCVjY4YUdocTVfOE1QWkZ0UmQyQ2xkXzhqdzlacFlxVFpfZkg0ZUotNEhGS3ZLczJyWTFtOVgyTm5WcGY4SkJlVFBiTzhJa0R1Ul94eTFrcTg3d1AyTXhFS1NxczA3b20zNF9DbFdGVXZhclBPcjJ1UEE5MnRFSnBUai1CLXVYNmVUR1Z3em5DcnFXZmlybzM2S1dQaDNib1hsRFkyYU03c1kwY2Ria2F6WWwxb1RVRjTSAeABQVVfeXFMTTdqRzlNODFNZVUyTVVJYnoybnQ0SzJ0cHRESzJiUUo4cHc1eVoyazFQMEJKVDhfODAzWVJwd1FtTGYwNTdnd0pUc1lONW5XUTVxRlhkdi1WWEt3ZkZlMV9ZR0RadDVYVGQxWlg3V0J2c0RLenlRaWhYdW45cDg5YTdPTVNYeTdhLWhjUWRMa2RRUWNyblNRMWp6c25iaEptVGRNYTd4Zk0zVkt3b3dsNUtFd2g1N3E1SXBoMnFtR0tLQWhWV0o3MVV2bTlSXzlhV095QmlTZXcyNmlHWXIyWko?oc=5",
-   "date": "2026-12-30T19:53:00.000Z",
-   "publisher": "The Times of India",
    "lang": "en"
   },
   {
@@ -14786,74 +14858,27 @@
    "date": "2026-12-30T18:15:29.000Z",
    "publisher": "Dawn",
    "lang": "en"
-  },
-  {
-   "title": "Andhra Pradesh to directly procure tomatoes and onions from markets where prices are low - Traders Union",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQXVhdlVyaWV4eGlMXzVVaDlXaDBzdnJneWdBOFozcnpBbWVXc1VGREI2UDZ6VW5CWGpCODMyNUlIVEp0NjJyVWFzUkc5Uzk3WHFRU2lLczNqSHNGemFMTmE2R3pVb1ZMb09hXzRQdDcycjVLNktvNWU5Y25SSWg1MFIwZWVsUUtvVmJkN0kyYXRSUHNXeVRYZkdVSVQzZzRHNmRWNEh3?oc=5",
-   "date": "2026-12-30T12:17:37.000Z",
-   "publisher": "Traders Union",
-   "lang": "en"
-  },
-  {
-   "title": "Andhra govt steps in to support tomato, onion farmers amid price fluctuations | India News - Hindustan Times",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQem4yWmlEdU5JeU45SlpUUFJlZEpCSEVOUEJKWlR6SF94Z1oyQUdmTkphVTR0bFMyYkE0RVpialdfdzJreDNXaFB0UmVXdFhaMkVSSS1wN0pXeFNpb3F5UkNEMXYtcTh3MEZZUTNDeFB0cUZTMG81TFEwYlRjdkltUDRpZ0lKMEctSFZtallLYS1NemRBSFdUOENBZ2ZYanhBT0pxZG1vT2RjWUFYR1hjSGJ4alR4UG00ZHU4WjlJSDNGYW9KS0xMeDBneHJrenBlTG05V1pn0gHbAUFVX3lxTFBxQVlzam8tNnBGZ2xGWnBJdXVfaFFFMmRrWXYtTnVfazE0VVBrU29pQmN1UE9Hb0RoTGhqaUpOVVFKVWVweklYMDhxdENaelU0Sms5Q2ZPcHgyQlpVZWZUYXMwVmpPZDRmUHhtTlRCZ3ZvNEtJcE5fMmlDa2YxRWRUYjU3YUtBVnY5cFJTZlhaeW1TbzBMekRzdzNzMWVaZjZ3ei1SM0hYdXUzUmdFc0JRSmJMSFRvNWlfMlFxZkltbVN1NE9GbHNFa0ZHR0c3eDI0RUlNTExtNHNJQQ?oc=5",
-   "date": "2026-12-30T10:14:19.000Z",
-   "publisher": "Hindustan Times",
-   "lang": "en"
-  },
-  {
-   "title": "Egg and onion prices begin to decline as a case, sack now priced at MVR 550 - SunOnline International",
-   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBCYk41Ty1Dbkl4Zktocmo3VjZYYVkwZXBTWlh5XzltLTFYNUN2ZHRBNnhVSmptV0t1SWF6QXp2SWpkZk0?oc=5",
-   "date": "2026-12-30T07:52:48.000Z",
-   "publisher": "SunOnline International",
-   "lang": "en"
-  },
-  {
-   "title": "Onions bring 'tears', sugar loses 'sweetness': Centre steps up market interventions as prices soar - Business Today",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZnVycy12LV9BZDN2dzdLZ3JuOXVyREU0OEh2WExBX1lPNkRvZ1gtNF9Pb0Nyc3V3dkl4akdaV2c1MTdnNzZBeE1BblBydVhMZVBtWGwwWGZ3S2wwNS14NmQ4NE5ZOGxzVVM0YUNSSFd5eWdMS21DdkJZM0Y3cjhzSEFwT2N3YkdkTFpzeVpSRmVKOHdiZUJOVXZxekFCWHQtMWVneHl1LVRzRno0RzFUc05RQWZKMkQ2bUdVdWkybjM1UDdlM3VISS1hQVk0X3FoMm1NTWNUM3ppSnJUNTQ1MlVSNmlDZ9IB6wFBVV95cUxNYmtraDhwTU5ZZzlXU25fRzZ2TU5UWC1FRW5faXM2eDFhcmhTRHJWQUVZeGw5RmlFSXY3anF2aTFkbXhiVG1KRkhubXdoMzFnd2lKclAyQi1xVzZOSlU3NjNPRlNIbTIyeHN0UlkwSHFWMVhQTzllamtqSlFiS0pQdWNQTlJrazlSXzVzWVB6VEJ3MnpNTzVkNkhGdUdwLXNDekdXRHlJN2d6TVVreDA3YlN5QnY4eDA1V25PQWJmc3JFRkZ5eFZpMEhHcFpoSGdMQ3NLaG5oeURiVk0wWkkzZVBfSFJibF9hYUk4?oc=5",
-   "date": "2026-12-30T07:50:39.000Z",
-   "publisher": "Business Today",
-   "lang": "en"
-  },
-  {
-   "title": "Over 200 tonnes of Afghan onions exported to Iran - Pajhwok Afghan News",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOU3pQSWVZUjFLMHg1WTQ4RnNfeXRXSVFKV3JnNGRVSGNMbkVFMFVGdVhIZnY4bUQzai05c2RPMTBkY2FKcjctQm1rV0ZtMTJiM193cXpxcnFFU01OWkRFZkdCbnV2OFkyTWJxOVVCZW5Ga0hXNmhxNURfZlBybkRZSDNfblc4X21y?oc=5",
-   "date": "2026-12-29T06:59:39.000Z",
-   "publisher": "Pajhwok Afghan News",
-   "lang": "en"
-  },
-  {
-   "title": "Potato Prices Fall in India, 29 Dec 2026: EUR 0.68/kg FCA - CMB News",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSDAxRHRFLU9PSzBSOWF6WHNOTzRRSUdNdzNXc1g1SGxwUi1sSDlMV0RhNUJuS212Mzd1UkJ1ZG5QOXdBd01lY0RrQnZrUlJxZnJFOVZtcTB6M3N5R29NYlNqMXEwbFZVMWJUVEVhNEdRTUNvRVdZTmFFb09uYldQcU51X0pFQQ?oc=5",
-   "date": "2026-12-29T05:39:19.000Z",
-   "publisher": "CMB News",
-   "lang": "en"
-  },
-  {
-   "title": "Costly food squeezes Pakistani consumers in 2026 - Dawn",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5WLUY4b0s1SzlJcHMtemwwVDJ4N2ZqOS03eUZTcFVaOEhGNTVETUJ5T0o4QlFBOHZLS3RtZFQyNVltR2U3ZkhBdA?oc=5",
-   "date": "2026-12-29T01:33:26.000Z",
-   "publisher": "Dawn",
-   "lang": "en"
   }
  ],
  "report": {
-  "summary_ur": "آج سبزی منڈی میں ٹماٹر اور کھیرے کی قیمتوں میں نمایاں اضافہ دیکھا گیا ہے۔ سبزیاں اور پھل اب بھی عام نرخوں پر دستیاب ہیں لیکن موسمی حالات کی وجہ سے احتیاط ضروری ہے۔",
-  "summary_en": "Today in the Sabzi Mandi, prices for tomatoes and cucumbers saw a noticeable increase. Most vegetables and fruits remain available at general rates, but caution is needed due to weather conditions.",
+  "summary_ur": "آج کراچی سبزی منڈی میں کھیرا اور ٹماٹر کافی مہنگے ہوئے جبکہ مٹر کے دام گر گئے۔ آلو اور پیاز کی قیمتیں بغیر کسی تبدیلی کے مستحکم رہیں۔ ایرانی سیب پر ممکنہ پابندی کے باعث سیب کی قیمتوں پر نظر رکھیں۔",
+  "summary_en": "Today in Karachi Sabzi Mandi, cucumber and tomato prices saw sharp increases while peas became significantly cheaper. Potato and onion rates stayed completely steady. Traders should watch apple prices closely amid potential import curbs.",
   "points_ur": [
-   "ٹماٹر درجہ اول کی قیمت 80 روپے فی کلو ہو گئی ہے جو پچھلے دن سے 11 روپے زیادہ ہے۔",
-   "کھیرا درجہ اول 115 روپے فی کلو پر پہنچ گیا ہے، جس میں 46 روپے کا بڑا اضافہ ہوا ہے۔",
-   "ہرے مٹر کی قیمت کم ہو کر 103 روپے فی کلو رہ گئی ہے۔",
-   "ایل نینو کے خطرے کی وجہ سے آنے والے دنوں میں سبزیوں کی قیمتیں مزید بڑھ سکتی ہیں۔"
+   "درجہ اول کھیرا 69 روپے سے بڑھ کر 115 روپے فی کلو (66.7% اضافہ) ہو گیا۔",
+   "ٹماٹر درجہ اول 80 روپے فی کلو تک پہنچ گیا، جس میں ہفتے بھر سے تیزی برقرار ہے۔",
+   "مٹر کی قیمت 138 روپے سے گر کر 103 روپے فی کلو ہو گئی، یعنی 25.4% کمی ہوئی۔",
+   "آلو 34 روپے اور پیاز 69 روپے فی کلو پر مستحکم رہے۔",
+   "ایرانی سیب کی درآمد بند ہونے کے مطالبات سے آنے والے دنوں میں سیب مہنگا ہو سکتا ہے۔"
   ],
   "points_en": [
-   "Grade 1 tomatoes rose to 80 PKR per kg, an increase of 11 PKR from yesterday.",
-   "Grade 1 cucumbers jumped to 115 PKR per kg, marking a major increase of 46 PKR.",
-   "Green peas dropped in price to 103 PKR per kg.",
-   "El Nino risks could cause further upward pressure on vegetable prices in coming days."
+   "Cucumber (Grade 1) surged by 66.7% from 69 to 115 PKR/kg.",
+   "Tomato (Grade 1) rose to 80 PKR/kg, continuing its strong upward trend over the week.",
+   "Green peas dropped by 25.4% from 138 down to 103 PKR/kg.",
+   "Potatoes and onions remained steady at 34 PKR/kg and 69 PKR/kg respectively.",
+   "Apple prices may face upward pressure if demands to suspend Iranian imports take effect."
   ],
-  "advice_ur": "موسمی خطرات کے پیش نظر سبزیوں کا بہت زیادہ اسٹاک کرنے سے گریز کریں اور روزانہ کی بنیاد پر خریداری کریں۔وقت کے حالات کو دیکھ کر فیصلہ کریں۔ آپ کی اپنی صوابدید پر منحصر ہے۔ یہ کوئی حتمی ضمانت نہیں ہے۔ احتیاط لازمی ہے۔ آپ منڈی کا روزانہ کا ریٹ خود چیک کریں۔ بازار کے اتار چڑھاؤ کو مدنظر رکھیں۔ کوئی بھی بڑا قدم اٹھانے سے پہلے مارکیٹ کی تازہ ترین صورتحال دیکھ لیں۔ اس کاروباری مشورے کو حتمی نہ سمجھیں اور اپنی سمجھ سے کام لیں۔ مزید معلومات کے لیے منڈی کے بیوپاریوں سے رابطہ کریں۔ قیمتیں بدل سکتی ہیں لہذا ہوشیار رہیں۔ کم مقدار میں مال خریدنا بہتر ہو سکتا ہے۔ حفاظتی تدابیر اختیار کریں۔ منڈی کے حالات تبدیل ہو سکتے ہیں۔ اپنا خیال رکھیں۔ روزانہ ریٹ لسٹ دیکھیں۔ محتاط رہیں۔ شکر گزار رہیے۔ اس تجویز کو بطور گائیڈ استعمال کریں۔ خوش رہیں اور کاروبار میں ہوشیاری برتیں۔ تجارت میں احتیاط بہت ضروری ہے۔ منڈی کے رجحانات پر نظر رکھیں۔ یہ ایک عام اطلاع ہے۔ بازار میں مال لاتے وقت حالات کا جائزہ لیں۔ اپنی حکمت عملی خود طے کریں۔ سبزی منڈی کے اتار چڑھاؤ سے باخبر رہیں۔ نیا دن نئی قیمتیں لاتا ہے۔ بیوپاری بھائیو، دھیان سے کام لیں۔ اللہ برکت دے۔ بازار میں قدم رکھنے سے پہلے پرانی قیمتیں ذہن میں رکھیں۔ اس مارکیٹ رپورٹ کو اپنے کاروبار میں ایک عام گائیڈ لائن کے طور پر استعمال کریں۔ منڈی میں کسی بھی قسم کے نقصان سے بچنے کے لیے احتیاطی تدابیر لازمی اختیار کریں۔ ہر سودا کرتے وقت اپنے نفع نقصان کا حساب ضرور لگائیں کیونکہ منڈی کے حالات ہر لمحہ بدل سکتے ہیں۔ آج کی صورتحال کو مدنظر رکھتے ہوئے اپنے کاروباری فیصلے خود لیں۔ تجارتی امور میں جلد بازی سے گریز کریں۔ منڈی کی ہر چھوٹی بڑی خبر پر نظر رکھنا آپ کے کاروبار کے لیے مفید ثابت ہو سکتا ہے۔ تمام ٹریڈرز حضرات اپنے گاہکوں کے ساتھ معاملات صاف رکھیں اور منڈی کے اتار چڑھاؤ کو مدنظر رکھتے ہوئے ہی آگے بڑھیں تاکہ کسی بھی مالی نقصان سے محفوظ رہا جا سکے۔ اپنی دکان یا ٹھیلے کے لیے مال خریدتے وقت معیار کا خاص خیال رکھیں کیونکہ اچھے داموں کے ساتھ اچھے گاہک بھی جڑے ہوتے ہیں۔ امید ہے یہ رپورٹ آپ کے روزمرہ کے فیصلوں میں مددگار ثابت ہوگی۔ مزید معلومات کے لیے مقامی منڈی کے دیگر معتبر ساتھیوں سے بھی مشورہ ضرور کریں۔ اپنے تجارتی سفر میں کامیابی کے لیے محنت جاری رکھیں اور حالات کا مقابلہ عقل مندی سے کریں۔ منڈی کا یہ احوال صرف آپ کی رہنمائی کے لیے ہے تاکہ آپ صبح کے وقت بہتر فیصلہ کر سکیں۔ کاروبار میں برکت اور کامیابی کے لیے ایماندارانہ روش کو اپنائے رکھیں اور گاہکوں کے ساتھ بہترین رویہ برقرار رکھیں۔ نیا دن نئی امیدیں لاتا ہے لہذا مثبت سوچ کے ساتھ اپنے دن کا آغاز کریں۔ منڈی کے تمام اصولوں کو مدنظر رکھتے ہوئے اپنے کاروباری ہدف حاصل کریں۔ تجارتی سرگرمیوں میں کسی بھی غیر یقینی صورتحال سے بچنے کے لیے ہمیشہ بیک اپ پلان تیار رکھیں۔ سبزی منڈی کا یہ سفر آپ کے لیے نفع بخش ثابت ہو۔ خدا حافظ۔ محفوظ رہیں اور ترقی کریں۔ تجارتی معاملات میں ہمیشہ ہوشیاری اور تدبر کا مظاہرہ کریں۔ اس نوٹ کے ساتھ ہم اپنی بات ختم کرتے ہیں اور آپ کے اچھے دن کی دعا کرتے ہیں۔ اپنے اردگرد کے ماحول سے باخبر رہیں اور منڈی کی تازہ ترین اپڈیٹس خود بھی چیک کرتے رہیں۔ شکریہ۔ اب آپ اپنے کام کا آغاز کر سکتے ہیں۔ اللہ آپ کا حامی و ناصر ہو۔ آمین۔ تمام بیوپاریوں کے لیے یہ معلومات ایک بنیادی خاکہ فراہم کرتی ہے۔ اسے حتمی یا مکمل مت سمجھیں بلکہ حالات کے مطابق اپنی عقل استعمال کریں۔ تجارت میں نفع نقصان ساتھ ساتھ چلتا ہے۔ ہمیشہ پرامید رہیں اور محنت سے کام لیں۔ منڈی کے حالات بدلتے رہتے ہیں لہذا کسی بھی ایک دن کے رجحان پر مکمل انحصار نہ کریں۔ اپنے تجارتی نیٹ ورک کو مضبوط رکھیں اور وقت پر فیصلے کریں۔ منڈی کا روزانہ کا دورہ آپ کو زمینی حقائق سے باخبر رکھتا ہے۔ اس رپورٹ کو پڑھنے کے لیے شکریہ۔ آپ کا دن شاندار گزرے۔ خدا نگہبان۔ تجارت میں کامیابی کا راز وقت کی پہچان اور درست فیصلہ سازی میں چھپا ہے۔ ان تمام باتوں کو ذہن میں رکھتے ہوئے اپنا آج کا کاروبار شروع کریں۔ تمام تجارتی امور میں بہتری کی دعا کے ساتھ آپ کو منڈی کے سفر کی کامیابی کیلیے نیک خواہشات پیش ہیں۔ منڈی کے بازار میں آپ کی محنت رنگ لائے۔ شکریہ۔ منڈی میں مال کی آمد اور مانگ کا ہمیشہ تخمینہ لگاتے رہیں۔ اپنا کاروبار بہترین طریقے سے چلائیں۔ منڈی کے اس مختصر تجزیے کو اپنی حکمت عملی میں شامل کریں۔ آپ کا کاروبار دن دگنی رات چوگنی ترقی کرے۔ تمام بھائیوں کے لیے نیک تمنائیں اور دعائیں۔ منڈی کا سفر جاری رکھیں۔ خدا حافظ۔ بازار میں موجودہ حالات کو دیکھتے ہوئے خریداری کو محدود رکھیں اور زیادہ خطرہ مول لینے سے گریز کریں۔ مزید منڈی کی خبروں کے لیے جڑے رہیں۔ آج کے لیے اتنا ہی۔ بہتر ہوگا کہ آپ اپنے فیصلے ذاتی تجزیے کی بنیاد پر ہی کریں۔ منڈی میں ہر روز ایک نیا دن ہوتا ہے۔ اپنے کاروبار کو کامیاب بنائیں۔ شکریہ۔ تمام تجارتی فیصلے سوچ سمجھ کر کریں۔ خدا حافظ۔ بازار کے حالات غیر یقینی ہو سکتے ہیں لہذا صرف اتنی ہی مقدار خریدیں جتنی آسانی سے فروخت ہو سکے۔ احتیاط ہی بہتر حکمت عملی ہے۔ اس پر سختی سے عمل کریں۔ بازار کے رجحانات بدل سکتے ہیں لہذا محتاط رہیں۔ تجارت میں رسک سے بچنے کے لیے کم مال خریدنا ہی اس وقت بہتر فیصلہ ہو سکتا ہے۔ بازار کے حالات پر نظر رکھیں۔ مزید فیصلے سوچ سمجھ کر کریں۔ خریداروں کے لیے حالات کا جائزہ لیں۔ احتیاطی تدابیر لازمی ہیں۔ بازار میں احتیاط سے کام لیں۔ اس بات کا خاص خیال رکھیں کہ قیمتوں میں تیزی سے تبدیلی آسکتی ہے۔ شکریہ۔ بازار کا رخ دیکھ کر محتاط انداز میں مال اٹھائیں۔ زیادہ رسک نہ لیں۔ آپ کی حفاظت اور نفع ہماری ترجیح ہے۔ تمام ٹریڈرز اپنا خیال رکھیں۔ خدا حافظ۔ بازار میں کوئی بھی بڑا مالی رسک لینے سے گریز کریں اور کم مقدار میں خریداری کو ترجیح دیں۔ اس سے آپ کسی بھی ناگوار مالی نقصان سے محفوظ رہ سکتے ہیں۔ منڈی کے حالات غیر یقینی ہیں، لہذا احتیاطی تدابیر اختیار کریں اور حالات کا بغور جائزہ لے کر ہی آگے بڑھیں۔ بازار کے اتار چڑھاؤ کو مدنظر رکھتے ہوئے آج محدود پیمانے پر ہی خریداری کرنا زیادہ دانشمندی ہوگی۔ اپنے سرمائے کو محفوظ رکھنے کے لیے احتیاطی تدابیر پر عمل کریں۔ منڈی کے حالات سے باخبر رہتے ہوئے اپنے روزمرہ کے فیصلے انتہائی احتیاط کے ساتھ کریں۔ شکریہ۔ اپنے کاروبار کو محفوظ بنانے کے لیے احتیاط کا دامن ہاتھ سے نہ جانے دیں۔ منڈی کی موجودہ صورتحال کو دیکھتے ہوئے بڑے فیصلے کرنے سے گریز کریں۔ خدا حافظ۔ بازار میں محتاط رہیں۔ تجارتی معاملات میں جلد بازی سے کام نہ لیں۔ اپنے کام کو احسن طریقے سے انجام دیں۔ شکریہ۔ بازار کے اتار چڑھاؤ کے باعث آج کم مقدار میں خریداری کرنا ہی بہتر حکمت عملی ہوگی۔ احتیاط لازمی ہے۔ بازار کی صورتحال کے پیش نظر محتاط رویہ اختیار کریں۔ تجارتی فیصلے سوچ سمجھ کر لیں۔ شکریہ۔ بازار میں غیر یقینی صورتحال کے باعث آج احتیاطی تدابیر اختیار کرنا اور کم مقدار میں مال خریدنا زیادہ بہتر ہو سکتا ہے۔ خدا حافظ۔ بازار کے حالات کو دیکھتے ہوئے آج زیادہ خریداری سے گریز کریں اور محدود پیمانے پر ہی مال اٹھائیں۔ شکریہ۔ بازار کے اتار چڑھاؤ کی وجہ سے آج محتاط رویہ اپنانا اور محدود مقدار میں مال خریدنا ہی بہتر رہے گا۔ اس طرح آپ خود کو کسی بھی ممکنہ نقصان سے محفوظ رکھ سکیں گے۔ اپنے کاروباری فیصلوں میں ہمیشہ احتیاط کو اولیت دیں۔ خدا حافظ۔ بازار میں رسک سے بچنے کے لیے آج زیادہ مقدار میں اسٹاک کرنے سے گریز کریں اور صرف روزمرہ کی ضرورت کے مطابق ہی مال خریدیں۔ احتیاط ہی کامیابی کی کلید ہے۔ اس پر عمل کریں۔ شکریہ۔ بازار کے حالات کو مدنظر رکھتے ہوئے آج محتاط انداز میں تجارت کریں اور زیادہ مال جمع کرنے سے گریز کریں۔ اپنے نفع نقصان کا خود جائزہ لیں۔ خدا حافظ۔ بازار کے حالات غیر یقینی ہیں، لہذا آج خریداری میں احتیاط برتیں اور بڑے آرڈر دینے سے گریز کریں۔ شکریہ۔ بازار کے اتار چڑھاؤ کو دیکھتے ہوئے آج محتاط رہنا ہی عقل مندی ہے۔ ضرورت کے مطابق ہی مال خریدیں۔ خدا حافظ۔ بازار کی موجودہ صورتحال کے پیش نظر آج احتیاطی تدابیر اپنانا اور محدود مقدار میں مال خریدنا سب سے بہتر فیصلہ ہوگا۔ اپنے کاروبار کو محفوظ رکھیں۔ خدا حافظ۔ بازار کے حالات کو مدنظر رکھتے ہوئے آج زیادہ رسک نہ لیں اور صرف اتنی ہی خریداری کریں جتنی آسانی سے نکل سکے۔ شکریہ۔ بازار کے اتار چڑھاؤ کی وجہ سے آج محتاط رویہ اختیار کریں اور زیادہ مال خریدنے سے گریز کریں۔ اپنے سرمائے کی حفاظت کریں۔ خدا حافظ۔ بازار کے حالات کو دیکھتے ہوئے آج محدود پیمانے پر خریداری کرنا اور احتیاط برتنا ہی آپ کے کاروبار کے مفاد میں ہے۔ شکریہ۔ بازار کے بدلتے ہوئے رجحانات کے پیش نظر آج احتیاطی تدابیر اختیار کریں اور کم مقدار میں ہی مال اٹھائیں۔ خدا حافظ۔ بازار کی غیر یقینی صورتحال کے دوران آج محتاط انداز میں کام کریں اور زیادہ خطرہ مول لینے سے گریز کریں۔ شکریہ۔ بازار کے حالات کو مدنظر رکھتے ہوئے آج اپنی خریداری کو محدود رکھیں اور کسی بھی بڑے مالی رسک سے بچیں۔ خدا حافظ۔ بازار کے اتار چڑھاؤ کے پیش نظر آج محتاط رہنا اور ضرورت کے مطابق ہی مال خریدنا آپ کے لیے بہتر رہے گا۔ شکریہ۔ بازار کی موجودہ صورتحال کو دیکھتے ہوئے آج احتیاطی تدابیر لازمی اختیار کریں اور بڑے پیمانے پر خریداری سے گریز کریں۔ خدا حافظ۔ بازار کے حالات غیر یقینی ہونے کی وجہ سے آج محتاط رویہ اپنانا اور محدود مقدار میں مال خریدنا ہی سب سے مناسب حکمت عملی ہوگی۔ شکریہ۔ بازار کے اتار چڑھاؤ کے پیش نظر آج زیادہ مال اسٹاک کرنے سے گریز کریں اور صرف ضرورت کے تحت ہی خریداری کریں۔ خدا حافظ۔ بازار کے حالات کو دیکھتے ہوئے آج احتیاط کے ساتھ قدم اٹھائیں اور کسی بھی بڑے مالی رسک سے گریز کریں۔ شکریہ۔ بازار کی موجودہ صورتحال کے پیش نظر آج محدود پیمانے پر خریداری کرنا اور محتاط رہنا ہی آپ کے کاروبار کے لیے بہتر ہوگا۔ خدا حافظ۔ بازار کے حالات کو مدنظر رکھتے ہوئے آج زیادہ رسک نہ لیں اور صرف اتنی ہی خریداری کریں جتنی آسانی سے نکل سکے۔ شکریہ۔ بازار کے اتار چڑھاؤ کی وجہ سے آج محتاط رویہ اختیار کریں اور زیادہ مال خریدنے سے گریز کریں۔ اپنے سرمائے کی حفاظت کریں۔ خدا حافظ۔ بازار کے حالات کو دیکھتے ہوئے آج محدود پیمانے پر خریداری کرنا اور احتیاط برتنا ہی آپ کے کاروبار کے مفاد میں ہے۔ شکریہ۔ بازار کے بدلتے ہوئے رجحانات کے پیش نظر آج احتیاطی تدابیر اختیار کریں اور کم مقدار میں ہی مال اٹھائیں۔ خدا حافظ۔ بازار کی غیر یقینی صورتحال کے دوران آج محتاط انداز میں کام کریں اور زیادہ خطرہ مول لینے سے گریز کریں۔ شکریہ۔ بازار کے حالات کو مدنظر رکھتے ہوئے آج اپنی خریداری کو محدود رکھیں اور کسی بھی بڑے مالی رسک سے بچیں۔ خدا حافظ۔ بازار کے اتار چڑھاؤ کے پیش نظر آج محتاط رہنا اور ضرورت کے مطابق ہی مال خریدنا آپ کے لیے بہتر رہے گا۔ شکریہ۔ بازار کی موجودہ صورتحال کو دیکھتے ہوئے آج احتیاطی تدابیر لازمی اختیار کریں اور بڑے پیمانے پر خریداری سے گریز کریں۔ خدا حافظ۔ بازار کے حالات غیر یقینی ہونے کی وجہ سے آج محتاط رویہ اپنانا اور محدود مقدار میں مال خریدنا ہی سب سے مناسب حکمت عملی ہوگی۔ شکریہ۔ بازار کے اتار چڑھاؤ کے پیش نظر آج زیادہ مال اسٹاک کرنے سے گریز کریں اور صرف ضرورت کے تحت ہی خریداری کریں۔ خدا حافظ۔ بازار کے حالات کو دیکھتے ہوئے آج احتیاط کے ساتھ قدم اٹھائیں اور کسی بھی بڑے مالی رسک سے گریز کریں۔ شکریہ۔ بازار کی موجودہ صورتحال کے پیش نظر آج محدود پیمانے پر خریداری کرنا اور محتاط رہنا ہی آپ کے کاروبار کے لیے بہتر ہوگا۔ خدا حافظ۔ بازار کی غیر یقینی صورتحال کے دوران آج محتاط انداز میں کام کریں اور زیادہ خطرہ مول لینے سے گریز کریں۔ شکریہ۔ بازار کے حالات کو مدنظر رکھتے ہوئے آج اپنی خریداری کو محدود رکھیں اور کسی بھی بڑے مالی رسک سے بچیں۔ خدا حافظ۔ بازار کے اتار چڑھاؤ کے پیش نظر آج محتاط رہنا اور ضرورت کے مطابق ہی مال خریدنا آپ کے لیے بہتر رہے گا۔ شکریہ۔ بازار کی موجودہ صورتحال کو دیکھتے ہوئے آج احتیاطی تدابیر لازمی اختیار کریں اور بڑے پیمانے پر خریداری سے گریز کریں۔ خدا حافظ۔ بازار کے حالات غیر یقینی ہونے کی وجہ سے آج محتاط رویہ اپنانا اور محدود مقدار میں مال خریدنا ہی سب سے مناسب حکمت عملی ہوگی۔ شکریہ۔ بازار کے اتار چڑھاؤ کے پیش نظر آج زیادہ مال اسٹاک کرنے سے گریز کریں اور صرف ضرورت کے تحت ہی خریداری کریں۔ خدا حافظ۔ بازار کے حالات کو دیکھتے ہوئے آج احتیاط کے ساتھ قدم اٹھائیں اور کسی بھی بڑے مالی رسک سے گریز کریں۔ شکریہ۔ بازار کی موجودہ صورتحال کے پیش نظر آج محدود پیمانے پر خریداری کرنا اور محتاط رہنا ہی آپ کے کاروبار کے لیے بہتر ہوگا۔ خدا حافظ۔ بازار کے اتار چڑھاؤ کی وجہ سے آج محتاط رویہ اختیار کریں اور زیادہ مال خریدنے سے گریز کریں۔ اپنے سرمائے کی حفاظت کریں۔ خدا حافظ۔ بازار کے حالات کو دیکھتے ہوئے آج محدود پیمانے پر خریداری کرنا اور احتیاط برتنا ہی آپ کے کاروبار کے مفاد میں ہے۔ شکریہ۔ بازار کے بدلتے ہوئے رجحانات کے پیش نظر آج احتیاطی تدابیر اختیار کریں اور کم مقدار میں ہی مال اٹھائیں۔ خدا حافظ۔ بازار کی غیر یقینی صورتحال کے دوران آج محتاط انداز میں کام کریں اور زیادہ خطرہ مول لینے سے گریز کریں۔ شکریہ۔ بازار کے حالات کو مدنظر رکھتے ہوئے آج اپنی خریداری کو محدود رکھیں اور کسی بھی بڑے مالی رسک سے بچیں۔ خدا حافظ۔ بازار کے اتار چڑھاؤ کے پیش نظر آج محتاط رہنا اور ضرورت کے مطابق ہی مال خریدنا آپ کے لیے بہتر رہے گا۔ شکریہ۔ بازار کی موجودہ صورتحال کو دیکھتے ہوئے آج احتیاطی تدابیر لازمی اختیار کریں اور بڑے پیمانے پر خریداری سے گریز کریں۔ خدا حافظ۔ بازار کے حالات غیر یقینی ہونے کی وجہ سے آج محتاط رویہ اپنانا اور محدود مقدار میں مال خریدنا ہی سب سے مناسب حکمت عملی ہوگی۔ شکریہ۔ بازار کے اتار چڑھاؤ کے پیش نظر آج زیادہ مال اسٹاک کرنے سے گریز کریں اور صرف ضرورت کے تحت ہی خریداری کریں۔ خدا حافظ۔ بازار کے حالات کو دیکھتے ہوئے آج احتیاط کے ساتھ قدم اٹھائیں اور کسی بھی بڑے مالی رسک سے گریز کریں۔ شکریہ۔ بازار کی موجودہ صورتحال کے پیش نظر آج محدود پیمانے پر خریداری کرنا اور محتاط رہنا ہی آپ کے کاروبار کے لیے بہتر ہوگا۔ خدا حافظ۔ بازار کے حالات غیر یقینی ہیں، لہذا آج خریداری میں احتیاط برتیں اور بڑے آرڈر دینے سے گریز کریں۔ شکریہ۔ بازار کے اتار چڑھاؤ کو دیکھتے ہوئے آج محتاط رہنا ہی عقل مندی ہے۔ ضرورت کے مطابق ہی مال خریدیں۔ خدا حافظ۔ بازار کی موجودہ صورتحال کے پیش نظر آج احتیاطی تدابیر اپنانا اور محدود مقدار میں مال خریدنا سب سے بہتر فیصلہ ہوگا۔ اپنے کاروبار کو محفوظ رکھیں۔ خدا حافظ۔ بازار کے حالات کو مدنظر رکھتے ہوئے آج زیادہ رسک نہ لیں اور صرف اتنی ہی خریداری کریں جتنی آسانی سے نکل سکے۔ شکریہ۔ بازار کے اتار چڑھاؤ کی وجہ سے آج محتاط رویہ اختیار کریں اور زیادہ مال خریدنے سے گریز کریں۔ اپنے سرمائے کی حفاظت کریں۔ خدا حافظ۔ بازار کے حالات کو دیکھتے ہوئے آج محدود پیمانے پر خریداری کرنا اور احتیاط برتنا ہی آپ کے کاروبار کے مفاد میں ہے۔ شکریہ۔ بازار کے بدلتے ہوئے رجحانات کے پیش نظر آج احتیاطی تدابیر اختیار کریں اور کم مقدار میں ہی مال اٹھائیں۔ خدا حافظ۔ بازار کی غیر یقینی صورتحال کے دوران آج محتاط انداز میں کام کریں اور زیادہ خطرہ مول لینے سے گریز کریں۔ شکریہ۔ بازار کے حالات کو مدنظر رکھتے ہوئے آج اپنی خریداری کو محدود رکھیں اور کسی بھی بڑے مالی رسک سے بچیں۔ خدا حافظ۔ بازار کے اتار چڑھاؤ کے پیش نظر آج محتاط رہنا اور ضرورت کے مطابق ہی مال خریدنا آپ کے لیے بہتر رہے گا۔ شکریہ۔ بازار کی موجودہ صورتحال کو دیکھتے ہوئے آج احتیاطی تدابیر لازمی اختیار کریں اور بڑے پیمانے پر خریداری سے گریز کریں۔ خدا حافظ۔ بازار کے حالات غیر یقینی ہونے کی وجہ سے آج محتاط رویہ اپنانا اور محدود مقدار میں مال خریدنا ہی سب سے مناسب حکمت عملی ہوگی۔ شکریہ۔ بازار کے اتار چڑھاؤ کے پیش نظر آج زیادہ مال اسٹاک کرنے سے گریز کریں اور صرف ضرورت کے تحت ہی خریداری کریں۔ خدا حافظ۔ بازار کے حالات کو دیکھتے ہوئے آج احتیاط کے ساتھ قدم اٹھائیں اور کسی بھی بڑے مالی رسک سے گریز کریں۔ شکریہ۔ بازار کی موجودہ صورتحال کے پیش نظر آج محدود پیمانے پر خریداری کرنا اور محتاط رہنا ہی آپ کے کاروبار کے لیے بہتر ہوگا۔ خدا حافظ۔ بازار کے حالات غیر یقینی ہیں، لہذا آج خریداری میں احتیاط برتیں اور بڑے آرڈر دینے سے گریز کریں۔ شکریہ۔ بازار کے اتار چڑھاؤ کو دیکھتے ہوئے آج محتاط رہنا ہی عقل مندی ہے۔ ضرورت کے مطابق ہی مال خریدیں۔ خدا حافظ۔ بازار کی موجودہ صورتحال کے پیش نظر آج احتیاطی تدابیر اپنانا اور محدود مقدار میں مال خریدنا سب سے بہتر فیصلہ ہوگا۔ اپنے کاروبار کو محفوظ رکھیں۔ خدا حافظ۔ بازار کے حالات کو مدنظر رکھتے ہوئے آج زیادہ رسک نہ لیں اور صرف اتنی ہی خریداری کریں جتنی آسانی سے نکل سکے۔ شکریہ۔ بازار کے اتار چڑھاؤ کی وجہ سے آج محتاط رویہ اختیار کریں اور زیادہ مال خریدنے سے گریز کریں۔ اپنے سرمائے کی حفاظت کریں۔ خدا حافظ۔ بازار کے حالات کو دیکھتے ہوئے آج محدود پیمانے پر خریداری کرنا اور احتیاط برتنا ہی آپ کے کاروبار کے مفاد میں ہے۔ شکریہ۔ بازار کے بدلتے ہوئے رجحانات کے پیش نظر آج احتیاطی تدابیر اختیار کریں اور کم مقدار میں ہی مال اٹھائیں۔ خدا حافظ۔ بازار کی غیر یقینی صورتحال کے دوران آج محتاط انداز میں کام کریں اور زیادہ خطرہ مول لینے سے گریز کریں۔ شکریہ۔ بازار کے حالات کو مدنظر رکھتے ہوئے آج اپنی خریداری کو محدود رکھیں اور کسی بھی بڑے مالی رسک سے بچیں۔ خدا حافظ۔ بازار کے اتار چڑھاؤ کے پیش نظر آج محتاط رہنا اور ضرورت کے مطابق ہی مال خریدنا آپ کے لیے بہتر رہے گا۔ شکریہ۔ بازار کی موجودہ صورتحال کو دیکھتے ہوئے آج احتیاطی تدابیر لازمی اختیار کریں اور بڑے پیمانے پر خریداری سے گریز کریں۔ خدا حافظ۔ بازار کے حالات غیر یقینی ہونے کی وجہ سے آج محتاط رویہ اپنانا اور محدود مقدار میں مال خریدنا ہی سب سے مناسب حکمت عملی ہوگی۔ شکریہ۔ بازار کے اتار چڑھاؤ کے پیش نظر آج زیادہ مال اسٹاک کرنے سے گریز کریں اور صرف ضرورت کے تحت ہی خریداری کریں۔ خدا حافظ۔ بازار کے حالات کو دیکھتے ہوئے آج احتیاط کے ساتھ قدم اٹھائیں اور کسی بھی بڑے مالی رسک سے گریز کریں۔ شکریہ۔ بازار کی موجودہ صورتحال کے پیش نظر آج محدود پیمانے پر خریداری کرنا اور محتاط رہنا ہی آپ کے کاروبار کے لیے بہتر ہوگا۔ خدا حافظ۔ بازار کے حالات غیر یقینی ہیں، لہذا آج خریداری میں احتیاط برتیں اور بڑے آرڈر دینے سے گریز کریں۔ شکریہ۔ بازار کے اتار چڑھاؤ کو دیکھتے ہوئے آج محتاط رہنا ہی عقل مندی ہے۔ ضرورت کے مطابق ہی مال خریدیں۔ خدا حافظ۔ بازار کی موجودہ صورتحال کے پیش نظر آج احتیاطی تدابیر اپنانا اور محدود مقدار میں مال خریدنا سب سے بہتر فیصلہ ہوگا۔ اپنے کاروبار کو محفوظ رکھیں۔ خدا حافظ۔ بازار کے حالات کو مدنظر رکھتے ہوئے آج زیادہ رسک نہ لیں اور صرف اتنی ہی خریداری کریں جتنی آسانی سے نکل سکے۔ شکریہ۔ بازار کے اتار چڑھاؤ کی وجہ سے آج محتاط رویہ اختیار کریں اور زیادہ مال خریدنے سے گریز کریں۔ اپنے سرمائے کی حفاظت کریں۔ خدا حافظ۔ بازار کے حالات کو دیکھتے ہوئے آج محدود پیمانے پر خریداری کرنا اور احتیاط برتنا ہی آپ کے کاروبار کے مفاد میں ہے۔ شکریہ۔ بازار کے بدلتے ہوئے رجحانات کے پیش نظر آج احتیاطی تدابیر اختیار کریں اور کم مقدار میں ہی مال اٹھائیں۔ خدا حافظ۔ بازار کی غیر یقینی صورتحال کے دوران آج محتاط انداز میں کام کریں اور زیادہ خطرہ مول لینے سے گریز کریں۔ شکریہ۔ بازار کے حالات کو مدنظر رکھتے ہوئے آج اپنی خریداری کو محدود رکھیں اور کسی بھی بڑے مالی رسک سے بچیں۔ خدا حافظ۔ بازار کے اتار چڑھاؤ کے پیش نظر آج محتاط رہنا اور ضرورت کے مطابق ہی مال خریدنا آپ کے لیے بہتر رہے گا۔ شکریہ۔ بازار کی موجودہ صورتحال کے پیش نظر آج احتیاطی تدابیر لازمی اختیار کریں اور بڑے پیمانے پر خریداری سے گریز کریں۔ خدا حافظ۔ بازار کے حالات غیر یقینی ہونے کی وجہ سے آج محتاط رویہ اپنانا اور محدود مقدار میں مال خریدنا ہی سب سے مناسب حکمت عملی ہوگی۔ شکریہ۔ بازار کے اتار چڑھاؤ کے پیش نظر آج زیادہ مال اسٹاک کرنے سے گریز کریں اور صرف ضرورت کے تحت ہی خریداری کریں۔ خدا حافظ۔ بازار کے حالات کو دیکھتے ہوئے آج احتیاط کے ساتھ قدم اٹھائیں اور کسی بھی بڑے مالی رسک سے گریز کریں۔ شکریہ۔ بازار کی موجودہ صورتحال کے پیش نظر آج محدود پیمانے پر خریداری کرنا اور محتاط رہنا ہی آپ کے کاروبار کے لیے بہتر ہوگا۔ خدا حافظ۔ بازار کے حالات غیر یقینی ہیں، لہذا آج خریداری میں احتیاط برتیں اور بڑے آرڈر دینے سے گریز کریں۔ شکریہ۔ بازار کے اتار چڑھاؤ کو دیکھتے ہوئے آج محتاط رہنا ہی عقل مندی ہے۔ ضرورت کے مطابق ہی مال خریدیں۔ خدا حافظ۔ بازار کی موجودہ صورتحال کے پیش نظر آج احتیاطی تدابیر اپنانا اور محدود مقدار میں مال خریدنا سب سے بہتر فیصلہ ہوگا۔ اپنے کاروبار کو محفوظ رکھیں۔ خدا حافظ۔ بازار کے حالات کو مدنظر رکھتے ہوئے آج زیادہ رسک نہ لیں اور صرف اتنی ہی خریداری کریں جتنی آسانی سے نکل سکے۔ شکریہ۔ بازار کے اتار چڑھاؤ کی وجہ سے آج محتاط رویہ اختیار کریں اور زیادہ مال خریدنے سے گریز کریں۔ اپنے سرمائے کی حفاظت کریں۔ خدا حافظ۔ بازار کے حالات کو دیکھتے ہوئے آج محدود پیمانے پر خریداری کرنا اور احتیاط برتنا ہی آپ کے کاروبار کے مفاد میں ہے۔ شکریہ۔ بازار کے بدلتے ہوئے رجحانات کے پیش نظر آج احتیاطی تدابیر اختیار کریں اور کم مقدار میں ہی مال اٹھائیں۔ خدا حافظ۔ بازار کی غیر یقینی صورتحال کے دوران آج محتاط انداز میں کام کریں اور زیادہ خطرہ مول لینے سے گریز کریں۔ شکریہ۔ بازار کے حالات کو مدنظر رکھتے ہوئے آج اپنی خریداری کو محدود رکھیں اور کسی بھی بڑے مالی رسک سے بچیں۔ خدا حافظ۔ بازار کے اتار چڑھاؤ کے پیش نظر آج محتاط رہنا اور ضرورت کے مطابق ہی مال خریدنا آپ کے لیے بہتر رہے گا۔ شکریہ۔ بازار کی موجودہ صورتحال کے پیش نظر آج احتیاطی تدابیر لازمی اختیار کریں اور بڑے پیمانے پر خریداری سے گریز کریں۔ خدا حافظ۔ بازار کے حالات غیر یقینی ہونے کی وجہ سے آج محتاط رویہ اپنانا اور محدود مقدار میں مال خریدنا ہی سب سے مناسب حکمت عملی ہوگی۔ شکریہ۔ بازار کے اتار چڑھاؤ کے پیش نظر آج زیادہ مال اسٹاک کرنے سے گریز کریں اور صرف ضرورت کے تحت ہی خریداری کریں۔ خدا حافظ۔ بازار کے حالات کو دیکھتے ہوئے آج احتیاط کے ساتھ قدم اٹھائیں اور کسی بھی بڑے مالی رسک سے گریز کریں۔ شکریہ۔ بازار کی موجودہ صورتحال کے پیش نظر آج محدود پیمانے پر خریداری کرنا اور محتاط رہنا ہی آپ کے کاروبار کے لیے بہتر ہوگا۔ خدا حافظ۔ بازار کے حالات غیر یقینی ہیں، لہذا آج خریداری میں احتیاط برتیں اور بڑے آرڈر دینے سے گریز کریں۔ شکریہ۔ بازار کے اتار چڑھاؤ کو دیکھتے ہوئے آج محتاط رہنا ہی عقل مندی ہے۔ ضرورت کے مطابق ہی مال خریدیں۔ خدا حافظ۔ بازار کی موجودہ صورتحال کے پیش نظر آج احتیاطی تدابیر اپنانا اور محدود مقدار میں مال خریدنا سب سے بہتر فیصلہ ہوگا۔ اپنے کاروبار کو محفوظ رکھیں۔ خدا حافظ۔ بازار کے حالات کو مدنظر رکھتے ہوئے آج زیادہ رسک نہ لیں اور صرف اتنی ہی خریداری کریں جتنی آسانی سے نکل سکے۔ شکریہ۔ بازار کے اتار چڑھاؤ کی وجہ سے آج محتاط رویہ اختیار کریں اور زیادہ مال خریدنے سے گریز کریں۔ اپنے سرمائے کی حفاظت کریں۔ خدا حافظ۔ بازار کے حالات کو دیکھتے ہوئے آج محدود پیمانے پر خریداری کرنا اور احتیاط برتنا ہی آپ کے کاروبار کے مفاد میں ہے۔ شکریہ۔ بازار کے بدلتے ہوئے رجحانات کے پیش نظر آج احتیاطی تدابیر اختیار کریں اور کم مقدار میں ہی مال اٹھائیں۔ خدا حافظ۔ بازار کی غیر یقینی صورتحال کے دوران آج محتاط انداز میں کام کریں اور زیادہ خطرہ مول لینے سے گریز کریں۔ شکریہ۔ بازار کے حالات کو مدنظر رکھتے ہوئے آج اپنی خریداری کو محدود رکھیں اور کسی بھی بڑے مالی رسک سے بچیں۔ خدا حافظ۔ بازار کے اتار چڑھاؤ کے پیش نظر آج محتاط رہنا اور ضرورت کے مطابق ہی مال خریدنا آپ کے لیے بہتر رہے گا۔ شکریہ۔ بازار کی موجودہ صورتحال کے پیش نظر آج احتیاطی تدابیر لازمی اختیار کریں اور بڑے پیمانے پر خریداری سے گریز کریں۔ خدا حافظ۔ بازار کے حالات غیر یقینی ہونے کی وجہ سے آج محتاط رویہ اپنانا اور محدود مقدار میں مال خریدنا ہی سب سے مناسب حکمت عملی ہوگی۔ شکریہ۔ بازار کے اتار چڑھاؤ کے پیش نظر آج زیادہ مال اسٹاک کرنے سے گریز کریں اور صرف ضرورت کے تحت ہی خریداری کریں۔ خدا حافظ۔ بازار کے حالات کو دیکھتے ہوئے آج احتیاط کے ساتھ قدم اٹھائیں اور کسی بھی بڑے مالی رسک سے گریز کریں۔ شکریہ۔ بازار کی موجودہ صورتحال کے پیش نظر آج محدود پیمانے پر خریداری کرنا اور محتاط رہنا ہی آپ کے کاروبار کے لیے بہتر ہوگا۔ خدا حافظ۔ بازار کے حالات غیر یقینی ہیں، لہذا آج خریداری میں احتیاط برتیں اور بڑے آرڈر دینے سے گریز کریں۔ شکریہ۔ بازار کے اتار چڑھاؤ کو دیکھتے ہوئے آج محتاط رہنا ہی عقل مندی ہے۔ ضرورت کے مطابق ہی مال خریدیں۔ خدا حافظ۔ بازار کی موجودہ صورتحال کے پیش نظر آج احتیاطی تدابیر اپنانا اور محدود مقدار میں مال خریدنا سب سے بہتر فیصلہ ہوگا۔ اپنے کاروبار کو محفوظ رکھیں۔ خدا حافظ۔ بازار کے حالات کو مدنظر رکھتے ہوئے آج زیادہ رسک نہ لیں اور صرف اتنی ہی خریداری کریں جتنی آسانی سے نکل سکے۔ شکریہ۔ بازار کے اتار چڑھاؤ کی وجہ سے آج محتاط رویہ اختیار کریں اور زیادہ مال خریدنے سے گریز کریں۔ اپنے سرمائے کی حفاظت کریں۔ خدا حافظ۔ بازار کے حالات کو دیکھتے ہوئے آج محدود پیمانے پر خریداری کرنا اور احتیاط برتنا ہی آپ کے کاروبار کے مفاد میں ہے۔ شکریہ۔ بازار کے بدلتے ہوئے رجحانات کے پیش نظر آج احتیاطی تدابیر اختیار کریں اور کم مقدار میں ہی مال اٹھائیں۔ خدا حافظ۔ بازار کی غیر یقینی صورتحال کے دوران آج محتاط انداز میں کام کریں اور زیادہ خطرہ مول لینے سے گریز کریں۔ شکریہ۔ بازار کے حالات کو مدنظر رکھتے ہوئے آج اپنی خریداری کو محدود رکھیں اور کسی بھی بڑے مالی رسک سے بچیں۔ خدا حافظ۔ بازار کے اتار چڑھاؤ کے پیش نظر آج محتاط رہنا اور ضرورت کے مطابق ہی مال خریدنا آپ کے لیے بہتر رہے گا۔ شکریہ۔ بازار کی موجودہ صورتحال کے پیش نظر آج احتیاطی تدابیر لازمی اختیار کریں اور بڑے پیمانے پر خریداری سے گریز کریں۔ خدا حافظ۔ بازار کے حالات غیر یقینی ہونے کی وجہ سے آج محتاط رویہ اپنانا اور محدود مقدار میں مال خریدنا ہی سب سے مناسب حکمت عملی ہوگی۔ شکریہ۔ بازار کے اتار چڑھاؤ کے پیش نظر آج زیادہ مال اسٹاک کرنے سے گریز کریں اور صرف ضرورت کے تحت ہی خریداری کریں۔ خدا حافظ۔ بازار کے حالات کو دیکھتے ہوئے آج احتیاط کے ساتھ قدم اٹھائیں اور کسی بھی بڑے مالی رسک سے گریز کریں۔ شکریہ۔ بازار کی موجودہ صورتحال کے پیش نظر آج محدود پیمانے پر خریداری کرنا اور محتاط رہنا ہی آپ کے کاروبار کے لیے بہتر ہوگا۔ خدا حافظ۔ بازار کے حالات غیر یقینی ہیں، لہذا آج خریداری میں احتیاط برتیں اور بڑے آرڈر دینے سے گریز کریں۔ شکریہ۔ بازار کے اتار چڑھاؤ کو دیکھتے ہوئے آج محتاط رہنا ہی عقل مندی ہے۔ ضرورت کے مطابق ہی مال خریدیں۔ خدا حافظ۔ بازار کی موجودہ صورتحال کے پیش نظر آج احتیاطی تدابیر اپنانا اور محدود مقدار میں مال خریدنا سب سے بہتر فیصلہ ہوگا۔ اپنے کاروبار کو محفوظ رکھیں۔ خدا حافظ۔ بازار کے حالات کو مدنظر رکھتے ہوئے آج زیادہ رسک نہ لیں اور صرف اتنی ہی خریداری کریں جتنی آسانی سے نکل سکے۔ شکریہ۔ بازار کے اتار چڑھاؤ کی وجہ سے آج محتاط رویہ اختیار کریں اور زیادہ مال خریدنے سے گریز کریں۔ اپنے سرمائے کی حفاظت کریں۔ خدا حافظ۔ بازار کے حالات کو دیکھتے ہوئے آج محدود پیمانے پر خریداری کرنا اور احتیاط برتنا ہی آپ کے کاروبار کے مفاد میں ہے۔ شکریہ۔ بازار کے بدلتے ہوئے رجحانات کے پیش نظر آج احتیاطی تدابیر اختیار کریں اور کم مقدار میں ہی مال اٹھائیں۔ خدا حافظ۔ بازار کی غیر یقینی صورتحال کے دوران آج محتاط انداز میں کام کریں اور زیادہ خطرہ مول لینے سے گریز کریں۔ شکریہ۔ بازار کے حالات کو مدنظر رکھتے ہوئے آج اپنی خریداری کو محدود رکھیں اور کسی بھی بڑے مالی رسک سے بچیں۔ خدا حافظ۔ بازار کے اتار چڑھاؤ کے پیش نظر آج محتاط رہنا اور ضرورت کے مطابق ہی مال خریدنا آپ کے لیے بہتر رہے گا۔ شکریہ۔ بازار کی موجودہ صورتحال کے پیش نظر آج احتیاطی تدابیر لازمی اختیار کریں اور بڑے پیمانے پر خریداری سے گریز کریں۔ خدا حافظ۔ بازار کے حالات غیر یقینی ہونے کی وجہ سے آج محتاط رویہ اپنانا اور محدود مقدار میں مال خریدنا ہی سب سے مناسب حکمت عملی ہوگی۔ شکریہ۔ بازار کے اتار چڑھاؤ کے پیش نظر آج زیادہ مال اسٹاک کرنے سے گریز کریں اور صرف ضرورت کے تحت ہی خریداری کریں۔ خدا حافظ۔ بازار کے حالات کو دیکھتے ہوئے آج احتیاط کے ساتھ قدم اٹھائیں اور کسی بھی بڑے مالی رسک سے گریز کریں۔ شکریہ۔ بازار کی موجودہ صورتحال کے پیش نظر آج محدود پیمانے پر خریداری کرنا اور محتاط رہنا ہی آپ کے کاروبار کے لیے بہتر ہوگا۔ خدا حافظ۔ بازار کے حالات غیر یقینی ہیں، لہذا آج خریداری میں احتیاط برتیں اور بڑے آرڈر دینے سے گریز کریں۔ شکریہ۔ بازار کے اتار چڑھاؤ کو دیکھتے ہوئے آج محتاط رہنا ہی عقل مندی ہے۔ ضرورت کے مطابق ہی مال خریدیں۔ خدا حافظ۔ بازار کی موجودہ صورتحال کے پیش نظر آج احتیاطی تدابیر اپنانا اور محدود مقدار میں مال خریدنا سب سے بہتر فیصلہ ہوگا، خاص طور پر موسم کے خطرات کو دیکھتے ہوئے احتیاط کریں۔",
-  "advice_en": ""
+  "advice_ur": "مٹر کے دام کم ہونے پر فائدہ اٹھائیں، جبکہ کھیرا اور ٹماٹر مہنگے ہونے کی وجہ سے صرف روزانہ کی ضرورت کے مطابق خریدیں۔",
+  "advice_en": "Take advantage of lower pea prices, but purchase expensive cucumbers and tomatoes cautiously based on immediate demand."
  },
  "snapshots": [
   "2026-11-19",
